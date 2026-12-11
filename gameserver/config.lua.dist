@@ -46,7 +46,11 @@ mysqlSock = ""
 -- Example for a desync hunt: "error,info,warning,debug:net,trace:protocol"
 -- Only code that uses the new logger follows these flags; most older
 -- console messages always print.
+-- The TVP_LOGGER_FLAGS environment variable overrides this when it is set and not empty.
 loggerFlags = "error,info,warning"
+if (os.getenv("TVP_LOGGER_FLAGS") or "") ~= "" then
+	loggerFlags = os.getenv("TVP_LOGGER_FLAGS")
+end
 
 ------------------------------
 -- Protocol Status Settings --
