@@ -1108,6 +1108,13 @@ void GameSprite::Image::createGLTexture(GLuint textureId)
 
 void GameSprite::Image::unloadGLTexture(GLuint textureId)
 {
+	// Images are destroyed when a client version is unloaded, also after a
+	// failed load before any texture exists. There may be no current GL
+	// context then, and on macOS any GL call without one crashes.
+	if(!isGLLoaded) {
+		return;
+	}
+
 	isGLLoaded = false;
 	g_gui.gfx.loaded_textures -= 1;
 	glDeleteTextures(1, &textureId);
