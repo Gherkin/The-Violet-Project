@@ -1,9 +1,20 @@
 # Runs the game server with a MariaDB database.
 #
-# Before the first start, put the map at ./data/world/map.otbm
-# (it is not in the repository), and set TVP_IP (see below).
+# Before the first start, extract the map from data/world.rar in the
+# repository into ./data, so that ./data/world holds map.otbm, spawns.xml
+# and houses.xml. Then set TVP_IP (see below).
 #
+#   bsdtar -xf world.rar -C ./data      (or: unrar x world.rar ./data/)
 #   TVP_IP=192.168.1.10 docker compose up -d
+#
+# Use this map. Spawn files from other maps often set radius="1", and this
+# server removes a monster once it leaves its spawn radius, so monsters
+# vanish as soon as they chase a player.
+#
+# The server keeps a saved copy of the map in the gamedata volume and only
+# reloads map.otbm if that file is newer than the saved copy. After changing
+# the map, remove the volume: docker compose down && docker volume rm
+# <project>_gamedata
 #
 # The database is created from schema.sql the first time the db volume is empty.
 
