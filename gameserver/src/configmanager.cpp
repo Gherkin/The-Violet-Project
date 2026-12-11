@@ -12,6 +12,7 @@
 
 #include "configmanager.h"
 #include "game.h"
+#include "logger.h"
 #include "monster.h"
 #include "pugicast.h"
 
@@ -239,6 +240,7 @@ bool ConfigManager::load()
 	string[WORLD_TYPE] = getGlobalString(L, "worldType", "pvp");
 	string[ROOK_TOWN_NAME] = getGlobalString(L, "rookTownName", "Rookgaard");
 	string[LOGGER_FLAGS] = getGlobalString(L, "loggerFlags", "error,info,warning");
+	logger::configure(string[LOGGER_FLAGS]);
 	string[IP_LOCK_MESSAGE] = getGlobalString(L, "ipLockMessage", "IP address blocked for 30 minutes. Please wait.");
 	string[ACCOUNT_LOCK_MESSAGE] = getGlobalString(L, "accountLockMessage", "Account disabled for five minutes. Please wait.");
 

@@ -77,7 +77,7 @@ class Connection : public std::enable_shared_from_this<Connection>
 
 		void onWriteOperation(const boost::system::error_code& error);
 
-		static void handleTimeout(ConnectionWeak_ptr connectionWeak, const boost::system::error_code& error);
+		static void handleTimeout(ConnectionWeak_ptr connectionWeak, const char* timerName, const boost::system::error_code& error);
 
 		void closeSocket();
 		void internalSend(const OutputMessage_ptr& msg);

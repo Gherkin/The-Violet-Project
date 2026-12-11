@@ -5,6 +5,7 @@
 
 #include "configmanager.h"
 #include "connection.h"
+#include "logger.h"
 #include "outputmessage.h"
 #include "protocol.h"
 #include "scheduler.h"
@@ -56,6 +57,8 @@ void Connection::close(bool force)
 	}
 	closed = true;
 
+	LOG_DEBUG(LogCategory::NET, "closing connection " << convertIPToString(getIP()) << " (force: " << force << ", queued messages: " << messageQueue.size() << ")");
+
 	if (protocol) {
 		g_dispatcher.addTask(
 			createTask(std::bind(&Protocol::release, protocol)));
@@ -99,9 +102,10 @@ void Connection::accept(Protocol_ptr protocol)
 void Connection::accept()
 {
 	std::lock_guard<std::recursive_mutex> lockClass(connectionLock);
+	LOG_DEBUG(LogCategory::NET, "accepted connection " << convertIPToString(getIP()) << " on port for " << service_port->get_protocol_names());
 	try {
 		readTimer.expires_from_now(std::chrono::seconds(CONNECTION_READ_TIMEOUT));
-		readTimer.async_wait(std::bind(&Connection::handleTimeout, std::weak_ptr<Connection>(shared_from_this()), std::placeholders::_1));
+		readTimer.async_wait(std::bind(&Connection::handleTimeout, std::weak_ptr<Connection>(shared_from_this()), "read", std::placeholders::_1));
 
 		// Read size of the first packet
 		boost::asio::async_read(socket,
@@ -119,6 +123,7 @@ void Connection::parseHeader(const boost::system::error_code& error)
 	readTimer.cancel();
 
 	if (error) {
+		LOG_DEBUG(LogCategory::NET, "reading packet header from " << convertIPToString(getIP()) << " failed: " << error.message());
 		close(FORCE_CLOSE);
 		return;
 	} else if (closed) {
@@ -139,13 +144,16 @@ void Connection::parseHeader(const boost::system::error_code& error)
 
 	uint16_t size = msg.getLengthHeader();
 	if (size == 0 || size >= NETWORKMESSAGE_MAXSIZE - 16) {
+		LOG_DEBUG(LogCategory::NET, "invalid packet size " << size << " from " << convertIPToString(getIP()));
 		close(FORCE_CLOSE);
 		return;
 	}
 
+	LOG_TRACE(LogCategory::NET, "reading " << size << " byte packet from " << convertIPToString(getIP()));
+
 	try {
 		readTimer.expires_from_now(std::chrono::seconds(CONNECTION_READ_TIMEOUT));
-		readTimer.async_wait(std::bind(&Connection::handleTimeout, std::weak_ptr<Connection>(shared_from_this()),
+		readTimer.async_wait(std::bind(&Connection::handleTimeout, std::weak_ptr<Connection>(shared_from_this()), "read",
 		                                    std::placeholders::_1));
 
 		// Read packet content
@@ -164,6 +172,7 @@ void Connection::parsePacket(const boost::system::error_code& error)
 	readTimer.cancel();
 
 	if (error) {
+		LOG_DEBUG(LogCategory::NET, "reading packet body from " << convertIPToString(getIP()) << " failed: " << error.message());
 		close(FORCE_CLOSE);
 		return;
 	} else if (closed) {
@@ -178,6 +187,7 @@ void Connection::parsePacket(const boost::system::error_code& error)
 			// Game protocol has already been created at this point
 			protocol = service_port->make_protocol(msg, shared_from_this());
 			if (!protocol) {
+				LOG_DEBUG(LogCategory::NET, "no protocol on this port matches the first packet from " << convertIPToString(getIP()));
 				close(FORCE_CLOSE);
 				return;
 			}
@@ -192,7 +202,7 @@ void Connection::parsePacket(const boost::system::error_code& error)
 
 	try {
 		readTimer.expires_from_now(std::chrono::seconds(CONNECTION_READ_TIMEOUT));
-		readTimer.async_wait(std::bind(&Connection::handleTimeout, std::weak_ptr<Connection>(shared_from_this()),
+		readTimer.async_wait(std::bind(&Connection::handleTimeout, std::weak_ptr<Connection>(shared_from_this()), "read",
 		                                    std::placeholders::_1));
 
 		// Wait to the next packet
@@ -214,6 +224,7 @@ void Connection::send(const OutputMessage_ptr& msg)
 
 	bool noPendingWrite = messageQueue.empty();
 	messageQueue.emplace_back(msg);
+	LOG_TRACE(LogCategory::NET, "queued " << msg->getLength() << " bytes for " << convertIPToString(getIP()) << ", queue length " << messageQueue.size());
 	if (noPendingWrite) {
 		internalSend(msg);
 	}
@@ -224,7 +235,7 @@ void Connection::internalSend(const OutputMessage_ptr& msg)
 	protocol->onSendMessage(msg);
 	try {
 		writeTimer.expires_from_now(std::chrono::seconds(CONNECTION_WRITE_TIMEOUT));
-		writeTimer.async_wait(std::bind(&Connection::handleTimeout, std::weak_ptr<Connection>(shared_from_this()),
+		writeTimer.async_wait(std::bind(&Connection::handleTimeout, std::weak_ptr<Connection>(shared_from_this()), "write",
 		                                     std::placeholders::_1));
 
 		boost::asio::async_write(socket,
@@ -257,6 +268,7 @@ void Connection::onWriteOperation(const boost::system::error_code& error)
 	messageQueue.pop_front();
 
 	if (error) {
+		LOG_DEBUG(LogCategory::NET, "writing to " << convertIPToString(getIP()) << " failed: " << error.message() << " (" << messageQueue.size() << " messages dropped)");
 		messageQueue.clear();
 		close(FORCE_CLOSE);
 		return;
@@ -269,7 +281,7 @@ void Connection::onWriteOperation(const boost::system::error_code& error)
 	}
 }
 
-void Connection::handleTimeout(ConnectionWeak_ptr connectionWeak, const boost::system::error_code& error)
+void Connection::handleTimeout(ConnectionWeak_ptr connectionWeak, const char* timerName, const boost::system::error_code& error)
 {
 	if (error == boost::asio::error::operation_aborted) {
 		//The timer has been manually canceled
@@ -277,6 +289,7 @@ void Connection::handleTimeout(ConnectionWeak_ptr connectionWeak, const boost::s
 	}
 
 	if (auto connection = connectionWeak.lock()) {
+		LOG_DEBUG(LogCategory::NET, timerName << " timeout for " << convertIPToString(connection->getIP()));
 		connection->close(FORCE_CLOSE);
 	}
 }

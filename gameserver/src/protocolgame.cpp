@@ -16,9 +16,11 @@
 #include "game.h"
 #include "iologindata.h"
 #include "ban.h"
+#include "logger.h"
 #include "scheduler.h"
 
 #include <fmt/format.h>
+#include <iomanip>
 
 extern ConfigManager g_config;
 extern Actions actions;
@@ -121,11 +123,28 @@ std::size_t clientLogin(const Player& player)
 	return currentSlot;
 }
 
+// Names the client in log lines: the player name once there is one, and always the IP.
+std::string clientLabel(const Player* player, uint32_t ip)
+{
+	if (player) {
+		return player->getName() + " (" + convertIPToString(ip) + ")";
+	}
+	return convertIPToString(ip);
+}
+
+std::string opcodeHex(uint8_t opcode)
+{
+	std::ostringstream out;
+	out << "0x" << std::hex << std::setw(2) << std::setfill('0') << static_cast<uint16_t>(opcode);
+	return out.str();
+}
+
 }
 
 void ProtocolGame::release()
 {
 	//dispatcher thread
+	LOG_DEBUG(LogCategory::PROTOCOL, "releasing game protocol for " << clientLabel(player, getIP()));
 	if (player && player->client == shared_from_this()) {
 		player->client.reset();
 		player->decrementReferenceCounter();
@@ -416,6 +435,7 @@ void ProtocolGame::onRecvFirstMessage(NetworkMessage& msg)
 
 void ProtocolGame::disconnectClient(const std::string& message) const
 {
+	LOG_DEBUG(LogCategory::PROTOCOL, "disconnecting " << clientLabel(player, getIP()) << ": " << message);
 	auto output = OutputMessagePool::getOutputMessage();
 	output->addByte(0x14);
 	output->addString(message);
@@ -425,6 +445,12 @@ void ProtocolGame::disconnectClient(const std::string& message) const
 
 void ProtocolGame::writeToOutputBuffer(const NetworkMessage& msg)
 {
+	if (logger::isEnabled(LogLevel::LEVEL_DEBUG, LogCategory::PROTOCOL) && msg.getLength() > 0) {
+		const uint8_t* body = msg.getBuffer() + NetworkMessage::INITIAL_BUFFER_POSITION;
+		LOG_DEBUG(LogCategory::PROTOCOL, "send to " << clientLabel(player, getIP()) << ": opcode " << opcodeHex(body[0]) << ", " << msg.getLength() << " bytes");
+		LOG_TRACE(LogCategory::PROTOCOL, "send to " << clientLabel(player, getIP()) << " bytes: " << logger::hexDump(body, msg.getLength()));
+	}
+
 	auto out = getOutputBuffer(msg.getLength());
 	out->append(msg);
 }
@@ -437,12 +463,22 @@ void ProtocolGame::parsePacket(NetworkMessage& msg)
 void ProtocolGame::parsePacketOnDispatcher(NetworkMessage msg)
 {
 	if (!acceptPackets || g_game.getGameState() == GAME_STATE_SHUTDOWN || msg.getLength() == 0) {
+		LOG_DEBUG(LogCategory::PROTOCOL, "ignored packet from " << clientLabel(player, getIP()) << " (accepting packets: " << acceptPackets
+		          << ", shutting down: " << (g_game.getGameState() == GAME_STATE_SHUTDOWN) << ", length: " << msg.getLength() << ")");
 		return;
 	}
 
+	if (logger::isEnabled(LogLevel::LEVEL_TRACE, LogCategory::PROTOCOL)) {
+		size_t position = msg.getBufferPosition();
+		size_t length = std::min<size_t>(msg.getLength(), NETWORKMESSAGE_MAXSIZE - position);
+		LOG_TRACE(LogCategory::PROTOCOL, "recv from " << clientLabel(player, getIP()) << " bytes: " << logger::hexDump(msg.getBuffer() + position, length));
+	}
+
 	uint8_t recvbyte = msg.getByte();
+	LOG_DEBUG(LogCategory::PROTOCOL, "recv from " << clientLabel(player, getIP()) << ": opcode " << opcodeHex(recvbyte) << ", " << msg.getLength() << " bytes");
 
 	if (!player) {
+		LOG_DEBUG(LogCategory::PROTOCOL, "ignored opcode " << opcodeHex(recvbyte) << " from " << convertIPToString(getIP()) << ": no player yet");
 		if (recvbyte == 0x0F) {
 			disconnect();
 		}
@@ -458,6 +494,7 @@ void ProtocolGame::parsePacketOnDispatcher(NetworkMessage msg)
 		}
 
 		if (recvbyte != 0x14) {
+			LOG_DEBUG(LogCategory::PROTOCOL, "ignored opcode " << opcodeHex(recvbyte) << " from " << clientLabel(player, getIP()) << ": player is removed or dead");
 			return;
 		}
 	}
@@ -532,6 +569,7 @@ void ProtocolGame::parsePacketOnDispatcher(NetworkMessage msg)
 	}
 
 	if (msg.isOverrun()) {
+		LOG_DEBUG(LogCategory::PROTOCOL, "opcode " << opcodeHex(recvbyte) << " from " << clientLabel(player, getIP()) << " read past the end of the packet, disconnecting");
 		disconnect();
 	}
 }
