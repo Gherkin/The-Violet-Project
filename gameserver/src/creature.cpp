@@ -1295,6 +1295,28 @@ void Creature::addWalkToDo(Direction dir)
 	toDoEntries.push_back(toDoEntry);
 }
 
+bool Creature::appendWalkToDo(Direction dir)
+{
+	// Key walking sends one step per key press. At high speed the next step
+	// often arrives while the previous one still waits for earliestWalkTime.
+	// Queue it behind that one step instead of clearing the queue, which
+	// would send a cancel walk and make the client snap back.
+	if (!isExecuting || stopExecuting || totalToDo - currentToDo != 1) {
+		return false;
+	}
+
+	if (toDoEntries[currentToDo].type != TODO_WALK) {
+		return false;
+	}
+
+	ToDoEntry toDoEntry;
+	totalToDo++;
+	toDoEntry.type = TODO_WALK;
+	toDoEntry.function = std::bind(&Game::moveCreature, &g_game, this, dir, FLAG_IGNOREFIELDDAMAGE);
+	toDoEntries.push_back(toDoEntry);
+	return true;
+}
+
 void Creature::addAttackToDo()
 {
 	if (isExecuting && clearToDo()) {

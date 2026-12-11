@@ -432,6 +432,7 @@ class Creature : virtual public Thing
 		void addWaitToDo(int32_t delay);
 		void addWalkToDo(const std::vector<Direction>& dirList, int32_t maxSteps = -1);
 		void addWalkToDo(Direction dir);
+		bool appendWalkToDo(Direction dir);
 		void addAttackToDo();
 		void addActionToDo(ToDoType_t type, std::function<void(void)>&& function);
 		void addActionToDo(std::function<void(void)>&& function);

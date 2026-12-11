@@ -1994,6 +1994,10 @@ void Game::playerMove(uint32_t playerId, Direction direction)
 
 	player->resetIdleTime();
 
+	if (player->appendWalkToDo(direction)) {
+		return;
+	}
+
 	if (player->clearToDo()) {
 		player->sendCancelWalk();
 	}
