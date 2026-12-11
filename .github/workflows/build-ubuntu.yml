@@ -1,0 +1,59 @@
+name: Build (Ubuntu)
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  gameserver:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            build-essential cmake git \
+            libluajit-5.1-dev libmysqlclient-dev \
+            libboost-system-dev libboost-iostreams-dev \
+            libboost-filesystem-dev libboost-date-time-dev \
+            libpugixml-dev libcrypto++-dev libfmt-dev
+
+      - name: Configure
+        run: cmake -S gameserver -B gameserver/build -DCMAKE_BUILD_TYPE=Release
+
+      - name: Build
+        run: cmake --build gameserver/build --parallel "$(nproc)"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: gameserver-ubuntu-24.04
+          path: gameserver/build/tfs
+
+  mapeditor:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            build-essential cmake \
+            libwxgtk3.2-dev libarchive-dev \
+            libboost-system-dev libboost-thread-dev \
+            freeglut3-dev libgl-dev zlib1g-dev
+
+      - name: Configure
+        run: cmake -S mapeditor -B mapeditor/build -DCMAKE_BUILD_TYPE=Release
+
+      - name: Build
+        run: cmake --build mapeditor/build --parallel "$(nproc)"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mapeditor-ubuntu-24.04
+          path: mapeditor/build/rme
