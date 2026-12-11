@@ -6,7 +6,7 @@
 -- Connection Settings --
 -------------------------
 -- maxPlayers: set to 0 for no limit
-ip = "127.0.0.1"
+ip = os.getenv("TVP_IP") or "127.0.0.1"
 bindOnlyGlobalAddress = false
 loginProtocolPort = 7171
 gameProtocolPort = 7172
@@ -23,11 +23,11 @@ maxPacketsPerSecond = 100
 -----------------------------
 -- MySql Database Settings --
 -----------------------------
-mysqlHost = "127.0.0.1"
-mysqlUser = "root"
-mysqlPass = "tibia"
-mysqlDatabase = "tibia"
-mysqlPort = 3306
+mysqlHost = os.getenv("TVP_MYSQL_HOST") or "127.0.0.1"
+mysqlUser = os.getenv("TVP_MYSQL_USER") or "root"
+mysqlPass = os.getenv("TVP_MYSQL_PASS") or "tibia"
+mysqlDatabase = os.getenv("TVP_MYSQL_DATABASE") or "tibia"
+mysqlPort = tonumber(os.getenv("TVP_MYSQL_PORT")) or 3306
 mysqlSock = ""
 
 ---------------------

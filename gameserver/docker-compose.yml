@@ -1,0 +1,46 @@
+# Runs the game server with a MariaDB database.
+#
+# Before the first start, put the map at ./data/world/map.otbm
+# (it is not in the repository).
+#
+#   docker compose up -d
+#
+# The database is created from schema.sql the first time the db volume is empty.
+
+services:
+  db:
+    image: mariadb:11
+    restart: unless-stopped
+    environment:
+      MARIADB_ROOT_PASSWORD: tibia
+      MARIADB_DATABASE: tibia
+    volumes:
+      - db:/var/lib/mysql
+      - ./schema.sql:/docker-entrypoint-initdb.d/schema.sql:ro
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 5s
+      retries: 20
+
+  gameserver:
+    image: ghcr.io/gherkin/the-violet-project-gameserver:latest
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      TVP_IP: 127.0.0.1          # address clients connect to; set to your public IP or host name
+      TVP_MYSQL_HOST: db
+      TVP_MYSQL_USER: root
+      TVP_MYSQL_PASS: tibia
+      TVP_MYSQL_DATABASE: tibia
+    ports:
+      - "7171:7171"
+      - "7172:7172"
+    volumes:
+      - ./data/world:/srv/tvp/data/world:ro
+      - gamedata:/srv/tvp/gamedata
+
+volumes:
+  db:
+  gamedata:

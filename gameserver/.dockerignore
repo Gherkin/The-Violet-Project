@@ -1,0 +1,7 @@
+build
+vc14
+config.lua
+gamedata/houses/*
+gamedata/logs/*
+gamedata/players/*
+!gamedata/**/.gitignore
