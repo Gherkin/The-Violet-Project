@@ -4,6 +4,7 @@
 #include "otpch.h"
 
 #include "protocol.h"
+#include "logger.h"
 #include "outputmessage.h"
 #include "rsa.h"
 #include "xtea.h"
@@ -59,6 +60,7 @@ void Protocol::onSendMessage(const OutputMessage_ptr& msg) const
 void Protocol::onRecvMessage(NetworkMessage& msg)
 {
 	if (encryptionEnabled && !XTEA_decrypt(msg, key)) {
+		LOG_DEBUG(LogCategory::NET, "dropped packet from " << convertIPToString(getIP()) << ": XTEA decryption failed (length " << msg.getLength() << ")");
 		return;
 	}
 

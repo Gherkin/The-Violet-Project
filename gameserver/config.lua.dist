@@ -33,8 +33,20 @@ mysqlSock = ""
 ---------------------
 -- Logger Settings --
 ---------------------
--- options: error, info, warning, debug, chat
-loggerFlags = "error,info,warning,chat"
+-- Comma-separated list. Levels: error, warning, info, debug, trace.
+-- A plain level turns it on for every category: "debug".
+-- "level:category" turns it on for one category: "debug:net".
+-- Categories:
+--   net      - connections opened and closed, why they closed, timeouts,
+--              packets dropped because decryption failed
+--   protocol - each game packet in and out (opcode and size), and incoming
+--              packets the server ignores
+-- "trace" also turns on "debug" and adds per-packet byte counts (net)
+-- and hex dumps of each packet (protocol). Trace output is large.
+-- Example for a desync hunt: "error,info,warning,debug:net,trace:protocol"
+-- Only code that uses the new logger follows these flags; most older
+-- console messages always print.
+loggerFlags = "error,info,warning"
 
 ------------------------------
 -- Protocol Status Settings --
