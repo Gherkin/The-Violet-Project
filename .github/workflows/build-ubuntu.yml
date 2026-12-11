@@ -93,3 +93,32 @@ jobs:
         with:
           name: mapeditor-ubuntu-24.04
           path: mapeditor/build/rme
+
+  mapeditor-macos:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - runner: macos-15-intel
+            arch: x86_64
+          - runner: macos-15
+            arch: arm64
+    runs-on: ${{ matrix.runner }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install dependencies
+        run: brew install wxwidgets boost libarchive
+
+      - name: Configure
+        run: cmake -S mapeditor -B mapeditor/build -DCMAKE_BUILD_TYPE=Release
+
+      - name: Build
+        run: cmake --build mapeditor/build --parallel "$(sysctl -n hw.ncpu)"
+
+      # The binary links against Homebrew's shared libraries, so it only
+      # runs on a Mac with the same Homebrew packages installed.
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mapeditor-macos-${{ matrix.arch }}
+          path: mapeditor/build/rme
