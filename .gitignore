@@ -4,3 +4,4 @@ otcv8/The Violet Project.log
 otcv8/init.lua
 *.log
 gameserver/config.lua
+gameserver/.env

@@ -1,9 +1,9 @@
 # Runs the game server with a MariaDB database.
 #
 # Before the first start, put the map at ./data/world/map.otbm
-# (it is not in the repository).
+# (it is not in the repository), and set TVP_IP (see below).
 #
-#   docker compose up -d
+#   TVP_IP=192.168.1.10 docker compose up -d
 #
 # The database is created from schema.sql the first time the db volume is empty.
 
@@ -29,7 +29,10 @@ services:
       db:
         condition: service_healthy
     environment:
-      TVP_IP: 127.0.0.1          # address clients connect to; set to your public IP or host name
+      # Address the client is told to connect to after the account login.
+      # Must be reachable from the client: your LAN IP, public IP or host name.
+      # Set it in the shell or in a .env file next to this file: TVP_IP=192.168.1.10
+      TVP_IP: ${TVP_IP:?Set TVP_IP to the address game clients connect to}
       TVP_MYSQL_HOST: db
       TVP_MYSQL_USER: root
       TVP_MYSQL_PASS: tibia
