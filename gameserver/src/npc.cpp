@@ -39,7 +39,7 @@ Npc* Npc::createNpc(const std::string& name)
 
 Npc::Npc(const std::string& name) :
 	Creature(),
-	filename("data/npc/" + name + ".xml"),
+	filename("data/npc/" + asLowerCaseString(name) + ".xml"), // NPC files are lower case; Linux file names are case-sensitive
 	npcEventHandler(nullptr),
 	masterRadius(-1),
 	loaded(false)
