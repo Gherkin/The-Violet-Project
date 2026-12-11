@@ -1,0 +1,20 @@
+[package]
+name = "itemeditor"
+description = "Editor for items.otb"
+edition.workspace = true
+license.workspace = true
+version.workspace = true
+
+[dependencies]
+# Without the default "system_fonts" feature, which links fontconfig on Linux.
+eframe = { version = "0.38", default-features = false, features = [
+    "accesskit",
+    "clipboard",
+    "default_fonts",
+    "persistence",
+    "wayland",
+    "wgpu",
+    "x11",
+] }
+otformats = { path = "../otformats" }
+rfd = "0.18"

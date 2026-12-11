@@ -1,5 +1,5 @@
 [workspace]
-members = ["otformats"]
+members = ["otformats", "itemeditor"]
 resolver = "3"
 
 [workspace.package]
