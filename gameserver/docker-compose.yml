@@ -48,6 +48,9 @@ services:
       TVP_MYSQL_USER: root
       TVP_MYSQL_PASS: tibia
       TVP_MYSQL_DATABASE: tibia
+      # Optional. Overrides loggerFlags in config.lua, for example
+      # TVP_LOGGER_FLAGS=error,info,warning,debug:net,debug:protocol
+      TVP_LOGGER_FLAGS: ${TVP_LOGGER_FLAGS:-}
     ports:
       - "7171:7171"
       - "7172:7172"
