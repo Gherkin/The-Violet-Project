@@ -1,0 +1,10 @@
+[package]
+name = "otformats"
+description = "Read and write the items.otb, Tibia.dat and Tibia.spr files used by the item editor"
+edition.workspace = true
+license.workspace = true
+version.workspace = true
+
+[dependencies]
+md-5 = "0.11"
+roxmltree = "0.21"
