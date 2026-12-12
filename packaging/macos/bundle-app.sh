@@ -21,17 +21,23 @@ version=$4
 icon=$5
 out=$6
 
-# The values go into sed and into XML without escaping.
-for value in "$name" "$bundle_id" "$version"; do
+exe=$(basename "$binary")
+
+# The values go into sed, into XML and into paths without escaping.
+for value in "$exe" "$name" "$bundle_id" "$version"; do
     case $value in
-    *[\&\|\\\<\>\"]*)
-        echo "error: '$value' contains one of & | \\ < > \"" >&2
+    *[\&\|\\\<\>\"/]*)
+        echo "error: '$value' contains one of & | \\ < > \" /" >&2
         exit 2
         ;;
     esac
 done
 
-exe=$(basename "$binary")
+if [ -z "$out" ]; then
+    echo "error: out dir is empty" >&2
+    exit 2
+fi
+
 app="$out/$name.app"
 here=$(cd "$(dirname "$0")" && pwd)
 
