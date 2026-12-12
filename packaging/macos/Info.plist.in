@@ -6,6 +6,10 @@
     <string>@EXECUTABLE@</string>
     <key>CFBundleIdentifier</key>
     <string>@BUNDLE_ID@</string>
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+    <key>NSPrincipalClass</key>
+    <string>NSApplication</string>
     <key>CFBundleName</key>
     <string>@NAME@</string>
     <key>CFBundleDisplayName</key>

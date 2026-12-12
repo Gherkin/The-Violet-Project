@@ -32,7 +32,9 @@ to be reused by the map editor. The icon is a placeholder
 (`packaging/macos/placeholder-icon.png`).
 
 The app is signed ad hoc and is not notarized. macOS shows a warning the first
-time. To open it, right-click the app, choose Open, then Open again. Or run:
+time. To open it, right-click the app, choose Open, then Open again. On macOS 15
+and later that may not work. Then open the app once, go to System Settings >
+Privacy & Security and choose Open Anyway. Or run:
 
 ```sh
 xattr -dr com.apple.quarantine "Violet Item Editor.app"

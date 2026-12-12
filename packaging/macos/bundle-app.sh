@@ -21,6 +21,16 @@ version=$4
 icon=$5
 out=$6
 
+# The values go into sed and into XML without escaping.
+for value in "$name" "$bundle_id" "$version"; do
+    case $value in
+    *[\&\|\\\<\>\"]*)
+        echo "error: '$value' contains one of & | \\ < > \"" >&2
+        exit 2
+        ;;
+    esac
+done
+
 exe=$(basename "$binary")
 app="$out/$name.app"
 here=$(cd "$(dirname "$0")" && pwd)
@@ -31,7 +41,9 @@ cp "$binary" "$app/Contents/MacOS/$exe"
 chmod +x "$app/Contents/MacOS/$exe"
 
 # Build the .icns from one PNG.
-iconset=$(mktemp -d)/icon.iconset
+tmp=$(mktemp -d)
+trap 'rm -rf "$tmp"' EXIT
+iconset=$tmp/icon.iconset
 mkdir -p "$iconset"
 for size in 16 32 128 256 512; do
     double=$((size * 2))
