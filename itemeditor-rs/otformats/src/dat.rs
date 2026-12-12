@@ -202,7 +202,9 @@ fn read_item(r: &mut Reader, id: u16) -> Result<ClientItem> {
         * pattern_y as usize
         * pattern_z as usize
         * frames as usize;
-    let mut sprite_ids = Vec::with_capacity(count);
+    // No `with_capacity(count)`: in a corrupt file `count` can be up to
+    // 255^7, and the reads below fail on the short data first.
+    let mut sprite_ids = Vec::new();
     for _ in 0..count {
         sprite_ids.push(r.u16()? as u32);
     }
@@ -286,6 +288,14 @@ pub(crate) mod tests {
     fn unknown_flag_is_an_error() {
         let mut d = sample_dat(1);
         d[12] = 0x40; // first flag of item 100
+        assert!(DatFile::parse(&d).is_err());
+    }
+
+    #[test]
+    fn huge_sprite_count_is_an_error_not_an_abort() {
+        let mut d = sample_dat(1);
+        // Item 100: w h exact layers px py pz frames all 0xFF.
+        d[19..27].fill(0xFF);
         assert!(DatFile::parse(&d).is_err());
     }
 }
