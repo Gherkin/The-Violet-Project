@@ -5,12 +5,14 @@ on:
     branches: [main]
     paths:
       - itemeditor-rs/**
+      - packaging/macos/**
       - gameserver/data/items/**
       - mapeditor/data/**/items.otb
       - .github/workflows/itemeditor-rs.yml
   pull_request:
     paths:
       - itemeditor-rs/**
+      - packaging/macos/**
       - gameserver/data/items/**
       - mapeditor/data/**/items.otb
       - .github/workflows/itemeditor-rs.yml
@@ -67,7 +69,28 @@ jobs:
       - name: Build
         run: cargo build --release --locked -p itemeditor
 
+      - name: Bundle .app (macOS)
+        if: runner.os == 'macOS'
+        run: |
+          version=$(sed -n 's/^version = "\(.*\)"/\1/p' Cargo.toml)
+          if [ "$(printf '%s\n' "$version" | wc -l)" -ne 1 ] || [ -z "$version" ]; then
+            echo "expected exactly one version line in Cargo.toml, got: '$version'" >&2
+            exit 1
+          fi
+          ../packaging/macos/bundle-app.sh target/release/itemeditor \
+            "Violet Item Editor" org.violet.itemeditor "$version" \
+            ../packaging/macos/placeholder-icon.png dist
+          # ditto keeps the signature and the executable bit; upload-artifact does not.
+          ditto -c -k --keepParent "dist/Violet Item Editor.app" dist/itemeditor-${{ matrix.name }}.zip
+
       - uses: actions/upload-artifact@v4
+        if: runner.os != 'macOS'
         with:
           name: itemeditor-${{ matrix.name }}
           path: itemeditor-rs/target/release/itemeditor
+
+      - uses: actions/upload-artifact@v4
+        if: runner.os == 'macOS'
+        with:
+          name: itemeditor-${{ matrix.name }}
+          path: itemeditor-rs/dist/itemeditor-${{ matrix.name }}.zip
