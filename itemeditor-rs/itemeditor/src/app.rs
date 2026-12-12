@@ -6,8 +6,10 @@ use std::path::{Path, PathBuf};
 use eframe::egui::{self, Color32, RichText, TextureHandle};
 use otformats::client::Client;
 use otformats::item::{ItemType, StackOrder};
+use otformats::items_xml::{XmlAttr, XmlItem};
 
 use crate::model::{self, Document};
+use crate::xml_fields::{self, Field, Kind};
 
 const CLIENT_DIR_KEY: &str = "client_dir";
 const MISMATCH: Color32 = Color32::from_rgb(235, 90, 90);
@@ -513,268 +515,281 @@ impl EditorApp {
                 ui.label("Select an item in the list.");
                 return;
             };
-            let Some(item) = doc.list.items.get_mut(index) else {
+            if index >= doc.list.items.len() {
                 return;
-            };
-            let before = item.clone();
-            let client_item = client.and_then(|c| c.item(item.client_id));
-            let theirs = client_item.map(|c| &c.attrs);
-
-            ui.heading(item.label());
-            ui.add_space(4.0);
-
-            ui.horizontal(|ui| {
-                let sprite_ok = client.and_then(|c| model::sprite_matches(item, c));
-                let fill = if sprite_ok == Some(false) {
-                    MISMATCH
-                } else {
-                    ui.visuals().extreme_bg_color
-                };
-                egui::Frame::new()
-                    .fill(fill)
-                    .inner_margin(4.0)
-                    .show(ui, |ui| {
-                        sprite(ui, &ctx, textures, client, item.client_id, PREVIEW_SIZE);
-                    })
-                    .response
-                    .on_hover_text(match sprite_ok {
-                        Some(true) => "The sprite hash matches the client.",
-                        Some(false) => "The sprite hash differs from the client.",
-                        None => "No sprite hash to compare.",
-                    });
-
-                ui.vertical(|ui| {
-                    ui.label(format!("Server id: {}", item.id));
-                    ui.horizontal(|ui| {
-                        ui.label("Client id:");
-                        let range = match client {
-                            Some(c) => 100..=c.dat.max_item_id.max(100),
-                            None => 0..=u16::MAX,
-                        };
-                        let mut client_id = item.client_id;
-                        if ui
-                            .add(
-                                // Do not change a client id outside the range
-                                // (0 for a deprecated item) just by showing it.
-                                egui::DragValue::new(&mut client_id)
-                                    .range(range)
-                                    .clamp_existing_to_range(false),
-                            )
-                            .changed()
-                            && (client.is_none()
-                                || client.is_some_and(|c| c.item(client_id).is_some()))
-                        {
-                            item.client_id = client_id;
-                        }
-                    });
-                    if client.is_some() && client_item.is_none() {
-                        ui.colored_label(MISMATCH, "The client has no item with this id.");
-                    }
-                });
-            });
-            ui.separator();
-
-            egui::Grid::new("kind")
-                .num_columns(2)
-                .spacing([12.0, 6.0])
-                .show(ui, |ui| {
-                    field_label(
-                        ui,
-                        "Type",
-                        item.attrs.item_type,
-                        theirs.map(|t| t.item_type),
-                        |t| t.name().to_string(),
-                    );
-                    egui::ComboBox::from_id_salt("type")
-                        .selected_text(item.attrs.item_type.name())
-                        .show_ui(ui, |ui| {
-                            for t in ItemType::ALL {
-                                ui.selectable_value(&mut item.attrs.item_type, t, t.name());
-                            }
-                        });
-                    ui.end_row();
-
-                    field_label(
-                        ui,
-                        "Stack order",
-                        item.attrs.stack_order,
-                        theirs.map(|t| t.stack_order),
-                        |s| s.name().to_string(),
-                    );
-                    let mut order = item.attrs.stack_order;
-                    egui::ComboBox::from_id_salt("stack_order")
-                        .selected_text(order.name())
-                        .show_ui(ui, |ui| {
-                            for s in StackOrder::ALL {
-                                ui.selectable_value(&mut order, s, s.name());
-                            }
-                        });
-                    if order != item.attrs.stack_order {
-                        // As in `MainForm.StackOrderComboBox_SelectedIndexChanged`.
-                        item.attrs.stack_order = order;
-                        item.attrs.has_stack_order = order != StackOrder::None;
-                    }
-                    ui.end_row();
-                });
-            ui.separator();
-
-            ui.label(RichText::new("Flags").strong());
-            let a = &mut item.attrs;
-            egui::Grid::new("flags")
-                .num_columns(2)
-                .spacing([24.0, 4.0])
-                .show(ui, |ui| {
-                    flag(
-                        ui,
-                        "Unpassable",
-                        &mut a.unpassable,
-                        theirs.map(|t| t.unpassable),
-                    );
-                    flag(ui, "Movable", &mut a.movable, theirs.map(|t| t.movable));
-                    ui.end_row();
-                    flag(
-                        ui,
-                        "Block missiles",
-                        &mut a.block_missiles,
-                        theirs.map(|t| t.block_missiles),
-                    );
-                    flag(
-                        ui,
-                        "Block pathfinder",
-                        &mut a.block_pathfinder,
-                        theirs.map(|t| t.block_pathfinder),
-                    );
-                    ui.end_row();
-                    flag(
-                        ui,
-                        "Force use",
-                        &mut a.force_use,
-                        theirs.map(|t| t.force_use),
-                    );
-                    flag(
-                        ui,
-                        "Multi use",
-                        &mut a.multi_use,
-                        theirs.map(|t| t.multi_use),
-                    );
-                    ui.end_row();
-                    flag(
-                        ui,
-                        "Pickupable",
-                        &mut a.pickupable,
-                        theirs.map(|t| t.pickupable),
-                    );
-                    flag(
-                        ui,
-                        "Stackable",
-                        &mut a.stackable,
-                        theirs.map(|t| t.stackable),
-                    );
-                    ui.end_row();
-                    flag(ui, "Readable", &mut a.readable, theirs.map(|t| t.readable));
-                    flag(
-                        ui,
-                        "Rotatable",
-                        &mut a.rotatable,
-                        theirs.map(|t| t.rotatable),
-                    );
-                    ui.end_row();
-                    flag(ui, "Hangable", &mut a.hangable, theirs.map(|t| t.hangable));
-                    flag(
-                        ui,
-                        "Hook south",
-                        &mut a.hook_south,
-                        theirs.map(|t| t.hook_south),
-                    );
-                    ui.end_row();
-                    flag(
-                        ui,
-                        "Hook east",
-                        &mut a.hook_east,
-                        theirs.map(|t| t.hook_east),
-                    );
-                    flag(
-                        ui,
-                        "Has elevation",
-                        &mut a.has_elevation,
-                        theirs.map(|t| t.has_elevation),
-                    );
-                    ui.end_row();
-                    flag(
-                        ui,
-                        "Ignore look",
-                        &mut a.ignore_look,
-                        theirs.map(|t| t.ignore_look),
-                    );
-                    flag(
-                        ui,
-                        "Full ground",
-                        &mut a.full_ground,
-                        theirs.map(|t| t.full_ground),
-                    );
-                    ui.end_row();
-                });
-            ui.separator();
-
-            ui.label(RichText::new("Attributes").strong());
-            egui::Grid::new("attributes")
-                .num_columns(2)
-                .spacing([12.0, 4.0])
-                .show(ui, |ui| {
-                    number(
-                        ui,
-                        "Ground speed",
-                        &mut a.ground_speed,
-                        theirs.map(|t| t.ground_speed),
-                    );
-                    number(
-                        ui,
-                        "Light level",
-                        &mut a.light_level,
-                        theirs.map(|t| t.light_level),
-                    );
-                    number(
-                        ui,
-                        "Light colour",
-                        &mut a.light_color,
-                        theirs.map(|t| t.light_color),
-                    );
-                    number(
-                        ui,
-                        "Minimap colour",
-                        &mut a.minimap_color,
-                        theirs.map(|t| t.minimap_color),
-                    );
-                    number(
-                        ui,
-                        "Max read chars",
-                        &mut a.max_read_chars,
-                        theirs.map(|t| t.max_read_chars),
-                    );
-                    number(
-                        ui,
-                        "Max read/write chars",
-                        &mut a.max_read_write_chars,
-                        theirs.map(|t| t.max_read_write_chars),
-                    );
-                    number(ui, "Trade as", &mut a.trade_as, theirs.map(|t| t.trade_as));
-
-                    let their_name = theirs.map(|t| t.name.clone());
-                    field_label(ui, "Name", a.name.clone(), their_name, |n| {
-                        format!("\"{n}\"")
-                    });
-                    ui.text_edit_singleline(&mut a.name);
-                    ui.end_row();
-                });
-
-            if *item != before {
-                doc.dirty = true;
-                if item.attrs.name != before.attrs.name
-                    || item.attrs.item_type != before.attrs.item_type
-                {
-                    *visible_stale = true;
-                }
             }
+            egui::ScrollArea::vertical()
+                .auto_shrink(false)
+                .show(ui, |ui| {
+                    let item = &mut doc.list.items[index];
+                    let before = item.clone();
+                    let client_item = client.and_then(|c| c.item(item.client_id));
+                    let theirs = client_item.map(|c| &c.attrs);
+
+                    ui.heading(item.label());
+                    ui.add_space(4.0);
+
+                    ui.horizontal(|ui| {
+                        let sprite_ok = client.and_then(|c| model::sprite_matches(item, c));
+                        let fill = if sprite_ok == Some(false) {
+                            MISMATCH
+                        } else {
+                            ui.visuals().extreme_bg_color
+                        };
+                        egui::Frame::new()
+                            .fill(fill)
+                            .inner_margin(4.0)
+                            .show(ui, |ui| {
+                                sprite(ui, &ctx, textures, client, item.client_id, PREVIEW_SIZE);
+                            })
+                            .response
+                            .on_hover_text(match sprite_ok {
+                                Some(true) => "The sprite hash matches the client.",
+                                Some(false) => "The sprite hash differs from the client.",
+                                None => "No sprite hash to compare.",
+                            });
+
+                        ui.vertical(|ui| {
+                            ui.label(format!("Server id: {}", item.id));
+                            ui.horizontal(|ui| {
+                                ui.label("Client id:");
+                                let range = match client {
+                                    Some(c) => 100..=c.dat.max_item_id.max(100),
+                                    None => 0..=u16::MAX,
+                                };
+                                let mut client_id = item.client_id;
+                                if ui
+                                    .add(
+                                        // Do not change a client id outside the range
+                                        // (0 for a deprecated item) just by showing it.
+                                        egui::DragValue::new(&mut client_id)
+                                            .range(range)
+                                            .clamp_existing_to_range(false),
+                                    )
+                                    .changed()
+                                    && (client.is_none()
+                                        || client.is_some_and(|c| c.item(client_id).is_some()))
+                                {
+                                    item.client_id = client_id;
+                                }
+                            });
+                            if client.is_some() && client_item.is_none() {
+                                ui.colored_label(MISMATCH, "The client has no item with this id.");
+                            }
+                        });
+                    });
+                    ui.separator();
+
+                    egui::Grid::new("kind")
+                        .num_columns(2)
+                        .spacing([12.0, 6.0])
+                        .show(ui, |ui| {
+                            field_label(
+                                ui,
+                                "Type",
+                                item.attrs.item_type,
+                                theirs.map(|t| t.item_type),
+                                |t| t.name().to_string(),
+                            );
+                            egui::ComboBox::from_id_salt("type")
+                                .selected_text(item.attrs.item_type.name())
+                                .show_ui(ui, |ui| {
+                                    for t in ItemType::ALL {
+                                        ui.selectable_value(&mut item.attrs.item_type, t, t.name());
+                                    }
+                                });
+                            ui.end_row();
+
+                            field_label(
+                                ui,
+                                "Stack order",
+                                item.attrs.stack_order,
+                                theirs.map(|t| t.stack_order),
+                                |s| s.name().to_string(),
+                            );
+                            let mut order = item.attrs.stack_order;
+                            egui::ComboBox::from_id_salt("stack_order")
+                                .selected_text(order.name())
+                                .show_ui(ui, |ui| {
+                                    for s in StackOrder::ALL {
+                                        ui.selectable_value(&mut order, s, s.name());
+                                    }
+                                });
+                            if order != item.attrs.stack_order {
+                                // As in `MainForm.StackOrderComboBox_SelectedIndexChanged`.
+                                item.attrs.stack_order = order;
+                                item.attrs.has_stack_order = order != StackOrder::None;
+                            }
+                            ui.end_row();
+                        });
+                    ui.separator();
+
+                    ui.label(RichText::new("Flags").strong());
+                    let a = &mut item.attrs;
+                    egui::Grid::new("flags")
+                        .num_columns(2)
+                        .spacing([24.0, 4.0])
+                        .show(ui, |ui| {
+                            flag(
+                                ui,
+                                "Unpassable",
+                                &mut a.unpassable,
+                                theirs.map(|t| t.unpassable),
+                            );
+                            flag(ui, "Movable", &mut a.movable, theirs.map(|t| t.movable));
+                            ui.end_row();
+                            flag(
+                                ui,
+                                "Block missiles",
+                                &mut a.block_missiles,
+                                theirs.map(|t| t.block_missiles),
+                            );
+                            flag(
+                                ui,
+                                "Block pathfinder",
+                                &mut a.block_pathfinder,
+                                theirs.map(|t| t.block_pathfinder),
+                            );
+                            ui.end_row();
+                            flag(
+                                ui,
+                                "Force use",
+                                &mut a.force_use,
+                                theirs.map(|t| t.force_use),
+                            );
+                            flag(
+                                ui,
+                                "Multi use",
+                                &mut a.multi_use,
+                                theirs.map(|t| t.multi_use),
+                            );
+                            ui.end_row();
+                            flag(
+                                ui,
+                                "Pickupable",
+                                &mut a.pickupable,
+                                theirs.map(|t| t.pickupable),
+                            );
+                            flag(
+                                ui,
+                                "Stackable",
+                                &mut a.stackable,
+                                theirs.map(|t| t.stackable),
+                            );
+                            ui.end_row();
+                            flag(ui, "Readable", &mut a.readable, theirs.map(|t| t.readable));
+                            flag(
+                                ui,
+                                "Rotatable",
+                                &mut a.rotatable,
+                                theirs.map(|t| t.rotatable),
+                            );
+                            ui.end_row();
+                            flag(ui, "Hangable", &mut a.hangable, theirs.map(|t| t.hangable));
+                            flag(
+                                ui,
+                                "Hook south",
+                                &mut a.hook_south,
+                                theirs.map(|t| t.hook_south),
+                            );
+                            ui.end_row();
+                            flag(
+                                ui,
+                                "Hook east",
+                                &mut a.hook_east,
+                                theirs.map(|t| t.hook_east),
+                            );
+                            flag(
+                                ui,
+                                "Has elevation",
+                                &mut a.has_elevation,
+                                theirs.map(|t| t.has_elevation),
+                            );
+                            ui.end_row();
+                            flag(
+                                ui,
+                                "Ignore look",
+                                &mut a.ignore_look,
+                                theirs.map(|t| t.ignore_look),
+                            );
+                            flag(
+                                ui,
+                                "Full ground",
+                                &mut a.full_ground,
+                                theirs.map(|t| t.full_ground),
+                            );
+                            ui.end_row();
+                        });
+                    ui.separator();
+
+                    ui.label(RichText::new("Attributes").strong());
+                    egui::Grid::new("attributes")
+                        .num_columns(2)
+                        .spacing([12.0, 4.0])
+                        .show(ui, |ui| {
+                            number(
+                                ui,
+                                "Ground speed",
+                                &mut a.ground_speed,
+                                theirs.map(|t| t.ground_speed),
+                            );
+                            number(
+                                ui,
+                                "Light level",
+                                &mut a.light_level,
+                                theirs.map(|t| t.light_level),
+                            );
+                            number(
+                                ui,
+                                "Light colour",
+                                &mut a.light_color,
+                                theirs.map(|t| t.light_color),
+                            );
+                            number(
+                                ui,
+                                "Minimap colour",
+                                &mut a.minimap_color,
+                                theirs.map(|t| t.minimap_color),
+                            );
+                            number(
+                                ui,
+                                "Max read chars",
+                                &mut a.max_read_chars,
+                                theirs.map(|t| t.max_read_chars),
+                            );
+                            number(
+                                ui,
+                                "Max read/write chars",
+                                &mut a.max_read_write_chars,
+                                theirs.map(|t| t.max_read_write_chars),
+                            );
+                            number(ui, "Trade as", &mut a.trade_as, theirs.map(|t| t.trade_as));
+
+                            let their_name = theirs.map(|t| t.name.clone());
+                            field_label(ui, "Name", a.name.clone(), their_name, |n| {
+                                format!("\"{n}\"")
+                            });
+                            ui.text_edit_singleline(&mut a.name);
+                            ui.end_row();
+                        });
+
+                    if *item != before {
+                        doc.dirty = true;
+                        if item.attrs.name != before.attrs.name
+                            || item.attrs.item_type != before.attrs.item_type
+                        {
+                            *visible_stale = true;
+                        }
+                    }
+
+                    let id = item.id;
+                    ui.separator();
+                    let name_before = doc.list.get(id).and_then(|i| i.name_xml.clone());
+                    xml_section(ui, doc, id);
+                    if doc.list.get(id).and_then(|i| i.name_xml.clone()) != name_before {
+                        *visible_stale = true;
+                    }
+                });
         });
     }
 
@@ -926,6 +941,187 @@ fn number(ui: &mut egui::Ui, text: &str, value: &mut u16, theirs: Option<u16>) {
     ui.end_row();
 }
 
+/// The `items.xml` part of the editor: the item's flags and values in
+/// that file.
+fn xml_section(ui: &mut egui::Ui, doc: &mut Document, id: u16) {
+    ui.label(RichText::new("items.xml").strong());
+    if let Some(error) = &doc.xml_error {
+        ui.colored_label(
+            MISMATCH,
+            format!("items.xml cannot be edited here: {error}"),
+        );
+        return;
+    }
+    if doc.xml.is_none() {
+        ui.label("There is no items.xml next to the OTB file.");
+        return;
+    }
+    let Some(index) = doc.xml_entry(id) else {
+        ui.label("This item has no entry in items.xml.");
+        if ui.button("Add entry").clicked() {
+            doc.add_xml_entry(id);
+        }
+        return;
+    };
+    let Some(item) = doc.xml.as_mut().and_then(|x| x.item_mut(index)) else {
+        return;
+    };
+    let before = item.clone();
+    xml_item(ui, item);
+    if *item != before {
+        doc.xml_changed(id);
+    }
+}
+
+fn xml_item(ui: &mut egui::Ui, item: &mut XmlItem) {
+    if let Some((from, to)) = item.id_range()
+        && from != to
+    {
+        ui.colored_label(
+            MISMATCH,
+            format!("This entry is shared by the ids {from} to {to}. A change applies to all."),
+        );
+    }
+
+    egui::Grid::new("xml_props")
+        .num_columns(2)
+        .spacing([12.0, 4.0])
+        .show(ui, |ui| {
+            for (name, label) in [
+                ("name", "Name"),
+                ("article", "Article"),
+                ("plural", "Plural"),
+                ("editorsuffix", "Editor suffix"),
+            ] {
+                ui.label(label);
+                let mut text = item.prop(name).unwrap_or("").to_string();
+                if ui.text_edit_singleline(&mut text).changed() {
+                    item.set_prop(name, &text);
+                }
+                ui.end_row();
+            }
+        });
+
+    for group in xml_fields::GROUPS {
+        let set = group
+            .fields
+            .iter()
+            .filter(|f| xml_fields::find(&item.attributes, f).is_some())
+            .count();
+        egui::CollapsingHeader::new(format!("{} ({set})", group.name))
+            .id_salt(group.name)
+            .show(ui, |ui| {
+                egui::Grid::new(group.name)
+                    .num_columns(2)
+                    .spacing([12.0, 4.0])
+                    .show(ui, |ui| {
+                        for field in group.fields {
+                            xml_field(ui, &mut item.attributes, field);
+                        }
+                    });
+            });
+    }
+
+    let field_set = xml_fields::find(&item.attributes, &xml_fields::FIELD).is_some();
+    egui::CollapsingHeader::new(format!("Field damage ({})", u8::from(field_set)))
+        .id_salt("field")
+        .show(ui, |ui| {
+            egui::Grid::new("field")
+                .num_columns(2)
+                .spacing([12.0, 4.0])
+                .show(ui, |ui| {
+                    xml_field(ui, &mut item.attributes, &xml_fields::FIELD);
+                    if let Some(children) = xml_fields::field_children_mut(&mut item.attributes) {
+                        for (key, label) in xml_fields::FIELD_CHILDREN {
+                            let field = xml_fields::field_child(key, label);
+                            xml_field(ui, children, &field);
+                        }
+                    }
+                });
+        });
+
+    let unknown = xml_fields::unknown_keys(item);
+    if !unknown.is_empty() {
+        ui.label(format!(
+            "Other keys, kept as they are: {}",
+            unknown.join(", ")
+        ));
+    }
+}
+
+/// One row: the label, and a control that fits the kind of value.
+fn xml_field(ui: &mut egui::Ui, attrs: &mut Vec<XmlAttr>, field: &Field) {
+    ui.label(field.label).on_hover_text(field.key);
+    match field.kind {
+        Kind::Bool => {
+            let mut on = xml_fields::bool_value(attrs, field);
+            if ui.checkbox(&mut on, "").changed() {
+                xml_fields::set_bool(attrs, field, on);
+            }
+        }
+        Kind::Int => {
+            let current = xml_fields::value(attrs, field).map(str::to_string);
+            ui.horizontal(|ui| {
+                let mut set = current.is_some();
+                if ui.checkbox(&mut set, "").changed() {
+                    xml_fields::set_value(attrs, field, if set { "0" } else { "" });
+                }
+                match current.as_deref().map(|v| v.trim().parse::<i64>()) {
+                    Some(Ok(mut number)) => {
+                        if ui.add(egui::DragValue::new(&mut number)).changed() {
+                            xml_fields::set_value(attrs, field, &number.to_string());
+                        }
+                    }
+                    Some(Err(_)) => {
+                        // Not a number: show the text so it can be fixed.
+                        let mut text = current.clone().unwrap_or_default();
+                        let edit = egui::TextEdit::singleline(&mut text)
+                            .text_color(MISMATCH)
+                            .desired_width(80.0);
+                        if ui.add(edit).changed() {
+                            xml_fields::set_value(attrs, field, &text);
+                        }
+                    }
+                    None => {}
+                }
+            });
+        }
+        Kind::Text => {
+            let mut text = xml_fields::value(attrs, field).unwrap_or("").to_string();
+            if ui.text_edit_singleline(&mut text).changed() {
+                xml_fields::set_value(attrs, field, &text);
+            }
+        }
+        Kind::Choice(options) => {
+            let current = xml_fields::value(attrs, field).map(str::to_string);
+            let mut chosen = current.clone();
+            egui::ComboBox::from_id_salt(field.key)
+                .selected_text(current.as_deref().unwrap_or("(not set)"))
+                .show_ui(ui, |ui| {
+                    ui.selectable_value(&mut chosen, None, "(not set)");
+                    for option in options {
+                        ui.selectable_value(&mut chosen, Some(option.to_string()), *option);
+                    }
+                });
+            if chosen != current {
+                xml_fields::set_value(attrs, field, chosen.as_deref().unwrap_or(""));
+            }
+        }
+        Kind::Flags(options) => {
+            ui.horizontal_wrapped(|ui| {
+                let set = xml_fields::flags(attrs, field);
+                for option in options {
+                    let mut on = set.iter().any(|v| v == option);
+                    if ui.checkbox(&mut on, *option).changed() {
+                        xml_fields::set_flag(attrs, field, option, on);
+                    }
+                }
+            });
+        }
+    }
+    ui.end_row();
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -1023,6 +1219,25 @@ mod tests {
         let doc = app.doc.as_ref().unwrap();
         assert_eq!(app.selected, Some(doc.list.items.len() - 1));
         assert!(app.visible.contains(&app.selected.unwrap()));
+    }
+
+    #[test]
+    fn showing_the_xml_part_of_items_does_not_change_them() {
+        let ctx = egui::Context::default();
+        let cc = eframe::CreationContext::_new_kittest(ctx.clone());
+        let mut app = EditorApp::new(&cc, Some(violet_otb()));
+        let doc = app.doc.as_ref().unwrap();
+        assert!(doc.xml.is_some(), "{:?}", doc.xml_error);
+
+        // Every seventh item, which draws choices, flags, numbers, fields
+        // and keys that are not known.
+        let indexes: Vec<usize> = (0..doc.list.items.len()).step_by(7).collect();
+        for index in indexes {
+            app.selected = Some(index);
+            run_frames(&mut app, &ctx, 2);
+            assert!(!app.is_dirty(), "showing item index {index} changed it");
+        }
+        assert!(!app.doc.as_ref().unwrap().xml_dirty);
     }
 
     #[test]
