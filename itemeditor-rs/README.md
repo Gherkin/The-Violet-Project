@@ -24,6 +24,20 @@ items with the client, choose File > Client folder and pick the folder with
 On Linux the editor needs X11 or Wayland and a Vulkan or OpenGL driver. The
 file dialogs use the XDG desktop portal.
 
+## macOS app bundle
+
+CI builds `Violet Item Editor.app` for Intel and Apple Silicon and uploads it as
+a zip. The script `packaging/macos/bundle-app.sh` makes the bundle and is meant
+to be reused by the map editor. The icon is a placeholder
+(`packaging/macos/placeholder-icon.png`).
+
+The app is signed ad hoc and is not notarized. macOS shows a warning the first
+time. To open it, right-click the app, choose Open, then Open again. Or run:
+
+```sh
+xattr -dr com.apple.quarantine "Violet Item Editor.app"
+```
+
 ## Test
 
 ```sh
