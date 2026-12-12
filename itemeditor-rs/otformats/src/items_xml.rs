@@ -141,8 +141,9 @@ impl ItemsXml {
 
     /// Fails on an element that writing the file again would lose: one in
     /// `<items>` that is not an `<item>`, or in an `<item>` that is not an
-    /// `<attribute>` with a key and a value. Comments inside an `<item>`
-    /// are dropped.
+    /// `<attribute>` with a key and a value. Also fails on a comment, an
+    /// instruction or text inside an `<item>` or `<attribute>`, and on
+    /// XML attributes on `<items>`.
     pub fn parse(bytes: &[u8]) -> Result<ItemsXml> {
         let latin1 = is_latin1(bytes);
         let text = decode(bytes);
@@ -155,6 +156,9 @@ impl ItemsXml {
             ))
         };
 
+        if doc.root_element().attributes().count() > 0 {
+            return Err(bad("XML attributes on <items>", doc.root_element()));
+        }
         let mut entries = Vec::new();
         for node in doc.root_element().children() {
             if node.is_comment() {
@@ -202,8 +206,8 @@ impl ItemsXml {
         let after = self.entries.iter().rposition(
             |e| matches!(e, Entry::Item(i) if i.id_range().is_some_and(|(f, _)| f < id)),
         );
-        // Before the first element if every id is higher, so before a
-        // comment that heads the first group, if there is one.
+        // If every id is higher, at the first element, which is after any
+        // comment that heads the file.
         let first_item = self
             .entries
             .iter()
@@ -259,6 +263,14 @@ fn parse_attributes<'a>(
     bad: &impl Fn(&str, roxmltree::Node<'a, '_>) -> Error,
 ) -> Result<Vec<XmlAttr>> {
     let mut list = Vec::new();
+    for node in parent.children() {
+        if node.is_comment() || node.is_pi() {
+            return Err(bad("a comment or instruction inside an element", node));
+        }
+        if node.is_text() && !node.text().unwrap_or("").trim().is_empty() {
+            return Err(bad("text inside an element", node));
+        }
+    }
     for node in parent.children().filter(|n| n.is_element()) {
         let (Some(key), Some(value)) = (node.attribute("key"), node.attribute("value")) else {
             return Err(bad("an element without key and value", node));
@@ -281,6 +293,9 @@ fn escape(value: &str) -> String {
         .replace('<', "&lt;")
         .replace('>', "&gt;")
         .replace('"', "&quot;")
+        .replace('\n', "&#10;")
+        .replace('\r', "&#13;")
+        .replace('\t', "&#9;")
 }
 
 fn write_attr(out: &mut String, attr: &XmlAttr, depth: usize) {
@@ -412,9 +427,24 @@ mod tests {
             "<items><item id=\"1\"><foo key=\"a\" value=\"b\"/></item></items>",
             "<items><item id=\"1\"><attribute key=\"a\"/></item></items>",
             "<items><item id=\"1\"><attribute key=\"a\" value=\"b\" x=\"y\"/></item></items>",
+            "<items><item id=\"1\"><!-- <attribute key=\"a\" value=\"b\"/> --></item></items>",
+            "<items><item id=\"1\"><attribute key=\"a\" value=\"b\"><!-- c --></attribute></item></items>",
+            "<items><item id=\"1\">text</item></items>",
+            "<items x=\"y\"><item id=\"1\"/></items>",
         ] {
             assert!(ItemsXml::parse(bad.as_bytes()).is_err(), "{bad}");
         }
+    }
+
+    #[test]
+    fn keeps_whitespace_characters_in_values() {
+        let xml = ItemsXml::parse(
+            b"<items><item id=\"1\"><attribute key=\"description\" value=\"a&#10;b&#9;c\"/></item></items>",
+        )
+        .unwrap();
+        let written = xml.to_bytes().unwrap();
+        assert!(String::from_utf8_lossy(&written).contains("a&#10;b&#9;c"));
+        assert_eq!(ItemsXml::parse(&written).unwrap(), xml);
     }
 
     #[test]
