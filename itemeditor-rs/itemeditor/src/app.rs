@@ -172,6 +172,9 @@ impl EditorApp {
             Some(count) => text.push_str(&format!(" {count} names from items.xml.")),
             None => text.push_str(" No items.xml next to it."),
         }
+        if let Some(reason) = &doc.read_only {
+            text.push_str(&format!(" Read-only: {reason}."));
+        }
 
         self.doc = Some(doc);
         self.selected = None;
@@ -231,6 +234,11 @@ impl EditorApp {
         if let Some(dir) = dialog.pick_folder() {
             self.load_client(&dir);
         }
+    }
+
+    /// A document is open and it can be saved.
+    fn is_editable(&self) -> bool {
+        self.doc.as_ref().is_some_and(|d| d.read_only.is_none())
     }
 
     fn is_dirty(&self) -> bool {
@@ -298,9 +306,14 @@ impl EditorApp {
     fn update_title(&mut self, ctx: &egui::Context) {
         let title = match &self.doc {
             Some(doc) => format!(
-                "{}{} - Item Editor",
+                "{}{}{} - Item Editor",
                 doc.path.display(),
-                if doc.dirty { " *" } else { "" }
+                if doc.dirty { " *" } else { "" },
+                if doc.read_only.is_some() {
+                    " (read-only)"
+                } else {
+                    ""
+                }
             ),
             None => "Item Editor".into(),
         };
@@ -311,8 +324,8 @@ impl EditorApp {
     }
 
     fn menu_bar(&self, ui: &mut egui::Ui, actions: &mut Vec<Action>) {
-        let has_doc = self.doc.is_some();
-        let has_selection = self.selected.is_some();
+        let editable = self.is_editable();
+        let has_selection = editable && self.selected.is_some();
         egui::Panel::top("menu").show(ui, |ui| {
             egui::MenuBar::new().ui(ui, |ui| {
                 ui.menu_button("File", |ui| {
@@ -320,12 +333,15 @@ impl EditorApp {
                         actions.push(Action::Open);
                         ui.close();
                     }
-                    if ui.add_enabled(has_doc, egui::Button::new("Save")).clicked() {
+                    if ui
+                        .add_enabled(editable, egui::Button::new("Save"))
+                        .clicked()
+                    {
                         actions.push(Action::Save);
                         ui.close();
                     }
                     if ui
-                        .add_enabled(has_doc, egui::Button::new("Save as…"))
+                        .add_enabled(editable, egui::Button::new("Save as…"))
                         .clicked()
                     {
                         actions.push(Action::SaveAs);
@@ -344,7 +360,7 @@ impl EditorApp {
                 });
                 ui.menu_button("Edit", |ui| {
                     if ui
-                        .add_enabled(has_doc, egui::Button::new("New item"))
+                        .add_enabled(editable, egui::Button::new("New item"))
                         .clicked()
                     {
                         actions.push(Action::NewItem);
@@ -425,17 +441,21 @@ impl EditorApp {
                     *visible = doc.visible_items(filter, *show_deprecated);
                     *visible_stale = false;
                 }
+                let editable = doc.read_only.is_none();
                 ui.horizontal(|ui| {
                     ui.label(format!("{} items", visible.len()));
                     if ui
-                        .button("New")
+                        .add_enabled(editable, egui::Button::new("New"))
                         .on_hover_text("Create a new item")
                         .clicked()
                     {
                         actions.push(Action::NewItem);
                     }
                     if ui
-                        .add_enabled(selected.is_some(), egui::Button::new("Duplicate"))
+                        .add_enabled(
+                            editable && selected.is_some(),
+                            egui::Button::new("Duplicate"),
+                        )
                         .on_hover_text("Duplicate the selected item")
                         .clicked()
                     {
@@ -489,6 +509,10 @@ impl EditorApp {
                 ui.label("Select an item in the list.");
                 return;
             };
+            if let Some(reason) = &doc.read_only {
+                ui.colored_label(MISMATCH, format!("Read-only: {reason}."));
+                ui.disable();
+            }
             let Some(item) = doc.list.items.get_mut(index) else {
                 return;
             };

@@ -32,7 +32,8 @@ fn otb_files() -> Vec<PathBuf> {
 ///
 /// What the editor does not read is not kept either, as in the C# editor:
 /// the format-1 files (740, 760) and the 8.10 file use item groups, flags
-/// and attributes it does not know. Format-3 files also come back with
+/// and attributes it does not know. `otb::read_checked` reports these, and
+/// the editor opens such files read-only. Format-3 files also come back with
 /// other bytes when the tool that wrote them put the name before "trade as",
 /// or wrote the light attribute twice. That changes no value.
 #[test]
@@ -89,6 +90,28 @@ fn violet_items_xml_names_the_otb_items() {
         named * 2 > list.items.len(),
         "only {named} items have a name"
     );
+}
+
+#[test]
+fn lossy_repo_otbs_are_reported() {
+    for path in otb_files() {
+        let (_, unsupported) = otb::read_checked(&std::fs::read(&path).unwrap()).unwrap();
+        println!("{}: {unsupported}", path.display());
+        let violet = path.ends_with("gameserver/data/items/items.otb");
+        let old = ["740", "760", "810"]
+            .iter()
+            .any(|v| path.ends_with(format!("{v}/items.otb")));
+        if violet {
+            assert!(unsupported.is_empty(), "{}: {unsupported}", path.display());
+        }
+        if old {
+            assert!(
+                !unsupported.is_empty(),
+                "{}: nothing reported",
+                path.display()
+            );
+        }
+    }
 }
 
 #[test]

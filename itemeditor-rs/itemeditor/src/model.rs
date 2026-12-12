@@ -6,7 +6,7 @@ use std::path::{Path, PathBuf};
 use otformats::client::Client;
 use otformats::item::{ItemType, ServerItem};
 use otformats::otb::{self, ItemList, MIN_ITEM_ID};
-use otformats::{Result, items_xml};
+use otformats::{Error, Result, items_xml};
 
 pub struct Document {
     pub path: PathBuf,
@@ -15,6 +15,9 @@ pub struct Document {
     pub dirty: bool,
     /// Number of items that got a name from items.xml, if it was found.
     pub xml_names: Option<usize>,
+    /// Why the file cannot be saved: it holds data that saving would lose
+    /// or change. `None` when it can be saved.
+    pub read_only: Option<String>,
 }
 
 impl Document {
@@ -22,7 +25,9 @@ impl Document {
     /// if there is one.
     pub fn open(path: &Path) -> Result<Document> {
         let bytes = std::fs::read(path)?;
-        let mut list = otb::read(&bytes)?;
+        let (mut list, unsupported) = otb::read_checked(&bytes)?;
+        let read_only = (!unsupported.is_empty())
+            .then(|| format!("saving would lose or change data: {unsupported}"));
 
         let xml_path = path.with_file_name("items.xml");
         let xml_names = if xml_path.is_file() {
@@ -44,6 +49,7 @@ impl Document {
             list,
             dirty: false,
             xml_names,
+            read_only,
         })
     }
 
@@ -69,7 +75,11 @@ impl Document {
         self.save_as(&path)
     }
 
+    /// Refuses to write a read-only document, to any path.
     pub fn save_as(&mut self, path: &Path) -> Result<()> {
+        if let Some(reason) = &self.read_only {
+            return Err(Error::Format(format!("the file is read-only: {reason}")));
+        }
         write_file(path, &otb::write(&self.list))?;
         self.path = path.to_path_buf();
         self.dirty = false;
@@ -261,6 +271,23 @@ mod tests {
             std::fs::read(&path).unwrap()
         );
 
+        std::fs::remove_dir_all(dir).unwrap();
+    }
+
+    #[test]
+    fn an_otb_that_saving_would_change_is_read_only() {
+        let violet = Document::open(&repo_items_dir().join("items.otb")).unwrap();
+        assert_eq!(violet.read_only, None);
+
+        let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("../../mapeditor/data/740/items.otb");
+        let mut doc = Document::open(&path).unwrap();
+        assert!(doc.read_only.is_some());
+
+        let (_, dir) = copy_of_violet();
+        let target = dir.join("740.otb");
+        assert!(doc.save_as(&target).is_err());
+        assert!(!target.exists());
+        assert_eq!(doc.path, path);
         std::fs::remove_dir_all(dir).unwrap();
     }
 }

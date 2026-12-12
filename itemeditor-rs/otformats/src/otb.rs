@@ -1,6 +1,8 @@
 //! Reading and writing `items.otb`. Port of `OTLib/OTB/OtbReader.cs` and
 //! `OtbWriter.cs`.
 
+use std::collections::BTreeSet;
+
 use crate::item::{ItemType, ServerItem, StackOrder};
 use crate::node::{self, Node};
 use crate::reader::Reader;
@@ -134,7 +136,108 @@ impl ItemList {
     }
 }
 
+/// Flags that `read_item` keeps. `write_item` writes the same ones, except
+/// that it sets `STACK_ORDER` from the stack order.
+const KNOWN_FLAGS: u32 = flag::UNPASSABLE
+    | flag::BLOCK_MISSILES
+    | flag::BLOCK_PATHFINDER
+    | flag::HAS_ELEVATION
+    | flag::FORCE_USE
+    | flag::MULTI_USE
+    | flag::PICKUPABLE
+    | flag::MOVABLE
+    | flag::STACKABLE
+    | flag::STACK_ORDER
+    | flag::READABLE
+    | flag::ROTATABLE
+    | flag::HANGABLE
+    | flag::HOOK_SOUTH
+    | flag::HOOK_EAST
+    | flag::ALLOW_DISTANCE_READ
+    | flag::CLIENT_CHARGES
+    | flag::IGNORE_LOOK
+    | flag::FULL_GROUND
+    | flag::IS_ANIMATION;
+
+/// What an OTB holds that `write` would not write back as it was read.
+#[derive(Debug, Clone, Default, PartialEq, Eq)]
+pub struct Unsupported {
+    /// Item groups that are read as `None`.
+    pub groups: BTreeSet<u8>,
+    /// Flag bits that are not read.
+    pub flags: u32,
+    /// Attribute ids that are not read.
+    pub attrs: BTreeSet<u8>,
+    /// Known attribute ids with a length other than the expected one.
+    pub odd_lengths: BTreeSet<u8>,
+    /// Number of names that are not valid UTF-8.
+    pub bad_names: usize,
+    /// Number of items that come back different after a write and a read.
+    pub changed_items: usize,
+}
+
+impl Unsupported {
+    pub fn is_empty(&self) -> bool {
+        *self == Unsupported::default()
+    }
+}
+
+impl std::fmt::Display for Unsupported {
+    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+        let hex = |ids: &BTreeSet<u8>| {
+            ids.iter()
+                .map(|id| format!("0x{id:02X}"))
+                .collect::<Vec<_>>()
+                .join(", ")
+        };
+        let mut parts = Vec::new();
+        if !self.groups.is_empty() {
+            parts.push(format!("unknown item groups {}", hex(&self.groups)));
+        }
+        if self.flags != 0 {
+            parts.push(format!("unknown flags 0x{:08X}", self.flags));
+        }
+        if !self.attrs.is_empty() {
+            parts.push(format!("unknown attributes {}", hex(&self.attrs)));
+        }
+        if !self.odd_lengths.is_empty() {
+            parts.push(format!(
+                "attributes {} with an unexpected length",
+                hex(&self.odd_lengths)
+            ));
+        }
+        if self.bad_names > 0 {
+            parts.push(format!("{} names that are not UTF-8", self.bad_names));
+        }
+        if self.changed_items > 0 {
+            parts.push(format!(
+                "{} items that change when written back",
+                self.changed_items
+            ));
+        }
+        write!(f, "{}", parts.join("; "))
+    }
+}
+
+/// Reads an OTB and reports what `write` would lose or change.
+pub fn read_checked(bytes: &[u8]) -> Result<(ItemList, Unsupported)> {
+    let mut unsupported = Unsupported::default();
+    let list = read_with(bytes, Some(&mut unsupported))?;
+    let read_back = read(&write(&list))?;
+    unsupported.changed_items = list
+        .items
+        .iter()
+        .zip(&read_back.items)
+        .filter(|(before, after)| before != after)
+        .count();
+    Ok((list, unsupported))
+}
+
 pub fn read(bytes: &[u8]) -> Result<ItemList> {
+    read_with(bytes, None)
+}
+
+fn read_with(bytes: &[u8], mut unsupported: Option<&mut Unsupported>) -> Result<ItemList> {
     let (_identifier, root) = node::parse(bytes)?;
     let mut list = ItemList::default();
 
@@ -159,12 +262,24 @@ pub fn read(bytes: &[u8]) -> Result<ItemList> {
     }
 
     for child in &root.children {
-        list.items.push(read_item(child)?);
+        list.items
+            .push(read_item(child, unsupported.as_deref_mut())?);
     }
     Ok(list)
 }
 
-fn read_item(node: &Node) -> Result<ServerItem> {
+/// The length the writer gives a known attribute. `None` for any length.
+fn expected_len(id: u8) -> Option<usize> {
+    match id {
+        attr::NAME => None,
+        attr::SPRITE_HASH => Some(16),
+        attr::LIGHT => Some(4),
+        attr::STACK_ORDER => Some(1),
+        _ => Some(2),
+    }
+}
+
+fn read_item(node: &Node, mut unsupported: Option<&mut Unsupported>) -> Result<ServerItem> {
     let mut item = ServerItem::new(0);
     item.sprite_hash.clear();
 
@@ -181,6 +296,14 @@ fn read_item(node: &Node) -> Result<ServerItem> {
 
     let mut r = Reader::new(&node.data);
     let flags = r.u32()?;
+
+    if let Some(u) = unsupported.as_deref_mut() {
+        if item.attrs.item_type == ItemType::None && node.kind != group::NONE {
+            u.groups.insert(node.kind);
+        }
+        u.flags |= flags & !KNOWN_FLAGS;
+    }
+
     let a = &mut item.attrs;
     let has = |bit: u32| flags & bit != 0;
     a.unpassable = has(flag::UNPASSABLE);
@@ -213,6 +336,31 @@ fn read_item(node: &Node) -> Result<ServerItem> {
         let len = r.u16()? as usize;
         let data = r.take(len)?;
         let mut value = Reader::new(data);
+        if let Some(u) = unsupported.as_deref_mut() {
+            match id {
+                attr::SERVER_ID
+                | attr::CLIENT_ID
+                | attr::GROUND_SPEED
+                | attr::NAME
+                | attr::SPRITE_HASH
+                | attr::MINIMAP_COLOR
+                | attr::MAX_READ_WRITE_CHARS
+                | attr::MAX_READ_CHARS
+                | attr::LIGHT
+                | attr::STACK_ORDER
+                | attr::TRADE_AS => {
+                    if expected_len(id).is_some_and(|expected| expected != len) {
+                        u.odd_lengths.insert(id);
+                    }
+                    if id == attr::NAME && std::str::from_utf8(data).is_err() {
+                        u.bad_names += 1;
+                    }
+                }
+                _ => {
+                    u.attrs.insert(id);
+                }
+            }
+        }
         match id {
             attr::SERVER_ID => item.id = value.u16()?,
             attr::CLIENT_ID => item.client_id = value.u16()?,
@@ -413,6 +561,34 @@ mod tests {
         list.client_version = 800;
         let read_back = read(&write(&list)).unwrap();
         assert_eq!(read_back.description_text(), "OTB 2.7.2-8.0");
+    }
+
+    #[test]
+    fn written_file_has_nothing_unsupported() {
+        let (_, unsupported) = read_checked(&write(&sample())).unwrap();
+        assert!(unsupported.is_empty(), "{unsupported}");
+    }
+
+    #[test]
+    fn unsupported_data_is_reported() {
+        let mut root = Node::default();
+        root.data.extend_from_slice(&0u32.to_le_bytes());
+        push_attr(&mut root.data, ROOT_ATTR_VERSION, &[0; 140]);
+
+        let mut item = write_item(&ServerItem::new(100));
+        item.kind = 9; // a group the editor does not know
+        item.data[..4].copy_from_slice(&flag::FLOOR_CHANGE_DOWN.to_le_bytes());
+        push_attr(&mut item.data, 0x13, &[1, 2]); // unknown attribute
+        push_attr(&mut item.data, attr::TRADE_AS, &[1, 2, 3]); // odd length
+        push_attr(&mut item.data, attr::NAME, b"caf\xE9"); // not UTF-8
+        root.children.push(item);
+
+        let (_, u) = read_checked(&node::write(0, &root)).unwrap();
+        assert_eq!(u.groups, BTreeSet::from([9]));
+        assert_eq!(u.flags, flag::FLOOR_CHANGE_DOWN);
+        assert_eq!(u.attrs, BTreeSet::from([0x13]));
+        assert_eq!(u.odd_lengths, BTreeSet::from([attr::TRADE_AS]));
+        assert_eq!(u.bad_names, 1);
     }
 
     #[test]
