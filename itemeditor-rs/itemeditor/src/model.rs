@@ -5,6 +5,7 @@ use std::path::{Path, PathBuf};
 
 use otformats::client::Client;
 use otformats::item::{ItemType, ServerItem};
+use otformats::items_xml::{ItemsXml, XmlItem};
 use otformats::otb::{self, ItemList, MIN_ITEM_ID};
 use otformats::{Error, Result, items_xml};
 
@@ -15,14 +16,23 @@ pub struct Document {
     pub dirty: bool,
     /// Number of items that got a name from items.xml, if it was found.
     pub xml_names: Option<usize>,
+    /// The `items.xml` next to the OTB, for editing. `None` if there is
+    /// none, or if it holds something that writing it again would lose
+    /// (see `xml_error`).
+    pub xml: Option<ItemsXml>,
+    pub xml_path: PathBuf,
+    /// `items.xml` was changed and needs saving.
+    pub xml_dirty: bool,
+    /// Why `items.xml` cannot be edited, when it exists but is not in
+    /// `xml`. The names are still read from it.
+    pub xml_error: Option<String>,
     /// Why the file cannot be saved: it holds data that saving would lose
     /// or change. `None` when it can be saved.
     pub read_only: Option<String>,
 }
 
 impl Document {
-    /// Reads an OTB, and the item names from `items.xml` in the same folder
-    /// if there is one.
+    /// Reads an OTB, and `items.xml` from the same folder if there is one.
     pub fn open(path: &Path) -> Result<Document> {
         let bytes = std::fs::read(path)?;
         let (mut list, unsupported) = otb::read_checked(&bytes)?;
@@ -30,27 +40,67 @@ impl Document {
             .then(|| format!("saving would lose or change data: {unsupported}"));
 
         let xml_path = path.with_file_name("items.xml");
-        let xml_names = if xml_path.is_file() {
-            let names = items_xml::read_names(&xml_path)?;
-            let mut count = 0;
-            for item in &mut list.items {
-                if let Some(name) = names.get(&item.id) {
-                    item.name_xml = Some(name.clone());
-                    count += 1;
+        let mut xml = None;
+        let mut xml_error = None;
+        let mut xml_names = None;
+        if xml_path.is_file() {
+            let names = match ItemsXml::read(&xml_path) {
+                Ok(parsed) => {
+                    let names = parsed.names();
+                    xml = Some(parsed);
+                    names
                 }
-            }
-            Some(count)
-        } else {
-            None
-        };
+                Err(error) => {
+                    xml_error = Some(error.to_string());
+                    items_xml::read_names(&xml_path)?
+                }
+            };
+            xml_names = Some(apply_names(&mut list, &names));
+        }
 
         Ok(Document {
             path: path.to_path_buf(),
             list,
             dirty: false,
             xml_names,
+            xml,
+            xml_path,
+            xml_dirty: false,
+            xml_error,
             read_only,
         })
+    }
+
+    /// The index in `xml.entries` of the element for a server id.
+    pub fn xml_entry(&self, id: u16) -> Option<usize> {
+        self.xml.as_ref()?.find(id)
+    }
+
+    /// Adds an `<item>` for a server id that has none. Returns its index
+    /// in `xml.entries`.
+    pub fn add_xml_entry(&mut self, id: u16) -> Option<usize> {
+        let name = self.list.get(id)?.attrs.name.clone();
+        let xml = self.xml.as_mut()?;
+        let index = xml.insert(XmlItem::new(id, &name));
+        self.xml_changed(id);
+        Some(index)
+    }
+
+    /// Call after changing the `items.xml` element of an item.
+    pub fn xml_changed(&mut self, id: u16) {
+        self.xml_dirty = true;
+        self.dirty = true;
+        let Some(xml) = &self.xml else { return };
+        let Some(element) = xml.items().find(|i| i.covers(id)) else {
+            return;
+        };
+        let name = element.prop("name").map(str::to_string);
+        let (from, to) = element.id_range().unwrap_or((id, id));
+        for item in &mut self.list.items {
+            if (from..=to).contains(&item.id) {
+                item.name_xml = name.clone();
+            }
+        }
     }
 
     /// Uses the client for this document if it belongs to the OTB's
@@ -75,13 +125,35 @@ impl Document {
         self.save_as(&path)
     }
 
-    /// Refuses to write a read-only document, to any path.
+    /// Refuses to write a read-only document, to any path. Writes
+    /// `items.xml` next to the OTB if it was changed. That is another
+    /// folder when the OTB goes to another folder; if that folder already
+    /// has an `items.xml`, nothing is written.
     pub fn save_as(&mut self, path: &Path) -> Result<()> {
         if let Some(reason) = &self.read_only {
             return Err(Error::Format(format!("the file is read-only: {reason}")));
         }
+        let xml_target = path.with_file_name("items.xml");
+        let xml_bytes = match &self.xml {
+            Some(xml) if self.xml_dirty => {
+                if xml_target != self.xml_path && xml_target.exists() {
+                    return Err(Error::Format(format!(
+                        "{} exists; it would be overwritten",
+                        xml_target.display()
+                    )));
+                }
+                Some(xml.to_bytes()?)
+            }
+            _ => None,
+        };
+
         write_file(path, &otb::write(&self.list))?;
         self.path = path.to_path_buf();
+        if let Some(bytes) = xml_bytes {
+            write_file(&xml_target, &bytes)?;
+            self.xml_path = xml_target;
+            self.xml_dirty = false;
+        }
         self.dirty = false;
         Ok(())
     }
@@ -126,6 +198,18 @@ impl Document {
             .map(|(index, _)| index)
             .collect()
     }
+}
+
+/// Gives each item its name from `items.xml`. Returns how many got one.
+fn apply_names(list: &mut ItemList, names: &std::collections::HashMap<u16, String>) -> usize {
+    let mut count = 0;
+    for item in &mut list.items {
+        if let Some(name) = names.get(&item.id) {
+            item.name_xml = Some(name.clone());
+            count += 1;
+        }
+    }
+    count
 }
 
 fn item_matches(item: &ServerItem, filter: &str) -> bool {
@@ -272,6 +356,69 @@ mod tests {
         );
 
         std::fs::remove_dir_all(dir).unwrap();
+    }
+
+    #[test]
+    fn an_xml_edit_is_saved_with_the_otb_and_only_then() {
+        let (path, dir) = copy_of_violet();
+        let xml_path = dir.join("items.xml");
+        let xml_original = std::fs::read(&xml_path).unwrap();
+
+        // Saving without an XML edit leaves items.xml byte for byte.
+        let mut doc = Document::open(&path).unwrap();
+        assert!(doc.xml.is_some() && doc.xml_error.is_none());
+        doc.dirty = true;
+        doc.save().unwrap();
+        assert_eq!(std::fs::read(&xml_path).unwrap(), xml_original);
+
+        let index = doc.xml_entry(100).unwrap();
+        doc.xml
+            .as_mut()
+            .unwrap()
+            .item_mut(index)
+            .unwrap()
+            .set_prop("name", "edited void");
+        doc.xml_changed(100);
+        assert!(doc.dirty && doc.xml_dirty);
+        assert_eq!(
+            doc.list.get(100).unwrap().name_xml.as_deref(),
+            Some("edited void")
+        );
+        doc.save().unwrap();
+        assert!(!doc.dirty && !doc.xml_dirty);
+
+        let reread = Document::open(&path).unwrap();
+        assert_eq!(
+            reread.list.get(100).unwrap().name_xml.as_deref(),
+            Some("edited void")
+        );
+        assert_eq!(
+            reread.list.get(101).unwrap().name_xml.as_deref(),
+            Some("earth")
+        );
+
+        // Save as to a folder that has an items.xml must not overwrite it.
+        let (_, other) = copy_of_violet();
+        doc.xml_dirty = true;
+        assert!(doc.save_as(&other.join("items.otb")).is_err());
+        assert_eq!(
+            std::fs::read(other.join("items.xml")).unwrap(),
+            xml_original
+        );
+
+        std::fs::remove_dir_all(dir).unwrap();
+        std::fs::remove_dir_all(other).unwrap();
+    }
+
+    #[test]
+    fn an_item_without_an_xml_entry_can_get_one() {
+        let mut doc = Document::open(&repo_items_dir().join("items.otb")).unwrap();
+        let new = doc.new_item();
+        let id = doc.list.items[new].id;
+        assert!(doc.xml_entry(id).is_none());
+        let at = doc.add_xml_entry(id).unwrap();
+        assert_eq!(doc.xml_entry(id), Some(at));
+        assert!(doc.xml_dirty);
     }
 
     #[test]

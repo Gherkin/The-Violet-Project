@@ -5,6 +5,7 @@
 
 mod app;
 mod model;
+mod xml_fields;
 
 use std::path::PathBuf;
 
