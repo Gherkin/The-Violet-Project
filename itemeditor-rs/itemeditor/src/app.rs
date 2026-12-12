@@ -505,14 +505,14 @@ impl EditorApp {
         } = self;
 
         egui::CentralPanel::default().show(ui, |ui| {
+            if let Some(reason) = doc.as_ref().and_then(|d| d.read_only.as_ref()) {
+                ui.colored_label(MISMATCH, format!("Read-only: {reason}."));
+                ui.disable();
+            }
             let (Some(doc), Some(index)) = (doc.as_mut(), *selected) else {
                 ui.label("Select an item in the list.");
                 return;
             };
-            if let Some(reason) = &doc.read_only {
-                ui.colored_label(MISMATCH, format!("Read-only: {reason}."));
-                ui.disable();
-            }
             let Some(item) = doc.list.items.get_mut(index) else {
                 return;
             };
@@ -827,7 +827,9 @@ impl eframe::App for EditorApp {
             self.pending = Some(Pending::Quit);
         }
         if self.pending.is_none() {
-            if ctx.input_mut(|i| i.consume_key(egui::Modifiers::COMMAND, egui::Key::S)) {
+            if ctx.input_mut(|i| i.consume_key(egui::Modifiers::COMMAND, egui::Key::S))
+                && self.is_editable()
+            {
                 actions.push(Action::Save);
             }
             if ctx.input_mut(|i| i.consume_key(egui::Modifiers::COMMAND, egui::Key::O)) {

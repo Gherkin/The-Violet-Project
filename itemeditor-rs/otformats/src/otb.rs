@@ -174,6 +174,12 @@ pub struct Unsupported {
     pub bad_names: usize,
     /// Number of items that come back different after a write and a read.
     pub changed_items: usize,
+    /// Root attribute ids other than the version header, which are not read.
+    pub root_attrs: BTreeSet<u8>,
+    /// Nonzero root flags, which are not read.
+    pub root_flags: u32,
+    /// Number of items that have child nodes, which are not read.
+    pub items_with_children: usize,
 }
 
 impl Unsupported {
@@ -215,6 +221,18 @@ impl std::fmt::Display for Unsupported {
                 self.changed_items
             ));
         }
+        if !self.root_attrs.is_empty() {
+            parts.push(format!("unknown root attributes {}", hex(&self.root_attrs)));
+        }
+        if self.root_flags != 0 {
+            parts.push(format!("unknown root flags 0x{:08X}", self.root_flags));
+        }
+        if self.items_with_children > 0 {
+            parts.push(format!(
+                "{} items with child nodes",
+                self.items_with_children
+            ));
+        }
         write!(f, "{}", parts.join("; "))
     }
 }
@@ -223,13 +241,16 @@ impl std::fmt::Display for Unsupported {
 pub fn read_checked(bytes: &[u8]) -> Result<(ItemList, Unsupported)> {
     let mut unsupported = Unsupported::default();
     let list = read_with(bytes, Some(&mut unsupported))?;
-    let read_back = read(&write(&list))?;
-    unsupported.changed_items = list
-        .items
-        .iter()
-        .zip(&read_back.items)
-        .filter(|(before, after)| before != after)
-        .count();
+    unsupported.changed_items = match read(&write(&list)) {
+        Ok(read_back) => list
+            .items
+            .iter()
+            .zip(&read_back.items)
+            .filter(|(before, after)| before != after)
+            .count(),
+        // The written bytes do not read back: treat every item as changed.
+        Err(_) => list.items.len().max(1),
+    };
     Ok((list, unsupported))
 }
 
@@ -242,12 +263,20 @@ fn read_with(bytes: &[u8], mut unsupported: Option<&mut Unsupported>) -> Result<
     let mut list = ItemList::default();
 
     let mut r = Reader::new(&root.data);
-    r.u32()?; // flags, unused
+    let root_flags = r.u32()?; // unused
+    if let Some(u) = unsupported.as_deref_mut() {
+        u.root_flags = root_flags;
+    }
 
     while !r.is_empty() {
         let id = r.u8()?;
         let len = r.u16()?;
         let mut value = Reader::new(r.take(len as usize)?);
+        if id != ROOT_ATTR_VERSION
+            && let Some(u) = unsupported.as_deref_mut()
+        {
+            u.root_attrs.insert(id);
+        }
         if id == ROOT_ATTR_VERSION {
             if len != VERSION_DATA_LEN {
                 return Err(Error::Format(format!(
@@ -272,7 +301,8 @@ fn read_with(bytes: &[u8], mut unsupported: Option<&mut Unsupported>) -> Result<
 fn expected_len(id: u8) -> Option<usize> {
     match id {
         attr::NAME => None,
-        attr::SPRITE_HASH => Some(16),
+        // The writer copies any sprite hash length back unchanged.
+        attr::SPRITE_HASH => None,
         attr::LIGHT => Some(4),
         attr::STACK_ORDER => Some(1),
         _ => Some(2),
@@ -302,6 +332,9 @@ fn read_item(node: &Node, mut unsupported: Option<&mut Unsupported>) -> Result<S
             u.groups.insert(node.kind);
         }
         u.flags |= flags & !KNOWN_FLAGS;
+        if !node.children.is_empty() {
+            u.items_with_children += 1;
+        }
     }
 
     let a = &mut item.attrs;
@@ -589,6 +622,33 @@ mod tests {
         assert_eq!(u.attrs, BTreeSet::from([0x13]));
         assert_eq!(u.odd_lengths, BTreeSet::from([attr::TRADE_AS]));
         assert_eq!(u.bad_names, 1);
+    }
+
+    #[test]
+    fn root_data_and_child_nodes_are_reported() {
+        let mut root = Node::default();
+        root.data.extend_from_slice(&1u32.to_le_bytes());
+        push_attr(&mut root.data, ROOT_ATTR_VERSION, &[0; 140]);
+        push_attr(&mut root.data, 0x02, &[7]);
+
+        let mut item = write_item(&ServerItem::new(100));
+        item.children.push(Node::default());
+        root.children.push(item);
+
+        let (_, u) = read_checked(&node::write(0, &root)).unwrap();
+        assert_eq!(u.root_flags, 1);
+        assert_eq!(u.root_attrs, BTreeSet::from([0x02]));
+        assert_eq!(u.items_with_children, 1);
+    }
+
+    #[test]
+    fn any_sprite_hash_length_is_kept() {
+        let mut item = ServerItem::new(100);
+        item.sprite_hash = vec![1, 2, 3];
+        let mut list = ItemList::default();
+        list.items.push(item);
+        let (_, u) = read_checked(&write(&list)).unwrap();
+        assert!(u.is_empty(), "{u}");
     }
 
     #[test]
