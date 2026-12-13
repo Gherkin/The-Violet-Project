@@ -44,6 +44,9 @@ services:
   gameserver:
     image: ghcr.io/gherkin/the-violet-project-gameserver:latest
     restart: unless-stopped
+    # Saving players, the map and the houses on shutdown can take longer than
+    # Docker's default 10 s before SIGKILL; a kill mid-save truncates files.
+    stop_grace_period: 2m
     depends_on:
       db:
         condition: service_healthy
