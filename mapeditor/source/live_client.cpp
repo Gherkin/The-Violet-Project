@@ -53,13 +53,12 @@ bool LiveClient::connect(const std::string& address, uint16_t port)
 		socket = std::make_shared<boost::asio::ip::tcp::socket>(service);
 	}
 
-	boost::asio::ip::tcp::resolver::query query(address, std::to_string(port));
-	resolver->async_resolve(query, [this](const boost::system::error_code& error, boost::asio::ip::tcp::resolver::iterator endpoint_iterator) -> void
+	resolver->async_resolve(address, std::to_string(port), [this](const boost::system::error_code& error, boost::asio::ip::tcp::resolver::results_type results) -> void
 	{
 		if(error) {
 			logMessage("Error: " + error.message());
 		} else {
-			tryConnect(endpoint_iterator);
+			tryConnect(results.begin());
 		}
 	});
 
@@ -90,19 +89,20 @@ bool LiveClient::connect(const std::string& address, uint16_t port)
 	return true;
 }
 
-void LiveClient::tryConnect(boost::asio::ip::tcp::resolver::iterator endpoint_iterator)
+void LiveClient::tryConnect(boost::asio::ip::tcp::resolver::results_type::iterator endpoint_iterator)
 {
 	if(stopped) {
 		return;
 	}
 
-	if(endpoint_iterator == boost::asio::ip::tcp::resolver::iterator()) {
+	if(endpoint_iterator == boost::asio::ip::tcp::resolver::results_type::iterator()) {
 		return;
 	}
 
 	logMessage("Joining server " + endpoint_iterator->host_name() + ":" + endpoint_iterator->service_name() + "...");
 
-	boost::asio::async_connect(*socket, endpoint_iterator, [this](boost::system::error_code error, boost::asio::ip::tcp::resolver::iterator endpoint_iterator) -> void
+	// A default-constructed resolver iterator is the end of the results.
+	boost::asio::async_connect(*socket, endpoint_iterator, boost::asio::ip::tcp::resolver::results_type::iterator(), [this](boost::system::error_code error, boost::asio::ip::tcp::resolver::results_type::iterator endpoint_iterator) -> void
 	{
 		if(!socket->is_open()) {
 			tryConnect(++endpoint_iterator);
