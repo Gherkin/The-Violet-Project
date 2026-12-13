@@ -58,6 +58,31 @@ services:
       - ./data/world:/srv/tvp/data/world:ro
       - gamedata:/srv/tvp/gamedata
 
+  # HTTP API for accounts and players; use it with tvpctl (backend/README.md).
+  # It only starts with the "api" profile:
+  #
+  #   TVP_API_ADMIN_TOKEN=<16+ random characters> docker compose --profile api up -d
+  #
+  # (or put TVP_API_ADMIN_TOKEN and COMPOSE_PROFILES=api in .env). The port is
+  # only published on this machine's loopback address: the API has no TLS,
+  # so put a reverse proxy with TLS in front before exposing it.
+  api:
+    image: ghcr.io/gherkin/the-violet-project-api:latest
+    profiles: [api]
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      TVP_MYSQL_HOST: db
+      TVP_MYSQL_USER: root
+      TVP_MYSQL_PASS: tibia
+      TVP_MYSQL_DATABASE: tibia
+      # The API refuses to start if this is unset or shorter than 16 characters.
+      TVP_API_ADMIN_TOKEN: ${TVP_API_ADMIN_TOKEN:-}
+    ports:
+      - "127.0.0.1:8080:8080"
+
 volumes:
   db:
   gamedata:
