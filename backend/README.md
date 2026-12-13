@@ -101,9 +101,13 @@ who is in `players_online` (HTTP 409, `player_online`).
   nobody online.
 - There is a short window: if the player logs in while the API is writing,
   the server may load the old row and later save it over the change.
-- Accounts can be changed while their characters are online; the server
-  does not write the `accounts` row at logout. An online character sees new
-  premium time or account type at its next login.
+- The server does not write the `accounts` row at logout, so email,
+  password and type can be changed while a character is online. An online
+  character sees a new type at its next login.
+- Premium time cannot be changed while a character of the account is
+  online (HTTP 409, `account_online`). `!buypremium` and `/addpremiumdays`
+  add to the premium end the server loaded at login and write the result
+  back, which would drop the change.
 
 ## HTTP API
 
@@ -126,7 +130,7 @@ are in `tvp-core/src/dto.rs`.
 | PATCH  | `/players/{name}`        | `{name?, level?, vocation?, group?, sex?, town?, position?, skills?, magic_level?, balance?}` |
 
 Error codes: `bad_request`, `unauthorized`, `account_not_found`,
-`player_not_found`, `account_exists`, `name_taken`, `player_online`,
+`player_not_found`, `account_exists`, `name_taken`, `player_online`, `account_online`,
 `no_free_number`, `internal`.
 
 ## Tests

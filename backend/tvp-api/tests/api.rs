@@ -388,15 +388,24 @@ async fn online_player_cannot_be_edited() {
     assert_eq!(s, StatusCode::CONFLICT, "{v}");
     assert_eq!(v["error"], "player_online");
 
-    // Account edits still work while a character is online.
-    let (s, _) = c
+    // Account edits other than premium still work while a character is online.
+    let account_path = format!("/api/v1/accounts/{account}");
+    let (s, v) = c
         .call(
             Method::PATCH,
-            &format!("/api/v1/accounts/{account}"),
-            Some(json!({ "premium_days_add": 1 })),
+            &account_path,
+            Some(json!({ "email": "online@example.com" })),
         )
         .await;
-    assert_eq!(s, StatusCode::OK);
+    assert_eq!(s, StatusCode::OK, "{v}");
+    for body in [
+        json!({ "premium_days_add": 1 }),
+        json!({ "premium_ends_at": 0 }),
+    ] {
+        let (s, v) = c.call(Method::PATCH, &account_path, Some(body)).await;
+        assert_eq!(s, StatusCode::CONFLICT, "{v}");
+        assert_eq!(v["error"], "account_online");
+    }
 
     sqlx::query("DELETE FROM `players_online` WHERE `player_id` = ?")
         .bind(id)

@@ -1,8 +1,10 @@
 //! `/api/v1/accounts`.
 //!
 //! The game server never writes the `accounts` row when a player logs out,
-//! so accounts can be changed while their characters are online. Changes to
-//! premium and type reach an online character at its next login.
+//! so email, password and type can be changed while a character is online.
+//! Premium cannot: `Player.addPremiumTime` (`!buypremium`, `/addpremiumdays`)
+//! adds to the premium end loaded at login and writes it back, which would
+//! drop a change made by the API. Premium changes get 409 `account_online`.
 
 use axum::{
     Json,
@@ -208,6 +210,17 @@ pub async fn update(
     let mut row = load(&mut tx, number, true)
         .await?
         .ok_or_else(|| not_found(number))?;
+    let characters = players::summaries_for_account(&mut tx, number).await?;
+    let changes_premium = req.premium_ends_at.is_some() || req.premium_days_add.is_some();
+    if changes_premium && let Some(c) = characters.iter().find(|c| c.online) {
+        return Err(ApiError::conflict(
+            "account_online",
+            format!(
+                "{} is online; premium scripts would overwrite the change. Log them out first.",
+                c.name
+            ),
+        ));
+    }
 
     if let Some(e) = req.email {
         row.email = e;
@@ -238,7 +251,6 @@ pub async fn update(
             .execute(&mut *tx)
             .await?;
     }
-    let characters = players::summaries_for_account(&mut tx, number).await?;
     tx.commit().await?;
 
     tracing::info!(
