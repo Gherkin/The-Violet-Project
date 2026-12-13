@@ -1,10 +1,10 @@
 # Runs the game server with a MariaDB database.
 #
-# Before the first start, extract the map from data/world.rar in the
+# Before the first start, extract the map from data/world.7z in the
 # repository into ./data, so that ./data/world holds map.otbm, spawns.xml
 # and houses.xml. Then set TVP_IP (see below).
 #
-#   bsdtar -xf world.rar -C ./data      (or: unrar x world.rar ./data/)
+#   bsdtar -xf world.7z -C ./data      (or: 7z x world.7z -o./data)
 #   TVP_IP=192.168.1.10 docker compose up -d
 #
 # Use this map. Spawn files from other maps often set radius="1", and this
@@ -12,9 +12,17 @@
 # vanish as soon as they chase a player.
 #
 # The server keeps a saved copy of the map in the gamedata volume and only
-# reloads map.otbm if that file is newer than the saved copy. After changing
-# the map, remove the volume: docker compose down && docker volume rm
-# <project>_gamedata
+# reloads map.otbm if that file is newer than the saved copy. Extracting keeps
+# the file time stored in the archive, so to change the map, stop the server
+# (it saves on shutdown), extract, mark the map as new and start again:
+#
+#   docker compose stop gameserver
+#   bsdtar -xf world.7z -C ./data && touch ./data/world/map.otbm
+#   docker compose start gameserver
+#
+# Players are sent to their temple when the map is reloaded. Do not remove
+# the gamedata volume for this: it also holds player items and depots
+# (gamedata/players) and house contents (gamedata/houses).
 #
 # The database is created from schema.sql the first time the db volume is empty.
 
@@ -36,6 +44,9 @@ services:
   gameserver:
     image: ghcr.io/gherkin/the-violet-project-gameserver:latest
     restart: unless-stopped
+    # Saving players, the map and the houses on shutdown can take longer than
+    # Docker's default 10 s before SIGKILL; a kill mid-save truncates files.
+    stop_grace_period: 2m
     depends_on:
       db:
         condition: service_healthy
