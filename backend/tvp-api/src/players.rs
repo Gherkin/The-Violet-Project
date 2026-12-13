@@ -4,7 +4,9 @@
 //! `players` row when the player logs out, so any database edit made while
 //! the player is online is lost. Edits are therefore refused while the
 //! player is in `players_online`. That table is only kept up to date with
-//! `allowClones = false` in config.lua (the default).
+//! `allowClones = false` in config.lua (the default), and a player in ghost
+//! mode is removed from it while still online (see "Online players" in
+//! `backend/README.md`).
 
 use axum::{
     Json,

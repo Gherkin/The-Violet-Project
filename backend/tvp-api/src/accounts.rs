@@ -5,6 +5,9 @@
 //! Premium cannot: `Player.addPremiumTime` (`!buypremium`, `/addpremiumdays`)
 //! adds to the premium end loaded at login and writes it back, which would
 //! drop a change made by the API. Premium changes get 409 `account_online`.
+//! The check reads `players_online`, so it misses characters in ghost mode,
+//! all characters when `allowClones` is on, and a login racing the request
+//! (see "Online players" in `backend/README.md`).
 
 use axum::{
     Json,

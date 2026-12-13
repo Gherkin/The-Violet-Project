@@ -96,11 +96,6 @@ The game server keeps an online player in memory and writes the whole
 the player is online is lost at logout. So the API refuses to change a player
 who is in `players_online` (HTTP 409, `player_online`).
 
-- This needs `allowClones = false` in `config.lua` (the default). With clones
-  allowed, the server does not fill `players_online` and the check sees
-  nobody online.
-- There is a short window: if the player logs in while the API is writing,
-  the server may load the old row and later save it over the change.
 - The server does not write the `accounts` row at logout, so email,
   password and type can be changed while a character is online. An online
   character sees a new type at its next login.
@@ -108,6 +103,20 @@ who is in `players_online` (HTTP 409, `player_online`).
   online (HTTP 409, `account_online`). `!buypremium` and `/addpremiumdays`
   add to the premium end the server loaded at login and write the result
   back, which would drop the change.
+
+Both checks read `players_online`, which does not list every online
+character:
+
+- This needs `allowClones = false` in `config.lua` (the default). With clones
+  allowed, the server does not fill `players_online` and the checks see
+  nobody online.
+- A character in ghost mode (`/ghost`) is removed from `players_online`
+  while it stays logged in. The checks see it as offline, so changes to it
+  or to its account's premium can be lost.
+- There is a short window: if a character logs in while the API is writing,
+  the server may load the old player row or premium end and later save it
+  over the change. The server adds the `players_online` row only after it
+  has loaded the character.
 
 ## HTTP API
 
