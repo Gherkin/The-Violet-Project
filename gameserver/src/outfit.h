@@ -20,14 +20,6 @@ struct Outfit {
 	bool unlocked;
 };
 
-struct ProtocolOutfit {
-	ProtocolOutfit(const std::string& name, uint16_t lookType) :
-		name(name), lookType(lookType) {}
-
-	const std::string& name;
-	uint16_t lookType;
-};
-
 class Outfits
 {
 	public:
