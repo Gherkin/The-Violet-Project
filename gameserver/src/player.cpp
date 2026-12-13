@@ -2082,7 +2082,13 @@ bool Player::hasCapacity(const Item* item, uint32_t count) const
 		return false;
 	}
 
-	if (hasFlag(PlayerFlag_HasInfiniteCapacity) || item->getTopParent() == this) {
+	if (hasFlag(PlayerFlag_HasInfiniteCapacity)) {
+		return true;
+	}
+
+	// An item already carried adds no weight. Depot items also have the player
+	// as top parent (the locker's parent is the player), but they are not carried.
+	if (item->getTopParent() == this && !item->isInsideDepotLocker().first) {
 		return true;
 	}
 
