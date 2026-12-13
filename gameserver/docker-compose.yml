@@ -1,10 +1,10 @@
 # Runs the game server with a MariaDB database.
 #
-# Before the first start, extract the map from data/world.rar in the
+# Before the first start, extract the map from data/world.7z in the
 # repository into ./data, so that ./data/world holds map.otbm, spawns.xml
 # and houses.xml. Then set TVP_IP (see below).
 #
-#   bsdtar -xf world.rar -C ./data      (or: unrar x world.rar ./data/)
+#   bsdtar -xf world.7z -C ./data      (or: 7z x world.7z -o./data)
 #   TVP_IP=192.168.1.10 docker compose up -d
 #
 # Use this map. Spawn files from other maps often set radius="1", and this
