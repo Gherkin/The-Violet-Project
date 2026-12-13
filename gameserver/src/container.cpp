@@ -286,11 +286,12 @@ ReturnValue Container::queryAdd(int32_t index, const Thing& thing, uint32_t coun
 		}
 	}
 
-	if (topParent != this) {
-		return topParent->queryAdd(INDEX_WHEREEVER, *item, count, flags | FLAG_CHILDISOWNER, actor);
-	} else {
+	// The depot locker's parent is the player, but its contents do not count
+	// toward the player's capacity, so do not ask the player about them.
+	if (topParent == this || getDepotLocker() || isInsideDepotLocker().first) {
 		return RETURNVALUE_NOERROR;
 	}
+	return topParent->queryAdd(INDEX_WHEREEVER, *item, count, flags | FLAG_CHILDISOWNER, actor);
 }
 
 ReturnValue Container::queryMaxCount(int32_t index, const Thing& thing, uint32_t count,
