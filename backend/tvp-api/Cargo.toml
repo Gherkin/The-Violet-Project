@@ -1,0 +1,22 @@
+[package]
+name = "tvp-api"
+description = "HTTP API for accounts and players"
+edition.workspace = true
+license.workspace = true
+version.workspace = true
+
+[dependencies]
+axum = "0.8.9"
+rand = "0.10.5"
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+sqlx = { version = "0.9.1", default-features = false, features = ["runtime-tokio", "mysql", "macros"] }
+subtle = "2.6.1"
+tokio = { version = "1.54.2", features = ["rt-multi-thread", "macros", "signal", "net"] }
+tracing = "0.1.44"
+tracing-subscriber = { version = "0.3.23", features = ["env-filter"] }
+tvp-core = { path = "../tvp-core" }
+
+[dev-dependencies]
+http-body-util = "0.1.5"
+tower = { version = "0.5.3", features = ["util"] }
