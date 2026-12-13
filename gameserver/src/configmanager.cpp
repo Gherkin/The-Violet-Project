@@ -4,6 +4,11 @@
 #include "otpch.h"
 
 #include <algorithm>
+#include <cctype>
+#include <cerrno>
+#include <cstdlib>
+#include <cstring>
+#include <limits>
 #if __has_include("luajit/lua.hpp")
 #include <luajit/lua.hpp>
 #else
@@ -25,8 +30,52 @@ extern Game g_game;
 
 namespace {
 
+// Every option can also come from the environment: TVP_ plus the option name
+// in upper snake case, e.g. rateExp -> TVP_RATE_EXP, failedLoginAttemptsIPBan
+// -> TVP_FAILED_LOGIN_ATTEMPTS_IP_BAN. The environment wins over config.lua,
+// which wins over the default. An empty variable counts as unset.
+std::string envName(const char* identifier)
+{
+	std::string name = "TVP_";
+	for (size_t i = 0; identifier[i] != '\0'; ++i) {
+		const unsigned char ch = identifier[i];
+		if (i > 0 && std::isupper(ch)) {
+			const unsigned char prev = identifier[i - 1];
+			const unsigned char next = identifier[i + 1];
+			// A new word starts at an upper-case letter after a lower-case
+			// letter or digit, or at the last capital of a run ("IPBan").
+			if (std::islower(prev) || std::isdigit(prev) || (std::isupper(prev) && std::islower(next))) {
+				name.push_back('_');
+			}
+		}
+		name.push_back(static_cast<char>(std::toupper(ch)));
+	}
+	return name;
+}
+
+const char* getEnv(const std::string& name)
+{
+	const char* value = std::getenv(name.c_str());
+	if (!value || *value == '\0') {
+		return nullptr;
+	}
+	return value;
+}
+
+void logEnv(const char* identifier, const std::string& name, const std::string& value)
+{
+	const bool secret = std::strstr(identifier, "Pass") != nullptr;
+	std::cout << ">> " << identifier << " from " << name << " = " << (secret ? "(hidden)" : value) << std::endl;
+}
+
 std::string getGlobalString(lua_State* L, const char* identifier, const char* defaultValue)
 {
+	const std::string name = envName(identifier);
+	if (const char* value = getEnv(name)) {
+		logEnv(identifier, name, value);
+		return value;
+	}
+
 	lua_getglobal(L, identifier);
 	if (!lua_isstring(L, -1)) {
 		lua_pop(L, 1);
@@ -41,6 +90,20 @@ std::string getGlobalString(lua_State* L, const char* identifier, const char* de
 
 int32_t getGlobalNumber(lua_State* L, const char* identifier, const int32_t defaultValue = 0)
 {
+	const std::string name = envName(identifier);
+	if (const char* value = getEnv(name)) {
+		errno = 0;
+		char* end = nullptr;
+		const long long parsed = std::strtoll(value, &end, 10);
+		if (errno == 0 && end != value && *end == '\0' &&
+		    parsed >= std::numeric_limits<int32_t>::min() && parsed <= std::numeric_limits<int32_t>::max()) {
+			logEnv(identifier, name, value);
+			return static_cast<int32_t>(parsed);
+		}
+		std::cout << "[Warning - ConfigManager::load] " << name << " = \"" << value
+		          << "\" is not a whole number; using config.lua for " << identifier << std::endl;
+	}
+
 	lua_getglobal(L, identifier);
 	if (!lua_isnumber(L, -1)) {
 		lua_pop(L, 1);
@@ -54,6 +117,12 @@ int32_t getGlobalNumber(lua_State* L, const char* identifier, const int32_t defa
 
 bool getGlobalBoolean(lua_State* L, const char* identifier, const bool defaultValue)
 {
+	const std::string name = envName(identifier);
+	if (const char* value = getEnv(name)) {
+		logEnv(identifier, name, value);
+		return booleanString(value);
+	}
+
 	lua_getglobal(L, identifier);
 	if (!lua_isboolean(L, -1)) {
 		if (!lua_isstring(L, -1)) {

@@ -1,12 +1,16 @@
 ---------------------------------------------
 -- THE VIOLET PROJECT - CONFIGURATION FILE --
 ---------------------------------------------
+-- Every option below can also be set from the environment: TVP_ plus the
+-- option name in upper snake case, e.g. rateExp -> TVP_RATE_EXP,
+-- maxPlayers -> TVP_MAX_PLAYERS. A set, non-empty variable wins over this
+-- file. Docker Compose reads them from tvp.env (see tvp.env.dist).
 
 -------------------------
 -- Connection Settings --
 -------------------------
 -- maxPlayers: set to 0 for no limit
-ip = os.getenv("TVP_IP") or "127.0.0.1"
+ip = "127.0.0.1"
 bindOnlyGlobalAddress = false
 loginProtocolPort = 7171
 gameProtocolPort = 7172
@@ -23,11 +27,11 @@ maxPacketsPerSecond = 100
 -----------------------------
 -- MySql Database Settings --
 -----------------------------
-mysqlHost = os.getenv("TVP_MYSQL_HOST") or "127.0.0.1"
-mysqlUser = os.getenv("TVP_MYSQL_USER") or "root"
-mysqlPass = os.getenv("TVP_MYSQL_PASS") or "tibia"
-mysqlDatabase = os.getenv("TVP_MYSQL_DATABASE") or "tibia"
-mysqlPort = tonumber(os.getenv("TVP_MYSQL_PORT")) or 3306
+mysqlHost = "127.0.0.1"
+mysqlUser = "root"
+mysqlPass = "tibia"
+mysqlDatabase = "tibia"
+mysqlPort = 3306
 mysqlSock = ""
 
 ---------------------
@@ -46,11 +50,7 @@ mysqlSock = ""
 -- Example for a desync hunt: "error,info,warning,debug:net,trace:protocol"
 -- Only code that uses the new logger follows these flags; most older
 -- console messages always print.
--- The TVP_LOGGER_FLAGS environment variable overrides this when it is set and not empty.
 loggerFlags = "error,info,warning"
-if (os.getenv("TVP_LOGGER_FLAGS") or "") ~= "" then
-	loggerFlags = os.getenv("TVP_LOGGER_FLAGS")
-end
 
 ------------------------------
 -- Protocol Status Settings --

@@ -2,6 +2,7 @@ build
 vc14
 config.lua
 .env
+tvp.env
 gamedata/houses/*
 gamedata/logs/*
 gamedata/players/*

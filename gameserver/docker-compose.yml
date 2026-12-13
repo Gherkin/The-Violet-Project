@@ -50,18 +50,24 @@ services:
     depends_on:
       db:
         condition: service_healthy
+    # Any config.lua option, as TVP_ plus the option name in upper snake case
+    # (rateExp -> TVP_RATE_EXP). Copy tvp.env.dist to tvp.env and edit it.
+    # After a change, run "docker compose up -d"; /reload config does not
+    # see a new environment.
+    env_file:
+      - path: tvp.env
+        required: false
+    # These win over tvp.env.
     environment:
       # Address the client is told to connect to after the account login.
       # Must be reachable from the client: your LAN IP, public IP or host name.
       # Set it in the shell or in a .env file next to this file: TVP_IP=192.168.1.10
       TVP_IP: ${TVP_IP:?Set TVP_IP to the address game clients connect to}
+      # The db service above.
       TVP_MYSQL_HOST: db
       TVP_MYSQL_USER: root
       TVP_MYSQL_PASS: tibia
       TVP_MYSQL_DATABASE: tibia
-      # Optional. Overrides loggerFlags in config.lua, for example
-      # TVP_LOGGER_FLAGS=error,info,warning,debug:net,debug:protocol
-      TVP_LOGGER_FLAGS: ${TVP_LOGGER_FLAGS:-}
     ports:
       - "7171:7171"
       - "7172:7172"
