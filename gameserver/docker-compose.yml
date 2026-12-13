@@ -12,9 +12,17 @@
 # vanish as soon as they chase a player.
 #
 # The server keeps a saved copy of the map in the gamedata volume and only
-# reloads map.otbm if that file is newer than the saved copy. After changing
-# the map, remove the volume: docker compose down && docker volume rm
-# <project>_gamedata
+# reloads map.otbm if that file is newer than the saved copy. Extracting keeps
+# the file time stored in the archive, so to change the map, stop the server
+# (it saves on shutdown), extract, mark the map as new and start again:
+#
+#   docker compose stop gameserver
+#   bsdtar -xf world.7z -C ./data && touch ./data/world/map.otbm
+#   docker compose start gameserver
+#
+# Players are sent to their temple when the map is reloaded. Do not remove
+# the gamedata volume for this: it also holds player items and depots
+# (gamedata/players) and house contents (gamedata/houses).
 #
 # The database is created from schema.sql the first time the db volume is empty.
 
