@@ -59,10 +59,13 @@ loggerFlags = "error,info,warning"
 ------------------------------
 -- Protocol Status Settings --
 ------------------------------
-ownerName = "Alejandro Mujica"
-ownerEmail = "alejandromujica.rsm@gmail.com"
-url = "https://otland.net/members/ezzz.79044/"
-location = "Venezuela"
+-- The status protocol sends these to anyone who asks, without a login.
+-- Leave them empty, or set your own (TVP_OWNER_NAME, TVP_OWNER_EMAIL,
+-- TVP_URL, TVP_LOCATION in tvp.env).
+ownerName = ""
+ownerEmail = ""
+url = ""
+location = ""
 
 -------------------------------------
 -- Process Priority (Windows only) --
