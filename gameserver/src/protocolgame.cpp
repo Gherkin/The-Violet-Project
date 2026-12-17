@@ -420,6 +420,7 @@ void ProtocolGame::onRecvFirstMessage(NetworkMessage& msg)
 
 	uint32_t accountId = IOLoginData::gameworldAuthentication(accountNumber, password, character);
 	if (accountId == 0) {
+		LOG_WARNING(LogCategory::LOGIN, "failed login on game server: IP " << convertIPToString(getIP()) << ", account " << accountNumber);
 		g_game.registerFailedIPLogin(getIP());
 		g_game.registerFailedAccountLogin(accountNumber);
 

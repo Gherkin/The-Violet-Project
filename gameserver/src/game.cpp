@@ -16,6 +16,7 @@
 #include "globalevent.h"
 #include "iologindata.h"
 #include "items.h"
+#include "logger.h"
 #include "monster.h"
 #include "movement.h"
 #include "scheduler.h"
@@ -3299,6 +3300,8 @@ void Game::registerFailedAccountLogin(uint32_t accountNumber)
 		it->second.first++;
 		if (it->second.first >= g_config.getNumber(ConfigManager::FAILED_LOGINATTEMPTS_ACCOUNT_LOCK)) {
 			it->second.second = OTSYS_TIME() + g_config.getNumber(ConfigManager::ACCOUNT_LOCK_DURATION);
+			LOG_WARNING(LogCategory::LOGIN, "account " << accountNumber << " locked for " << g_config.getNumber(ConfigManager::ACCOUNT_LOCK_DURATION) / 1000
+				<< " s after " << it->second.first << " failed logins");
 		}
 	}
 }
@@ -3355,6 +3358,8 @@ void Game::registerFailedIPLogin(uint32_t ip)
 		it->second.first++;
 		if (it->second.first >= g_config.getNumber(ConfigManager::FAILED_LOGINATTEMPTS_IP_BAN)) {
 			it->second.second = OTSYS_TIME() + g_config.getNumber(ConfigManager::IP_LOCK_DURATION);
+			LOG_WARNING(LogCategory::LOGIN, "IP " << convertIPToString(ip) << " locked for " << g_config.getNumber(ConfigManager::IP_LOCK_DURATION) / 1000
+				<< " s after " << it->second.first << " failed logins");
 		}
 	}
 }

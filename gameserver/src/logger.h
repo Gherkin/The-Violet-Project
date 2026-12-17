@@ -22,6 +22,7 @@ enum class LogLevel : uint8_t {
 enum class LogCategory : uint8_t {
 	NET,      // connections, sockets, timeouts, encryption
 	PROTOCOL, // game packets: opcodes in and out, dropped packets
+	LOGIN,    // failed logins, IP and account locks
 
 	COUNT
 };

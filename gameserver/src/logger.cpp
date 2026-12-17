@@ -14,7 +14,7 @@ namespace {
 constexpr size_t CATEGORY_COUNT = static_cast<size_t>(LogCategory::COUNT);
 
 constexpr std::array<std::string_view, 5> levelNames = {"error", "warning", "info", "debug", "trace"};
-constexpr std::array<std::string_view, CATEGORY_COUNT> categoryNames = {"net", "protocol"};
+constexpr std::array<std::string_view, CATEGORY_COUNT> categoryNames = {"net", "protocol", "login"};
 
 constexpr uint8_t DEFAULT_MASK = (1 << static_cast<uint8_t>(LogLevel::LEVEL_ERROR)) |
                                  (1 << static_cast<uint8_t>(LogLevel::LEVEL_WARNING)) |
@@ -22,8 +22,8 @@ constexpr uint8_t DEFAULT_MASK = (1 << static_cast<uint8_t>(LogLevel::LEVEL_ERRO
 
 // One bit per level, one mask per category. Read from network threads, written on config load.
 // The defaults apply until config.lua is loaded.
-static_assert(CATEGORY_COUNT == 2, "give the new category a default mask below");
-std::array<std::atomic<uint8_t>, CATEGORY_COUNT> levelMasks = {DEFAULT_MASK, DEFAULT_MASK};
+static_assert(CATEGORY_COUNT == 3, "give the new category a default mask below");
+std::array<std::atomic<uint8_t>, CATEGORY_COUNT> levelMasks = {DEFAULT_MASK, DEFAULT_MASK, DEFAULT_MASK};
 
 std::mutex outputLock;
 
