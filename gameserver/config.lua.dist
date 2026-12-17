@@ -49,6 +49,8 @@ mysqlSock = ""
 --              packets dropped because decryption failed
 --   protocol - each game packet in and out (opcode and size), and incoming
 --              packets the server ignores
+--   login    - failed logins (warning) and IP and account locks (warning),
+--              with IP and account number, never the password
 -- "trace" also turns on "debug" and adds per-packet byte counts (net)
 -- and hex dumps of each packet (protocol). Trace output is large.
 -- Example for a desync hunt: "error,info,warning,debug:net,trace:protocol"

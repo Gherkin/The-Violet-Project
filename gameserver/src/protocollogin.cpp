@@ -12,6 +12,7 @@
 #include "iologindata.h"
 #include "ban.h"
 #include "game.h"
+#include "logger.h"
 
 #include <fmt/format.h>
 
@@ -33,6 +34,7 @@ void ProtocolLogin::getCharacterList(uint32_t accountNumber, const std::string& 
 {
 	Account account;
 	if (!IOLoginData::loginserverAuthentication(accountNumber, password, account)) {
+		LOG_WARNING(LogCategory::LOGIN, "failed login on login server: IP " << convertIPToString(getIP()) << ", account " << accountNumber);
 		g_game.registerFailedIPLogin(getIP());
 		g_game.registerFailedAccountLogin(accountNumber);
 		disconnectClient("Account number or password is not correct.");
