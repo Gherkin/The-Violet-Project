@@ -37,7 +37,7 @@ CREATE TABLE IF NOT EXISTS `accounts` (
   `creation` int(11) NOT NULL DEFAULT '0',
   `failed_bid_count` int(11) NOT NULL DEFAULT '0',
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=1234568 DEFAULT CHARSET=utf8;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8;
 
 -- Dumping structure for table tibia.player_murders
 CREATE TABLE `player_murders` (
@@ -52,11 +52,10 @@ ALTER TABLE `player_murders`
 ALTER TABLE `player_murders`
   MODIFY `id` int NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=10;
 
--- Dumping data for table tibia.accounts: ~1 rows (approximately)
+-- No accounts are seeded: a seeded account's password would be public.
+-- Create accounts with tvpctl (backend/README.md).
 DELETE FROM `accounts`;
 /*!40000 ALTER TABLE `accounts` DISABLE KEYS */;
-INSERT INTO `accounts` (`id`, `password`, `type`, `premium_ends_at`, `email`, `creation`, `failed_bid_count`) VALUES
-	(1234567, '41da8bef22aaef9d7c5821fa0f0de7cccc4dda4d', 6, 0, '', 0, 0);
 /*!40000 ALTER TABLE `accounts` ENABLE KEYS */;
 
 -- Dumping structure for table tibia.account_bans
@@ -127,9 +126,6 @@ CREATE TABLE IF NOT EXISTS `account_viplist` (
 -- Dumping data for table tibia.account_viplist: ~0 rows (approximately)
 DELETE FROM `account_viplist`;
 /*!40000 ALTER TABLE `account_viplist` DISABLE KEYS */;
-INSERT INTO `account_viplist` (`account_id`, `player_id`, `description`, `icon`, `notify`) VALUES
-	(1234567, 2, '', 0, 0),
-	(1234567, 3, '', 0, 0);
 /*!40000 ALTER TABLE `account_viplist` ENABLE KEYS */;
 
 -- Dumping structure for table tibia.guilds
@@ -1224,16 +1220,11 @@ CREATE TABLE IF NOT EXISTS `players` (
   KEY `account_id` (`account_id`),
   KEY `vocation` (`vocation`),
   CONSTRAINT `players_ibfk_1` FOREIGN KEY (`account_id`) REFERENCES `accounts` (`id`) ON DELETE CASCADE
-) ENGINE=InnoDB AUTO_INCREMENT=5 DEFAULT CHARSET=utf8;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8;
 
--- Dumping data for table tibia.players: ~4 rows (approximately)
+-- Dumping data for table tibia.players: 0 rows
 DELETE FROM `players`;
 /*!40000 ALTER TABLE `players` DISABLE KEYS */;
-INSERT INTO `players` (`id`, `name`, `group_id`, `account_id`, `level`, `vocation`, `health`, `healthmax`, `experience`, `lookbody`, `lookfeet`, `lookhead`, `looklegs`, `looktype`, `maglevel`, `mana`, `manamax`, `manaspent`, `soul`, `town_id`, `posx`, `posy`, `posz`, `conditions`, `cap`, `sex`, `lastlogin`, `lastip`, `save`, `skull`, `skulltime`, `lastlogout`, `blessings`, `onlinetime`, `deletion`, `balance`, `stamina`, `skill_fist`, `skill_fist_tries`, `skill_club`, `skill_club_tries`, `skill_sword`, `skill_sword_tries`, `skill_axe`, `skill_axe_tries`, `skill_dist`, `skill_dist_tries`, `skill_shielding`, `skill_shielding_tries`, `skill_fishing`, `skill_fishing_tries`) VALUES
-	(1, 'GM Violet', 6, 1234567, 1000, 0, 150, 150, 16566949800, 0, 0, 0, 0, 75, 1000, 0, 0, 0, 0, 1, 32370, 32214, 7, _binary '', 400, 0, 1640047409, 16777343, 1, 0, 0, 1640047486, 0, 55331, 0, 0, 2520, 10, 0, 10, 0, 10, 0, 10, 0, 10, 0, 10, 0, 10, 0),
-	(2, 'GM Ezzz', 6, 1234567, 100, 0, 150, 150, 15694800, 0, 0, 0, 0, 75, 3, 0, 0, 0, 0, 1, 32366, 32204, 7, _binary '', 400, 0, 1639789456, 1842107080, 1, 0, 0, 1639789457, 0, 9148, 0, 0, 2520, 10, 0, 10, 0, 10, 0, 10, 0, 10, 0, 10, 0, 10, 0),
-	(3, 'Knight', 1, 1234567, 108, 4, 6080, 6080, 19871288, 0, 0, 0, 0, 75, 9, 4938, 8180, 5912, 2, 1, 32369, 32229, 7, _binary 0x010004000002FFFFFFFF0390E200001A001B000000001C00FE010010000002FFFFFFFF0348D005001A001B000000001C0004B80B0000050500000006701700000705000000FE010020000002FFFFFFFF03B0A103001A001B000000001C00150100000014C0D40100FE, 12260, 0, 1639945853, 16777343, 1, 0, 0, 1639945896, 0, 32986, 0, 0, 2518, 12, 6, 10, 0, 77, 11, 10, 0, 11, 12, 12, 72, 10, 0),
-	(4, 'Druid', 1, 1234567, 50, 2, 10606, 10640, 1848515, 0, 0, 0, 0, 75, 22, 4871, 10490, 340, 3, 1, 32369, 32179, 7, _binary '', 21380, 0, 1639938740, 16777343, 1, 0, 0, 1639938742, 0, 24390, 0, 0, 2520, 12, 72, 10, 0, 11, 19, 10, 0, 10, 8, 11, 45, 11, 5);
 /*!40000 ALTER TABLE `players` ENABLE KEYS */;
 
 -- Dumping structure for table tibia.players_online
@@ -1264,15 +1255,9 @@ CREATE TABLE IF NOT EXISTS `player_deaths` (
   CONSTRAINT `player_deaths_ibfk_1` FOREIGN KEY (`player_id`) REFERENCES `players` (`id`) ON DELETE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8;
 
--- Dumping data for table tibia.player_deaths: ~5 rows (approximately)
+-- Dumping data for table tibia.player_deaths: 0 rows
 DELETE FROM `player_deaths`;
 /*!40000 ALTER TABLE `player_deaths` DISABLE KEYS */;
-INSERT INTO `player_deaths` (`player_id`, `time`, `level`, `killed_by`, `is_player`, `mostdamage_by`, `mostdamage_is_player`, `unjustified`, `mostdamage_unjustified`) VALUES
-	(3, 1638235355, 1, 'Black Knight', 0, 'Scorpion', 0, 0, 0),
-	(3, 1638417983, 101, 'Orc Berserker', 0, 'Orc Berserker', 0, 0, 0),
-	(3, 1638419638, 99, 'Orc Berserker', 0, 'Orc Berserker', 0, 0, 0),
-	(3, 1639776281, 20, 'Dragon', 0, 'Dragon', 0, 0, 0),
-	(3, 1639776987, 19, 'Warlock', 0, 'Warlock', 0, 0, 0);
 /*!40000 ALTER TABLE `player_deaths` ENABLE KEYS */;
 
 -- Dumping structure for table tibia.player_depotitems
@@ -1305,16 +1290,9 @@ CREATE TABLE IF NOT EXISTS `player_items` (
   CONSTRAINT `player_items_ibfk_1` FOREIGN KEY (`player_id`) REFERENCES `players` (`id`) ON DELETE CASCADE
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8;
 
--- Dumping data for table tibia.player_items: ~6 rows (approximately)
+-- Dumping data for table tibia.player_items: 0 rows
 DELETE FROM `player_items`;
 /*!40000 ALTER TABLE `player_items` DISABLE KEYS */;
-INSERT INTO `player_items` (`player_id`, `pid`, `sid`, `itemtype`, `count`, `attributes`) VALUES
-	(2, 5, 101, 2595, 1, _binary ''),
-	(3, 6, 101, 2407, 1, _binary ''),
-	(3, 10, 102, 2544, 47, _binary 0x0F2F),
-	(1, 5, 101, 2274, 1, _binary ''),
-	(1, 6, 102, 2275, 1, _binary ''),
-	(1, 10, 103, 2276, 1, _binary '');
 /*!40000 ALTER TABLE `player_items` ENABLE KEYS */;
 
 -- Dumping structure for table tibia.player_namelocks

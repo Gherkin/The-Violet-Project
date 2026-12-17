@@ -234,8 +234,8 @@ mod tests {
     }
 
     #[test]
-    fn password_hash_matches_seed_account() {
-        // schema.sql seeds account 1234567 with this hash; it is SHA1("tibia").
+    fn password_hash_is_unsalted_sha1() {
+        // The game server's transformToSHA1: SHA1("tibia").
         assert_eq!(
             password_hash("tibia"),
             "41da8bef22aaef9d7c5821fa0f0de7cccc4dda4d"
