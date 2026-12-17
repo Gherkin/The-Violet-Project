@@ -25,14 +25,34 @@
 # (gamedata/players) and house contents (gamedata/houses).
 #
 # The database is created from schema.sql the first time the db volume is empty.
+#
+# Database passwords. Set both in a .env file next to this file; there is no
+# default. Use long random values, e.g. from "openssl rand -hex 24":
+#
+#   TVP_MYSQL_ROOT_PASS=...   MariaDB root. Nothing connects with it.
+#   TVP_MYSQL_PASS=...        User "tibia", rights on the tibia database only.
+#                             The game server and the API connect with it.
+#
+# MariaDB only reads these when it creates an empty db volume. An existing
+# volume keeps the old root password "tibia" and has no "tibia" user. Set the
+# two values in .env, then once, before "docker compose up -d":
+#
+#   docker compose up -d db
+#   docker compose exec db mariadb -uroot -ptibia -e "
+#     CREATE USER 'tibia'@'%' IDENTIFIED BY '<TVP_MYSQL_PASS>';
+#     GRANT ALL ON tibia.* TO 'tibia'@'%';
+#     ALTER USER 'root'@'%' IDENTIFIED BY '<TVP_MYSQL_ROOT_PASS>';
+#     ALTER USER 'root'@'localhost' IDENTIFIED BY '<TVP_MYSQL_ROOT_PASS>';"
 
 services:
   db:
     image: mariadb:11
     restart: unless-stopped
     environment:
-      MARIADB_ROOT_PASSWORD: tibia
+      MARIADB_ROOT_PASSWORD: ${TVP_MYSQL_ROOT_PASS:?Set TVP_MYSQL_ROOT_PASS in .env, see the top of docker-compose.yml}
       MARIADB_DATABASE: tibia
+      MARIADB_USER: tibia
+      MARIADB_PASSWORD: ${TVP_MYSQL_PASS:?Set TVP_MYSQL_PASS in .env, see the top of docker-compose.yml}
     volumes:
       - db:/var/lib/mysql
       - ./schema.sql:/docker-entrypoint-initdb.d/schema.sql:ro
@@ -65,8 +85,8 @@ services:
       TVP_IP: ${TVP_IP:?Set TVP_IP to the address game clients connect to}
       # The db service above.
       TVP_MYSQL_HOST: db
-      TVP_MYSQL_USER: root
-      TVP_MYSQL_PASS: tibia
+      TVP_MYSQL_USER: tibia
+      TVP_MYSQL_PASS: ${TVP_MYSQL_PASS:?Set TVP_MYSQL_PASS in .env, see the top of docker-compose.yml}
       TVP_MYSQL_DATABASE: tibia
     ports:
       - "7171:7171"
@@ -92,8 +112,8 @@ services:
         condition: service_healthy
     environment:
       TVP_MYSQL_HOST: db
-      TVP_MYSQL_USER: root
-      TVP_MYSQL_PASS: tibia
+      TVP_MYSQL_USER: tibia
+      TVP_MYSQL_PASS: ${TVP_MYSQL_PASS:?Set TVP_MYSQL_PASS in .env, see the top of docker-compose.yml}
       TVP_MYSQL_DATABASE: tibia
       # The API refuses to start if this is unset or shorter than 16 characters.
       TVP_API_ADMIN_TOKEN: ${TVP_API_ADMIN_TOKEN:-}

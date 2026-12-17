@@ -22,6 +22,9 @@ TVP_API_ADMIN_TOKEN=$(openssl rand -hex 24) TVP_IP=... docker compose --profile 
 ```
 
 Or put `TVP_API_ADMIN_TOKEN=...` and `COMPOSE_PROFILES=api` in `gameserver/.env`.
+The compose file also needs `TVP_MYSQL_PASS` and `TVP_MYSQL_ROOT_PASS` there;
+see the top of `gameserver/docker-compose.yml`. The API connects as the
+`tibia` user, which has rights on the `tibia` database only.
 The API then listens on `127.0.0.1:8080` of the host. It has no TLS; put a
 reverse proxy with TLS in front of it before you open it to other machines.
 
