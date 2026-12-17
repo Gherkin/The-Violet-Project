@@ -38,11 +38,15 @@
 # two values in .env, then once, before "docker compose up -d":
 #
 #   docker compose up -d db
-#   docker compose exec db mariadb -uroot -ptibia -e "
-#     CREATE USER 'tibia'@'%' IDENTIFIED BY '<TVP_MYSQL_PASS>';
-#     GRANT ALL ON tibia.* TO 'tibia'@'%';
-#     ALTER USER 'root'@'%' IDENTIFIED BY '<TVP_MYSQL_ROOT_PASS>';
-#     ALTER USER 'root'@'localhost' IDENTIFIED BY '<TVP_MYSQL_ROOT_PASS>';"
+#   docker compose exec db mariadb -uroot -p
+#
+# Enter the old password "tibia", then type these at the MariaDB prompt, so
+# the new passwords stay out of your shell history:
+#
+#   CREATE USER 'tibia'@'%' IDENTIFIED BY '<TVP_MYSQL_PASS>';
+#   GRANT ALL ON tibia.* TO 'tibia'@'%';
+#   ALTER USER 'root'@'%' IDENTIFIED BY '<TVP_MYSQL_ROOT_PASS>';
+#   ALTER USER 'root'@'localhost' IDENTIFIED BY '<TVP_MYSQL_ROOT_PASS>';
 
 services:
   db:

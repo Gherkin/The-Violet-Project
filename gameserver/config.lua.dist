@@ -28,7 +28,10 @@ maxPacketsPerSecond = 100
 -- MySql Database Settings --
 -----------------------------
 mysqlHost = "127.0.0.1"
--- Use a user with rights on mysqlDatabase only, not root.
+-- Use a user with rights on mysqlDatabase only, not root. Docker sets these
+-- from TVP_MYSQL_*. Without Docker, create the user and set mysqlPass:
+--   CREATE USER 'tibia'@'localhost' IDENTIFIED BY '<password>';
+--   GRANT ALL ON tibia.* TO 'tibia'@'localhost';
 mysqlUser = "tibia"
 mysqlPass = ""
 mysqlDatabase = "tibia"
