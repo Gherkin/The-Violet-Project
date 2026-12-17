@@ -3349,19 +3349,38 @@ void Game::registerFailedIPLogin(uint32_t ip)
 		return;
 	}
 
-	auto it = ipLoginAttemptsMap.find(ip);
-	if (it == ipLoginAttemptsMap.end()) {
-		auto pair = std::make_pair<uint32_t, uint64_t>(1, OTSYS_TIME());
-		ipLoginAttemptsMap[ip] = pair;
+	const uint64_t now = OTSYS_TIME();
+	IpLoginState& state = ipLoginAttemptsMap[ip];
+
+	// Forget earlier locks once the IP has been quiet for long enough: no
+	// failed login and no running lock for ipLockHistoryDuration.
+	const uint64_t lastActivity = std::max(state.lastFailure, state.lockedUntil);
+	const uint64_t history = std::max<int32_t>(0, g_config.getNumber(ConfigManager::IP_LOCK_HISTORY_DURATION));
+	if (state.lockCount > 0 && now > lastActivity + history) {
+		state.lockCount = 0;
 	}
-	else {
-		it->second.first++;
-		if (it->second.first >= g_config.getNumber(ConfigManager::FAILED_LOGINATTEMPTS_IP_BAN)) {
-			it->second.second = OTSYS_TIME() + g_config.getNumber(ConfigManager::IP_LOCK_DURATION);
-			LOG_WARNING(LogCategory::LOGIN, "IP " << convertIPToString(ip) << " locked for " << g_config.getNumber(ConfigManager::IP_LOCK_DURATION) / 1000
-				<< " s after " << it->second.first << " failed logins");
-		}
+
+	state.lastFailure = now;
+	state.failures++;
+	if (state.failures < static_cast<uint32_t>(g_config.getNumber(ConfigManager::FAILED_LOGINATTEMPTS_IP_BAN))) {
+		return;
 	}
+
+	// Each lock in a row lasts twice as long as the one before, up to the cap.
+	const uint64_t base = std::max<int32_t>(0, g_config.getNumber(ConfigManager::IP_LOCK_DURATION));
+	const uint64_t cap = std::max<uint64_t>(base, std::max<int32_t>(0, g_config.getNumber(ConfigManager::IP_LOCK_MAX_DURATION)));
+	uint64_t duration = base;
+	for (uint32_t i = 0; i < state.lockCount && duration < cap; ++i) {
+		duration *= 2;
+	}
+	duration = std::min(duration, cap);
+
+	state.lockCount++;
+	state.failures = 0;
+	state.lockedUntil = now + duration;
+	LOG_WARNING(LogCategory::LOGIN, "IP " << convertIPToString(ip) << " locked for " << duration / 1000
+		<< " s (lock " << state.lockCount << " in a row) after "
+		<< g_config.getNumber(ConfigManager::FAILED_LOGINATTEMPTS_IP_BAN) << " failed logins");
 }
 
 bool Game::isIPLocked(uint32_t ip)
@@ -3371,14 +3390,7 @@ bool Game::isIPLocked(uint32_t ip)
 		return false;
 	}
 
-	bool locked = it->second.first >= g_config.getNumber(ConfigManager::FAILED_LOGINATTEMPTS_IP_BAN) && OTSYS_TIME() <= it->second.second;
-	
-	if (it->second.first >= g_config.getNumber(ConfigManager::FAILED_LOGINATTEMPTS_IP_BAN) && OTSYS_TIME() >= it->second.second) {
-		it->second.first = 0;
-		locked = false;
-	}
-
-	return locked;
+	return OTSYS_TIME() < it->second.lockedUntil;
 }
 
 bool Game::playerSaySpell(Player* player, SpeakClasses type, const std::string& text)

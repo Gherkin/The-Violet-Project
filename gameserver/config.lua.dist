@@ -197,7 +197,15 @@ failedLoginAttemptsIPBan = 15
 accountLockDuration = 5 * 60 * 1000
 ipLockDuration = 30 * 60 * 1000
 
-ipLockMessage = "IP address blocked for 30 minutes. Please wait."
+-- Each time the same IP is locked again, its lock lasts twice as long as the
+-- last one, up to ipLockMaxDuration. The IP starts over at ipLockDuration
+-- after a successful login, or after ipLockHistoryDuration has passed since
+-- its last lock ended or its last failed login, whichever came later.
+-- All durations are in milliseconds and must stay below 24 days.
+ipLockMaxDuration = 24 * 60 * 60 * 1000
+ipLockHistoryDuration = 24 * 60 * 60 * 1000
+
+ipLockMessage = "IP address blocked after too many failed logins. Please wait."
 accountLockMessage = "Account disabled for five minutes. Please wait."
 
 -- If the OTBM map has been updated, upon login, player will be sent to the temple.

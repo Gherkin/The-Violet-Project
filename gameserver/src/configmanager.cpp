@@ -310,7 +310,7 @@ bool ConfigManager::load()
 	string[ROOK_TOWN_NAME] = getGlobalString(L, "rookTownName", "Rookgaard");
 	string[LOGGER_FLAGS] = getGlobalString(L, "loggerFlags", "error,info,warning");
 	logger::configure(string[LOGGER_FLAGS]);
-	string[IP_LOCK_MESSAGE] = getGlobalString(L, "ipLockMessage", "IP address blocked for 30 minutes. Please wait.");
+	string[IP_LOCK_MESSAGE] = getGlobalString(L, "ipLockMessage", "IP address blocked after too many failed logins. Please wait.");
 	string[ACCOUNT_LOCK_MESSAGE] = getGlobalString(L, "accountLockMessage", "Account disabled for five minutes. Please wait.");
 
 	integer[MAX_PLAYERS] = getGlobalNumber(L, "maxPlayers");
@@ -349,6 +349,8 @@ bool ConfigManager::load()
 	integer[FAILED_LOGINATTEMPTS_IP_BAN] = getGlobalNumber(L, "failedLoginAttemptsIPBan", 15);
 	integer[ACCOUNT_LOCK_DURATION] = getGlobalNumber(L, "accountLockDuration", 5 * 60 * 1000);
 	integer[IP_LOCK_DURATION] = getGlobalNumber(L, "ipLockDuration", 30 * 60 * 1000);
+	integer[IP_LOCK_MAX_DURATION] = getGlobalNumber(L, "ipLockMaxDuration", 24 * 60 * 60 * 1000);
+	integer[IP_LOCK_HISTORY_DURATION] = getGlobalNumber(L, "ipLockHistoryDuration", 24 * 60 * 60 * 1000);
 
 	expStages = loadXMLStages();
 	expStages.shrink_to_fit();
