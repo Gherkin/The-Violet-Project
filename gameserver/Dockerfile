@@ -27,14 +27,26 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
         libpugixml1v5 libcrypto++8t64 libfmt9 \
     && rm -rf /var/lib/apt/lists/*
 
+# The server runs as this user, not as root. A fixed UID, so that the chown
+# for old gamedata volumes in docker-compose.yml always names the right owner.
+RUN groupadd --gid 1001 tvp \
+    && useradd --uid 1001 --gid tvp --no-create-home --home-dir /srv/tvp \
+        --shell /usr/sbin/nologin tvp
+
 WORKDIR /srv/tvp
 COPY --from=build /build/tfs /usr/local/bin/tfs
-COPY data ./data
-COPY gamedata ./gamedata
-COPY config.lua.dist key.pem schema.sql ./
+# The server writes into its working folder: config.lua (copied from
+# config.lua.dist on first start), client_assertions.txt, data/logs,
+# data/reports and everything under gamedata/. So tvp owns all of it.
+COPY --chown=tvp:tvp data ./data
+COPY --chown=tvp:tvp gamedata ./gamedata
+COPY --chown=tvp:tvp config.lua.dist key.pem schema.sql ./
+RUN chown tvp:tvp /srv/tvp
 
 # Login, game and status ports.
 EXPOSE 7171 7172
+
+USER tvp
 
 # The server reads config.lua, key.pem, data/ and gamedata/ from the working
 # folder. If config.lua is missing it copies config.lua.dist.

@@ -24,6 +24,16 @@
 # the gamedata volume for this: it also holds player items and depots
 # (gamedata/players) and house contents (gamedata/houses).
 #
+# The game server runs as user "tvp" (UID 1001), not as root. A gamedata
+# volume made by an older image is owned by root, and the server then cannot
+# save players, houses or the map. Change the owner once, with the server
+# stopped, before starting the new image:
+#
+#   docker compose stop gameserver
+#   docker compose run --rm --no-deps --user root --entrypoint chown \
+#       gameserver -R tvp:tvp /srv/tvp/gamedata
+#   docker compose up -d
+#
 # The database is created from schema.sql the first time the db volume is empty.
 #
 # Database passwords. Set both in a .env file next to this file; there is no
