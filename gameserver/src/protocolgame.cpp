@@ -360,11 +360,6 @@ void ProtocolGame::onRecvFirstMessage(NetworkMessage& msg)
 	enableXTEAEncryption();
 	setXTEAKey(std::move(key));
 
-	if (g_game.isIPLocked(getIP())) {
-		disconnectClient(g_config.getString(ConfigManager::IP_LOCK_MESSAGE));
-		return;
-	}
-
 	if (operatingSystem >= CLIENTOS_OTCLIENT_LINUX) {
 		NetworkMessage opcodeMessage;
 		opcodeMessage.addByte(0x32);
@@ -383,6 +378,7 @@ void ProtocolGame::onRecvFirstMessage(NetworkMessage& msg)
 		otclientV8 = msg.get<uint16_t>();
 	}
 
+	// Problems with what the client sent: these count as a failed handshake.
 	if (accountNumber == 0) {
 		disconnectClient("You must enter your account number.");
 		return;
@@ -390,6 +386,15 @@ void ProtocolGame::onRecvFirstMessage(NetworkMessage& msg)
 
 	if (version < CLIENT_VERSION_MIN || version > CLIENT_VERSION_MAX) {
 		disconnectClient(fmt::format("Only clients with protocol {:s} allowed!", CLIENT_VERSION_STR));
+		return;
+	}
+
+	// From here on the client sent a valid login. Turning it away for a
+	// reason on the server side does not count against its IP.
+	setHandshakeDone();
+
+	if (g_game.isIPLocked(getIP())) {
+		disconnectClient(g_config.getString(ConfigManager::IP_LOCK_MESSAGE));
 		return;
 	}
 

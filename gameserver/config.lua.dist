@@ -208,6 +208,18 @@ ipLockDuration = 30 * 60 * 1000
 ipLockMaxDuration = 24 * 60 * 60 * 1000
 ipLockHistoryDuration = 24 * 60 * 60 * 1000
 
+-- A connection that closes before it sends a valid first message is a failed
+-- handshake: no data before the read timeout, a bad packet, a failed
+-- decryption, an unsupported client version, account number 0 or an empty
+-- password. A normal login (also one with a wrong password) and a status
+-- query do not count. After failedHandshakesIPBlock failed handshakes within
+-- handshakeFailureWindow, the IP cannot connect for handshakeBlockDuration.
+-- Repeat blocks double, with the same ipLockMaxDuration cap and
+-- ipLockHistoryDuration as above. Use 0 to disable.
+failedHandshakesIPBlock = 10
+handshakeFailureWindow = 60 * 1000
+handshakeBlockDuration = 5 * 60 * 1000
+
 ipLockMessage = "IP address blocked after too many failed logins. Please wait."
 accountLockMessage = "Account disabled for five minutes. Please wait."
 

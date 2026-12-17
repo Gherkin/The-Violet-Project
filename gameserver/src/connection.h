@@ -71,6 +71,12 @@ class Connection : public std::enable_shared_from_this<Connection>
 
 		uint32_t getIP();
 
+		// The protocol accepted the first message. A connection that closes
+		// without this counts as a failed handshake for its IP.
+		void setHandshakeDone() {
+			handshakeDone = true;
+		}
+
 	private:
 		void parseHeader(const boost::system::error_code& error);
 		void parsePacket(const boost::system::error_code& error);
@@ -106,4 +112,8 @@ class Connection : public std::enable_shared_from_this<Connection>
 
 		bool closed = false;
 		bool receivedFirst = false;
+
+		// Set in accept(); 0 for a connection that was refused at accept.
+		uint32_t acceptedIP = 0;
+		std::atomic<bool> handshakeDone{false};
 };

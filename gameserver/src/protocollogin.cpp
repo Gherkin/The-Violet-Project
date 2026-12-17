@@ -120,13 +120,31 @@ void ProtocolLogin::onRecvFirstMessage(NetworkMessage& msg)
 	enableXTEAEncryption();
 	setXTEAKey(std::move(key));
 
-	if (g_game.isIPLocked(getIP())) {
-		disconnectClient(g_config.getString(ConfigManager::IP_LOCK_MESSAGE));
+	uint32_t accountNumber = msg.get<uint32_t>();
+	std::string password = msg.getString();
+
+	// Problems with what the client sent: these count as a failed handshake.
+	if (version < CLIENT_VERSION_MIN || version > CLIENT_VERSION_MAX) {
+		disconnectClient(fmt::format("Only clients with protocol {:s} allowed!", CLIENT_VERSION_STR));
 		return;
 	}
 
-	if (version < CLIENT_VERSION_MIN || version > CLIENT_VERSION_MAX) {
-		disconnectClient(fmt::format("Only clients with protocol {:s} allowed!", CLIENT_VERSION_STR));
+	if (accountNumber == 0) {
+		disconnectClient("Invalid account number.");
+		return;
+	}
+
+	if (password.empty()) {
+		disconnectClient("Invalid password.");
+		return;
+	}
+
+	// From here on the client sent a valid login. Turning it away for a
+	// reason on the server side does not count against its IP.
+	setHandshakeDone();
+
+	if (g_game.isIPLocked(getIP())) {
+		disconnectClient(g_config.getString(ConfigManager::IP_LOCK_MESSAGE));
 		return;
 	}
 
@@ -152,18 +170,6 @@ void ProtocolLogin::onRecvFirstMessage(NetworkMessage& msg)
 		}
 
 		disconnectClient(fmt::format("Your IP has been banned until {:s} by {:s}.\n\nReason specified:\n{:s}", formatDateShort(banInfo.expiresAt), banInfo.bannedBy, banInfo.reason));
-		return;
-	}
-
-	uint32_t accountNumber = msg.get<uint32_t>();
-	if (accountNumber == 0) {
-		disconnectClient("Invalid account number.");
-		return;
-	}
-
-	std::string password = msg.getString();
-	if (password.empty()) {
-		disconnectClient("Invalid password.");
 		return;
 	}
 

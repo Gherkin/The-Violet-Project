@@ -4,17 +4,35 @@
 #include "otpch.h"
 
 #include "ban.h"
+#include "configmanager.h"
 #include "database.h"
 #include "databasetasks.h"
+#include "logger.h"
 #include "tools.h"
 
 #include <fmt/format.h>
+
+extern ConfigManager g_config;
+
+namespace {
+
+uint64_t configDuration(ConfigManager::integer_config_t what)
+{
+	return std::max<int32_t>(0, g_config.getNumber(what));
+}
+
+}
 
 bool Ban::acceptConnection(uint32_t clientIP)
 {
 	std::lock_guard<std::recursive_mutex> lockClass(lock);
 
 	uint64_t currentTime = OTSYS_TIME();
+
+	auto handshake = handshakeMap.find(clientIP);
+	if (handshake != handshakeMap.end() && currentTime < handshake->second.blockedUntil) {
+		return false;
+	}
 
 	auto it = ipConnectMap.find(clientIP);
 	if (it == ipConnectMap.end()) {
@@ -42,6 +60,78 @@ bool Ban::acceptConnection(uint32_t clientIP)
 		connectBlock.count = 1;
 	}
 	return true;
+}
+
+void Ban::registerFailedHandshake(uint32_t clientIP)
+{
+	const int32_t maxFailures = g_config.getNumber(ConfigManager::FAILED_HANDSHAKES_IP_BLOCK);
+	if (clientIP == 0 || maxFailures <= 0) {
+		return;
+	}
+
+	std::lock_guard<std::recursive_mutex> lockClass(lock);
+
+	const uint64_t now = OTSYS_TIME();
+	pruneHandshakeMap(now);
+
+	HandshakeBlock& state = handshakeMap[clientIP];
+
+	// Forget earlier blocks once the IP has been quiet for long enough: no
+	// failed handshake and no running block for ipLockHistoryDuration.
+	const uint64_t lastActivity = std::max(state.lastFailure, state.blockedUntil);
+	if (state.blockCount > 0 && now > lastActivity + configDuration(ConfigManager::IP_LOCK_HISTORY_DURATION)) {
+		state.blockCount = 0;
+	}
+
+	if (state.failures == 0 || now > state.windowStart + configDuration(ConfigManager::HANDSHAKE_FAILURE_WINDOW)) {
+		state.windowStart = now;
+		state.failures = 0;
+	}
+
+	state.lastFailure = now;
+	if (++state.failures < static_cast<uint32_t>(maxFailures)) {
+		return;
+	}
+
+	// Each block in a row lasts twice as long as the one before, up to the cap.
+	const uint64_t base = configDuration(ConfigManager::HANDSHAKE_BLOCK_DURATION);
+	const uint64_t cap = std::max(base, configDuration(ConfigManager::IP_LOCK_MAX_DURATION));
+	uint64_t duration = base;
+	for (uint32_t i = 0; i < state.blockCount && duration < cap; ++i) {
+		duration *= 2;
+	}
+	duration = std::min(duration, cap);
+
+	state.blockCount++;
+	state.failures = 0;
+	state.blockedUntil = now + duration;
+	LOG_WARNING(LogCategory::LOGIN, "IP " << convertIPToString(clientIP) << " blocked for " << duration / 1000
+		<< " s (block " << state.blockCount << " in a row) after " << maxFailures
+		<< " connections that closed before a valid login or status query");
+}
+
+void Ban::pruneHandshakeMap(uint64_t now)
+{
+	// Sweep at most once a minute, so a scan from many IPs cannot grow the map
+	// for ever.
+	if (now < lastHandshakePrune + 60 * 1000) {
+		return;
+	}
+	lastHandshakePrune = now;
+
+	const uint64_t window = configDuration(ConfigManager::HANDSHAKE_FAILURE_WINDOW);
+	const uint64_t history = configDuration(ConfigManager::IP_LOCK_HISTORY_DURATION);
+	for (auto it = handshakeMap.begin(); it != handshakeMap.end();) {
+		const HandshakeBlock& state = it->second;
+		const bool windowOver = now > state.windowStart + window;
+		const bool blockOver = now >= state.blockedUntil;
+		const bool historyOver = state.blockCount == 0 || now > std::max(state.lastFailure, state.blockedUntil) + history;
+		if (windowOver && blockOver && historyOver) {
+			it = handshakeMap.erase(it);
+		} else {
+			++it;
+		}
+	}
 }
 
 bool IOBan::isAccountBanned(uint32_t accountId, BanInfo& banInfo)
