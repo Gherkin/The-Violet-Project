@@ -27,14 +27,20 @@ enum RequestedInfo_t : uint16_t {
 
 void ProtocolStatus::onRecvFirstMessage(NetworkMessage& msg)
 {
+	const uint8_t requestType = msg.getByte();
+	const bool isInfoRequest = requestType == 0xFF && msg.getString(4) == "info";
+	const bool isStatusQuery = isInfoRequest || requestType == 0x01;
+
 	uint32_t ip = getIP();
 	if (ip != 0x0100007F) {
 		std::string ipStr = convertIPToString(ip);
 		if (ipStr != g_config.getString(ConfigManager::IP)) {
 			std::map<uint32_t, int64_t>::const_iterator it = ipConnectMap.find(ip);
 			if (it != ipConnectMap.end() && (OTSYS_TIME() < (it->second + g_config.getNumber(ConfigManager::STATUSQUERY_TIMEOUT)))) {
-				// Too soon, but still a status query: not a failed handshake.
-				setHandshakeDone();
+				// Too soon. A real status query is not a failed handshake; junk is.
+				if (isStatusQuery) {
+					setHandshakeDone();
+				}
 				disconnect();
 				return;
 			}
@@ -43,10 +49,10 @@ void ProtocolStatus::onRecvFirstMessage(NetworkMessage& msg)
 
 	ipConnectMap[ip] = OTSYS_TIME();
 
-	switch (msg.getByte()) {
+	switch (requestType) {
 		//XML info protocol
 		case 0xFF: {
-			if (msg.getString(4) == "info") {
+			if (isInfoRequest) {
 				setHandshakeDone();
 				g_dispatcher.addTask(createTask(std::bind(&ProtocolStatus::sendStatusString,
 									  std::static_pointer_cast<ProtocolStatus>(shared_from_this()))));
