@@ -53,6 +53,14 @@ class Protocol : public std::enable_shared_from_this<Protocol>
 				connection->close();
 			}
 		}
+		// The first message was a valid login, game login or status query.
+		// Until this is called, closing the connection counts as a failed
+		// handshake for the IP (see Ban::registerFailedHandshake).
+		void setHandshakeDone() const {
+			if (auto connection = getConnection()) {
+				connection->setHandshakeDone();
+			}
+		}
 		void enableXTEAEncryption() {
 			encryptionEnabled = true;
 		}

@@ -351,6 +351,9 @@ bool ConfigManager::load()
 	integer[IP_LOCK_DURATION] = getGlobalNumber(L, "ipLockDuration", 30 * 60 * 1000);
 	integer[IP_LOCK_MAX_DURATION] = getGlobalNumber(L, "ipLockMaxDuration", 24 * 60 * 60 * 1000);
 	integer[IP_LOCK_HISTORY_DURATION] = getGlobalNumber(L, "ipLockHistoryDuration", 24 * 60 * 60 * 1000);
+	integer[FAILED_HANDSHAKES_IP_BLOCK] = getGlobalNumber(L, "failedHandshakesIPBlock", 10);
+	integer[HANDSHAKE_FAILURE_WINDOW] = getGlobalNumber(L, "handshakeFailureWindow", 60 * 1000);
+	integer[HANDSHAKE_BLOCK_DURATION] = getGlobalNumber(L, "handshakeBlockDuration", 5 * 60 * 1000);
 
 	expStages = loadXMLStages();
 	expStages.shrink_to_fit();

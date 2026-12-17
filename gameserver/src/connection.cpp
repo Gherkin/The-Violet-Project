@@ -3,6 +3,7 @@
 
 #include "otpch.h"
 
+#include "ban.h"
 #include "configmanager.h"
 #include "connection.h"
 #include "logger.h"
@@ -12,6 +13,7 @@
 #include "server.h"
 
 extern ConfigManager g_config;
+extern Ban g_bans;
 
 Connection_ptr ConnectionManager::createConnection(boost::asio::io_service& io_service, ConstServicePort_ptr servicePort)
 {
@@ -59,6 +61,10 @@ void Connection::close(bool force)
 
 	LOG_DEBUG(LogCategory::NET, "closing connection " << convertIPToString(getIP()) << " (force: " << force << ", queued messages: " << messageQueue.size() << ")");
 
+	if (acceptedIP != 0 && !handshakeDone) {
+		g_bans.registerFailedHandshake(acceptedIP);
+	}
+
 	if (protocol) {
 		g_dispatcher.addTask(
 			createTask(std::bind(&Protocol::release, protocol)));
@@ -102,6 +108,7 @@ void Connection::accept(Protocol_ptr protocol)
 void Connection::accept()
 {
 	std::lock_guard<std::recursive_mutex> lockClass(connectionLock);
+	acceptedIP = getIP();
 	LOG_DEBUG(LogCategory::NET, "accepted connection " << convertIPToString(getIP()) << " on port for " << service_port->get_protocol_names());
 	try {
 		readTimer.expires_from_now(std::chrono::seconds(CONNECTION_READ_TIMEOUT));
