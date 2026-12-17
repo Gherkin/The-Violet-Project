@@ -202,6 +202,9 @@ ipLockDuration = 30 * 60 * 1000
 -- after a successful login, or after ipLockHistoryDuration has passed since
 -- its last lock ended or its last failed login, whichever came later.
 -- All durations are in milliseconds and must stay below 24 days.
+-- Players behind a shared IP (carrier NAT, campus, cafe) share one lock, so
+-- one person guessing passwords can lock all of them out for up to
+-- ipLockMaxDuration. Lower it if that matters more than slowing down guessing.
 ipLockMaxDuration = 24 * 60 * 60 * 1000
 ipLockHistoryDuration = 24 * 60 * 60 * 1000
 
