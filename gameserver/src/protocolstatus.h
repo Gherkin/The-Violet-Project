@@ -27,5 +27,11 @@ class ProtocolStatus final : public Protocol
 		static const uint64_t start;
 
 	private:
+		static bool tooSoon(uint32_t ip, int64_t now);
+
+		// Last status query time per IP. Today only the network thread uses
+		// it, but the lock keeps it safe if more io threads are added.
 		static std::map<uint32_t, int64_t> ipConnectMap;
+		static int64_t lastPrune;
+		static std::mutex ipConnectMapLock;
 };
