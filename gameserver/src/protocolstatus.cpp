@@ -25,8 +25,9 @@ bool ProtocolStatus::tooSoon(uint32_t ip, int64_t now)
 
 	// Sweep at most once a minute, so status queries from many IPs cannot
 	// grow the map for ever. An entry older than statusTimeout no longer
-	// blocks anything.
-	if (now >= lastPrune + 60 * 1000) {
+	// blocks anything. Also sweep if the wall clock stepped back, or the
+	// sweep would stop until the clock caught up with lastPrune.
+	if (now >= lastPrune + 60 * 1000 || now < lastPrune) {
 		lastPrune = now;
 		for (auto it = ipConnectMap.begin(); it != ipConnectMap.end();) {
 			if (now >= it->second + timeout) {
