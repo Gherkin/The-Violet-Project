@@ -12,7 +12,38 @@ extern ConfigManager g_config;
 extern Game g_game;
 
 std::map<uint32_t, int64_t> ProtocolStatus::ipConnectMap;
+int64_t ProtocolStatus::lastPrune = 0;
+std::mutex ProtocolStatus::ipConnectMapLock;
 const uint64_t ProtocolStatus::start = OTSYS_TIME();
+
+// Returns true if this IP sent a status query less than statusTimeout ago.
+// Otherwise records the query time and returns false.
+bool ProtocolStatus::tooSoon(uint32_t ip, int64_t now)
+{
+	const int64_t timeout = g_config.getNumber(ConfigManager::STATUSQUERY_TIMEOUT);
+	std::lock_guard<std::mutex> lockClass(ipConnectMapLock);
+
+	// Sweep at most once a minute, so status queries from many IPs cannot
+	// grow the map for ever. An entry older than statusTimeout no longer
+	// blocks anything.
+	if (now >= lastPrune + 60 * 1000) {
+		lastPrune = now;
+		for (auto it = ipConnectMap.begin(); it != ipConnectMap.end();) {
+			if (now >= it->second + timeout) {
+				it = ipConnectMap.erase(it);
+			} else {
+				++it;
+			}
+		}
+	}
+
+	auto it = ipConnectMap.find(ip);
+	if (it != ipConnectMap.end() && now < it->second + timeout) {
+		return true;
+	}
+	ipConnectMap[ip] = now;
+	return false;
+}
 
 enum RequestedInfo_t : uint16_t {
 	REQUEST_BASIC_SERVER_INFO = 1 << 0,
@@ -32,22 +63,16 @@ void ProtocolStatus::onRecvFirstMessage(NetworkMessage& msg)
 	const bool isStatusQuery = isInfoRequest || requestType == 0x01;
 
 	uint32_t ip = getIP();
-	if (ip != 0x0100007F) {
-		std::string ipStr = convertIPToString(ip);
-		if (ipStr != g_config.getString(ConfigManager::IP)) {
-			std::map<uint32_t, int64_t>::const_iterator it = ipConnectMap.find(ip);
-			if (it != ipConnectMap.end() && (OTSYS_TIME() < (it->second + g_config.getNumber(ConfigManager::STATUSQUERY_TIMEOUT)))) {
-				// Too soon. A real status query is not a failed handshake; junk is.
-				if (isStatusQuery) {
-					setHandshakeDone();
-				}
-				disconnect();
-				return;
+	if (ip != 0x0100007F && convertIPToString(ip) != g_config.getString(ConfigManager::IP)) {
+		if (tooSoon(ip, OTSYS_TIME())) {
+			// Too soon. A real status query is not a failed handshake; junk is.
+			if (isStatusQuery) {
+				setHandshakeDone();
 			}
+			disconnect();
+			return;
 		}
 	}
-
-	ipConnectMap[ip] = OTSYS_TIME();
 
 	switch (requestType) {
 		//XML info protocol
