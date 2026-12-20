@@ -17,12 +17,12 @@ function spell.onCastSpell(creature, variant)
 	local fromPos = creature:getPosition()
 	local toPos = target:getPosition()
 	
-	if fromPos:getDistanceX(toPos) > 7 then
+	if math.abs(fromPos.x - toPos.x) > 7 then
 		creature:sendCancelMessage(RETURNVALUE_DESTINATIONOUTOFREACH)
 		return false
 	end
-	
-	if fromPos:getDistanceY(toPos) > 5 then
+
+	if math.abs(fromPos.y - toPos.y) > 5 then
 		creature:sendCancelMessage(RETURNVALUE_DESTINATIONOUTOFREACH)
 		return false
 	end
