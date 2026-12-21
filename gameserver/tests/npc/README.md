@@ -6,8 +6,10 @@ no map and no game client. Run it from the `gameserver` folder, so the server
 finds `data/`, `config.lua.dist` and `key.pem`.
 
     ./build/tfs --npc-test=tests/npc/common --npc-test=tests/npc/level
+    TVP_SPELL_REQUIREMENT_SYSTEM=magiclevel \
+        ./build/tfs --npc-test=tests/npc/common --npc-test=tests/npc/magiclevel
 
-Or with Docker, from the `gameserver` folder (runs the command above):
+Or with Docker, from the `gameserver` folder (runs both commands above):
 
     docker build --target test .
 
@@ -16,8 +18,9 @@ Exit code: 0 all tests passed, 1 a test failed, 2 the tests could not run
 
 ## Folders
 
-- `common/` holds tests that do not depend on how spells are gated.
-- `level/` holds tests for spells gated by character level (today's rules).
+- `common/` runs in both spell modes.
+- `level/` runs with `spellRequirementSystem = "level"` (the default).
+- `magiclevel/` runs with `spellRequirementSystem = "magiclevel"`.
 
 A folder argument runs every `*.test` file in it, not in subfolders.
 

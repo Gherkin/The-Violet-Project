@@ -29,9 +29,15 @@ jobs:
         run: cmake --build gameserver/build --parallel "$(nproc)"
 
       # NPC dialogue tests (gameserver/tests/npc). No database or map needed.
-      - name: NPC tests
+      - name: NPC tests (spellRequirementSystem = level)
         working-directory: gameserver
         run: ./build/tfs --npc-test=tests/npc/common --npc-test=tests/npc/level
+
+      - name: NPC tests (spellRequirementSystem = magiclevel)
+        working-directory: gameserver
+        env:
+          TVP_SPELL_REQUIREMENT_SYSTEM: magiclevel
+        run: ./build/tfs --npc-test=tests/npc/common --npc-test=tests/npc/magiclevel
 
       - uses: actions/upload-artifact@v4
         with:
