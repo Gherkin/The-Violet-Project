@@ -2,6 +2,7 @@ local spell = Spell(SPELL_INSTANT)
 
 spell:mana(160)
 spell:level(17)
+spell:classicMagicLevel(5) -- magic level before Tibia 7.6
 spell:soul(2)
 spell:isAggressive(false)
 spell:name("Fireball")

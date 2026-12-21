@@ -58,6 +58,7 @@ class ConfigManager
 			CLASSIC_INVENTORY_SWAP,
 			NEED_LEARN_SPELLS,
 			NO_SPELL_REQUIREMENTS,
+			CLASSIC_SPELL_REQUIREMENTS, // set from spellRequirementSystem, not read from config.lua directly
 			UNLIMITED_PLAYER_HP,
 			UNLIMITED_PLAYER_MP,
 			DISABLE_MONSTER_SPAWNS,
@@ -95,6 +96,7 @@ class ConfigManager
 			LOGGER_FLAGS,
 			ACCOUNT_LOCK_MESSAGE,
 			IP_LOCK_MESSAGE,
+			SPELL_REQUIREMENT_SYSTEM,
 
 			LAST_STRING_CONFIG /* this must be the last one */
 		};

@@ -415,6 +415,10 @@ bool Spell::configureSpell(const pugi::xml_node& node)
 		magLevel = pugi::cast<uint32_t>(attr.value());
 	}
 
+	if ((attr = node.attribute("classicmaglv"))) {
+		classicMagLevel = pugi::cast<int32_t>(attr.value());
+	}
+
 	if ((attr = node.attribute("mana"))) {
 		mana = pugi::cast<uint32_t>(attr.value());
 	}
@@ -502,6 +506,22 @@ bool Spell::configureSpell(const pugi::xml_node& node)
 	return true;
 }
 
+bool Spell::usesClassicRequirements() const
+{
+	return classicMagLevel >= 0 && g_config.getBoolean(ConfigManager::CLASSIC_SPELL_REQUIREMENTS);
+}
+
+uint32_t Spell::getRequiredLevel() const
+{
+	// Before Tibia 7.6 spells had no character level requirement.
+	return usesClassicRequirements() ? 0 : level;
+}
+
+uint32_t Spell::getRequiredMagicLevel() const
+{
+	return usesClassicRequirements() ? static_cast<uint32_t>(classicMagLevel) : magLevel;
+}
+
 bool Spell::playerSpellCheck(Player* player) const
 {
 	if (player->hasFlag(PlayerFlag_CannotUseSpells)) {
@@ -536,14 +556,14 @@ bool Spell::playerSpellCheck(Player* player) const
 		return false;
 	}
 
-	if (player->getMagicLevel() < magLevel) {
+	if (player->getMagicLevel() < getRequiredMagicLevel()) {
 		player->sendCancelMessage(RETURNVALUE_NOTENOUGHMAGICLEVEL);
 		// there is no poff for not enouh level
 		// g_game.addMagicEffect(player->getPosition(), CONST_ME_POFF);
 		return false;
 	}
 
-	if (player->getLevel() < level) {
+	if (player->getLevel() < getRequiredLevel()) {
 		player->sendCancelMessage(RETURNVALUE_NOTENOUGHLEVEL);
 		// there is no poff for not enouh level
 		// g_game.addMagicEffect(player->getPosition(), CONST_ME_POFF);

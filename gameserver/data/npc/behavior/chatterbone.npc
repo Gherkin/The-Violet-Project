@@ -114,6 +114,7 @@ Topic=2       -> "... No spells for this level ... but for many ... from 8 to 45
 
 Topic=3,"yes",SpellKnown(String)=1        -> "... You already know..."
 Topic=3,"yes",Level<SpellLevel(String) -> Amount=SpellLevel(String), "... not level %A..."
+Topic=3,"yes",MagicLevel<SpellMagicLevel(String) -> Amount=SpellMagicLevel(String), "... not magic level %A..."
 Topic=3,"yes",CountMoney<Price            -> "... More money."
 Topic=3,"yes"                             -> "... Here...", DeleteMoney, EffectOpp(13), TeachSpell(String)
 Topic=3                                   -> "... Then not."

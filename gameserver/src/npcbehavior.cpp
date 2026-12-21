@@ -501,6 +501,9 @@ NpcBehaviourNode* NpcBehavior::readValue(ScriptReader& script)
 	} else if (identifier == "level") {
 		node = new NpcBehaviourNode();
 		node->type = BEHAVIOUR_TYPE_LEVEL;
+	} else if (identifier == "magiclevel") {
+		node = new NpcBehaviourNode();
+		node->type = BEHAVIOUR_TYPE_MAGICLEVEL;
 	} else if (identifier == "poison") {
 		node = new NpcBehaviourNode();
 		node->type = BEHAVIOUR_TYPE_POISON;
@@ -514,6 +517,10 @@ NpcBehaviourNode* NpcBehavior::readValue(ScriptReader& script)
 	} else if (identifier == "spelllevel") {
 		node = new NpcBehaviourNode();
 		node->type = BEHAVIOUR_TYPE_SPELLLEVEL;
+		searchType = BEHAVIOUR_PARAMETER_ONE;
+	} else if (identifier == "spellmagiclevel") {
+		node = new NpcBehaviourNode();
+		node->type = BEHAVIOUR_TYPE_SPELLMAGICLEVEL;
 		searchType = BEHAVIOUR_PARAMETER_ONE;
 	} else if (identifier == "questvalue") {
 		node = new NpcBehaviourNode();
@@ -1097,6 +1104,8 @@ int32_t NpcBehavior::evaluate(NpcBehaviourNode* node, Player* player, std::strin
 		}
 		case BEHAVIOUR_TYPE_LEVEL:
 			return player->getLevel();
+		case BEHAVIOUR_TYPE_MAGICLEVEL:
+			return player->getMagicLevel();
 		case BEHAVIOUR_TYPE_RANDOM: {
 			int32_t min = evaluate(node->left, player, message);
 			int32_t max = evaluate(node->right, player, message);
@@ -1139,7 +1148,16 @@ int32_t NpcBehavior::evaluate(NpcBehaviourNode* node, Player* player, std::strin
 				return std::numeric_limits<int32_t>::max();
 			}
 
-			return spell->getLevel();
+			return spell->getRequiredLevel();
+		}
+		case BEHAVIOUR_TYPE_SPELLMAGICLEVEL: {
+			InstantSpell* spell = g_spells->getInstantSpellByName(string);
+			if (!spell) {
+				std::cout << "[Warning - NpcBehavior::evaluate]: SpellMagicLevel unknown spell " << node->string << std::endl;
+				return std::numeric_limits<int32_t>::max();
+			}
+
+			return spell->getRequiredMagicLevel();
 		}
 		default:
 			std::cout << "[Warning - NpcBehavior::evaluate]: Unhandled node type " << node->type << std::endl;

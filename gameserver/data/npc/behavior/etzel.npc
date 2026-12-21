@@ -116,6 +116,7 @@ Topic=2       -> "Hmm, I have no spells for this level, but for many levels from
 
 Topic=3,"yes",SpellKnown(String)=1        -> "<cough> Come on, young one, you already know this spell."
 Topic=3,"yes",Level<SpellLevel(String)    -> Amount=SpellLevel(String), "You have to be level %A to learn this spell."
+Topic=3,"yes",MagicLevel<SpellMagicLevel(String)    -> Amount=SpellMagicLevel(String), "You have to be magic level %A to learn this spell."
 Topic=3,"yes",CountMoney<Price            -> "You need some more money."
 Topic=3,"yes"                             -> "IT BE! <cough> <cough> Now look into your spellbook for the words of this spell.", DeleteMoney, EffectOpp(13), TeachSpell(String)
 Topic=3                                   -> "As you wish."

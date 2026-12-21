@@ -6,13 +6,15 @@ function spellbook.onUse(player, item, fromPosition, target, toPosition, isHotke
 	local tml = {}
 
 	for _, spell in ipairs(player:getInstantSpells()) do
-		if spell.level ~= 0 or spell.mlevel ~= 0 then
+		-- spell.classic is true when the spell uses magic level rules (spellRequirementSystem = "magiclevel").
+		-- Such a spell may need magic level 0, so it is listed even when both levels are 0.
+		if spell.level ~= 0 or spell.mlevel ~= 0 or spell.classic then
 			if spell.manapercent > 0 then
 				spell.mana = spell.manapercent .. "%"
 			end
 			if spell.level > 0 then
 				tlvl[#tlvl + 1] = spell
-			elseif spell.mlevel > 0 then
+			else
 				tml[#tml + 1] = spell
 			end
 		end
@@ -46,7 +48,7 @@ function spellbook.onUse(player, item, fromPosition, target, toPosition, isHotke
 	local prevmLevel = -1
 	for i, spell in ipairs(tml) do
 		local line = ""
-		if prevLevel ~= spell.mlevel then
+		if prevmLevel ~= spell.mlevel then
 			if i ~= 1 then
 				line = "\n"
 			end

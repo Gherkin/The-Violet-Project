@@ -101,6 +101,7 @@ Paladin,"invisible"          -> String="Invisibility", Price=2000, "Do you want 
 
 Topic=3,"yes",SpellKnown(String)=1        -> "You already know how to cast this spell."
 Topic=3,"yes",Level<SpellLevel(String)    -> Amount=SpellLevel(String), "You must be level %A to learn this spell."
+Topic=3,"yes",MagicLevel<SpellMagicLevel(String)    -> Amount=SpellMagicLevel(String), "You must be magic level %A to learn this spell."
 Topic=3,"yes",CountMoney<Price            -> "Oh. You do not have enough money."
 Topic=3,"yes"                             -> "Here you are. Look in your spellbook for the pronunciation of this spell.", DeleteMoney, EffectOpp(13), TeachSpell(String)
 Topic=3                                   -> "Ok. Then not."

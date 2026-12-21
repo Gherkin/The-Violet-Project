@@ -25,6 +25,7 @@ end
 spell:isSelfTarget(true)
 spell:mana(20)
 spell:level(9)
+spell:classicMagicLevel(1) -- magic level before Tibia 7.6
 spell:magicLevel(1)
 spell:isPremium(true)
 spell:isAggressive(false)

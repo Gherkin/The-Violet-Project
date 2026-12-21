@@ -2,6 +2,7 @@ local spell = Spell(SPELL_INSTANT)
 
 spell:mana(880)
 spell:level(45)
+spell:classicMagicLevel(25) -- magic level before Tibia 7.6
 spell:soul(5)
 spell:isAggressive(false)
 spell:name("Sudden Death")

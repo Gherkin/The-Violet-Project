@@ -16,6 +16,7 @@ end
 
 spell:mana(30)
 spell:level(20)
+spell:classicMagicLevel(4) -- magic level before Tibia 7.6
 spell:isPremium(true)
 spell:isAggressive(true)
 spell:name("Challenge")

@@ -2,6 +2,7 @@ local spell = Spell(SPELL_INSTANT)
 
 spell:mana(600)
 spell:level(27)
+spell:classicMagicLevel(7) -- magic level before Tibia 7.6
 spell:soul(4)
 spell:isAggressive(false)
 spell:name("Animate Dead")

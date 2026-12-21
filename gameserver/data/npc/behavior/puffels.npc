@@ -45,6 +45,7 @@ VANISH,!           -> "Whatever."
 
 Topic=1,"yes",SpellKnown(String)=1        -> "You already know this spell."
 Topic=1,"yes",Level<SpellLevel(String) -> Amount=SpellLevel(String), "You must have level %A to learn this spell."
+Topic=1,"yes",MagicLevel<SpellMagicLevel(String) -> Amount=SpellMagicLevel(String), "You must have magic level %A to learn this spell."
 Topic=1,"yes",CountMoney<Price            -> "You do not have enough gold to pay my services."
 Topic=1,"yes"                             -> "From now on you can cast this spell.", DeleteMoney, EffectOpp(13), TeachSpell(String)
 Topic=1                                   -> "I thought so."

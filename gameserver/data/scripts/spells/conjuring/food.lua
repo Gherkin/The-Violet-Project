@@ -22,6 +22,7 @@ end
 
 spell:mana(120)
 spell:level(14)
+spell:classicMagicLevel(0) -- magic level before Tibia 7.6
 spell:isAggressive(false)
 spell:name("Food")
 spell:vocation("Druid", "Elder Druid", "Paladin", "Royal Paladin")

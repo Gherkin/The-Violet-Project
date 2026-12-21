@@ -67,6 +67,7 @@ Knight,"great","light"   -> String="Great Light", Price=500, "Do you want to buy
 
 Topic=3,"yes",SpellKnown(String)=1        -> "You already know how to cast this spell."
 Topic=3,"yes",Level<SpellLevel(String)    -> Amount=SpellLevel(String), "You have to be level %A to learn this spell."
+Topic=3,"yes",MagicLevel<SpellMagicLevel(String)    -> Amount=SpellMagicLevel(String), "You have to be magic level %A to learn this spell."
 Topic=3,"yes",CountMoney<Price            -> "Return when you have enough gold."
 Topic=3,"yes"                             -> "Here you are. Look in your spellbook for the pronunciation of this spell.", DeleteMoney, EffectOpp(13), TeachSpell(String)
 Topic=3                                   -> "Maybe next time."

@@ -19,6 +19,7 @@ end
 
 spell:mana(150)
 spell:level(36)
+spell:classicMagicLevel(19) -- magic level before Tibia 7.6
 spell:isPremium(true)
 spell:isAggressive(false)
 spell:name("Mass Healing")

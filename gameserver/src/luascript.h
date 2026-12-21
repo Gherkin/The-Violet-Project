@@ -1357,6 +1357,7 @@ class LuaScriptInterface
 		static int luaSpellId(lua_State* L);
 		static int luaSpellLevel(lua_State* L);
 		static int luaSpellMagicLevel(lua_State* L);
+		static int luaSpellClassicMagicLevel(lua_State* L);
 		static int luaSpellMana(lua_State* L);
 		static int luaSpellManaPercent(lua_State* L);
 		static int luaSpellSoul(lua_State* L);

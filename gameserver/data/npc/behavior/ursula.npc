@@ -47,6 +47,7 @@ VANISH,!           -> "Bye."
 
 Topic=1,"yes",SpellKnown(String)=1        -> "I'm sorry, but you already know this spell."
 Topic=1,"yes",Level<SpellLevel(String)    -> Amount=SpellLevel(String), "I'm sorry, but you need level %A to learn this spell."
+Topic=1,"yes",MagicLevel<SpellMagicLevel(String)    -> Amount=SpellMagicLevel(String), "I'm sorry, but you need magic level %A to learn this spell."
 Topic=1,"yes",CountMoney<Price            -> "I'm sorry, but you don't have enough gold to pay for it."
 Topic=1,"yes"                             -> "Congratulations. From now on you can cast this spell.", DeleteMoney, EffectOpp(13), TeachSpell(String)
 Topic=1                                   -> "As you wish."

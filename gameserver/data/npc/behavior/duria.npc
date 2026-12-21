@@ -48,6 +48,7 @@ Topic=2       -> "Sorry, I have only spells for level 8, 9, 10 and 13.", Topic=2
 
 Topic=3,"yes",SpellKnown(String)=1        -> "Youknowthatspell."
 Topic=3,"yes",Level<SpellLevel(String) -> Amount=SpellLevel(String), "Nah, you havetobe level %A to learn this one."
+Topic=3,"yes",MagicLevel<SpellMagicLevel(String) -> Amount=SpellMagicLevel(String), "Nah, you havetobe magic level %A to learn this one."
 Topic=3,"yes",CountMoney<Price            -> "Hey! Whereisyourgold?"
 Topic=3,"yes"                             -> "Hereyouare. It's now in your spellbook, jawoll.", DeleteMoney, EffectOpp(13), TeachSpell(String)
 Topic=3                                   -> "Maybe nexttime."

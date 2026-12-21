@@ -6,6 +6,7 @@ end
 
 spell:mana(80)
 spell:level(41)
+spell:classicMagicLevel(22) -- magic level before Tibia 7.6
 spell:soul(0)
 spell:isPremium(true)
 spell:isAggressive(false)

@@ -6,6 +6,7 @@ end
 
 spell:mana(100)
 spell:level(13)
+spell:classicMagicLevel(2) -- magic level before Tibia 7.6
 spell:soul(1)
 spell:isAggressive(false)
 spell:name("Conjure Arrow")

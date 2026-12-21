@@ -15,6 +15,7 @@ end
 spell:isSelfTarget(true)
 spell:mana(440)
 spell:level(35)
+spell:classicMagicLevel(15) -- magic level before Tibia 7.6
 spell:isAggressive(false)
 spell:name("Invisibility")
 spell:vocation("Sorcerer", "Master Sorcerer", "Druid", "Elder Druid", "Paladin", "Royal Paladin")

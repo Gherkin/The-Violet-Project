@@ -41,9 +41,11 @@ enum NpcBehaviourType_t
 	BEHAVIOUR_TYPE_BURNING, // get/set burning
 	BEHAVIOUR_TYPE_POISON, // get/set poison
 	BEHAVIOUR_TYPE_SPELLKNOWN, // check if spell is known
-	BEHAVIOUR_TYPE_SPELLLEVEL, // get spell level
+	BEHAVIOUR_TYPE_SPELLLEVEL, // get the level a spell needs (0 under magic level rules)
+	BEHAVIOUR_TYPE_SPELLMAGICLEVEL, // get the magic level a spell needs, for the active spellRequirementSystem
 	BEHAVIOUR_TYPE_TEACHSPELL, // player learn spell
 	BEHAVIOUR_TYPE_LEVEL, // get player level
+	BEHAVIOUR_TYPE_MAGICLEVEL, // get player magic level
 	BEHAVIOUR_TYPE_RANDOM, // random value
 	BEHAVIOUR_TYPE_QUESTVALUE, // get/set quest value
 	BEHAVIOUR_TYPE_TELEPORT, // teleport player to position

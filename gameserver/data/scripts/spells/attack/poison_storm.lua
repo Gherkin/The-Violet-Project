@@ -32,6 +32,7 @@ end
 
 spell:mana(600)
 spell:level(50)
+spell:classicMagicLevel(28) -- magic level before Tibia 7.6
 spell:isPremium(true)
 spell:isAggressive(true)
 spell:name("Poison Storm")

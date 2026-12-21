@@ -16,6 +16,7 @@ end
 spell:isSelfTarget(true)
 spell:mana(100)
 spell:level(20)
+spell:classicMagicLevel(8) -- magic level before Tibia 7.6
 spell:isPremium(true)
 spell:isAggressive(false)
 spell:name("Strong Haste")

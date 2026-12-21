@@ -28,6 +28,7 @@ end
 
 spell:mana(200)
 spell:level(26)
+spell:classicMagicLevel(12) -- magic level before Tibia 7.6
 spell:isPremium(true)
 spell:isAggressive(false)
 spell:name("Cancel Invisibility")

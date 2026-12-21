@@ -18,6 +18,7 @@ end
 
 spell:mana(200)
 spell:level(29)
+spell:classicMagicLevel(14) -- magic level before Tibia 7.6
 spell:isAggressive(true)
 spell:needDirection(true)
 spell:isBlockingWalls(true)

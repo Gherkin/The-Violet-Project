@@ -6,6 +6,7 @@ end
 
 spell:mana(140)
 spell:level(17)
+spell:classicMagicLevel(6) -- magic level before Tibia 7.6
 spell:soul(2)
 spell:isAggressive(false)
 spell:name("Conjure Bolt")

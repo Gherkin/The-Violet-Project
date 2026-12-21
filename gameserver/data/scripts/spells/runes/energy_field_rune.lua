@@ -2,6 +2,7 @@ local spell = Spell(SPELL_INSTANT)
 
 spell:mana(320)
 spell:level(18)
+spell:classicMagicLevel(5) -- magic level before Tibia 7.6
 spell:soul(2)
 spell:isAggressive(false)
 spell:name("Energy Field")
