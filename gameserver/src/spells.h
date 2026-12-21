@@ -302,6 +302,9 @@ class Spell : public BaseSpell
 		bool cooldownSpellTime = true;
 
 		std::string name;
+
+		// The NPC test runner (npctest.cpp) calls playerSpellCheck directly.
+		friend class NpcTester;
 };
 
 class InstantSpell final : public TalkAction, public Spell
