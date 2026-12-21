@@ -16,16 +16,18 @@ COPY src /src/src
 RUN cmake -S /src -B /build -DCMAKE_BUILD_TYPE=Release -DSKIP_GIT=ON \
     && cmake --build /build --parallel "$(nproc)"
 
-# Test stage: run the NPC dialogue tests.
+# Test stage: run all tests (tests/run-tests.sh) in every spell mode.
 #   docker build --target test .
 # A failing test fails the build. The default build (no --target) skips
 # this stage, because the runtime stage below does not depend on it.
 FROM build AS test
+RUN apt-get update && apt-get install -y --no-install-recommends python3 \
+    && rm -rf /var/lib/apt/lists/*
 WORKDIR /srv/tvp
 COPY data ./data
 COPY config.lua.dist key.pem ./
 COPY tests ./tests
-RUN /build/tfs --npc-test=tests/npc/common --npc-test=tests/npc/level
+RUN tests/run-tests.sh /build/tfs
 
 # Runtime stage: only the binary, its shared libraries and the server data.
 FROM ubuntu:24.04

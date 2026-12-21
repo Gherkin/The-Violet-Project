@@ -49,6 +49,7 @@ end
 
 spell:mana(0)
 spell:level(25)
+spell:classicMagicLevel(16) -- magic level before Tibia 7.6
 spell:isAggressive(false)
 spell:hasParams(true)
 spell:name("Summon Creature")

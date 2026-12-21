@@ -64,6 +64,7 @@ Paladin,"great","light"      -> String="Great Light", Price=500,  "Do you want t
 
 Topic=3,"yes",SpellKnown(String)=1        -> "You already know that spell."
 Topic=3,"yes",Level<SpellLevel(String)    -> Amount=SpellLevel(String), "You need to advance to level %A to learn this spell."
+Topic=3,"yes",MagicLevel<SpellMagicLevel(String)    -> Amount=SpellMagicLevel(String), "You need to advance to magic level %A to learn this spell."
 Topic=3,"yes",CountMoney<Price            -> "You do not have enough gold to pay my services."
 Topic=3,"yes"                             -> "From now on you can cast this spell.", DeleteMoney, EffectOpp(13), TeachSpell(String)
 Topic=3                                   -> "I thought so."

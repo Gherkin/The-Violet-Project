@@ -313,6 +313,16 @@ bool ConfigManager::load()
 	string[IP_LOCK_MESSAGE] = getGlobalString(L, "ipLockMessage", "IP address blocked after too many failed logins. Please wait.");
 	string[ACCOUNT_LOCK_MESSAGE] = getGlobalString(L, "accountLockMessage", "Account disabled for five minutes. Please wait.");
 
+	// "level": spells need a character level (Tibia 7.6 and later).
+	// "magiclevel": spells need a magic level (before Tibia 7.6).
+	string[SPELL_REQUIREMENT_SYSTEM] = asLowerCaseString(getGlobalString(L, "spellRequirementSystem", "level"));
+	if (string[SPELL_REQUIREMENT_SYSTEM] != "level" && string[SPELL_REQUIREMENT_SYSTEM] != "magiclevel") {
+		std::cout << "[Warning - ConfigManager::load] Unknown spellRequirementSystem \"" << string[SPELL_REQUIREMENT_SYSTEM]
+		          << "\", using \"level\"." << std::endl;
+		string[SPELL_REQUIREMENT_SYSTEM] = "level";
+	}
+	boolean[CLASSIC_SPELL_REQUIREMENTS] = string[SPELL_REQUIREMENT_SYSTEM] == "magiclevel";
+
 	integer[MAX_PLAYERS] = getGlobalNumber(L, "maxPlayers");
 	integer[PZ_LOCKED] = getGlobalNumber(L, "pzLocked", 60000);
 	integer[RATE_EXPERIENCE] = getGlobalNumber(L, "rateExp", 5);

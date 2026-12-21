@@ -6,6 +6,7 @@ end
 
 spell:mana(130)
 spell:level(16)
+spell:classicMagicLevel(5) -- magic level before Tibia 7.6
 spell:soul(2)
 spell:isAggressive(false)
 spell:name("Poisoned Arrow")

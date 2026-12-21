@@ -2,6 +2,7 @@ local spell = Spell(SPELL_INSTANT)
 
 spell:mana(240)
 spell:level(15)
+spell:classicMagicLevel(4) -- magic level before Tibia 7.6
 spell:soul(2)
 spell:isAggressive(false)
 spell:name("Intense Healing Rune")

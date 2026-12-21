@@ -96,6 +96,10 @@ class Player final : public Creature, public Cylinder
 		Player(const Player&) = delete;
 		Player& operator=(const Player&) = delete;
 
+		// Set only by the NPC test runner (npctest.cpp): it is called with
+		// every cancel message, so a test can see why a spell was refused.
+		static std::function<void(const Player*, ReturnValue)> cancelMessageHook;
+
 		Player* getPlayer() override {
 			return this;
 		}

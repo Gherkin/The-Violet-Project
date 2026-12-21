@@ -2,6 +2,7 @@ local spell = Spell(SPELL_INSTANT)
 
 spell:mana(280)
 spell:level(25)
+spell:classicMagicLevel(3) -- magic level before Tibia 7.6
 spell:soul(4)
 spell:isAggressive(false)
 spell:name("Heavy Magic Missile")

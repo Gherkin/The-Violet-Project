@@ -10,6 +10,9 @@
 #include "spells.h"
 #include "monster.h"
 #include "scheduler.h"
+#include "configmanager.h"
+
+extern ConfigManager g_config;
 
 extern Game g_game;
 extern Monsters g_monsters;
@@ -87,7 +90,12 @@ bool NpcBehavior::loadBehaviour(ScriptReader& script)
 	}
 
 	// set this behaviour priority to condition size
-	behaviour->priority += behaviour->conditions.size();
+	// LevelRules and MagicLevelRules only pick the line for the active mode, so they do not count
+	for (const NpcBehaviourCondition* condition : behaviour->conditions) {
+		if (condition->type != BEHAVIOUR_TYPE_LEVELRULES && condition->type != BEHAVIOUR_TYPE_MAGICLEVELRULES) {
+			behaviour->priority++;
+		}
+	}
 
 	if (priorityBehaviour) {
 		priorityBehaviour->priority += behaviour->priority + 1;
@@ -152,6 +160,12 @@ bool NpcBehavior::loadConditions(ScriptReader& script, NpcBehaviour* behaviour)
 				searchTerm = true;
 			} else if (identifier == "promoted") {
 				condition->type = BEHAVIOUR_TYPE_PROMOTED;
+				searchTerm = true;
+			} else if (identifier == "levelrules") {
+				condition->type = BEHAVIOUR_TYPE_LEVELRULES;
+				searchTerm = true;
+			} else if (identifier == "magiclevelrules") {
+				condition->type = BEHAVIOUR_TYPE_MAGICLEVELRULES;
 				searchTerm = true;
 			}
 		} else if (script.getToken() == TOKEN_STRING) {
@@ -501,6 +515,9 @@ NpcBehaviourNode* NpcBehavior::readValue(ScriptReader& script)
 	} else if (identifier == "level") {
 		node = new NpcBehaviourNode();
 		node->type = BEHAVIOUR_TYPE_LEVEL;
+	} else if (identifier == "magiclevel") {
+		node = new NpcBehaviourNode();
+		node->type = BEHAVIOUR_TYPE_MAGICLEVEL;
 	} else if (identifier == "poison") {
 		node = new NpcBehaviourNode();
 		node->type = BEHAVIOUR_TYPE_POISON;
@@ -514,6 +531,10 @@ NpcBehaviourNode* NpcBehavior::readValue(ScriptReader& script)
 	} else if (identifier == "spelllevel") {
 		node = new NpcBehaviourNode();
 		node->type = BEHAVIOUR_TYPE_SPELLLEVEL;
+		searchType = BEHAVIOUR_PARAMETER_ONE;
+	} else if (identifier == "spellmagiclevel") {
+		node = new NpcBehaviourNode();
+		node->type = BEHAVIOUR_TYPE_SPELLMAGICLEVEL;
 		searchType = BEHAVIOUR_PARAMETER_ONE;
 	} else if (identifier == "questvalue") {
 		node = new NpcBehaviourNode();
@@ -762,6 +783,16 @@ bool NpcBehavior::checkCondition(const NpcBehaviourCondition* condition, Player*
 			}
 			break;
 		}
+		case BEHAVIOUR_TYPE_LEVELRULES:
+			if (g_config.getBoolean(ConfigManager::CLASSIC_SPELL_REQUIREMENTS)) {
+				return false;
+			}
+			break;
+		case BEHAVIOUR_TYPE_MAGICLEVELRULES:
+			if (!g_config.getBoolean(ConfigManager::CLASSIC_SPELL_REQUIREMENTS)) {
+				return false;
+			}
+			break;
 		case BEHAVIOUR_TYPE_OPERATION:
 			return checkOperation(player, condition->expression, message) > 0;
 		case BEHAVIOUR_TYPE_SPELLKNOWN: {
@@ -1097,6 +1128,8 @@ int32_t NpcBehavior::evaluate(NpcBehaviourNode* node, Player* player, std::strin
 		}
 		case BEHAVIOUR_TYPE_LEVEL:
 			return player->getLevel();
+		case BEHAVIOUR_TYPE_MAGICLEVEL:
+			return player->getMagicLevel();
 		case BEHAVIOUR_TYPE_RANDOM: {
 			int32_t min = evaluate(node->left, player, message);
 			int32_t max = evaluate(node->right, player, message);
@@ -1139,7 +1172,16 @@ int32_t NpcBehavior::evaluate(NpcBehaviourNode* node, Player* player, std::strin
 				return std::numeric_limits<int32_t>::max();
 			}
 
-			return spell->getLevel();
+			return spell->getRequiredLevel();
+		}
+		case BEHAVIOUR_TYPE_SPELLMAGICLEVEL: {
+			InstantSpell* spell = g_spells->getInstantSpellByName(string);
+			if (!spell) {
+				std::cout << "[Warning - NpcBehavior::evaluate]: SpellMagicLevel unknown spell " << node->string << std::endl;
+				return std::numeric_limits<int32_t>::max();
+			}
+
+			return spell->getRequiredMagicLevel();
 		}
 		default:
 			std::cout << "[Warning - NpcBehavior::evaluate]: Unhandled node type " << node->type << std::endl;

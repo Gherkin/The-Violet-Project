@@ -38,6 +38,7 @@ end
 
 spell:mana(50)
 spell:level(12)
+spell:classicMagicLevel(3) -- magic level before Tibia 7.6
 spell:isPremium(true)
 spell:isAggressive(false)
 spell:hasParams(true)

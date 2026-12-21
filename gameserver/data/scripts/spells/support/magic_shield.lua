@@ -16,6 +16,7 @@ end
 spell:isSelfTarget(true)
 spell:mana(50)
 spell:level(14)
+spell:classicMagicLevel(4) -- magic level before Tibia 7.6
 spell:isAggressive(false)
 spell:name("Magic Shield")
 spell:vocation("Sorcerer", "Master Sorcerer", "Druid", "Elder Druid", "Paladin", "Royal Paladin")

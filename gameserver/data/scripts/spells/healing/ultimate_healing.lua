@@ -20,6 +20,7 @@ end
 spell:isSelfTarget(true)
 spell:mana(160)
 spell:level(20)
+spell:classicMagicLevel(8) -- magic level before Tibia 7.6
 spell:isAggressive(false)
 spell:name("Ultimate Healing")
 spell:vocation("Sorcerer", "Master Sorcerer", "Druid", "Elder Druid", "Paladin", "Royal Paladin")

@@ -16,6 +16,7 @@ end
 spell:isSelfTarget(true)
 spell:mana(60)
 spell:level(13)
+spell:classicMagicLevel(3) -- magic level before Tibia 7.6
 spell:isAggressive(false)
 spell:name("Great Light")
 spell:vocation("Sorcerer", "Master Sorcerer", "Druid", "Elder Druid", "Paladin", "Royal Paladin", "Knight", "Elite Knight")

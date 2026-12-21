@@ -904,12 +904,15 @@ void LuaScriptInterface::pushCombatDamage(lua_State* L, const CombatDamage& dama
 
 void LuaScriptInterface::pushInstantSpell(lua_State* L, const InstantSpell& spell)
 {
-	lua_createtable(L, 0, 7);
+	lua_createtable(L, 0, 8);
 
 	setField(L, "name", spell.getName());
 	setField(L, "words", mergeSpellWords(spell.getWords()));
-	setField(L, "level", spell.getLevel());
-	setField(L, "mlevel", spell.getMagicLevel());
+	// The levels a player needs under the active spellRequirementSystem.
+	setField(L, "level", spell.getRequiredLevel());
+	setField(L, "mlevel", spell.getRequiredMagicLevel());
+	pushBoolean(L, spell.usesClassicRequirements());
+	lua_setfield(L, -2, "classic");
 	setField(L, "mana", spell.getMana());
 	setField(L, "manapercent", spell.getManaPercent());
 	setField(L, "params", spell.getHasParam());
@@ -2697,6 +2700,7 @@ void LuaScriptInterface::registerFunctions()
 	registerMethod("Spell", "id", LuaScriptInterface::luaSpellId);
 	registerMethod("Spell", "level", LuaScriptInterface::luaSpellLevel);
 	registerMethod("Spell", "magicLevel", LuaScriptInterface::luaSpellMagicLevel);
+	registerMethod("Spell", "classicMagicLevel", LuaScriptInterface::luaSpellClassicMagicLevel);
 	registerMethod("Spell", "mana", LuaScriptInterface::luaSpellMana);
 	registerMethod("Spell", "manaPercent", LuaScriptInterface::luaSpellManaPercent);
 	registerMethod("Spell", "soul", LuaScriptInterface::luaSpellSoul);
@@ -9270,9 +9274,9 @@ int LuaScriptInterface::luaPlayerCanLearnSpell(lua_State* L)
 	const auto& vocMap = spell->getVocMap();
 	if (vocMap.count(player->getVocationId()) == 0) {
 		pushBoolean(L, false);
-	} else if (player->getLevel() < spell->getLevel()) {
+	} else if (player->getLevel() < spell->getRequiredLevel()) {
 		pushBoolean(L, false);
-	} else if (player->getMagicLevel() < spell->getMagicLevel()) {
+	} else if (player->getMagicLevel() < spell->getRequiredMagicLevel()) {
 		pushBoolean(L, false);
 	} else {
 		pushBoolean(L, true);
@@ -14105,6 +14109,24 @@ int LuaScriptInterface::luaSpellMagicLevel(lua_State* L)
 			lua_pushnumber(L, spell->getMagicLevel());
 		} else {
 			spell->setMagicLevel(getNumber<uint32_t>(L, 2));
+			pushBoolean(L, true);
+		}
+	} else {
+		lua_pushnil(L);
+	}
+	return 1;
+}
+
+int LuaScriptInterface::luaSpellClassicMagicLevel(lua_State* L)
+{
+	// spell:classicMagicLevel(lvl)
+	// The magic level the spell needs when spellRequirementSystem is "magiclevel".
+	Spell* spell = getUserdata<Spell>(L, 1);
+	if (spell) {
+		if (lua_gettop(L) == 1) {
+			lua_pushnumber(L, spell->getClassicMagicLevel());
+		} else {
+			spell->setClassicMagicLevel(getNumber<int32_t>(L, 2));
 			pushBoolean(L, true);
 		}
 	} else {

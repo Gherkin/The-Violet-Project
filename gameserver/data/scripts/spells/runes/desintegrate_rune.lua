@@ -2,6 +2,7 @@ local spell = Spell(SPELL_INSTANT)
 
 spell:mana(200)
 spell:level(21)
+spell:classicMagicLevel(8) -- magic level before Tibia 7.6
 spell:soul(3)
 spell:isAggressive(false)
 spell:name("Desintegrate")

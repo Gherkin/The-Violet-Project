@@ -16,6 +16,7 @@ end
 spell:isSelfTarget(true)
 spell:mana(140)
 spell:level(26)
+spell:classicMagicLevel(12) -- magic level before Tibia 7.6
 spell:isPremium(true)
 spell:isAggressive(false)
 spell:name("Ultimate Light")

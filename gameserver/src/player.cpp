@@ -32,6 +32,7 @@ extern Events* g_events;
 MuteCountMap Player::muteCountMap;
 
 uint32_t Player::playerAutoID = 0x10000000;
+std::function<void(const Player*, ReturnValue)> Player::cancelMessageHook;
 
 Player::Player(ProtocolGame_ptr p) :
 	Creature(), lastPing(OTSYS_TIME()), lastPong(lastPing), client(std::move(p))
@@ -741,6 +742,9 @@ DepotLocker* Player::getDepotLocker(uint32_t depotId, bool autoCreate)
 
 void Player::sendCancelMessage(ReturnValue message) const
 {
+	if (cancelMessageHook) {
+		cancelMessageHook(this, message);
+	}
 	sendCancelMessage(getReturnMessage(message));
 }
 

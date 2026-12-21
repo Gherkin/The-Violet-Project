@@ -20,6 +20,7 @@ end
 
 spell:manaPercent(80)
 spell:level(35)
+spell:classicMagicLevel(5) -- magic level before Tibia 7.6
 spell:isAggressive(true)
 spell:isPremium(true)
 spell:name("Berserk")

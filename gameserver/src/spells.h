@@ -145,6 +145,18 @@ class Spell : public BaseSpell
 		void setMagicLevel(uint32_t lvl) {
 			magLevel = lvl;
 		}
+		// Magic level the spell needed before Tibia 7.6. -1 means not set.
+		int32_t getClassicMagicLevel() const {
+			return classicMagLevel;
+		}
+		void setClassicMagicLevel(int32_t lvl) {
+			classicMagLevel = lvl;
+		}
+		// True when spellRequirementSystem is "magiclevel" and this spell has a classic magic level.
+		bool usesClassicRequirements() const;
+		// The level and magic level a player needs, for the active spellRequirementSystem.
+		uint32_t getRequiredLevel() const;
+		uint32_t getRequiredMagicLevel() const;
 		uint32_t getMana() const {
 			return mana;
 		}
@@ -266,6 +278,7 @@ class Spell : public BaseSpell
 		uint32_t cooldown = 2000;
 		uint32_t level = 0;
 		uint32_t magLevel = 0;
+		int32_t classicMagLevel = -1;
 		int32_t range = -1;
 
 		uint8_t spellId = 0;
@@ -289,6 +302,9 @@ class Spell : public BaseSpell
 		bool cooldownSpellTime = true;
 
 		std::string name;
+
+		// The NPC test runner (npctest.cpp) calls playerSpellCheck directly.
+		friend class NpcTester;
 };
 
 class InstantSpell final : public TalkAction, public Spell

@@ -48,6 +48,7 @@ VANISH,!           -> "Use your knowledge wisely."
 
 Topic=1,"yes",SpellKnown(String)=1        -> "Want to fool me? You already know this spell."
 Topic=1,"yes",Level<SpellLevel(String) -> Amount=SpellLevel(String), "Don't be in high spirits. Advance to level %A, and then come again."
+Topic=1,"yes",MagicLevel<SpellMagicLevel(String) -> Amount=SpellMagicLevel(String), "Don't be in high spirits. Advance to magic level %A, and then come again."
 Topic=1,"yes",CountMoney<Price            -> "Want to learn one of the most powerful spells, and don't even know how much money you have?"
 Topic=1,"yes"                             -> "Congratulations. You now know one of the most powerful spells. Use it wisely.", DeleteMoney, EffectOpp(13), TeachSpell(String)
 Topic=1                                   -> "Lost your heart?"

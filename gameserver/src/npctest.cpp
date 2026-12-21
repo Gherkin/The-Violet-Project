@@ -5,17 +5,24 @@
 
 #include "npctest.h"
 
+#include "configmanager.h"
 #include "game.h"
+#include "luascript.h"
 #include "npc.h"
 #include "player.h"
+#include "spells.h"
 #include "vocation.h"
 
 #include <algorithm>
 #include <deque>
 #include <filesystem>
 #include <fstream>
+#include <sstream>
 
+extern ConfigManager g_config;
 extern Game g_game;
+extern LuaEnvironment g_luaEnvironment;
+extern Spells* g_spells;
 extern Vocations g_vocations;
 
 namespace {
@@ -106,7 +113,9 @@ bool parseFile(const std::string& path, std::vector<Command>& header, std::vecto
 		return false;
 	}
 
-	static const std::vector<std::string> knownCommands = {"test", "npc", "player", "say", "expect", "silent"};
+	static const std::vector<std::string> knownCommands = {
+		"test", "npc", "player", "config", "say", "expect", "silent", "cast", "expectcast", "lua", "luafile",
+	};
 
 	std::string raw;
 	int lineNumber = 0;
@@ -139,7 +148,7 @@ bool parseFile(const std::string& path, std::vector<Command>& header, std::vecto
 		}
 
 		if (cases.empty()) {
-			if (command.name != "npc" && command.name != "player") {
+			if (command.name != "npc" && command.name != "player" && command.name != "config") {
 				error = path + ":" + std::to_string(lineNumber) + ": \"" + command.name + "\" must be inside a test";
 				return false;
 			}
@@ -163,21 +172,37 @@ std::string where(const Command& command)
 class NpcTester
 {
 	public:
+		NpcTester() {
+			// The values from config.lua; a "config" line changes them for one test only.
+			for (const auto& [name, key] : configKeys()) {
+				loadedConfig[key] = g_config.getBoolean(key);
+			}
+		}
+
 		~NpcTester() {
 			Npc::sayHook = nullptr;
+			Player::cancelMessageHook = nullptr;
 			releaseNpc();
 			releasePlayer();
+			restoreConfig();
 		}
 
 		// Returns true if the test passed. Prints the reason if it did not.
 		bool run(const std::vector<Command>& header, const TestCase& testCase) {
 			replies.clear();
+			castResult.clear();
 			releaseNpc();
 			releasePlayer();
+			restoreConfig();
 
 			Npc::sayHook = [this](Npc* speaker, const std::string& text) {
 				if (speaker == npc) {
 					replies.push_back(text);
+				}
+			};
+			Player::cancelMessageHook = [this](const Player* target, ReturnValue message) {
+				if (target == player && lastCancel == RETURNVALUE_NOERROR) {
+					lastCancel = message;
 				}
 			};
 
@@ -188,6 +213,13 @@ class NpcTester
 			player->setGroup(g_game.groups.getGroup(1));
 			player->setVocation(VOCATION_NONE);
 			player->position = PLAYER_POSITION;
+			// Enough mana and soul for any spell, so a cast test only meets
+			// the checks it sets up itself.
+			player->mana = player->manaMax = 100000;
+			player->soul = 200;
+			// Spell checks read the zone of the player's tile. There is no map,
+			// so the player stands on a plain tile of its own.
+			player->currentTile = playerTile();
 
 			std::string error;
 			for (const Command& command : header) {
@@ -226,9 +258,150 @@ class NpcTester
 					return false;
 				}
 				return true;
+			} else if (command.name == "config") {
+				return setConfig(command.argument, error);
+			} else if (command.name == "cast") {
+				return cast(unquote(command.argument), error);
+			} else if (command.name == "expectcast") {
+				return expectCast(unquote(command.argument), error);
+			} else if (command.name == "lua") {
+				return runLua(command.argument, "=" + where(command), error);
+			} else if (command.name == "luafile") {
+				const std::string path = unquote(command.argument);
+				std::ifstream in(path);
+				if (!in.is_open()) {
+					error = "cannot open Lua file " + path;
+					return false;
+				}
+				std::stringstream code;
+				code << in.rdbuf();
+				return runLua(code.str(), "@" + path, error);
 			}
 			error = "unknown command \"" + command.name + "\"";
 			return false;
+		}
+
+		// The boolean config values a test may change with "config <name> <true|false>".
+		static const std::vector<std::pair<std::string, ConfigManager::boolean_config_t>>& configKeys() {
+			static const std::vector<std::pair<std::string, ConfigManager::boolean_config_t>> keys = {
+				{"needlearnspells", ConfigManager::NEED_LEARN_SPELLS},
+				{"nospellrequirements", ConfigManager::NO_SPELL_REQUIREMENTS},
+			};
+			return keys;
+		}
+
+		bool setConfig(const std::string& argument, std::string& error) {
+			const size_t space = argument.find_first_of(" \t");
+			if (space == std::string::npos) {
+				error = "config needs a name and a value";
+				return false;
+			}
+			const std::string name = asLowerCaseString(argument.substr(0, space));
+			const std::string value = trim(argument.substr(space + 1));
+			for (const auto& [keyName, key] : configKeys()) {
+				if (keyName == name) {
+					g_config.setBoolean(key, booleanString(value));
+					return true;
+				}
+			}
+			error = "config \"" + name + "\" cannot be set in a test";
+			return false;
+		}
+
+		void restoreConfig() {
+			for (const auto& [key, value] : loadedConfig) {
+				g_config.setBoolean(key, value);
+			}
+		}
+
+		// Runs the real requirement check of an instant spell (vocation,
+		// learned, magic level, level, mana, premium, ...) without casting it.
+		// The result is "ok" or the cancel message the player would see.
+		bool cast(const std::string& name, std::string& error) {
+			InstantSpell* spell = g_spells->getInstantSpellByName(name);
+			if (!spell) {
+				spell = g_spells->getInstantSpell(name);
+			}
+			if (!spell) {
+				error = "no instant spell named \"" + name + "\"";
+				return false;
+			}
+
+			lastCancel = RETURNVALUE_NOERROR;
+			player->earliestSpellTime = 0;
+			const bool allowed = spell->playerSpellCheck(player);
+			if (allowed) {
+				castResult = "ok";
+			} else if (lastCancel != RETURNVALUE_NOERROR) {
+				castResult = getReturnMessage(lastCancel);
+			} else {
+				castResult = "refused without a message";
+			}
+			return true;
+		}
+
+		bool expectCast(const std::string& text, std::string& error) {
+			if (castResult.empty()) {
+				error = "expectcast without a cast before it";
+				return false;
+			}
+			const std::string result = castResult;
+			castResult.clear();
+			const bool matches = text == "ok" ? result == "ok" : result.find(text) != std::string::npos;
+			if (!matches) {
+				error = "expected cast result \"" + text + "\", got \"" + result + "\"";
+				return false;
+			}
+			return true;
+		}
+
+		// Runs Lua code in the server's Lua state, with the test player in the
+		// global "player". The code must return true; anything else fails the
+		// test, and a second return value is printed as the reason.
+		bool runLua(const std::string& code, const std::string& chunkName, std::string& error) {
+			lua_State* L = g_luaEnvironment.getLuaState();
+			if (!L) {
+				error = "no Lua state";
+				return false;
+			}
+
+			const int top = lua_gettop(L);
+			LuaScriptInterface::pushUserdata<Player>(L, player);
+			LuaScriptInterface::setMetatable(L, -1, "Player");
+			lua_setglobal(L, "player");
+
+			if (!LuaScriptInterface::reserveScriptEnv()) {
+				error = "no free Lua script environment";
+				return false;
+			}
+
+			bool passed = false;
+			if (luaL_loadbuffer(L, code.data(), code.size(), chunkName.c_str()) != 0) {
+				error = "Lua syntax error: " + LuaScriptInterface::popString(L);
+			} else if (lua_pcall(L, 0, 2, 0) != 0) {
+				error = "Lua error: " + LuaScriptInterface::popString(L);
+			} else {
+				passed = lua_isboolean(L, -2) && lua_toboolean(L, -2);
+				if (!passed) {
+					const char* reason = lua_tostring(L, -1);
+					error = "Lua check failed: " + std::string(reason ? reason : "the code did not return true");
+				}
+			}
+
+			LuaScriptInterface::resetScriptEnv();
+			lua_settop(L, top);
+			lua_pushnil(L);
+			lua_setglobal(L, "player");
+			return passed;
+		}
+
+		static Tile* playerTile() {
+			Tile* tile = g_game.map.getTile(PLAYER_POSITION);
+			if (!tile) {
+				tile = new StaticTile(PLAYER_POSITION.x, PLAYER_POSITION.y, PLAYER_POSITION.z);
+				g_game.map.setTile(PLAYER_POSITION, tile);
+			}
+			return tile;
 		}
 
 		bool createNpc(const std::string& name, std::string& error) {
@@ -291,6 +464,13 @@ class NpcTester
 						}
 					} else if (key == "knows") {
 						player->learnInstantSpell(value);
+					} else if (key == "promoted") {
+						// NPC scripts read promotion from storage 30018.
+						if (booleanString(value)) {
+							player->storageMap[30018] = 1;
+						} else {
+							player->storageMap.erase(30018);
+						}
 					} else {
 						error = "unknown player setting \"" + key + "\"";
 						return false;
@@ -397,6 +577,7 @@ class NpcTester
 
 		void releasePlayer() {
 			if (player) {
+				player->currentTile = nullptr;
 				player->decrementReferenceCounter();
 				player = nullptr;
 			}
@@ -405,6 +586,9 @@ class NpcTester
 		Npc* npc = nullptr;
 		Player* player = nullptr;
 		std::deque<std::string> replies;
+		std::string castResult;
+		ReturnValue lastCancel = RETURNVALUE_NOERROR;
+		std::map<ConfigManager::boolean_config_t, bool> loadedConfig;
 };
 
 int runNpcTests(const std::vector<std::string>& paths)

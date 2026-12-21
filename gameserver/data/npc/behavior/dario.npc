@@ -46,32 +46,47 @@ VANISH,!                 -> "Asha Thrazi."
 "arena"             -> "People who fight here do it on their own choice. So I don't care."
 "palace"            -> "Under the palace are crypts, full of minor undead and creatures that have failed the pharaoh. He allows everyone to slay them as they see it fit."
 
-"spell",Paladin -> "I can teach you rune spells and instant spells. What kind of spell do you wish to learn? You can also tell me for which level you would like to learn a spell, if you prefer that.", Topic=2
+"spell",Paladin,MagicLevelRules -> "I can teach you rune spells and instant spells. What kind of spell do you wish to learn? You can also tell me for which magic level you would like to learn a spell, if you prefer that.", Topic=2
+"spell",Paladin,LevelRules -> "I can teach you rune spells and instant spells. What kind of spell do you wish to learn? You can also tell me for which level you would like to learn a spell, if you prefer that.", Topic=2
 "spell"         -> "Sorry, I only sell spells to paladins."
 
 Topic=2,"rune","spell"        -> "I sell 'Light Magic Missile', 'Heavy Magic Missile', 'Fireball' and 'Destroy Field'."
 Topic=2,"instant","spell"     -> "I sell healing spells, supply spells and support spells. Which of these interests you most?"
-Topic=2,"level"               -> "For which level would you like to learn a spell?", Topic=2
+Topic=2,"level",MagicLevelRules -> "For which magic level would you like to learn a spell?", Topic=2
+Topic=2,"level",LevelRules -> "For which level would you like to learn a spell?", Topic=2
 Topic=2,"bye"                  -> "Asha Thrazi.", Idle
 
-Topic=2,"8$"  -> "For level 8 I have 'Find Person' and 'Light'.", Topic=2
-Topic=2,"9$"  -> "For level 9 I have 'Light Healing'.", Topic=2
-Topic=2,"10$" -> "For level 10 I have 'Antidote'.", Topic=2
-Topic=2,"11$" -> "For level 11 I have 'Intense Healing'.", Topic=2
-Topic=2,"13$" -> "For level 13 I have 'Great Light' and 'Conjure Arrow'.", Topic=2
-Topic=2,"14$" -> "For level 14 I have 'Food' and 'Magic Shield'.", Topic=2
-Topic=2,"15$" -> "For level 15 I have 'Light Magic Missile'.", Topic=2
-Topic=2,"16$" -> "For level 16 I have 'Poisoned Arrow'.", Topic=2
-Topic=2,"17$" -> "For level 17 I have 'Fireball' and 'Destroy Field'.", Topic=2
-Topic=2,"20$" -> "For level 20 I have 'Ultimate Healing'.", Topic=2
-Topic=2,"25$" -> "For level 25 I have 'Explosive Arrow' and 'Heavy Magic Missile'.", Topic=2
-Topic=2,"35$" -> "For level 35 I have 'Invisible'.", Topic=2
+Topic=2,"0$",MagicLevelRules -> "For magic level 0 I have 'Find Person', 'Light' and 'Food'.", Topic=2
+Topic=2,"1$",MagicLevelRules -> "For magic level 1 I have 'Light Healing' and 'Light Magic Missile'.", Topic=2
+Topic=2,"2$",MagicLevelRules -> "For magic level 2 I have 'Antidote', 'Intense Healing' and 'Conjure Arrow'.", Topic=2
+Topic=2,"3$",MagicLevelRules -> "For magic level 3 I have 'Great Light' and 'Heavy Magic Missile'.", Topic=2
+Topic=2,"4$",MagicLevelRules -> "For magic level 4 I have 'Magic Shield'.", Topic=2
+Topic=2,"5$",MagicLevelRules -> "For magic level 5 I have 'Poisoned Arrow' and 'Fireball'.", Topic=2
+Topic=2,"6$",MagicLevelRules -> "For magic level 6 I have 'Destroy Field'.", Topic=2
+Topic=2,"8$",MagicLevelRules -> "For magic level 8 I have 'Ultimate Healing'.", Topic=2
+Topic=2,"10$",MagicLevelRules -> "For magic level 10 I have 'Explosive Arrow'.", Topic=2
+Topic=2,"15$",MagicLevelRules -> "For magic level 15 I have 'Invisible'.", Topic=2
 
-Topic=2       -> "Sorry, I have only spells for level 8 to 11 and 13 to 17 as well as for level 20, 25 and 35.", Topic=2
+Topic=2,"8$",LevelRules -> "For level 8 I have 'Find Person' and 'Light'.", Topic=2
+Topic=2,"9$",LevelRules -> "For level 9 I have 'Light Healing'.", Topic=2
+Topic=2,"10$",LevelRules -> "For level 10 I have 'Antidote'.", Topic=2
+Topic=2,"11$",LevelRules -> "For level 11 I have 'Intense Healing'.", Topic=2
+Topic=2,"13$",LevelRules -> "For level 13 I have 'Great Light' and 'Conjure Arrow'.", Topic=2
+Topic=2,"14$",LevelRules -> "For level 14 I have 'Food' and 'Magic Shield'.", Topic=2
+Topic=2,"15$",LevelRules -> "For level 15 I have 'Light Magic Missile'.", Topic=2
+Topic=2,"16$",LevelRules -> "For level 16 I have 'Poisoned Arrow'.", Topic=2
+Topic=2,"17$",LevelRules -> "For level 17 I have 'Fireball' and 'Destroy Field'.", Topic=2
+Topic=2,"20$",LevelRules -> "For level 20 I have 'Ultimate Healing'.", Topic=2
+Topic=2,"25$",LevelRules -> "For level 25 I have 'Explosive Arrow' and 'Heavy Magic Missile'.", Topic=2
+Topic=2,"35$",LevelRules -> "For level 35 I have 'Invisible'.", Topic=2
+
+Topic=2,MagicLevelRules -> "Sorry, I have only spells for magic level 0 to 6, 8, 10 and 15.", Topic=2
+Topic=2,LevelRules -> "Sorry, I have only spells for level 8 to 11 and 13 to 17 as well as for level 20, 25 and 35.", Topic=2
 
 Paladin,"rune","spell"        -> "I sell 'Light Magic Missile', 'Heavy Magic Missile', 'Fireball' and 'Destroy Field'."
 Paladin,"instant","spell"     -> "I sell healing spells, supply spells and support spells. Which of these interests you most?"
-Paladin,"level"               -> "For which level would you like to learn a spell?", Topic=2
+Paladin,"level",MagicLevelRules -> "For which magic level would you like to learn a spell?", Topic=2
+Paladin,"level",LevelRules -> "For which level would you like to learn a spell?", Topic=2
 
 Paladin,"healing","spell"          -> "In this category I have 'Light Healing', 'Intense Healing', 'Ultimate Healing' and 'Antidote'."
 Paladin,"supply","spell"           -> "In this category I have 'Food', 'Conjure Arrow', 'Poisoned Arrow' and 'Explosive Arrow'."
@@ -97,6 +112,7 @@ Paladin,"invisible"          -> String="Invisibility", Price=2000, "Do you want 
 
 Topic=3,"yes",SpellKnown(String)=1        -> "You already know how to cast this spell."
 Topic=3,"yes",Level<SpellLevel(String)    -> Amount=SpellLevel(String), "You have to be level %A to learn this spell."
+Topic=3,"yes",MagicLevel<SpellMagicLevel(String)    -> Amount=SpellMagicLevel(String), "You have to be magic level %A to learn this spell."
 Topic=3,"yes",CountMoney<Price            -> "Return when you have enough gold."
 Topic=3,"yes"                             -> "Here you are. Look in your spellbook for the pronunciation of this spell.", DeleteMoney, EffectOpp(13), TeachSpell(String)
 Topic=3                                   -> "Maybe next time."

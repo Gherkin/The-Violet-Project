@@ -254,6 +254,15 @@ rateSpawn = 0
 warnUnsafeScripts = true
 convertUnsafeScripts = true
 
+------------
+-- Spells --
+------------
+-- What a player needs to cast a spell or buy it from an NPC:
+-- "level" = character level (Tibia 7.6 and later, the default)
+-- "magiclevel" = magic level (before Tibia 7.6)
+-- A spell with no classicMagicLevel in its script keeps its level rules in both modes.
+spellRequirementSystem = "level"
+
 -------------------------------
 -- Test Environment Settings --
 -------------------------------

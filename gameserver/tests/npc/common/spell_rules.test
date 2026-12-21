@@ -1,0 +1,67 @@
+# Spell checks that must work the same way in both spell modes.
+# Casting tests run the server's real requirement check (Spell::playerSpellCheck)
+# without casting the spell.
+
+test noSpellRequirements lets anyone cast anything
+config noSpellRequirements true
+player vocation=knight level=1 maglevel=0
+cast "Ultimate Healing"
+expectcast ok
+cast "Ultimate Explosion"
+expectcast ok
+
+test noSpellRequirements also skips learning
+config noSpellRequirements true
+player vocation=sorcerer level=1 maglevel=0
+cast "Sudden Death"
+expectcast ok
+
+test a "config" line only lasts for its own test
+player vocation=knight level=1 maglevel=0 knows="Ultimate Healing"
+cast "Ultimate Healing"
+expectcast "You have the wrong vocation to cast this spell."
+
+test a spell must be learned first when needLearnSpells is on
+config needLearnSpells true
+player vocation=paladin level=100 maglevel=50 premium=yes
+cast "Ultimate Healing"
+expectcast "You must learn this spell first."
+
+test needLearnSpells off: an unlearned spell can be cast
+config needLearnSpells false
+player vocation=paladin level=100 maglevel=50 premium=yes
+cast "Ultimate Healing"
+expectcast ok
+
+test the wrong vocation is refused before any level check
+player vocation=knight level=1 maglevel=0 knows="Ultimate Healing"
+cast "Ultimate Healing"
+expectcast "You have the wrong vocation to cast this spell."
+
+test a premium spell needs a premium account
+player vocation=knight level=100 maglevel=50 premium=no knows=Berserk
+cast "Berserk"
+expectcast "You need a premium account."
+
+test a premium spell works with a premium account
+player vocation=knight level=100 maglevel=50 premium=yes knows=Berserk
+cast "Berserk"
+expectcast ok
+
+test a spell can be found by its words
+player vocation=paladin level=100 maglevel=50 knows="Ultimate Healing"
+cast "exura vita"
+expectcast ok
+
+# spell:classicMagicLevel() reads the value from the spell script, whatever the mode.
+test Lua: spell:classicMagicLevel() reads the old magic level
+lua return Spell("Ultimate Healing"):classicMagicLevel() == 8, tostring(Spell("Ultimate Healing"):classicMagicLevel())
+lua return Spell("Light"):classicMagicLevel() == 0, tostring(Spell("Light"):classicMagicLevel())
+lua return Spell("Ultimate Explosion"):classicMagicLevel() == 40, tostring(Spell("Ultimate Explosion"):classicMagicLevel())
+
+test Lua: a spell without an old magic level reads -1
+lua local spell = Spell("aleta sio"); return spell ~= nil and spell:classicMagicLevel() == -1, spell and tostring(spell:classicMagicLevel()) or "no spell"
+
+test Lua: canLearnSpell refuses the wrong vocation in both modes
+player vocation=knight level=1000 maglevel=100
+lua return player:canLearnSpell("Ultimate Healing") == false

@@ -2,6 +2,7 @@ local spell = Spell(SPELL_INSTANT)
 
 spell:mana(200)
 spell:level(16)
+spell:classicMagicLevel(10) -- magic level before Tibia 7.6
 spell:soul(3)
 spell:isAggressive(false)
 spell:name("Convince Creature")

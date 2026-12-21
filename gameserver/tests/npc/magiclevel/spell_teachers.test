@@ -1,0 +1,43 @@
+# Spell-teacher NPCs with spellRequirementSystem = "magiclevel" (before Tibia 7.6).
+# Spells need a magic level; character level does not matter.
+# Ultimate Healing: magic level 8. Energy Beam: 10. Magic Shield: 4.
+
+test Elane refuses Ultimate Healing below magic level 8
+npc Elane
+player vocation=paladin level=100 maglevel=7 gold=5000
+say hi
+say ultimate healing
+say yes
+expect "You must be magic level 8 to learn this spell."
+
+test Elane teaches Ultimate Healing at magic level 8 and level 8
+npc Elane
+player vocation=paladin level=8 maglevel=8 gold=5000
+say hi
+say ultimate healing
+say yes
+expect "Here you are."
+
+test Muriel refuses Energy Beam below magic level 10
+npc Muriel
+player vocation=sorcerer level=100 maglevel=9 gold=5000
+say hi
+say energy beam
+say yes
+expect "You have to be magic level 10 to learn this spell."
+
+test Muriel teaches Energy Beam at magic level 10 and level 1
+npc Muriel
+player vocation=sorcerer level=1 maglevel=10 gold=5000
+say hi
+say energy beam
+say yes
+expect "Here you are."
+
+test Marvik refuses Magic Shield below magic level 4
+npc Marvik
+player vocation=druid level=100 maglevel=3 gold=5000
+say hi
+say magic shield
+say yes
+expect "You have to be magic level 4 to learn this spell."

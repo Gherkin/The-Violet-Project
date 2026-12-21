@@ -20,6 +20,7 @@ end
 
 spell:mana(1200)
 spell:level(60)
+spell:classicMagicLevel(40) -- magic level before Tibia 7.6
 spell:isPremium(true)
 spell:isAggressive(true)
 spell:name("Ultimate Explosion")

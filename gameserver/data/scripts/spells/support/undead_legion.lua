@@ -30,6 +30,7 @@ end
 spell:needLearn(true)
 spell:mana(500)
 spell:level(30)
+spell:classicMagicLevel(15) -- magic level before Tibia 7.6
 spell:isPremium(true)
 spell:isAggressive(false)
 spell:name("Undead Legion")

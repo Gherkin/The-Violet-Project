@@ -2,6 +2,7 @@ local spell = Spell(SPELL_INSTANT)
 
 spell:mana(200)
 spell:level(14)
+spell:classicMagicLevel(2) -- magic level before Tibia 7.6
 spell:soul(1)
 spell:isAggressive(false)
 spell:name("Poison Field")

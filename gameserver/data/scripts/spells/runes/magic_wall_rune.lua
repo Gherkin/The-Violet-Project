@@ -2,6 +2,7 @@ local spell = Spell(SPELL_INSTANT)
 
 spell:mana(750)
 spell:level(32)
+spell:classicMagicLevel(14) -- magic level before Tibia 7.6
 spell:soul(5)
 spell:isAggressive(false)
 spell:isPremium(true)
