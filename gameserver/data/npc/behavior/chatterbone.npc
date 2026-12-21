@@ -29,17 +29,20 @@ VANISH,!           -> "... Good... Bye"
 "druid"           -> "... Ask Smiley..."
 "spellbook"       -> "... You buy book... store spells... other counter..."
 "rune"            -> "... Runes... mighty stones... other counter..."
-Sorcerer,"spell"  -> "... Spells... rune spells... instant spells... what you want? ... Or for which level?", Topic=2
+Sorcerer,"spell",MagicLevelRules -> "... Spells... rune spells... instant spells... what you want? ... Or for which magic level?", Topic=2
+Sorcerer,"spell",LevelRules -> "... Spells... rune spells... instant spells... what you want? ... Or for which level?", Topic=2
 "spell"           -> "... Only sorcerers..."
 
 Topic=2,"rune","spell"        -> "... Attack rune spells ...  support rune spells ... Which...?"
 Topic=2,"instant","spell"     -> "... Attack spells ... healing spells ... supply spells ... support spells ... summon spells. Which...?"
-Topic=2,"level"               -> "Which level...?", Topic=2
+Topic=2,"level",MagicLevelRules -> "Which magic level...?", Topic=2
+Topic=2,"level",LevelRules -> "Which level...?", Topic=2
 Topic=2,"bye"                 -> "... Good... Bye", Idle
 
 sorcerer,"wand",QuestValue(333)<1  -> "Oooh... present from meee... take it... goooood start for youuuung sorcerers...",SetQuestValue(333,1),Type=2190, Amount=1,Create(Type)
 
-Sorcerer,"level"               -> "Which level...?", Topic=2
+Sorcerer,"level",MagicLevelRules -> "Which magic level...?", Topic=2
+Sorcerer,"level",LevelRules -> "Which level...?", Topic=2
 Sorcerer,"rune","spell"        -> "... Attack rune spells ...  support rune spells ... Which...?"
 Sorcerer,"instant","spell"     -> "... Attack spells ... healing spells ... supply spells ... support spells ... summon spells. Which...?"
 
@@ -88,28 +91,50 @@ Sorcerer,"energy","wave"         -> String="Energy Wave", Price=2500, "... You w
 Sorcerer,"sudden","death"        -> String="Sudden Death", Price=3000, "... You want 'Sudden Death' for %P gold?", Topic=3
 
 
-Topic=2,"8$"  -> "... For level 8 ... 'Find Person' and 'Light'.", Topic=2
-Topic=2,"9$"  -> "... For level 9 ... 'Light Healing'.", Topic=2
-Topic=2,"10$" -> "... For level 10 ... 'Antidote'.", Topic=2
-Topic=2,"11$" -> "... For level 11 ... 'Intense Healing'.", Topic=2
-Topic=2,"13$" -> "... For level 13 ... 'Great Light'.", Topic=2
-Topic=2,"14$" -> "... For level 14 ... 'Poison Field' and 'Magic Shield'.", Topic=2
-Topic=2,"15$" -> "... For level 15 ... 'Fire Field' and 'Light Magic Missile'.", Topic=2
-Topic=2,"17$" -> "... For level 17 ... 'Fireball' and 'Destroy Field'.", Topic=2
-Topic=2,"18$" -> "... For level 18 ... 'Energy Field' and 'Fire Wave'.", Topic=2
-Topic=2,"20$" -> "... For level 20 ... 'Ultimate Healing'.", Topic=2
-Topic=2,"23$" -> "... For level 23 ... 'Great Fireball', 'Energy Beam' and 'Creature Illusion'.", Topic=2
-Topic=2,"25$" -> "... For level 25 ... 'Summon Creature' and 'Heavy Magic Missile'.", Topic=2
-Topic=2,"27$" -> "... For level 27 ... 'Firebomb'.", Topic=2
-Topic=2,"29$" -> "... For level 29 ... 'Poison Wall' and 'Great Energy Beam'.", Topic=2
-Topic=2,"31$" -> "... For level 31 ... 'Explosion'.", Topic=2
-Topic=2,"33$" -> "... For level 33 ... 'Fire Wall'.", Topic=2
-Topic=2,"35$" -> "... For level 35 ... 'Invisible'.", Topic=2
-Topic=2,"38$" -> "... For level 38 ... 'Energy Wave'.", Topic=2
-Topic=2,"41$" -> "... For level 41 ... 'Energy Wall'.", Topic=2
-Topic=2,"45$" -> "... For level 45 ... 'Sudden Death'.", Topic=2
+Topic=2,"0$",MagicLevelRules -> "... For magic level 0 ... 'Find Person' and 'Light'.", Topic=2
+Topic=2,"1$",MagicLevelRules -> "... For magic level 1 ... 'Light Healing' and 'Light Magic Missile'.", Topic=2
+Topic=2,"2$",MagicLevelRules -> "... For magic level 2 ... 'Antidote', 'Intense Healing' and 'Poison Field'.", Topic=2
+Topic=2,"3$",MagicLevelRules -> "... For magic level 3 ... 'Great Light', 'Fire Field' and 'Heavy Magic Missile'.", Topic=2
+Topic=2,"4$",MagicLevelRules -> "... For magic level 4 ... 'Magic Shield'.", Topic=2
+Topic=2,"5$",MagicLevelRules -> "... For magic level 5 ... 'Fireball' and 'Energy Field'.", Topic=2
+Topic=2,"6$",MagicLevelRules -> "... For magic level 6 ... 'Destroy Field'.", Topic=2
+Topic=2,"7$",MagicLevelRules -> "... For magic level 7 ... 'Fire Wave'.", Topic=2
+Topic=2,"8$",MagicLevelRules -> "... For magic level 8 ... 'Ultimate Healing'.", Topic=2
+Topic=2,"9$",MagicLevelRules -> "... For magic level 9 ... 'Great Fireball' and 'Firebomb'.", Topic=2
+Topic=2,"10$",MagicLevelRules -> "... For magic level 10 ... 'Energy Beam' and 'Creature Illusion'.", Topic=2
+Topic=2,"11$",MagicLevelRules -> "... For magic level 11 ... 'Poison Wall'.", Topic=2
+Topic=2,"12$",MagicLevelRules -> "... For magic level 12 ... 'Explosion'.", Topic=2
+Topic=2,"13$",MagicLevelRules -> "... For magic level 13 ... 'Fire Wall'.", Topic=2
+Topic=2,"14$",MagicLevelRules -> "... For magic level 14 ... 'Great Energy Beam'.", Topic=2
+Topic=2,"15$",MagicLevelRules -> "... For magic level 15 ... 'Invisible'.", Topic=2
+Topic=2,"16$",MagicLevelRules -> "... For magic level 16 ... 'Summon Creature'.", Topic=2
+Topic=2,"18$",MagicLevelRules -> "... For magic level 18 ... 'Energy Wall'.", Topic=2
+Topic=2,"20$",MagicLevelRules -> "... For magic level 20 ... 'Energy Wave'.", Topic=2
+Topic=2,"25$",MagicLevelRules -> "... For magic level 25 ... 'Sudden Death'.", Topic=2
 
-Topic=2       -> "... No spells for this level ... but for many ... from 8 to 45.", Topic=2
+Topic=2,"8$",LevelRules -> "... For level 8 ... 'Find Person' and 'Light'.", Topic=2
+Topic=2,"9$",LevelRules -> "... For level 9 ... 'Light Healing'.", Topic=2
+Topic=2,"10$",LevelRules -> "... For level 10 ... 'Antidote'.", Topic=2
+Topic=2,"11$",LevelRules -> "... For level 11 ... 'Intense Healing'.", Topic=2
+Topic=2,"13$",LevelRules -> "... For level 13 ... 'Great Light'.", Topic=2
+Topic=2,"14$",LevelRules -> "... For level 14 ... 'Poison Field' and 'Magic Shield'.", Topic=2
+Topic=2,"15$",LevelRules -> "... For level 15 ... 'Fire Field' and 'Light Magic Missile'.", Topic=2
+Topic=2,"17$",LevelRules -> "... For level 17 ... 'Fireball' and 'Destroy Field'.", Topic=2
+Topic=2,"18$",LevelRules -> "... For level 18 ... 'Energy Field' and 'Fire Wave'.", Topic=2
+Topic=2,"20$",LevelRules -> "... For level 20 ... 'Ultimate Healing'.", Topic=2
+Topic=2,"23$",LevelRules -> "... For level 23 ... 'Great Fireball', 'Energy Beam' and 'Creature Illusion'.", Topic=2
+Topic=2,"25$",LevelRules -> "... For level 25 ... 'Summon Creature' and 'Heavy Magic Missile'.", Topic=2
+Topic=2,"27$",LevelRules -> "... For level 27 ... 'Firebomb'.", Topic=2
+Topic=2,"29$",LevelRules -> "... For level 29 ... 'Poison Wall' and 'Great Energy Beam'.", Topic=2
+Topic=2,"31$",LevelRules -> "... For level 31 ... 'Explosion'.", Topic=2
+Topic=2,"33$",LevelRules -> "... For level 33 ... 'Fire Wall'.", Topic=2
+Topic=2,"35$",LevelRules -> "... For level 35 ... 'Invisible'.", Topic=2
+Topic=2,"38$",LevelRules -> "... For level 38 ... 'Energy Wave'.", Topic=2
+Topic=2,"41$",LevelRules -> "... For level 41 ... 'Energy Wall'.", Topic=2
+Topic=2,"45$",LevelRules -> "... For level 45 ... 'Sudden Death'.", Topic=2
+
+Topic=2,MagicLevelRules -> "... No spells for this magic level ... but for many ... from 0 to 25.", Topic=2
+Topic=2,LevelRules -> "... No spells for this level ... but for many ... from 8 to 45.", Topic=2
 
 
 Topic=3,"yes",SpellKnown(String)=1        -> "... You already know..."

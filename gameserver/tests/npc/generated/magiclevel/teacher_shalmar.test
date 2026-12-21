@@ -3,7 +3,7 @@
 
 npc Shalmar
 
-test Shalmar sells Find Person (line 71): refused with 79 gold
+test Shalmar sells Find Person (line 75): refused with 79 gold
 player vocation="druid" premium=yes level=1 maglevel=0 gold=79
 say hi
 say "find person"
@@ -11,7 +11,7 @@ expect "Do you want to buy the spell 'Find Person' for 80 gold?"
 say yes
 expect "You need more money."
 
-test Shalmar sells Find Person (line 71): taught at level 1, magic level 0
+test Shalmar sells Find Person (line 75): taught at level 1, magic level 0
 player vocation="druid" premium=yes level=1 maglevel=0 gold=80
 say hi
 say "find person"
@@ -19,7 +19,7 @@ expect "Do you want to buy the spell 'Find Person' for 80 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Shalmar sells Light (line 72): refused with 99 gold
+test Shalmar sells Light (line 76): refused with 99 gold
 player vocation="druid" premium=yes level=1 maglevel=0 gold=99
 say hi
 say "light"
@@ -27,7 +27,7 @@ expect "Do you want to buy the spell 'Light' for 100 gold?"
 say yes
 expect "You need more money."
 
-test Shalmar sells Light (line 72): taught at level 1, magic level 0
+test Shalmar sells Light (line 76): taught at level 1, magic level 0
 player vocation="druid" premium=yes level=1 maglevel=0 gold=100
 say hi
 say "light"
@@ -35,7 +35,7 @@ expect "Do you want to buy the spell 'Light' for 100 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Shalmar sells Food (line 73): refused with 299 gold
+test Shalmar sells Food (line 77): refused with 299 gold
 player vocation="druid" premium=yes level=1 maglevel=0 gold=299
 say hi
 say "food"
@@ -43,7 +43,7 @@ expect "Do you want to buy the spell 'Food' for 300 gold?"
 say yes
 expect "You need more money."
 
-test Shalmar sells Food (line 73): taught at level 1, magic level 0
+test Shalmar sells Food (line 77): taught at level 1, magic level 0
 player vocation="druid" premium=yes level=1 maglevel=0 gold=300
 say hi
 say "food"
@@ -51,7 +51,7 @@ expect "Do you want to buy the spell 'Food' for 300 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Shalmar sells Light Healing (line 74): refused at magic level 0
+test Shalmar sells Light Healing (line 78): refused at magic level 0
 player vocation="druid" premium=yes level=1 maglevel=0 gold=170
 say hi
 say "light healing"
@@ -59,7 +59,7 @@ expect "Do you want to buy the spell 'Light Healing' for 170 gold?"
 say yes
 expect "You have to be magic level 1 to learn this spell."
 
-test Shalmar sells Light Healing (line 74): refused with 169 gold
+test Shalmar sells Light Healing (line 78): refused with 169 gold
 player vocation="druid" premium=yes level=1 maglevel=1 gold=169
 say hi
 say "light healing"
@@ -67,7 +67,7 @@ expect "Do you want to buy the spell 'Light Healing' for 170 gold?"
 say yes
 expect "You need more money."
 
-test Shalmar sells Light Healing (line 74): taught at level 1, magic level 1
+test Shalmar sells Light Healing (line 78): taught at level 1, magic level 1
 player vocation="druid" premium=yes level=1 maglevel=1 gold=170
 say hi
 say "light healing"
@@ -75,7 +75,7 @@ expect "Do you want to buy the spell 'Light Healing' for 170 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Shalmar sells Light Magic Missile (line 75): refused at magic level 0
+test Shalmar sells Light Magic Missile (line 79): refused at magic level 0
 player vocation="druid" premium=yes level=1 maglevel=0 gold=500
 say hi
 say "light missile"
@@ -83,7 +83,7 @@ expect "Do you want to buy the spell 'Light Magic Missile' for 500 gold?"
 say yes
 expect "You have to be magic level 1 to learn this spell."
 
-test Shalmar sells Light Magic Missile (line 75): refused with 499 gold
+test Shalmar sells Light Magic Missile (line 79): refused with 499 gold
 player vocation="druid" premium=yes level=1 maglevel=1 gold=499
 say hi
 say "light missile"
@@ -91,7 +91,7 @@ expect "Do you want to buy the spell 'Light Magic Missile' for 500 gold?"
 say yes
 expect "You need more money."
 
-test Shalmar sells Light Magic Missile (line 75): taught at level 1, magic level 1
+test Shalmar sells Light Magic Missile (line 79): taught at level 1, magic level 1
 player vocation="druid" premium=yes level=1 maglevel=1 gold=500
 say hi
 say "light missile"
@@ -99,7 +99,7 @@ expect "Do you want to buy the spell 'Light Magic Missile' for 500 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Shalmar sells Antidote (line 76): refused at magic level 1
+test Shalmar sells Antidote (line 80): refused at magic level 1
 player vocation="druid" premium=yes level=1 maglevel=1 gold=150
 say hi
 say "antidote"
@@ -107,7 +107,7 @@ expect "Do you want to buy the spell 'Antidote' for 150 gold?"
 say yes
 expect "You have to be magic level 2 to learn this spell."
 
-test Shalmar sells Antidote (line 76): refused with 149 gold
+test Shalmar sells Antidote (line 80): refused with 149 gold
 player vocation="druid" premium=yes level=1 maglevel=2 gold=149
 say hi
 say "antidote"
@@ -115,7 +115,7 @@ expect "Do you want to buy the spell 'Antidote' for 150 gold?"
 say yes
 expect "You need more money."
 
-test Shalmar sells Antidote (line 76): taught at level 1, magic level 2
+test Shalmar sells Antidote (line 80): taught at level 1, magic level 2
 player vocation="druid" premium=yes level=1 maglevel=2 gold=150
 say hi
 say "antidote"
@@ -123,7 +123,7 @@ expect "Do you want to buy the spell 'Antidote' for 150 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Shalmar sells Intense Healing (line 77): refused at magic level 1
+test Shalmar sells Intense Healing (line 81): refused at magic level 1
 player vocation="druid" premium=yes level=1 maglevel=1 gold=350
 say hi
 say "intense healing"
@@ -131,7 +131,7 @@ expect "Do you want to buy the spell 'Intense Healing' for 350 gold?"
 say yes
 expect "You have to be magic level 2 to learn this spell."
 
-test Shalmar sells Intense Healing (line 77): refused with 349 gold
+test Shalmar sells Intense Healing (line 81): refused with 349 gold
 player vocation="druid" premium=yes level=1 maglevel=2 gold=349
 say hi
 say "intense healing"
@@ -139,7 +139,7 @@ expect "Do you want to buy the spell 'Intense Healing' for 350 gold?"
 say yes
 expect "You need more money."
 
-test Shalmar sells Intense Healing (line 77): taught at level 1, magic level 2
+test Shalmar sells Intense Healing (line 81): taught at level 1, magic level 2
 player vocation="druid" premium=yes level=1 maglevel=2 gold=350
 say hi
 say "intense healing"
@@ -147,7 +147,7 @@ expect "Do you want to buy the spell 'Intense Healing' for 350 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Shalmar sells Poison Field (line 78): refused at magic level 1
+test Shalmar sells Poison Field (line 82): refused at magic level 1
 player vocation="druid" premium=yes level=1 maglevel=1 gold=300
 say hi
 say "poison field"
@@ -155,7 +155,7 @@ expect "Do you want to buy the spell 'Poison Field' for 300 gold?"
 say yes
 expect "You have to be magic level 2 to learn this spell."
 
-test Shalmar sells Poison Field (line 78): refused with 299 gold
+test Shalmar sells Poison Field (line 82): refused with 299 gold
 player vocation="druid" premium=yes level=1 maglevel=2 gold=299
 say hi
 say "poison field"
@@ -163,7 +163,7 @@ expect "Do you want to buy the spell 'Poison Field' for 300 gold?"
 say yes
 expect "You need more money."
 
-test Shalmar sells Poison Field (line 78): taught at level 1, magic level 2
+test Shalmar sells Poison Field (line 82): taught at level 1, magic level 2
 player vocation="druid" premium=yes level=1 maglevel=2 gold=300
 say hi
 say "poison field"
@@ -171,7 +171,7 @@ expect "Do you want to buy the spell 'Poison Field' for 300 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Shalmar sells Great Light (line 79): refused at magic level 2
+test Shalmar sells Great Light (line 83): refused at magic level 2
 player vocation="druid" premium=yes level=1 maglevel=2 gold=500
 say hi
 say "great light"
@@ -179,7 +179,7 @@ expect "Do you want to buy the spell 'Great Light' for 500 gold?"
 say yes
 expect "You have to be magic level 3 to learn this spell."
 
-test Shalmar sells Great Light (line 79): refused with 499 gold
+test Shalmar sells Great Light (line 83): refused with 499 gold
 player vocation="druid" premium=yes level=1 maglevel=3 gold=499
 say hi
 say "great light"
@@ -187,7 +187,7 @@ expect "Do you want to buy the spell 'Great Light' for 500 gold?"
 say yes
 expect "You need more money."
 
-test Shalmar sells Great Light (line 79): taught at level 1, magic level 3
+test Shalmar sells Great Light (line 83): taught at level 1, magic level 3
 player vocation="druid" premium=yes level=1 maglevel=3 gold=500
 say hi
 say "great light"
@@ -195,7 +195,7 @@ expect "Do you want to buy the spell 'Great Light' for 500 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Shalmar sells Fire Field (line 80): refused at magic level 2
+test Shalmar sells Fire Field (line 84): refused at magic level 2
 player vocation="druid" premium=yes level=1 maglevel=2 gold=500
 say hi
 say "fire field"
@@ -203,7 +203,7 @@ expect "Do you want to buy the spell 'Fire Field' for 500 gold?"
 say yes
 expect "You have to be magic level 3 to learn this spell."
 
-test Shalmar sells Fire Field (line 80): refused with 499 gold
+test Shalmar sells Fire Field (line 84): refused with 499 gold
 player vocation="druid" premium=yes level=1 maglevel=3 gold=499
 say hi
 say "fire field"
@@ -211,7 +211,7 @@ expect "Do you want to buy the spell 'Fire Field' for 500 gold?"
 say yes
 expect "You need more money."
 
-test Shalmar sells Fire Field (line 80): taught at level 1, magic level 3
+test Shalmar sells Fire Field (line 84): taught at level 1, magic level 3
 player vocation="druid" premium=yes level=1 maglevel=3 gold=500
 say hi
 say "fire field"
@@ -219,7 +219,7 @@ expect "Do you want to buy the spell 'Fire Field' for 500 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Shalmar sells Heavy Magic Missile (line 81): refused at magic level 2
+test Shalmar sells Heavy Magic Missile (line 85): refused at magic level 2
 player vocation="druid" premium=yes level=1 maglevel=2 gold=1500
 say hi
 say "heavy missile"
@@ -227,7 +227,7 @@ expect "Do you want to buy the spell 'Heavy Magic Missile' for 1500 gold?"
 say yes
 expect "You have to be magic level 3 to learn this spell."
 
-test Shalmar sells Heavy Magic Missile (line 81): refused with 1499 gold
+test Shalmar sells Heavy Magic Missile (line 85): refused with 1499 gold
 player vocation="druid" premium=yes level=1 maglevel=3 gold=1499
 say hi
 say "heavy missile"
@@ -235,7 +235,7 @@ expect "Do you want to buy the spell 'Heavy Magic Missile' for 1500 gold?"
 say yes
 expect "You need more money."
 
-test Shalmar sells Heavy Magic Missile (line 81): taught at level 1, magic level 3
+test Shalmar sells Heavy Magic Missile (line 85): taught at level 1, magic level 3
 player vocation="druid" premium=yes level=1 maglevel=3 gold=1500
 say hi
 say "heavy missile"
@@ -243,7 +243,7 @@ expect "Do you want to buy the spell 'Heavy Magic Missile' for 1500 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Shalmar sells Magic Shield (line 82): refused at magic level 3
+test Shalmar sells Magic Shield (line 86): refused at magic level 3
 player vocation="druid" premium=yes level=1 maglevel=3 gold=450
 say hi
 say "magic shield"
@@ -251,7 +251,7 @@ expect "Do you want to buy the spell 'Magic Shield' for 450 gold?"
 say yes
 expect "You have to be magic level 4 to learn this spell."
 
-test Shalmar sells Magic Shield (line 82): refused with 449 gold
+test Shalmar sells Magic Shield (line 86): refused with 449 gold
 player vocation="druid" premium=yes level=1 maglevel=4 gold=449
 say hi
 say "magic shield"
@@ -259,7 +259,7 @@ expect "Do you want to buy the spell 'Magic Shield' for 450 gold?"
 say yes
 expect "You need more money."
 
-test Shalmar sells Magic Shield (line 82): taught at level 1, magic level 4
+test Shalmar sells Magic Shield (line 86): taught at level 1, magic level 4
 player vocation="druid" premium=yes level=1 maglevel=4 gold=450
 say hi
 say "magic shield"
@@ -267,7 +267,7 @@ expect "Do you want to buy the spell 'Magic Shield' for 450 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Shalmar sells Intense Healing Rune (line 83): refused at magic level 3
+test Shalmar sells Intense Healing Rune (line 87): refused at magic level 3
 player vocation="druid" premium=yes level=1 maglevel=3 gold=600
 say hi
 say "intense healing rune"
@@ -275,7 +275,7 @@ expect "Do you want to buy the spell 'Intense Healing Rune' for 600 gold?"
 say yes
 expect "You have to be magic level 4 to learn this spell."
 
-test Shalmar sells Intense Healing Rune (line 83): refused with 599 gold
+test Shalmar sells Intense Healing Rune (line 87): refused with 599 gold
 player vocation="druid" premium=yes level=1 maglevel=4 gold=599
 say hi
 say "intense healing rune"
@@ -283,7 +283,7 @@ expect "Do you want to buy the spell 'Intense Healing Rune' for 600 gold?"
 say yes
 expect "You need more money."
 
-test Shalmar sells Intense Healing Rune (line 83): taught at level 1, magic level 4
+test Shalmar sells Intense Healing Rune (line 87): taught at level 1, magic level 4
 player vocation="druid" premium=yes level=1 maglevel=4 gold=600
 say hi
 say "intense healing rune"
@@ -291,7 +291,7 @@ expect "Do you want to buy the spell 'Intense Healing Rune' for 600 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Shalmar sells Antidote Rune (line 84): refused at magic level 4
+test Shalmar sells Antidote Rune (line 88): refused at magic level 4
 player vocation="druid" premium=yes level=1 maglevel=4 gold=600
 say hi
 say "antidote rune"
@@ -299,7 +299,7 @@ expect "Do you want to buy the spell 'Antidote Rune' for 600 gold?"
 say yes
 expect "You have to be magic level 5 to learn this spell."
 
-test Shalmar sells Antidote Rune (line 84): refused with 599 gold
+test Shalmar sells Antidote Rune (line 88): refused with 599 gold
 player vocation="druid" premium=yes level=1 maglevel=5 gold=599
 say hi
 say "antidote rune"
@@ -307,7 +307,7 @@ expect "Do you want to buy the spell 'Antidote Rune' for 600 gold?"
 say yes
 expect "You need more money."
 
-test Shalmar sells Antidote Rune (line 84): taught at level 1, magic level 5
+test Shalmar sells Antidote Rune (line 88): taught at level 1, magic level 5
 player vocation="druid" premium=yes level=1 maglevel=5 gold=600
 say hi
 say "antidote rune"
@@ -315,7 +315,7 @@ expect "Do you want to buy the spell 'Antidote Rune' for 600 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Shalmar sells Fireball (line 85): refused at magic level 4
+test Shalmar sells Fireball (line 89): refused at magic level 4
 player vocation="druid" premium=yes level=1 maglevel=4 gold=800
 say hi
 say "fireball"
@@ -323,7 +323,7 @@ expect "Do you want to buy the spell 'Fireball' for 800 gold?"
 say yes
 expect "You have to be magic level 5 to learn this spell."
 
-test Shalmar sells Fireball (line 85): refused with 799 gold
+test Shalmar sells Fireball (line 89): refused with 799 gold
 player vocation="druid" premium=yes level=1 maglevel=5 gold=799
 say hi
 say "fireball"
@@ -331,7 +331,7 @@ expect "Do you want to buy the spell 'Fireball' for 800 gold?"
 say yes
 expect "You need more money."
 
-test Shalmar sells Fireball (line 85): taught at level 1, magic level 5
+test Shalmar sells Fireball (line 89): taught at level 1, magic level 5
 player vocation="druid" premium=yes level=1 maglevel=5 gold=800
 say hi
 say "fireball"
@@ -339,7 +339,7 @@ expect "Do you want to buy the spell 'Fireball' for 800 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Shalmar sells Energy Field (line 86): refused at magic level 4
+test Shalmar sells Energy Field (line 90): refused at magic level 4
 player vocation="druid" premium=yes level=1 maglevel=4 gold=700
 say hi
 say "energy field"
@@ -347,7 +347,7 @@ expect "Do you want to buy the spell 'Energy Field' for 700 gold?"
 say yes
 expect "You have to be magic level 5 to learn this spell."
 
-test Shalmar sells Energy Field (line 86): refused with 699 gold
+test Shalmar sells Energy Field (line 90): refused with 699 gold
 player vocation="druid" premium=yes level=1 maglevel=5 gold=699
 say hi
 say "energy field"
@@ -355,7 +355,7 @@ expect "Do you want to buy the spell 'Energy Field' for 700 gold?"
 say yes
 expect "You need more money."
 
-test Shalmar sells Energy Field (line 86): taught at level 1, magic level 5
+test Shalmar sells Energy Field (line 90): taught at level 1, magic level 5
 player vocation="druid" premium=yes level=1 maglevel=5 gold=700
 say hi
 say "energy field"
@@ -363,7 +363,7 @@ expect "Do you want to buy the spell 'Energy Field' for 700 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Shalmar sells Destroy Field (line 87): refused at magic level 5
+test Shalmar sells Destroy Field (line 91): refused at magic level 5
 player vocation="druid" premium=yes level=1 maglevel=5 gold=700
 say hi
 say "destroy field"
@@ -371,7 +371,7 @@ expect "Do you want to buy the spell 'Destroy Field' for 700 gold?"
 say yes
 expect "You have to be magic level 6 to learn this spell."
 
-test Shalmar sells Destroy Field (line 87): refused with 699 gold
+test Shalmar sells Destroy Field (line 91): refused with 699 gold
 player vocation="druid" premium=yes level=1 maglevel=6 gold=699
 say hi
 say "destroy field"
@@ -379,7 +379,7 @@ expect "Do you want to buy the spell 'Destroy Field' for 700 gold?"
 say yes
 expect "You need more money."
 
-test Shalmar sells Destroy Field (line 87): taught at level 1, magic level 6
+test Shalmar sells Destroy Field (line 91): taught at level 1, magic level 6
 player vocation="druid" premium=yes level=1 maglevel=6 gold=700
 say hi
 say "destroy field"
@@ -387,7 +387,7 @@ expect "Do you want to buy the spell 'Destroy Field' for 700 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Shalmar sells Ultimate Healing (line 88): refused at magic level 7
+test Shalmar sells Ultimate Healing (line 92): refused at magic level 7
 player vocation="druid" premium=yes level=1 maglevel=7 gold=1000
 say hi
 say "ultimate healing"
@@ -395,7 +395,7 @@ expect "Do you want to buy the spell 'Ultimate Healing' for 1000 gold?"
 say yes
 expect "You have to be magic level 8 to learn this spell."
 
-test Shalmar sells Ultimate Healing (line 88): refused with 999 gold
+test Shalmar sells Ultimate Healing (line 92): refused with 999 gold
 player vocation="druid" premium=yes level=1 maglevel=8 gold=999
 say hi
 say "ultimate healing"
@@ -403,7 +403,7 @@ expect "Do you want to buy the spell 'Ultimate Healing' for 1000 gold?"
 say yes
 expect "You need more money."
 
-test Shalmar sells Ultimate Healing (line 88): taught at level 1, magic level 8
+test Shalmar sells Ultimate Healing (line 92): taught at level 1, magic level 8
 player vocation="druid" premium=yes level=1 maglevel=8 gold=1000
 say hi
 say "ultimate healing"
@@ -411,7 +411,7 @@ expect "Do you want to buy the spell 'Ultimate Healing' for 1000 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Shalmar sells Great Fireball (line 89): refused at magic level 8
+test Shalmar sells Great Fireball (line 93): refused at magic level 8
 player vocation="druid" premium=yes level=1 maglevel=8 gold=1200
 say hi
 say "great fireball"
@@ -419,7 +419,7 @@ expect "Do you want to buy the spell 'Great Fireball' for 1200 gold?"
 say yes
 expect "You have to be magic level 9 to learn this spell."
 
-test Shalmar sells Great Fireball (line 89): refused with 1199 gold
+test Shalmar sells Great Fireball (line 93): refused with 1199 gold
 player vocation="druid" premium=yes level=1 maglevel=9 gold=1199
 say hi
 say "great fireball"
@@ -427,7 +427,7 @@ expect "Do you want to buy the spell 'Great Fireball' for 1200 gold?"
 say yes
 expect "You need more money."
 
-test Shalmar sells Great Fireball (line 89): taught at level 1, magic level 9
+test Shalmar sells Great Fireball (line 93): taught at level 1, magic level 9
 player vocation="druid" premium=yes level=1 maglevel=9 gold=1200
 say hi
 say "great fireball"
@@ -435,7 +435,7 @@ expect "Do you want to buy the spell 'Great Fireball' for 1200 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Shalmar sells Firebomb (line 90): refused at magic level 8
+test Shalmar sells Firebomb (line 94): refused at magic level 8
 player vocation="druid" premium=yes level=1 maglevel=8 gold=1500
 say hi
 say "fire bomb"
@@ -443,7 +443,7 @@ expect "Do you want to buy the spell 'Fire Bomb' for 1500 gold?"
 say yes
 expect "You have to be magic level 9 to learn this spell."
 
-test Shalmar sells Firebomb (line 90): refused with 1499 gold
+test Shalmar sells Firebomb (line 94): refused with 1499 gold
 player vocation="druid" premium=yes level=1 maglevel=9 gold=1499
 say hi
 say "fire bomb"
@@ -451,7 +451,7 @@ expect "Do you want to buy the spell 'Fire Bomb' for 1500 gold?"
 say yes
 expect "You need more money."
 
-test Shalmar sells Firebomb (line 90): taught at level 1, magic level 9
+test Shalmar sells Firebomb (line 94): taught at level 1, magic level 9
 player vocation="druid" premium=yes level=1 maglevel=9 gold=1500
 say hi
 say "fire bomb"
@@ -459,7 +459,7 @@ expect "Do you want to buy the spell 'Fire Bomb' for 1500 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Shalmar sells Creature Illusion (line 91): refused at magic level 9
+test Shalmar sells Creature Illusion (line 95): refused at magic level 9
 player vocation="druid" premium=yes level=1 maglevel=9 gold=1000
 say hi
 say "creature illusion"
@@ -467,7 +467,7 @@ expect "Do you want to buy the spell 'Creature Illusion' for 1000 gold?"
 say yes
 expect "You have to be magic level 10 to learn this spell."
 
-test Shalmar sells Creature Illusion (line 91): refused with 999 gold
+test Shalmar sells Creature Illusion (line 95): refused with 999 gold
 player vocation="druid" premium=yes level=1 maglevel=10 gold=999
 say hi
 say "creature illusion"
@@ -475,7 +475,7 @@ expect "Do you want to buy the spell 'Creature Illusion' for 1000 gold?"
 say yes
 expect "You need more money."
 
-test Shalmar sells Creature Illusion (line 91): taught at level 1, magic level 10
+test Shalmar sells Creature Illusion (line 95): taught at level 1, magic level 10
 player vocation="druid" premium=yes level=1 maglevel=10 gold=1000
 say hi
 say "creature illusion"
@@ -483,7 +483,7 @@ expect "Do you want to buy the spell 'Creature Illusion' for 1000 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Shalmar sells Convince Creature (line 92): refused at magic level 9
+test Shalmar sells Convince Creature (line 96): refused at magic level 9
 player vocation="druid" premium=yes level=1 maglevel=9 gold=800
 say hi
 say "convince creature"
@@ -491,7 +491,7 @@ expect "Do you want to buy the spell 'Convince Creature' for 800 gold?"
 say yes
 expect "You have to be magic level 10 to learn this spell."
 
-test Shalmar sells Convince Creature (line 92): refused with 799 gold
+test Shalmar sells Convince Creature (line 96): refused with 799 gold
 player vocation="druid" premium=yes level=1 maglevel=10 gold=799
 say hi
 say "convince creature"
@@ -499,7 +499,7 @@ expect "Do you want to buy the spell 'Convince Creature' for 800 gold?"
 say yes
 expect "You need more money."
 
-test Shalmar sells Convince Creature (line 92): taught at level 1, magic level 10
+test Shalmar sells Convince Creature (line 96): taught at level 1, magic level 10
 player vocation="druid" premium=yes level=1 maglevel=10 gold=800
 say hi
 say "convince creature"
@@ -507,7 +507,7 @@ expect "Do you want to buy the spell 'Convince Creature' for 800 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Shalmar sells Ultimate Healing Rune (line 93): refused at magic level 10
+test Shalmar sells Ultimate Healing Rune (line 97): refused at magic level 10
 player vocation="druid" premium=yes level=1 maglevel=10 gold=1500
 say hi
 say "ultimate healing rune"
@@ -515,7 +515,7 @@ expect "Do you want to buy the spell 'Ultimate Healing Rune' for 1500 gold?"
 say yes
 expect "You have to be magic level 11 to learn this spell."
 
-test Shalmar sells Ultimate Healing Rune (line 93): refused with 1499 gold
+test Shalmar sells Ultimate Healing Rune (line 97): refused with 1499 gold
 player vocation="druid" premium=yes level=1 maglevel=11 gold=1499
 say hi
 say "ultimate healing rune"
@@ -523,7 +523,7 @@ expect "Do you want to buy the spell 'Ultimate Healing Rune' for 1500 gold?"
 say yes
 expect "You need more money."
 
-test Shalmar sells Ultimate Healing Rune (line 93): taught at level 1, magic level 11
+test Shalmar sells Ultimate Healing Rune (line 97): taught at level 1, magic level 11
 player vocation="druid" premium=yes level=1 maglevel=11 gold=1500
 say hi
 say "ultimate healing rune"
@@ -531,7 +531,7 @@ expect "Do you want to buy the spell 'Ultimate Healing Rune' for 1500 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Shalmar sells Chameleon (line 94): refused at magic level 10
+test Shalmar sells Chameleon (line 98): refused at magic level 10
 player vocation="druid" premium=yes level=1 maglevel=10 gold=1300
 say hi
 say "chameleon"
@@ -539,7 +539,7 @@ expect "Do you want to buy the spell 'Chameleon' for 1300 gold?"
 say yes
 expect "You have to be magic level 11 to learn this spell."
 
-test Shalmar sells Chameleon (line 94): refused with 1299 gold
+test Shalmar sells Chameleon (line 98): refused with 1299 gold
 player vocation="druid" premium=yes level=1 maglevel=11 gold=1299
 say hi
 say "chameleon"
@@ -547,7 +547,7 @@ expect "Do you want to buy the spell 'Chameleon' for 1300 gold?"
 say yes
 expect "You need more money."
 
-test Shalmar sells Chameleon (line 94): taught at level 1, magic level 11
+test Shalmar sells Chameleon (line 98): taught at level 1, magic level 11
 player vocation="druid" premium=yes level=1 maglevel=11 gold=1300
 say hi
 say "chameleon"
@@ -555,7 +555,7 @@ expect "Do you want to buy the spell 'Chameleon' for 1300 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Shalmar sells Poison Wall (line 95): refused at magic level 10
+test Shalmar sells Poison Wall (line 99): refused at magic level 10
 player vocation="druid" premium=yes level=1 maglevel=10 gold=1600
 say hi
 say "poison wall"
@@ -563,7 +563,7 @@ expect "Do you want to buy the spell 'Poison Wall' for 1600 gold?"
 say yes
 expect "You have to be magic level 11 to learn this spell."
 
-test Shalmar sells Poison Wall (line 95): refused with 1599 gold
+test Shalmar sells Poison Wall (line 99): refused with 1599 gold
 player vocation="druid" premium=yes level=1 maglevel=11 gold=1599
 say hi
 say "poison wall"
@@ -571,7 +571,7 @@ expect "Do you want to buy the spell 'Poison Wall' for 1600 gold?"
 say yes
 expect "You need more money."
 
-test Shalmar sells Poison Wall (line 95): taught at level 1, magic level 11
+test Shalmar sells Poison Wall (line 99): taught at level 1, magic level 11
 player vocation="druid" premium=yes level=1 maglevel=11 gold=1600
 say hi
 say "poison wall"
@@ -579,7 +579,7 @@ expect "Do you want to buy the spell 'Poison Wall' for 1600 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Shalmar sells Explosion (line 96): refused at magic level 11
+test Shalmar sells Explosion (line 100): refused at magic level 11
 player vocation="druid" premium=yes level=1 maglevel=11 gold=1800
 say hi
 say "explosion"
@@ -587,7 +587,7 @@ expect "Do you want to buy the spell 'Explosion' for 1800 gold?"
 say yes
 expect "You have to be magic level 12 to learn this spell."
 
-test Shalmar sells Explosion (line 96): refused with 1799 gold
+test Shalmar sells Explosion (line 100): refused with 1799 gold
 player vocation="druid" premium=yes level=1 maglevel=12 gold=1799
 say hi
 say "explosion"
@@ -595,7 +595,7 @@ expect "Do you want to buy the spell 'Explosion' for 1800 gold?"
 say yes
 expect "You need more money."
 
-test Shalmar sells Explosion (line 96): taught at level 1, magic level 12
+test Shalmar sells Explosion (line 100): taught at level 1, magic level 12
 player vocation="druid" premium=yes level=1 maglevel=12 gold=1800
 say hi
 say "explosion"
@@ -603,7 +603,7 @@ expect "Do you want to buy the spell 'Explosion' for 1800 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Shalmar sells Fire Wall (line 97): refused at magic level 12
+test Shalmar sells Fire Wall (line 101): refused at magic level 12
 player vocation="druid" premium=yes level=1 maglevel=12 gold=2000
 say hi
 say "fire wall"
@@ -611,7 +611,7 @@ expect "Do you want to buy the spell 'Fire Wall' for 2000 gold?"
 say yes
 expect "You have to be magic level 13 to learn this spell."
 
-test Shalmar sells Fire Wall (line 97): refused with 1999 gold
+test Shalmar sells Fire Wall (line 101): refused with 1999 gold
 player vocation="druid" premium=yes level=1 maglevel=13 gold=1999
 say hi
 say "fire wall"
@@ -619,7 +619,7 @@ expect "Do you want to buy the spell 'Fire Wall' for 2000 gold?"
 say yes
 expect "You need more money."
 
-test Shalmar sells Fire Wall (line 97): taught at level 1, magic level 13
+test Shalmar sells Fire Wall (line 101): taught at level 1, magic level 13
 player vocation="druid" premium=yes level=1 maglevel=13 gold=2000
 say hi
 say "fire wall"
@@ -627,7 +627,7 @@ expect "Do you want to buy the spell 'Fire Wall' for 2000 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Shalmar sells Invisibility (line 98): refused at magic level 14
+test Shalmar sells Invisibility (line 102): refused at magic level 14
 player vocation="druid" premium=yes level=1 maglevel=14 gold=2000
 say hi
 say "Invisible"
@@ -635,7 +635,7 @@ expect "Do you want to buy the spell 'Invisible' for 2000 gold?"
 say yes
 expect "You have to be magic level 15 to learn this spell."
 
-test Shalmar sells Invisibility (line 98): refused with 1999 gold
+test Shalmar sells Invisibility (line 102): refused with 1999 gold
 player vocation="druid" premium=yes level=1 maglevel=15 gold=1999
 say hi
 say "Invisible"
@@ -643,7 +643,7 @@ expect "Do you want to buy the spell 'Invisible' for 2000 gold?"
 say yes
 expect "You need more money."
 
-test Shalmar sells Invisibility (line 98): taught at level 1, magic level 15
+test Shalmar sells Invisibility (line 102): taught at level 1, magic level 15
 player vocation="druid" premium=yes level=1 maglevel=15 gold=2000
 say hi
 say "Invisible"
@@ -651,7 +651,7 @@ expect "Do you want to buy the spell 'Invisible' for 2000 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Shalmar sells Summon Creature (line 99): refused at magic level 15
+test Shalmar sells Summon Creature (line 103): refused at magic level 15
 player vocation="druid" premium=yes level=1 maglevel=15 gold=2000
 say hi
 say "summon creature"
@@ -659,7 +659,7 @@ expect "Do you want to buy the spell 'Summon Creature' for 2000 gold?"
 say yes
 expect "You have to be magic level 16 to learn this spell."
 
-test Shalmar sells Summon Creature (line 99): refused with 1999 gold
+test Shalmar sells Summon Creature (line 103): refused with 1999 gold
 player vocation="druid" premium=yes level=1 maglevel=16 gold=1999
 say hi
 say "summon creature"
@@ -667,7 +667,7 @@ expect "Do you want to buy the spell 'Summon Creature' for 2000 gold?"
 say yes
 expect "You need more money."
 
-test Shalmar sells Summon Creature (line 99): taught at level 1, magic level 16
+test Shalmar sells Summon Creature (line 103): taught at level 1, magic level 16
 player vocation="druid" premium=yes level=1 maglevel=16 gold=2000
 say hi
 say "summon creature"
@@ -675,7 +675,7 @@ expect "Do you want to buy the spell 'Summon Creature' for 2000 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Shalmar sells Energy Wall (line 100): refused at magic level 17
+test Shalmar sells Energy Wall (line 104): refused at magic level 17
 player vocation="druid" premium=yes level=1 maglevel=17 gold=2500
 say hi
 say "energy wall"
@@ -683,7 +683,7 @@ expect "Do you want to buy the spell 'Energy Wall' for 2500 gold?"
 say yes
 expect "You have to be magic level 18 to learn this spell."
 
-test Shalmar sells Energy Wall (line 100): refused with 2499 gold
+test Shalmar sells Energy Wall (line 104): refused with 2499 gold
 player vocation="druid" premium=yes level=1 maglevel=18 gold=2499
 say hi
 say "energy wall"
@@ -691,7 +691,7 @@ expect "Do you want to buy the spell 'Energy Wall' for 2500 gold?"
 say yes
 expect "You need more money."
 
-test Shalmar sells Energy Wall (line 100): taught at level 1, magic level 18
+test Shalmar sells Energy Wall (line 104): taught at level 1, magic level 18
 player vocation="druid" premium=yes level=1 maglevel=18 gold=2500
 say hi
 say "energy wall"
@@ -699,7 +699,7 @@ expect "Do you want to buy the spell 'Energy Wall' for 2500 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Shalmar sells Find Person (line 149): refused with 79 gold
+test Shalmar sells Find Person (line 173): refused with 79 gold
 player vocation="sorcerer" premium=yes level=1 maglevel=0 gold=79
 say hi
 say "find person"
@@ -707,7 +707,7 @@ expect "Do you want to buy the spell 'Find Person' for 80 gold?"
 say yes
 expect "You need more money."
 
-test Shalmar sells Find Person (line 149): taught at level 1, magic level 0
+test Shalmar sells Find Person (line 173): taught at level 1, magic level 0
 player vocation="sorcerer" premium=yes level=1 maglevel=0 gold=80
 say hi
 say "find person"
@@ -715,7 +715,7 @@ expect "Do you want to buy the spell 'Find Person' for 80 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Shalmar sells Light (line 150): refused with 99 gold
+test Shalmar sells Light (line 174): refused with 99 gold
 player vocation="sorcerer" premium=yes level=1 maglevel=0 gold=99
 say hi
 say "light"
@@ -723,7 +723,7 @@ expect "Do you want to buy the spell 'Light' for 100 gold?"
 say yes
 expect "You need more money."
 
-test Shalmar sells Light (line 150): taught at level 1, magic level 0
+test Shalmar sells Light (line 174): taught at level 1, magic level 0
 player vocation="sorcerer" premium=yes level=1 maglevel=0 gold=100
 say hi
 say "light"
@@ -731,7 +731,7 @@ expect "Do you want to buy the spell 'Light' for 100 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Shalmar sells Light Healing (line 151): refused at magic level 0
+test Shalmar sells Light Healing (line 175): refused at magic level 0
 player vocation="sorcerer" premium=yes level=1 maglevel=0 gold=170
 say hi
 say "light healing"
@@ -739,7 +739,7 @@ expect "Do you want to buy the spell 'Light Healing' for 170 gold?"
 say yes
 expect "You have to be magic level 1 to learn this spell."
 
-test Shalmar sells Light Healing (line 151): refused with 169 gold
+test Shalmar sells Light Healing (line 175): refused with 169 gold
 player vocation="sorcerer" premium=yes level=1 maglevel=1 gold=169
 say hi
 say "light healing"
@@ -747,7 +747,7 @@ expect "Do you want to buy the spell 'Light Healing' for 170 gold?"
 say yes
 expect "You need more money."
 
-test Shalmar sells Light Healing (line 151): taught at level 1, magic level 1
+test Shalmar sells Light Healing (line 175): taught at level 1, magic level 1
 player vocation="sorcerer" premium=yes level=1 maglevel=1 gold=170
 say hi
 say "light healing"
@@ -755,7 +755,7 @@ expect "Do you want to buy the spell 'Light Healing' for 170 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Shalmar sells Light Magic Missile (line 152): refused at magic level 0
+test Shalmar sells Light Magic Missile (line 176): refused at magic level 0
 player vocation="sorcerer" premium=yes level=1 maglevel=0 gold=500
 say hi
 say "light missile"
@@ -763,7 +763,7 @@ expect "Do you want to buy the spell 'Light Magic Missile' for 500 gold?"
 say yes
 expect "You have to be magic level 1 to learn this spell."
 
-test Shalmar sells Light Magic Missile (line 152): refused with 499 gold
+test Shalmar sells Light Magic Missile (line 176): refused with 499 gold
 player vocation="sorcerer" premium=yes level=1 maglevel=1 gold=499
 say hi
 say "light missile"
@@ -771,7 +771,7 @@ expect "Do you want to buy the spell 'Light Magic Missile' for 500 gold?"
 say yes
 expect "You need more money."
 
-test Shalmar sells Light Magic Missile (line 152): taught at level 1, magic level 1
+test Shalmar sells Light Magic Missile (line 176): taught at level 1, magic level 1
 player vocation="sorcerer" premium=yes level=1 maglevel=1 gold=500
 say hi
 say "light missile"
@@ -779,7 +779,7 @@ expect "Do you want to buy the spell 'Light Magic Missile' for 500 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Shalmar sells Antidote (line 153): refused at magic level 1
+test Shalmar sells Antidote (line 177): refused at magic level 1
 player vocation="sorcerer" premium=yes level=1 maglevel=1 gold=150
 say hi
 say "antidote"
@@ -787,7 +787,7 @@ expect "Do you want to buy the spell 'Antidote' for 150 gold?"
 say yes
 expect "You have to be magic level 2 to learn this spell."
 
-test Shalmar sells Antidote (line 153): refused with 149 gold
+test Shalmar sells Antidote (line 177): refused with 149 gold
 player vocation="sorcerer" premium=yes level=1 maglevel=2 gold=149
 say hi
 say "antidote"
@@ -795,7 +795,7 @@ expect "Do you want to buy the spell 'Antidote' for 150 gold?"
 say yes
 expect "You need more money."
 
-test Shalmar sells Antidote (line 153): taught at level 1, magic level 2
+test Shalmar sells Antidote (line 177): taught at level 1, magic level 2
 player vocation="sorcerer" premium=yes level=1 maglevel=2 gold=150
 say hi
 say "antidote"
@@ -803,7 +803,7 @@ expect "Do you want to buy the spell 'Antidote' for 150 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Shalmar sells Intense Healing (line 154): refused at magic level 1
+test Shalmar sells Intense Healing (line 178): refused at magic level 1
 player vocation="sorcerer" premium=yes level=1 maglevel=1 gold=350
 say hi
 say "intense healing"
@@ -811,7 +811,7 @@ expect "Do you want to buy the spell 'Intense Healing' for 350 gold?"
 say yes
 expect "You have to be magic level 2 to learn this spell."
 
-test Shalmar sells Intense Healing (line 154): refused with 349 gold
+test Shalmar sells Intense Healing (line 178): refused with 349 gold
 player vocation="sorcerer" premium=yes level=1 maglevel=2 gold=349
 say hi
 say "intense healing"
@@ -819,7 +819,7 @@ expect "Do you want to buy the spell 'Intense Healing' for 350 gold?"
 say yes
 expect "You need more money."
 
-test Shalmar sells Intense Healing (line 154): taught at level 1, magic level 2
+test Shalmar sells Intense Healing (line 178): taught at level 1, magic level 2
 player vocation="sorcerer" premium=yes level=1 maglevel=2 gold=350
 say hi
 say "intense healing"
@@ -827,7 +827,7 @@ expect "Do you want to buy the spell 'Intense Healing' for 350 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Shalmar sells Poison Field (line 155): refused at magic level 1
+test Shalmar sells Poison Field (line 179): refused at magic level 1
 player vocation="sorcerer" premium=yes level=1 maglevel=1 gold=300
 say hi
 say "poison field"
@@ -835,7 +835,7 @@ expect "Do you want to buy the spell 'Poison Field' for 300 gold?"
 say yes
 expect "You have to be magic level 2 to learn this spell."
 
-test Shalmar sells Poison Field (line 155): refused with 299 gold
+test Shalmar sells Poison Field (line 179): refused with 299 gold
 player vocation="sorcerer" premium=yes level=1 maglevel=2 gold=299
 say hi
 say "poison field"
@@ -843,7 +843,7 @@ expect "Do you want to buy the spell 'Poison Field' for 300 gold?"
 say yes
 expect "You need more money."
 
-test Shalmar sells Poison Field (line 155): taught at level 1, magic level 2
+test Shalmar sells Poison Field (line 179): taught at level 1, magic level 2
 player vocation="sorcerer" premium=yes level=1 maglevel=2 gold=300
 say hi
 say "poison field"
@@ -851,7 +851,7 @@ expect "Do you want to buy the spell 'Poison Field' for 300 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Shalmar sells Great Light (line 156): refused at magic level 2
+test Shalmar sells Great Light (line 180): refused at magic level 2
 player vocation="sorcerer" premium=yes level=1 maglevel=2 gold=500
 say hi
 say "great light"
@@ -859,7 +859,7 @@ expect "Do you want to buy the spell 'Great Light' for 500 gold?"
 say yes
 expect "You have to be magic level 3 to learn this spell."
 
-test Shalmar sells Great Light (line 156): refused with 499 gold
+test Shalmar sells Great Light (line 180): refused with 499 gold
 player vocation="sorcerer" premium=yes level=1 maglevel=3 gold=499
 say hi
 say "great light"
@@ -867,7 +867,7 @@ expect "Do you want to buy the spell 'Great Light' for 500 gold?"
 say yes
 expect "You need more money."
 
-test Shalmar sells Great Light (line 156): taught at level 1, magic level 3
+test Shalmar sells Great Light (line 180): taught at level 1, magic level 3
 player vocation="sorcerer" premium=yes level=1 maglevel=3 gold=500
 say hi
 say "great light"
@@ -875,7 +875,7 @@ expect "Do you want to buy the spell 'Great Light' for 500 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Shalmar sells Fire Field (line 157): refused at magic level 2
+test Shalmar sells Fire Field (line 181): refused at magic level 2
 player vocation="sorcerer" premium=yes level=1 maglevel=2 gold=500
 say hi
 say "fire field"
@@ -883,7 +883,7 @@ expect "Do you want to buy the spell 'Fire Field' for 500 gold?"
 say yes
 expect "You have to be magic level 3 to learn this spell."
 
-test Shalmar sells Fire Field (line 157): refused with 499 gold
+test Shalmar sells Fire Field (line 181): refused with 499 gold
 player vocation="sorcerer" premium=yes level=1 maglevel=3 gold=499
 say hi
 say "fire field"
@@ -891,7 +891,7 @@ expect "Do you want to buy the spell 'Fire Field' for 500 gold?"
 say yes
 expect "You need more money."
 
-test Shalmar sells Fire Field (line 157): taught at level 1, magic level 3
+test Shalmar sells Fire Field (line 181): taught at level 1, magic level 3
 player vocation="sorcerer" premium=yes level=1 maglevel=3 gold=500
 say hi
 say "fire field"
@@ -899,7 +899,7 @@ expect "Do you want to buy the spell 'Fire Field' for 500 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Shalmar sells Heavy Magic Missile (line 158): refused at magic level 2
+test Shalmar sells Heavy Magic Missile (line 182): refused at magic level 2
 player vocation="sorcerer" premium=yes level=1 maglevel=2 gold=1500
 say hi
 say "heavy missile"
@@ -907,7 +907,7 @@ expect "Do you want to buy the spell 'Heavy Magic Missile' for 1500 gold?"
 say yes
 expect "You have to be magic level 3 to learn this spell."
 
-test Shalmar sells Heavy Magic Missile (line 158): refused with 1499 gold
+test Shalmar sells Heavy Magic Missile (line 182): refused with 1499 gold
 player vocation="sorcerer" premium=yes level=1 maglevel=3 gold=1499
 say hi
 say "heavy missile"
@@ -915,7 +915,7 @@ expect "Do you want to buy the spell 'Heavy Magic Missile' for 1500 gold?"
 say yes
 expect "You need more money."
 
-test Shalmar sells Heavy Magic Missile (line 158): taught at level 1, magic level 3
+test Shalmar sells Heavy Magic Missile (line 182): taught at level 1, magic level 3
 player vocation="sorcerer" premium=yes level=1 maglevel=3 gold=1500
 say hi
 say "heavy missile"
@@ -923,7 +923,7 @@ expect "Do you want to buy the spell 'Heavy Magic Missile' for 1500 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Shalmar sells Magic Shield (line 159): refused at magic level 3
+test Shalmar sells Magic Shield (line 183): refused at magic level 3
 player vocation="sorcerer" premium=yes level=1 maglevel=3 gold=450
 say hi
 say "magic shield"
@@ -931,7 +931,7 @@ expect "Do you want to buy the spell 'Magic Shield' for 450 gold?"
 say yes
 expect "You have to be magic level 4 to learn this spell."
 
-test Shalmar sells Magic Shield (line 159): refused with 449 gold
+test Shalmar sells Magic Shield (line 183): refused with 449 gold
 player vocation="sorcerer" premium=yes level=1 maglevel=4 gold=449
 say hi
 say "magic shield"
@@ -939,7 +939,7 @@ expect "Do you want to buy the spell 'Magic Shield' for 450 gold?"
 say yes
 expect "You need more money."
 
-test Shalmar sells Magic Shield (line 159): taught at level 1, magic level 4
+test Shalmar sells Magic Shield (line 183): taught at level 1, magic level 4
 player vocation="sorcerer" premium=yes level=1 maglevel=4 gold=450
 say hi
 say "magic shield"
@@ -947,7 +947,7 @@ expect "Do you want to buy the spell 'Magic Shield' for 450 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Shalmar sells Fireball (line 160): refused at magic level 4
+test Shalmar sells Fireball (line 184): refused at magic level 4
 player vocation="sorcerer" premium=yes level=1 maglevel=4 gold=800
 say hi
 say "fireball"
@@ -955,7 +955,7 @@ expect "Do you want to buy the spell 'Fireball' for 800 gold?"
 say yes
 expect "You have to be magic level 5 to learn this spell."
 
-test Shalmar sells Fireball (line 160): refused with 799 gold
+test Shalmar sells Fireball (line 184): refused with 799 gold
 player vocation="sorcerer" premium=yes level=1 maglevel=5 gold=799
 say hi
 say "fireball"
@@ -963,7 +963,7 @@ expect "Do you want to buy the spell 'Fireball' for 800 gold?"
 say yes
 expect "You need more money."
 
-test Shalmar sells Fireball (line 160): taught at level 1, magic level 5
+test Shalmar sells Fireball (line 184): taught at level 1, magic level 5
 player vocation="sorcerer" premium=yes level=1 maglevel=5 gold=800
 say hi
 say "fireball"
@@ -971,7 +971,7 @@ expect "Do you want to buy the spell 'Fireball' for 800 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Shalmar sells Energy Field (line 161): refused at magic level 4
+test Shalmar sells Energy Field (line 185): refused at magic level 4
 player vocation="sorcerer" premium=yes level=1 maglevel=4 gold=700
 say hi
 say "energy field"
@@ -979,7 +979,7 @@ expect "Do you want to buy the spell 'Energy Field' for 700 gold?"
 say yes
 expect "You have to be magic level 5 to learn this spell."
 
-test Shalmar sells Energy Field (line 161): refused with 699 gold
+test Shalmar sells Energy Field (line 185): refused with 699 gold
 player vocation="sorcerer" premium=yes level=1 maglevel=5 gold=699
 say hi
 say "energy field"
@@ -987,7 +987,7 @@ expect "Do you want to buy the spell 'Energy Field' for 700 gold?"
 say yes
 expect "You need more money."
 
-test Shalmar sells Energy Field (line 161): taught at level 1, magic level 5
+test Shalmar sells Energy Field (line 185): taught at level 1, magic level 5
 player vocation="sorcerer" premium=yes level=1 maglevel=5 gold=700
 say hi
 say "energy field"
@@ -995,7 +995,7 @@ expect "Do you want to buy the spell 'Energy Field' for 700 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Shalmar sells Destroy Field (line 162): refused at magic level 5
+test Shalmar sells Destroy Field (line 186): refused at magic level 5
 player vocation="sorcerer" premium=yes level=1 maglevel=5 gold=700
 say hi
 say "destroy field"
@@ -1003,7 +1003,7 @@ expect "Do you want to buy the spell 'Destroy Field' for 700 gold?"
 say yes
 expect "You have to be magic level 6 to learn this spell."
 
-test Shalmar sells Destroy Field (line 162): refused with 699 gold
+test Shalmar sells Destroy Field (line 186): refused with 699 gold
 player vocation="sorcerer" premium=yes level=1 maglevel=6 gold=699
 say hi
 say "destroy field"
@@ -1011,7 +1011,7 @@ expect "Do you want to buy the spell 'Destroy Field' for 700 gold?"
 say yes
 expect "You need more money."
 
-test Shalmar sells Destroy Field (line 162): taught at level 1, magic level 6
+test Shalmar sells Destroy Field (line 186): taught at level 1, magic level 6
 player vocation="sorcerer" premium=yes level=1 maglevel=6 gold=700
 say hi
 say "destroy field"
@@ -1019,7 +1019,7 @@ expect "Do you want to buy the spell 'Destroy Field' for 700 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Shalmar sells Fire Wave (line 163): refused at magic level 6
+test Shalmar sells Fire Wave (line 187): refused at magic level 6
 player vocation="sorcerer" premium=yes level=1 maglevel=6 gold=850
 say hi
 say "fire wave"
@@ -1027,7 +1027,7 @@ expect "Do you want to buy the spell 'Fire Wave' for 850 gold?"
 say yes
 expect "You have to be magic level 7 to learn this spell."
 
-test Shalmar sells Fire Wave (line 163): refused with 849 gold
+test Shalmar sells Fire Wave (line 187): refused with 849 gold
 player vocation="sorcerer" premium=yes level=1 maglevel=7 gold=849
 say hi
 say "fire wave"
@@ -1035,7 +1035,7 @@ expect "Do you want to buy the spell 'Fire Wave' for 850 gold?"
 say yes
 expect "You need more money."
 
-test Shalmar sells Fire Wave (line 163): taught at level 1, magic level 7
+test Shalmar sells Fire Wave (line 187): taught at level 1, magic level 7
 player vocation="sorcerer" premium=yes level=1 maglevel=7 gold=850
 say hi
 say "fire wave"
@@ -1043,7 +1043,7 @@ expect "Do you want to buy the spell 'Fire Wave' for 850 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Shalmar sells Ultimate Healing (line 164): refused at magic level 7
+test Shalmar sells Ultimate Healing (line 188): refused at magic level 7
 player vocation="sorcerer" premium=yes level=1 maglevel=7 gold=1000
 say hi
 say "ultimate healing"
@@ -1051,7 +1051,7 @@ expect "Do you want to buy the spell 'Ultimate Healing' for 1000 gold?"
 say yes
 expect "You have to be magic level 8 to learn this spell."
 
-test Shalmar sells Ultimate Healing (line 164): refused with 999 gold
+test Shalmar sells Ultimate Healing (line 188): refused with 999 gold
 player vocation="sorcerer" premium=yes level=1 maglevel=8 gold=999
 say hi
 say "ultimate healing"
@@ -1059,7 +1059,7 @@ expect "Do you want to buy the spell 'Ultimate Healing' for 1000 gold?"
 say yes
 expect "You need more money."
 
-test Shalmar sells Ultimate Healing (line 164): taught at level 1, magic level 8
+test Shalmar sells Ultimate Healing (line 188): taught at level 1, magic level 8
 player vocation="sorcerer" premium=yes level=1 maglevel=8 gold=1000
 say hi
 say "ultimate healing"
@@ -1067,7 +1067,7 @@ expect "Do you want to buy the spell 'Ultimate Healing' for 1000 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Shalmar sells Great Fireball (line 165): refused at magic level 8
+test Shalmar sells Great Fireball (line 189): refused at magic level 8
 player vocation="sorcerer" premium=yes level=1 maglevel=8 gold=1200
 say hi
 say "great fireball"
@@ -1075,7 +1075,7 @@ expect "Do you want to buy the spell 'Great Fireball' for 1200 gold?"
 say yes
 expect "You have to be magic level 9 to learn this spell."
 
-test Shalmar sells Great Fireball (line 165): refused with 1199 gold
+test Shalmar sells Great Fireball (line 189): refused with 1199 gold
 player vocation="sorcerer" premium=yes level=1 maglevel=9 gold=1199
 say hi
 say "great fireball"
@@ -1083,7 +1083,7 @@ expect "Do you want to buy the spell 'Great Fireball' for 1200 gold?"
 say yes
 expect "You need more money."
 
-test Shalmar sells Great Fireball (line 165): taught at level 1, magic level 9
+test Shalmar sells Great Fireball (line 189): taught at level 1, magic level 9
 player vocation="sorcerer" premium=yes level=1 maglevel=9 gold=1200
 say hi
 say "great fireball"
@@ -1091,7 +1091,7 @@ expect "Do you want to buy the spell 'Great Fireball' for 1200 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Shalmar sells Firebomb (line 166): refused at magic level 8
+test Shalmar sells Firebomb (line 190): refused at magic level 8
 player vocation="sorcerer" premium=yes level=1 maglevel=8 gold=1500
 say hi
 say "fire bomb"
@@ -1099,7 +1099,7 @@ expect "Do you want to buy the spell 'Fire Bomb' for 1500 gold?"
 say yes
 expect "You have to be magic level 9 to learn this spell."
 
-test Shalmar sells Firebomb (line 166): refused with 1499 gold
+test Shalmar sells Firebomb (line 190): refused with 1499 gold
 player vocation="sorcerer" premium=yes level=1 maglevel=9 gold=1499
 say hi
 say "fire bomb"
@@ -1107,7 +1107,7 @@ expect "Do you want to buy the spell 'Fire Bomb' for 1500 gold?"
 say yes
 expect "You need more money."
 
-test Shalmar sells Firebomb (line 166): taught at level 1, magic level 9
+test Shalmar sells Firebomb (line 190): taught at level 1, magic level 9
 player vocation="sorcerer" premium=yes level=1 maglevel=9 gold=1500
 say hi
 say "fire bomb"
@@ -1115,7 +1115,7 @@ expect "Do you want to buy the spell 'Fire Bomb' for 1500 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Shalmar sells Energy Beam (line 167): refused at magic level 9
+test Shalmar sells Energy Beam (line 191): refused at magic level 9
 player vocation="sorcerer" premium=yes level=1 maglevel=9 gold=1000
 say hi
 say "energy beam"
@@ -1123,7 +1123,7 @@ expect "Do you want to buy the spell 'Energy Beam' for 1000 gold?"
 say yes
 expect "You have to be magic level 10 to learn this spell."
 
-test Shalmar sells Energy Beam (line 167): refused with 999 gold
+test Shalmar sells Energy Beam (line 191): refused with 999 gold
 player vocation="sorcerer" premium=yes level=1 maglevel=10 gold=999
 say hi
 say "energy beam"
@@ -1131,7 +1131,7 @@ expect "Do you want to buy the spell 'Energy Beam' for 1000 gold?"
 say yes
 expect "You need more money."
 
-test Shalmar sells Energy Beam (line 167): taught at level 1, magic level 10
+test Shalmar sells Energy Beam (line 191): taught at level 1, magic level 10
 player vocation="sorcerer" premium=yes level=1 maglevel=10 gold=1000
 say hi
 say "energy beam"
@@ -1139,7 +1139,7 @@ expect "Do you want to buy the spell 'Energy Beam' for 1000 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Shalmar sells Creature Illusion (line 168): refused at magic level 9
+test Shalmar sells Creature Illusion (line 192): refused at magic level 9
 player vocation="sorcerer" premium=yes level=1 maglevel=9 gold=1000
 say hi
 say "creature illusion"
@@ -1147,7 +1147,7 @@ expect "Do you want to buy the spell 'Creature Illusion' for 1000 gold?"
 say yes
 expect "You have to be magic level 10 to learn this spell."
 
-test Shalmar sells Creature Illusion (line 168): refused with 999 gold
+test Shalmar sells Creature Illusion (line 192): refused with 999 gold
 player vocation="sorcerer" premium=yes level=1 maglevel=10 gold=999
 say hi
 say "creature illusion"
@@ -1155,7 +1155,7 @@ expect "Do you want to buy the spell 'Creature Illusion' for 1000 gold?"
 say yes
 expect "You need more money."
 
-test Shalmar sells Creature Illusion (line 168): taught at level 1, magic level 10
+test Shalmar sells Creature Illusion (line 192): taught at level 1, magic level 10
 player vocation="sorcerer" premium=yes level=1 maglevel=10 gold=1000
 say hi
 say "creature illusion"
@@ -1163,7 +1163,7 @@ expect "Do you want to buy the spell 'Creature Illusion' for 1000 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Shalmar sells Poison Wall (line 169): refused at magic level 10
+test Shalmar sells Poison Wall (line 193): refused at magic level 10
 player vocation="sorcerer" premium=yes level=1 maglevel=10 gold=1600
 say hi
 say "poison wall"
@@ -1171,7 +1171,7 @@ expect "Do you want to buy the spell 'Poison Wall' for 1600 gold?"
 say yes
 expect "You have to be magic level 11 to learn this spell."
 
-test Shalmar sells Poison Wall (line 169): refused with 1599 gold
+test Shalmar sells Poison Wall (line 193): refused with 1599 gold
 player vocation="sorcerer" premium=yes level=1 maglevel=11 gold=1599
 say hi
 say "poison wall"
@@ -1179,7 +1179,7 @@ expect "Do you want to buy the spell 'Poison Wall' for 1600 gold?"
 say yes
 expect "You need more money."
 
-test Shalmar sells Poison Wall (line 169): taught at level 1, magic level 11
+test Shalmar sells Poison Wall (line 193): taught at level 1, magic level 11
 player vocation="sorcerer" premium=yes level=1 maglevel=11 gold=1600
 say hi
 say "poison wall"
@@ -1187,7 +1187,7 @@ expect "Do you want to buy the spell 'Poison Wall' for 1600 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Shalmar sells Explosion (line 170): refused at magic level 11
+test Shalmar sells Explosion (line 194): refused at magic level 11
 player vocation="sorcerer" premium=yes level=1 maglevel=11 gold=1800
 say hi
 say "explosion"
@@ -1195,7 +1195,7 @@ expect "Do you want to buy the spell 'Explosion' for 1800 gold?"
 say yes
 expect "You have to be magic level 12 to learn this spell."
 
-test Shalmar sells Explosion (line 170): refused with 1799 gold
+test Shalmar sells Explosion (line 194): refused with 1799 gold
 player vocation="sorcerer" premium=yes level=1 maglevel=12 gold=1799
 say hi
 say "explosion"
@@ -1203,7 +1203,7 @@ expect "Do you want to buy the spell 'Explosion' for 1800 gold?"
 say yes
 expect "You need more money."
 
-test Shalmar sells Explosion (line 170): taught at level 1, magic level 12
+test Shalmar sells Explosion (line 194): taught at level 1, magic level 12
 player vocation="sorcerer" premium=yes level=1 maglevel=12 gold=1800
 say hi
 say "explosion"
@@ -1211,7 +1211,7 @@ expect "Do you want to buy the spell 'Explosion' for 1800 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Shalmar sells Fire Wall (line 171): refused at magic level 12
+test Shalmar sells Fire Wall (line 195): refused at magic level 12
 player vocation="sorcerer" premium=yes level=1 maglevel=12 gold=2000
 say hi
 say "fire wall"
@@ -1219,7 +1219,7 @@ expect "Do you want to buy the spell 'Fire Wall' for 2000 gold?"
 say yes
 expect "You have to be magic level 13 to learn this spell."
 
-test Shalmar sells Fire Wall (line 171): refused with 1999 gold
+test Shalmar sells Fire Wall (line 195): refused with 1999 gold
 player vocation="sorcerer" premium=yes level=1 maglevel=13 gold=1999
 say hi
 say "fire wall"
@@ -1227,7 +1227,7 @@ expect "Do you want to buy the spell 'Fire Wall' for 2000 gold?"
 say yes
 expect "You need more money."
 
-test Shalmar sells Fire Wall (line 171): taught at level 1, magic level 13
+test Shalmar sells Fire Wall (line 195): taught at level 1, magic level 13
 player vocation="sorcerer" premium=yes level=1 maglevel=13 gold=2000
 say hi
 say "fire wall"
@@ -1235,7 +1235,7 @@ expect "Do you want to buy the spell 'Fire Wall' for 2000 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Shalmar sells Great Energy Beam (line 172): refused at magic level 13
+test Shalmar sells Great Energy Beam (line 196): refused at magic level 13
 player vocation="sorcerer" premium=yes level=1 maglevel=13 gold=1800
 say hi
 say "great energy beam"
@@ -1243,7 +1243,7 @@ expect "Do you want to buy the spell 'Great Energy Beam' for 1800 gold?"
 say yes
 expect "You have to be magic level 14 to learn this spell."
 
-test Shalmar sells Great Energy Beam (line 172): refused with 1799 gold
+test Shalmar sells Great Energy Beam (line 196): refused with 1799 gold
 player vocation="sorcerer" premium=yes level=1 maglevel=14 gold=1799
 say hi
 say "great energy beam"
@@ -1251,7 +1251,7 @@ expect "Do you want to buy the spell 'Great Energy Beam' for 1800 gold?"
 say yes
 expect "You need more money."
 
-test Shalmar sells Great Energy Beam (line 172): taught at level 1, magic level 14
+test Shalmar sells Great Energy Beam (line 196): taught at level 1, magic level 14
 player vocation="sorcerer" premium=yes level=1 maglevel=14 gold=1800
 say hi
 say "great energy beam"
@@ -1259,7 +1259,7 @@ expect "Do you want to buy the spell 'Great Energy Beam' for 1800 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Shalmar sells Invisibility (line 173): refused at magic level 14
+test Shalmar sells Invisibility (line 197): refused at magic level 14
 player vocation="sorcerer" premium=yes level=1 maglevel=14 gold=2000
 say hi
 say "invisible"
@@ -1267,7 +1267,7 @@ expect "Do you want to buy the spell 'Invisible' for 2000 gold?"
 say yes
 expect "You have to be magic level 15 to learn this spell."
 
-test Shalmar sells Invisibility (line 173): refused with 1999 gold
+test Shalmar sells Invisibility (line 197): refused with 1999 gold
 player vocation="sorcerer" premium=yes level=1 maglevel=15 gold=1999
 say hi
 say "invisible"
@@ -1275,7 +1275,7 @@ expect "Do you want to buy the spell 'Invisible' for 2000 gold?"
 say yes
 expect "You need more money."
 
-test Shalmar sells Invisibility (line 173): taught at level 1, magic level 15
+test Shalmar sells Invisibility (line 197): taught at level 1, magic level 15
 player vocation="sorcerer" premium=yes level=1 maglevel=15 gold=2000
 say hi
 say "invisible"
@@ -1283,7 +1283,7 @@ expect "Do you want to buy the spell 'Invisible' for 2000 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Shalmar sells Summon Creature (line 174): refused at magic level 15
+test Shalmar sells Summon Creature (line 198): refused at magic level 15
 player vocation="sorcerer" premium=yes level=1 maglevel=15 gold=2000
 say hi
 say "summon creature"
@@ -1291,7 +1291,7 @@ expect "Do you want to buy the spell 'Summon Creature' for 2000 gold?"
 say yes
 expect "You have to be magic level 16 to learn this spell."
 
-test Shalmar sells Summon Creature (line 174): refused with 1999 gold
+test Shalmar sells Summon Creature (line 198): refused with 1999 gold
 player vocation="sorcerer" premium=yes level=1 maglevel=16 gold=1999
 say hi
 say "summon creature"
@@ -1299,7 +1299,7 @@ expect "Do you want to buy the spell 'Summon Creature' for 2000 gold?"
 say yes
 expect "You need more money."
 
-test Shalmar sells Summon Creature (line 174): taught at level 1, magic level 16
+test Shalmar sells Summon Creature (line 198): taught at level 1, magic level 16
 player vocation="sorcerer" premium=yes level=1 maglevel=16 gold=2000
 say hi
 say "summon creature"
@@ -1307,7 +1307,7 @@ expect "Do you want to buy the spell 'Summon Creature' for 2000 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Shalmar sells Energy Wall (line 175): refused at magic level 17
+test Shalmar sells Energy Wall (line 199): refused at magic level 17
 player vocation="sorcerer" premium=yes level=1 maglevel=17 gold=2500
 say hi
 say "energy wall"
@@ -1315,7 +1315,7 @@ expect "Do you want to buy the spell 'Energy Wall' for 2500 gold?"
 say yes
 expect "You have to be magic level 18 to learn this spell."
 
-test Shalmar sells Energy Wall (line 175): refused with 2499 gold
+test Shalmar sells Energy Wall (line 199): refused with 2499 gold
 player vocation="sorcerer" premium=yes level=1 maglevel=18 gold=2499
 say hi
 say "energy wall"
@@ -1323,7 +1323,7 @@ expect "Do you want to buy the spell 'Energy Wall' for 2500 gold?"
 say yes
 expect "You need more money."
 
-test Shalmar sells Energy Wall (line 175): taught at level 1, magic level 18
+test Shalmar sells Energy Wall (line 199): taught at level 1, magic level 18
 player vocation="sorcerer" premium=yes level=1 maglevel=18 gold=2500
 say hi
 say "energy wall"
@@ -1331,7 +1331,7 @@ expect "Do you want to buy the spell 'Energy Wall' for 2500 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Shalmar sells Energy Wave (line 176): refused at magic level 19
+test Shalmar sells Energy Wave (line 200): refused at magic level 19
 player vocation="sorcerer" premium=yes level=1 maglevel=19 gold=2500
 say hi
 say "energy wave"
@@ -1339,7 +1339,7 @@ expect "Do you want to buy the spell 'Energy Wave' for 2500 gold?"
 say yes
 expect "You have to be magic level 20 to learn this spell."
 
-test Shalmar sells Energy Wave (line 176): refused with 2499 gold
+test Shalmar sells Energy Wave (line 200): refused with 2499 gold
 player vocation="sorcerer" premium=yes level=1 maglevel=20 gold=2499
 say hi
 say "energy wave"
@@ -1347,7 +1347,7 @@ expect "Do you want to buy the spell 'Energy Wave' for 2500 gold?"
 say yes
 expect "You need more money."
 
-test Shalmar sells Energy Wave (line 176): taught at level 1, magic level 20
+test Shalmar sells Energy Wave (line 200): taught at level 1, magic level 20
 player vocation="sorcerer" premium=yes level=1 maglevel=20 gold=2500
 say hi
 say "energy wave"
@@ -1355,7 +1355,7 @@ expect "Do you want to buy the spell 'Energy Wave' for 2500 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Shalmar sells Sudden Death (line 177): refused at magic level 24
+test Shalmar sells Sudden Death (line 201): refused at magic level 24
 player vocation="sorcerer" premium=yes level=1 maglevel=24 gold=3000
 say hi
 say "sudden death"
@@ -1363,7 +1363,7 @@ expect "Do you want to buy the spell 'Sudden Death' for 3000 gold?"
 say yes
 expect "You have to be magic level 25 to learn this spell."
 
-test Shalmar sells Sudden Death (line 177): refused with 2999 gold
+test Shalmar sells Sudden Death (line 201): refused with 2999 gold
 player vocation="sorcerer" premium=yes level=1 maglevel=25 gold=2999
 say hi
 say "sudden death"
@@ -1371,11 +1371,99 @@ expect "Do you want to buy the spell 'Sudden Death' for 3000 gold?"
 say yes
 expect "You need more money."
 
-test Shalmar sells Sudden Death (line 177): taught at level 1, magic level 25
+test Shalmar sells Sudden Death (line 201): taught at level 1, magic level 25
 player vocation="sorcerer" premium=yes level=1 maglevel=25 gold=3000
 say hi
 say "sudden death"
 expect "Do you want to buy the spell 'Sudden Death' for 3000 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
+
+test Shalmar lists spells by requirement (druid, topic 2)
+player vocation="druid" premium=yes
+say hi
+say spell
+expect "I can teach you rune spells and instant spells. What kind of spell do you wish to learn? You can also tell me for which magic level you would like to learn a spell, if you prefer that."
+say 0
+expect "For magic level 0 I have 'Find Person', 'Light' and 'Food'."
+say 1
+expect "For magic level 1 I have 'Light Healing' and 'Light Magic Missile'."
+say 2
+expect "For magic level 2 I have 'Antidote', 'Intense Healing' and 'Poison Field'."
+say 3
+expect "For magic level 3 I have 'Great Light', 'Fire Field' and 'Heavy Magic Missile'."
+say 4
+expect "For magic level 4 I have 'Magic Shield' and 'Intense Healing Rune'."
+say 5
+expect "For magic level 5 I have 'Antidote Rune', 'Fireball' and 'Energy Field'."
+say 6
+expect "For magic level 6 I have 'Destroy Field'."
+say 8
+expect "For magic level 8 I have 'Ultimate Healing'."
+say 9
+expect "For magic level 9 I have 'Great Fireball' and 'Firebomb'."
+say 10
+expect "For magic level 10 I have 'Convince Creature' and 'Creature Illusion'."
+say 11
+expect "For magic level 11 I have 'Ultimate Healing Rune', 'Chameleon' and 'Poison Wall'."
+say 12
+expect "For magic level 12 I have 'Explosion'."
+say 13
+expect "For magic level 13 I have 'Fire Wall'."
+say 15
+expect "For magic level 15 I have 'Invisible'."
+say 16
+expect "For magic level 16 I have 'Summon Creature'."
+say 18
+expect "For magic level 18 I have 'Energy Wall'."
+say 99
+expect "Sorry, I have only spells for magic level 0 to 6, 8 to 13, 15, 16 and 18."
+
+test Shalmar lists spells by requirement (sorcerer, topic 3)
+player vocation="sorcerer" premium=yes
+say hi
+say spell
+expect "I can teach you rune spells and instant spells. What kind of spell do you wish to learn? You can also tell me for which magic level you would like to learn a spell, if you prefer that."
+say 0
+expect "For magic level 0 I have 'Find Person' and 'Light'."
+say 1
+expect "For magic level 1 I have 'Light Healing' and 'Light Magic Missile'."
+say 2
+expect "For magic level 2 I have 'Antidote', 'Intense Healing' and 'Poison Field'."
+say 3
+expect "For magic level 3 I have 'Great Light', 'Fire Field' and 'Heavy Magic Missile'."
+say 4
+expect "For magic level 4 I have 'Magic Shield'."
+say 5
+expect "For magic level 5 I have 'Fireball' and 'Energy Field'."
+say 6
+expect "For magic level 6 I have 'Destroy Field'."
+say 7
+expect "For magic level 7 I have 'Fire Wave'."
+say 8
+expect "For magic level 8 I have 'Ultimate Healing'."
+say 9
+expect "For magic level 9 I have 'Great Fireball' and 'Firebomb'."
+say 10
+expect "For magic level 10 I have 'Energy Beam' and 'Creature Illusion'."
+say 11
+expect "For magic level 11 I have 'Poison Wall'."
+say 12
+expect "For magic level 12 I have 'Explosion'."
+say 13
+expect "For magic level 13 I have 'Fire Wall'."
+say 14
+expect "For magic level 14 I have 'Great Energy Beam'."
+say 15
+expect "For magic level 15 I have 'Invisible'."
+say 16
+expect "For magic level 16 I have 'Summon Creature'."
+say 18
+expect "For magic level 18 I have 'Energy Wall'."
+say 20
+expect "For magic level 20 I have 'Energy Wave'."
+say 25
+expect "For magic level 25 I have 'Sudden Death'."
+say 99
+expect "Hmm, I have no spells for this magic level, but for many magic levels from 0 to 25."
 

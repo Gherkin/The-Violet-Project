@@ -3,7 +3,7 @@
 
 npc Chatterbone
 
-test Chatterbone sells Find Person (line 60): refused with 79 gold
+test Chatterbone sells Find Person (line 63): refused with 79 gold
 player vocation="sorcerer" premium=yes level=1 maglevel=0 gold=79
 say hi
 say "find person"
@@ -11,7 +11,7 @@ expect "... You want 'Find Person' for 80 gold?"
 say yes
 expect "... More money."
 
-test Chatterbone sells Find Person (line 60): taught at level 1, magic level 0
+test Chatterbone sells Find Person (line 63): taught at level 1, magic level 0
 player vocation="sorcerer" premium=yes level=1 maglevel=0 gold=80
 say hi
 say "find person"
@@ -19,7 +19,7 @@ expect "... You want 'Find Person' for 80 gold?"
 say yes
 expect "... Here..."
 
-test Chatterbone sells Light (line 61): refused with 99 gold
+test Chatterbone sells Light (line 64): refused with 99 gold
 player vocation="sorcerer" premium=yes level=1 maglevel=0 gold=99
 say hi
 say "light"
@@ -27,7 +27,7 @@ expect "... You want 'Light' for 100 gold?"
 say yes
 expect "... More money."
 
-test Chatterbone sells Light (line 61): taught at level 1, magic level 0
+test Chatterbone sells Light (line 64): taught at level 1, magic level 0
 player vocation="sorcerer" premium=yes level=1 maglevel=0 gold=100
 say hi
 say "light"
@@ -35,7 +35,7 @@ expect "... You want 'Light' for 100 gold?"
 say yes
 expect "... Here..."
 
-test Chatterbone sells Light Healing (line 62): refused at magic level 0
+test Chatterbone sells Light Healing (line 65): refused at magic level 0
 player vocation="sorcerer" premium=yes level=1 maglevel=0 gold=170
 say hi
 say "light healing"
@@ -43,7 +43,7 @@ expect "... You want 'Light Healing' for 170 gold?"
 say yes
 expect "... not magic level 1..."
 
-test Chatterbone sells Light Healing (line 62): refused with 169 gold
+test Chatterbone sells Light Healing (line 65): refused with 169 gold
 player vocation="sorcerer" premium=yes level=1 maglevel=1 gold=169
 say hi
 say "light healing"
@@ -51,7 +51,7 @@ expect "... You want 'Light Healing' for 170 gold?"
 say yes
 expect "... More money."
 
-test Chatterbone sells Light Healing (line 62): taught at level 1, magic level 1
+test Chatterbone sells Light Healing (line 65): taught at level 1, magic level 1
 player vocation="sorcerer" premium=yes level=1 maglevel=1 gold=170
 say hi
 say "light healing"
@@ -59,7 +59,7 @@ expect "... You want 'Light Healing' for 170 gold?"
 say yes
 expect "... Here..."
 
-test Chatterbone sells Light Magic Missile (line 63): refused at magic level 0
+test Chatterbone sells Light Magic Missile (line 66): refused at magic level 0
 player vocation="sorcerer" premium=yes level=1 maglevel=0 gold=500
 say hi
 say "light missile"
@@ -67,7 +67,7 @@ expect "... You want 'Light Magic Missile' for 500 gold?"
 say yes
 expect "... not magic level 1..."
 
-test Chatterbone sells Light Magic Missile (line 63): refused with 499 gold
+test Chatterbone sells Light Magic Missile (line 66): refused with 499 gold
 player vocation="sorcerer" premium=yes level=1 maglevel=1 gold=499
 say hi
 say "light missile"
@@ -75,7 +75,7 @@ expect "... You want 'Light Magic Missile' for 500 gold?"
 say yes
 expect "... More money."
 
-test Chatterbone sells Light Magic Missile (line 63): taught at level 1, magic level 1
+test Chatterbone sells Light Magic Missile (line 66): taught at level 1, magic level 1
 player vocation="sorcerer" premium=yes level=1 maglevel=1 gold=500
 say hi
 say "light missile"
@@ -83,7 +83,7 @@ expect "... You want 'Light Magic Missile' for 500 gold?"
 say yes
 expect "... Here..."
 
-test Chatterbone sells Antidote (line 64): refused at magic level 1
+test Chatterbone sells Antidote (line 67): refused at magic level 1
 player vocation="sorcerer" premium=yes level=1 maglevel=1 gold=150
 say hi
 say "antidote"
@@ -91,7 +91,7 @@ expect "... You want 'Antidote' for 150 gold?"
 say yes
 expect "... not magic level 2..."
 
-test Chatterbone sells Antidote (line 64): refused with 149 gold
+test Chatterbone sells Antidote (line 67): refused with 149 gold
 player vocation="sorcerer" premium=yes level=1 maglevel=2 gold=149
 say hi
 say "antidote"
@@ -99,7 +99,7 @@ expect "... You want 'Antidote' for 150 gold?"
 say yes
 expect "... More money."
 
-test Chatterbone sells Antidote (line 64): taught at level 1, magic level 2
+test Chatterbone sells Antidote (line 67): taught at level 1, magic level 2
 player vocation="sorcerer" premium=yes level=1 maglevel=2 gold=150
 say hi
 say "antidote"
@@ -107,7 +107,7 @@ expect "... You want 'Antidote' for 150 gold?"
 say yes
 expect "... Here..."
 
-test Chatterbone sells Intense Healing (line 65): refused at magic level 1
+test Chatterbone sells Intense Healing (line 68): refused at magic level 1
 player vocation="sorcerer" premium=yes level=1 maglevel=1 gold=350
 say hi
 say "intense healing"
@@ -115,7 +115,7 @@ expect "... You want 'Intense Healing' for 350 gold?"
 say yes
 expect "... not magic level 2..."
 
-test Chatterbone sells Intense Healing (line 65): refused with 349 gold
+test Chatterbone sells Intense Healing (line 68): refused with 349 gold
 player vocation="sorcerer" premium=yes level=1 maglevel=2 gold=349
 say hi
 say "intense healing"
@@ -123,7 +123,7 @@ expect "... You want 'Intense Healing' for 350 gold?"
 say yes
 expect "... More money."
 
-test Chatterbone sells Intense Healing (line 65): taught at level 1, magic level 2
+test Chatterbone sells Intense Healing (line 68): taught at level 1, magic level 2
 player vocation="sorcerer" premium=yes level=1 maglevel=2 gold=350
 say hi
 say "intense healing"
@@ -131,7 +131,7 @@ expect "... You want 'Intense Healing' for 350 gold?"
 say yes
 expect "... Here..."
 
-test Chatterbone sells Poison Field (line 66): refused at magic level 1
+test Chatterbone sells Poison Field (line 69): refused at magic level 1
 player vocation="sorcerer" premium=yes level=1 maglevel=1 gold=300
 say hi
 say "poison field"
@@ -139,7 +139,7 @@ expect "... You want 'Poison Field' for 300 gold?"
 say yes
 expect "... not magic level 2..."
 
-test Chatterbone sells Poison Field (line 66): refused with 299 gold
+test Chatterbone sells Poison Field (line 69): refused with 299 gold
 player vocation="sorcerer" premium=yes level=1 maglevel=2 gold=299
 say hi
 say "poison field"
@@ -147,7 +147,7 @@ expect "... You want 'Poison Field' for 300 gold?"
 say yes
 expect "... More money."
 
-test Chatterbone sells Poison Field (line 66): taught at level 1, magic level 2
+test Chatterbone sells Poison Field (line 69): taught at level 1, magic level 2
 player vocation="sorcerer" premium=yes level=1 maglevel=2 gold=300
 say hi
 say "poison field"
@@ -155,7 +155,7 @@ expect "... You want 'Poison Field' for 300 gold?"
 say yes
 expect "... Here..."
 
-test Chatterbone sells Great Light (line 67): refused at magic level 2
+test Chatterbone sells Great Light (line 70): refused at magic level 2
 player vocation="sorcerer" premium=yes level=1 maglevel=2 gold=500
 say hi
 say "great light"
@@ -163,7 +163,7 @@ expect "... You want 'Great Light' for 500 gold?"
 say yes
 expect "... not magic level 3..."
 
-test Chatterbone sells Great Light (line 67): refused with 499 gold
+test Chatterbone sells Great Light (line 70): refused with 499 gold
 player vocation="sorcerer" premium=yes level=1 maglevel=3 gold=499
 say hi
 say "great light"
@@ -171,7 +171,7 @@ expect "... You want 'Great Light' for 500 gold?"
 say yes
 expect "... More money."
 
-test Chatterbone sells Great Light (line 67): taught at level 1, magic level 3
+test Chatterbone sells Great Light (line 70): taught at level 1, magic level 3
 player vocation="sorcerer" premium=yes level=1 maglevel=3 gold=500
 say hi
 say "great light"
@@ -179,7 +179,7 @@ expect "... You want 'Great Light' for 500 gold?"
 say yes
 expect "... Here..."
 
-test Chatterbone sells Fire Field (line 68): refused at magic level 2
+test Chatterbone sells Fire Field (line 71): refused at magic level 2
 player vocation="sorcerer" premium=yes level=1 maglevel=2 gold=500
 say hi
 say "fire field"
@@ -187,7 +187,7 @@ expect "... You want 'Fire Field' for 500 gold?"
 say yes
 expect "... not magic level 3..."
 
-test Chatterbone sells Fire Field (line 68): refused with 499 gold
+test Chatterbone sells Fire Field (line 71): refused with 499 gold
 player vocation="sorcerer" premium=yes level=1 maglevel=3 gold=499
 say hi
 say "fire field"
@@ -195,7 +195,7 @@ expect "... You want 'Fire Field' for 500 gold?"
 say yes
 expect "... More money."
 
-test Chatterbone sells Fire Field (line 68): taught at level 1, magic level 3
+test Chatterbone sells Fire Field (line 71): taught at level 1, magic level 3
 player vocation="sorcerer" premium=yes level=1 maglevel=3 gold=500
 say hi
 say "fire field"
@@ -203,7 +203,7 @@ expect "... You want 'Fire Field' for 500 gold?"
 say yes
 expect "... Here..."
 
-test Chatterbone sells Heavy Magic Missile (line 69): refused at magic level 2
+test Chatterbone sells Heavy Magic Missile (line 72): refused at magic level 2
 player vocation="sorcerer" premium=yes level=1 maglevel=2 gold=1500
 say hi
 say "heavy missile"
@@ -211,7 +211,7 @@ expect "... You want 'Heavy Magic Missile' for 1500 gold?"
 say yes
 expect "... not magic level 3..."
 
-test Chatterbone sells Heavy Magic Missile (line 69): refused with 1499 gold
+test Chatterbone sells Heavy Magic Missile (line 72): refused with 1499 gold
 player vocation="sorcerer" premium=yes level=1 maglevel=3 gold=1499
 say hi
 say "heavy missile"
@@ -219,7 +219,7 @@ expect "... You want 'Heavy Magic Missile' for 1500 gold?"
 say yes
 expect "... More money."
 
-test Chatterbone sells Heavy Magic Missile (line 69): taught at level 1, magic level 3
+test Chatterbone sells Heavy Magic Missile (line 72): taught at level 1, magic level 3
 player vocation="sorcerer" premium=yes level=1 maglevel=3 gold=1500
 say hi
 say "heavy missile"
@@ -227,7 +227,7 @@ expect "... You want 'Heavy Magic Missile' for 1500 gold?"
 say yes
 expect "... Here..."
 
-test Chatterbone sells Magic Shield (line 70): refused at magic level 3
+test Chatterbone sells Magic Shield (line 73): refused at magic level 3
 player vocation="sorcerer" premium=yes level=1 maglevel=3 gold=450
 say hi
 say "magic shield"
@@ -235,7 +235,7 @@ expect "... You want 'Magic Shield' for 450 gold?"
 say yes
 expect "... not magic level 4..."
 
-test Chatterbone sells Magic Shield (line 70): refused with 449 gold
+test Chatterbone sells Magic Shield (line 73): refused with 449 gold
 player vocation="sorcerer" premium=yes level=1 maglevel=4 gold=449
 say hi
 say "magic shield"
@@ -243,7 +243,7 @@ expect "... You want 'Magic Shield' for 450 gold?"
 say yes
 expect "... More money."
 
-test Chatterbone sells Magic Shield (line 70): taught at level 1, magic level 4
+test Chatterbone sells Magic Shield (line 73): taught at level 1, magic level 4
 player vocation="sorcerer" premium=yes level=1 maglevel=4 gold=450
 say hi
 say "magic shield"
@@ -251,7 +251,7 @@ expect "... You want 'Magic Shield' for 450 gold?"
 say yes
 expect "... Here..."
 
-test Chatterbone sells Fireball (line 71): refused at magic level 4
+test Chatterbone sells Fireball (line 74): refused at magic level 4
 player vocation="sorcerer" premium=yes level=1 maglevel=4 gold=800
 say hi
 say "fireball"
@@ -259,7 +259,7 @@ expect "... You want 'Fireball' for 800 gold?"
 say yes
 expect "... not magic level 5..."
 
-test Chatterbone sells Fireball (line 71): refused with 799 gold
+test Chatterbone sells Fireball (line 74): refused with 799 gold
 player vocation="sorcerer" premium=yes level=1 maglevel=5 gold=799
 say hi
 say "fireball"
@@ -267,7 +267,7 @@ expect "... You want 'Fireball' for 800 gold?"
 say yes
 expect "... More money."
 
-test Chatterbone sells Fireball (line 71): taught at level 1, magic level 5
+test Chatterbone sells Fireball (line 74): taught at level 1, magic level 5
 player vocation="sorcerer" premium=yes level=1 maglevel=5 gold=800
 say hi
 say "fireball"
@@ -275,7 +275,7 @@ expect "... You want 'Fireball' for 800 gold?"
 say yes
 expect "... Here..."
 
-test Chatterbone sells Energy Field (line 72): refused at magic level 4
+test Chatterbone sells Energy Field (line 75): refused at magic level 4
 player vocation="sorcerer" premium=yes level=1 maglevel=4 gold=700
 say hi
 say "energy field"
@@ -283,7 +283,7 @@ expect "... You want 'Energy Field' for 700 gold?"
 say yes
 expect "... not magic level 5..."
 
-test Chatterbone sells Energy Field (line 72): refused with 699 gold
+test Chatterbone sells Energy Field (line 75): refused with 699 gold
 player vocation="sorcerer" premium=yes level=1 maglevel=5 gold=699
 say hi
 say "energy field"
@@ -291,7 +291,7 @@ expect "... You want 'Energy Field' for 700 gold?"
 say yes
 expect "... More money."
 
-test Chatterbone sells Energy Field (line 72): taught at level 1, magic level 5
+test Chatterbone sells Energy Field (line 75): taught at level 1, magic level 5
 player vocation="sorcerer" premium=yes level=1 maglevel=5 gold=700
 say hi
 say "energy field"
@@ -299,7 +299,7 @@ expect "... You want 'Energy Field' for 700 gold?"
 say yes
 expect "... Here..."
 
-test Chatterbone sells Destroy Field (line 73): refused at magic level 5
+test Chatterbone sells Destroy Field (line 76): refused at magic level 5
 player vocation="sorcerer" premium=yes level=1 maglevel=5 gold=700
 say hi
 say "destroy field"
@@ -307,7 +307,7 @@ expect "... You want 'Destroy Field' for 700 gold?"
 say yes
 expect "... not magic level 6..."
 
-test Chatterbone sells Destroy Field (line 73): refused with 699 gold
+test Chatterbone sells Destroy Field (line 76): refused with 699 gold
 player vocation="sorcerer" premium=yes level=1 maglevel=6 gold=699
 say hi
 say "destroy field"
@@ -315,7 +315,7 @@ expect "... You want 'Destroy Field' for 700 gold?"
 say yes
 expect "... More money."
 
-test Chatterbone sells Destroy Field (line 73): taught at level 1, magic level 6
+test Chatterbone sells Destroy Field (line 76): taught at level 1, magic level 6
 player vocation="sorcerer" premium=yes level=1 maglevel=6 gold=700
 say hi
 say "destroy field"
@@ -323,7 +323,7 @@ expect "... You want 'Destroy Field' for 700 gold?"
 say yes
 expect "... Here..."
 
-test Chatterbone sells Fire Wave (line 74): refused at magic level 6
+test Chatterbone sells Fire Wave (line 77): refused at magic level 6
 player vocation="sorcerer" premium=yes level=1 maglevel=6 gold=850
 say hi
 say "fire wave"
@@ -331,7 +331,7 @@ expect "... You want 'Fire Wave' for 850 gold?"
 say yes
 expect "... not magic level 7..."
 
-test Chatterbone sells Fire Wave (line 74): refused with 849 gold
+test Chatterbone sells Fire Wave (line 77): refused with 849 gold
 player vocation="sorcerer" premium=yes level=1 maglevel=7 gold=849
 say hi
 say "fire wave"
@@ -339,7 +339,7 @@ expect "... You want 'Fire Wave' for 850 gold?"
 say yes
 expect "... More money."
 
-test Chatterbone sells Fire Wave (line 74): taught at level 1, magic level 7
+test Chatterbone sells Fire Wave (line 77): taught at level 1, magic level 7
 player vocation="sorcerer" premium=yes level=1 maglevel=7 gold=850
 say hi
 say "fire wave"
@@ -347,7 +347,7 @@ expect "... You want 'Fire Wave' for 850 gold?"
 say yes
 expect "... Here..."
 
-test Chatterbone sells Ultimate Healing (line 75): refused at magic level 7
+test Chatterbone sells Ultimate Healing (line 78): refused at magic level 7
 player vocation="sorcerer" premium=yes level=1 maglevel=7 gold=1000
 say hi
 say "ultimate healing"
@@ -355,7 +355,7 @@ expect "... You want 'Ultimate Healing' for 1000 gold?"
 say yes
 expect "... not magic level 8..."
 
-test Chatterbone sells Ultimate Healing (line 75): refused with 999 gold
+test Chatterbone sells Ultimate Healing (line 78): refused with 999 gold
 player vocation="sorcerer" premium=yes level=1 maglevel=8 gold=999
 say hi
 say "ultimate healing"
@@ -363,7 +363,7 @@ expect "... You want 'Ultimate Healing' for 1000 gold?"
 say yes
 expect "... More money."
 
-test Chatterbone sells Ultimate Healing (line 75): taught at level 1, magic level 8
+test Chatterbone sells Ultimate Healing (line 78): taught at level 1, magic level 8
 player vocation="sorcerer" premium=yes level=1 maglevel=8 gold=1000
 say hi
 say "ultimate healing"
@@ -371,7 +371,7 @@ expect "... You want 'Ultimate Healing' for 1000 gold?"
 say yes
 expect "... Here..."
 
-test Chatterbone sells Great Fireball (line 76): refused at magic level 8
+test Chatterbone sells Great Fireball (line 79): refused at magic level 8
 player vocation="sorcerer" premium=yes level=1 maglevel=8 gold=1200
 say hi
 say "great fireball"
@@ -379,7 +379,7 @@ expect "... You want 'Great Fireball' for 1200 gold?"
 say yes
 expect "... not magic level 9..."
 
-test Chatterbone sells Great Fireball (line 76): refused with 1199 gold
+test Chatterbone sells Great Fireball (line 79): refused with 1199 gold
 player vocation="sorcerer" premium=yes level=1 maglevel=9 gold=1199
 say hi
 say "great fireball"
@@ -387,7 +387,7 @@ expect "... You want 'Great Fireball' for 1200 gold?"
 say yes
 expect "... More money."
 
-test Chatterbone sells Great Fireball (line 76): taught at level 1, magic level 9
+test Chatterbone sells Great Fireball (line 79): taught at level 1, magic level 9
 player vocation="sorcerer" premium=yes level=1 maglevel=9 gold=1200
 say hi
 say "great fireball"
@@ -395,7 +395,7 @@ expect "... You want 'Great Fireball' for 1200 gold?"
 say yes
 expect "... Here..."
 
-test Chatterbone sells Firebomb (line 77): refused at magic level 8
+test Chatterbone sells Firebomb (line 80): refused at magic level 8
 player vocation="sorcerer" premium=yes level=1 maglevel=8 gold=1500
 say hi
 say "fire bomb"
@@ -403,7 +403,7 @@ expect "... You want 'Fire Bomb' for 1500 gold?"
 say yes
 expect "... not magic level 9..."
 
-test Chatterbone sells Firebomb (line 77): refused with 1499 gold
+test Chatterbone sells Firebomb (line 80): refused with 1499 gold
 player vocation="sorcerer" premium=yes level=1 maglevel=9 gold=1499
 say hi
 say "fire bomb"
@@ -411,7 +411,7 @@ expect "... You want 'Fire Bomb' for 1500 gold?"
 say yes
 expect "... More money."
 
-test Chatterbone sells Firebomb (line 77): taught at level 1, magic level 9
+test Chatterbone sells Firebomb (line 80): taught at level 1, magic level 9
 player vocation="sorcerer" premium=yes level=1 maglevel=9 gold=1500
 say hi
 say "fire bomb"
@@ -419,7 +419,7 @@ expect "... You want 'Fire Bomb' for 1500 gold?"
 say yes
 expect "... Here..."
 
-test Chatterbone sells Energy Beam (line 78): refused at magic level 9
+test Chatterbone sells Energy Beam (line 81): refused at magic level 9
 player vocation="sorcerer" premium=yes level=1 maglevel=9 gold=1000
 say hi
 say "energy beam"
@@ -427,7 +427,7 @@ expect "... You want 'Energy Beam' for 1000 gold?"
 say yes
 expect "... not magic level 10..."
 
-test Chatterbone sells Energy Beam (line 78): refused with 999 gold
+test Chatterbone sells Energy Beam (line 81): refused with 999 gold
 player vocation="sorcerer" premium=yes level=1 maglevel=10 gold=999
 say hi
 say "energy beam"
@@ -435,7 +435,7 @@ expect "... You want 'Energy Beam' for 1000 gold?"
 say yes
 expect "... More money."
 
-test Chatterbone sells Energy Beam (line 78): taught at level 1, magic level 10
+test Chatterbone sells Energy Beam (line 81): taught at level 1, magic level 10
 player vocation="sorcerer" premium=yes level=1 maglevel=10 gold=1000
 say hi
 say "energy beam"
@@ -443,7 +443,7 @@ expect "... You want 'Energy Beam' for 1000 gold?"
 say yes
 expect "... Here..."
 
-test Chatterbone sells Creature Illusion (line 79): refused at magic level 9
+test Chatterbone sells Creature Illusion (line 82): refused at magic level 9
 player vocation="sorcerer" premium=yes level=1 maglevel=9 gold=1000
 say hi
 say "creature illusion"
@@ -451,7 +451,7 @@ expect "... You want 'Creature Illusion' for 1000 gold?"
 say yes
 expect "... not magic level 10..."
 
-test Chatterbone sells Creature Illusion (line 79): refused with 999 gold
+test Chatterbone sells Creature Illusion (line 82): refused with 999 gold
 player vocation="sorcerer" premium=yes level=1 maglevel=10 gold=999
 say hi
 say "creature illusion"
@@ -459,7 +459,7 @@ expect "... You want 'Creature Illusion' for 1000 gold?"
 say yes
 expect "... More money."
 
-test Chatterbone sells Creature Illusion (line 79): taught at level 1, magic level 10
+test Chatterbone sells Creature Illusion (line 82): taught at level 1, magic level 10
 player vocation="sorcerer" premium=yes level=1 maglevel=10 gold=1000
 say hi
 say "creature illusion"
@@ -467,7 +467,7 @@ expect "... You want 'Creature Illusion' for 1000 gold?"
 say yes
 expect "... Here..."
 
-test Chatterbone sells Poison Wall (line 80): refused at magic level 10
+test Chatterbone sells Poison Wall (line 83): refused at magic level 10
 player vocation="sorcerer" premium=yes level=1 maglevel=10 gold=1600
 say hi
 say "poison wall"
@@ -475,7 +475,7 @@ expect "... You want 'Poison Wall' for 1600 gold?"
 say yes
 expect "... not magic level 11..."
 
-test Chatterbone sells Poison Wall (line 80): refused with 1599 gold
+test Chatterbone sells Poison Wall (line 83): refused with 1599 gold
 player vocation="sorcerer" premium=yes level=1 maglevel=11 gold=1599
 say hi
 say "poison wall"
@@ -483,7 +483,7 @@ expect "... You want 'Poison Wall' for 1600 gold?"
 say yes
 expect "... More money."
 
-test Chatterbone sells Poison Wall (line 80): taught at level 1, magic level 11
+test Chatterbone sells Poison Wall (line 83): taught at level 1, magic level 11
 player vocation="sorcerer" premium=yes level=1 maglevel=11 gold=1600
 say hi
 say "poison wall"
@@ -491,7 +491,7 @@ expect "... You want 'Poison Wall' for 1600 gold?"
 say yes
 expect "... Here..."
 
-test Chatterbone sells Explosion (line 81): refused at magic level 11
+test Chatterbone sells Explosion (line 84): refused at magic level 11
 player vocation="sorcerer" premium=yes level=1 maglevel=11 gold=1800
 say hi
 say "explosion"
@@ -499,7 +499,7 @@ expect "... You want 'Explosion' for 1800 gold?"
 say yes
 expect "... not magic level 12..."
 
-test Chatterbone sells Explosion (line 81): refused with 1799 gold
+test Chatterbone sells Explosion (line 84): refused with 1799 gold
 player vocation="sorcerer" premium=yes level=1 maglevel=12 gold=1799
 say hi
 say "explosion"
@@ -507,7 +507,7 @@ expect "... You want 'Explosion' for 1800 gold?"
 say yes
 expect "... More money."
 
-test Chatterbone sells Explosion (line 81): taught at level 1, magic level 12
+test Chatterbone sells Explosion (line 84): taught at level 1, magic level 12
 player vocation="sorcerer" premium=yes level=1 maglevel=12 gold=1800
 say hi
 say "explosion"
@@ -515,7 +515,7 @@ expect "... You want 'Explosion' for 1800 gold?"
 say yes
 expect "... Here..."
 
-test Chatterbone sells Fire Wall (line 82): refused at magic level 12
+test Chatterbone sells Fire Wall (line 85): refused at magic level 12
 player vocation="sorcerer" premium=yes level=1 maglevel=12 gold=2000
 say hi
 say "fire wall"
@@ -523,7 +523,7 @@ expect "... You want 'Fire Wall' for 2000 gold?"
 say yes
 expect "... not magic level 13..."
 
-test Chatterbone sells Fire Wall (line 82): refused with 1999 gold
+test Chatterbone sells Fire Wall (line 85): refused with 1999 gold
 player vocation="sorcerer" premium=yes level=1 maglevel=13 gold=1999
 say hi
 say "fire wall"
@@ -531,7 +531,7 @@ expect "... You want 'Fire Wall' for 2000 gold?"
 say yes
 expect "... More money."
 
-test Chatterbone sells Fire Wall (line 82): taught at level 1, magic level 13
+test Chatterbone sells Fire Wall (line 85): taught at level 1, magic level 13
 player vocation="sorcerer" premium=yes level=1 maglevel=13 gold=2000
 say hi
 say "fire wall"
@@ -539,7 +539,7 @@ expect "... You want 'Fire Wall' for 2000 gold?"
 say yes
 expect "... Here..."
 
-test Chatterbone sells Great Energy Beam (line 83): refused at magic level 13
+test Chatterbone sells Great Energy Beam (line 86): refused at magic level 13
 player vocation="sorcerer" premium=yes level=1 maglevel=13 gold=1800
 say hi
 say "great energy beam"
@@ -547,7 +547,7 @@ expect "... You want 'Great Energy Beam' for 1800 gold?"
 say yes
 expect "... not magic level 14..."
 
-test Chatterbone sells Great Energy Beam (line 83): refused with 1799 gold
+test Chatterbone sells Great Energy Beam (line 86): refused with 1799 gold
 player vocation="sorcerer" premium=yes level=1 maglevel=14 gold=1799
 say hi
 say "great energy beam"
@@ -555,7 +555,7 @@ expect "... You want 'Great Energy Beam' for 1800 gold?"
 say yes
 expect "... More money."
 
-test Chatterbone sells Great Energy Beam (line 83): taught at level 1, magic level 14
+test Chatterbone sells Great Energy Beam (line 86): taught at level 1, magic level 14
 player vocation="sorcerer" premium=yes level=1 maglevel=14 gold=1800
 say hi
 say "great energy beam"
@@ -563,7 +563,7 @@ expect "... You want 'Great Energy Beam' for 1800 gold?"
 say yes
 expect "... Here..."
 
-test Chatterbone sells Invisibility (line 84): refused at magic level 14
+test Chatterbone sells Invisibility (line 87): refused at magic level 14
 player vocation="sorcerer" premium=yes level=1 maglevel=14 gold=2000
 say hi
 say "invisible"
@@ -571,7 +571,7 @@ expect "... You want 'Invisible' for 2000 gold?"
 say yes
 expect "... not magic level 15..."
 
-test Chatterbone sells Invisibility (line 84): refused with 1999 gold
+test Chatterbone sells Invisibility (line 87): refused with 1999 gold
 player vocation="sorcerer" premium=yes level=1 maglevel=15 gold=1999
 say hi
 say "invisible"
@@ -579,7 +579,7 @@ expect "... You want 'Invisible' for 2000 gold?"
 say yes
 expect "... More money."
 
-test Chatterbone sells Invisibility (line 84): taught at level 1, magic level 15
+test Chatterbone sells Invisibility (line 87): taught at level 1, magic level 15
 player vocation="sorcerer" premium=yes level=1 maglevel=15 gold=2000
 say hi
 say "invisible"
@@ -587,7 +587,7 @@ expect "... You want 'Invisible' for 2000 gold?"
 say yes
 expect "... Here..."
 
-test Chatterbone sells Summon Creature (line 85): refused at magic level 15
+test Chatterbone sells Summon Creature (line 88): refused at magic level 15
 player vocation="sorcerer" premium=yes level=1 maglevel=15 gold=2000
 say hi
 say "summon creature"
@@ -595,7 +595,7 @@ expect "... You want 'Summon Creature' for 2000 gold?"
 say yes
 expect "... not magic level 16..."
 
-test Chatterbone sells Summon Creature (line 85): refused with 1999 gold
+test Chatterbone sells Summon Creature (line 88): refused with 1999 gold
 player vocation="sorcerer" premium=yes level=1 maglevel=16 gold=1999
 say hi
 say "summon creature"
@@ -603,7 +603,7 @@ expect "... You want 'Summon Creature' for 2000 gold?"
 say yes
 expect "... More money."
 
-test Chatterbone sells Summon Creature (line 85): taught at level 1, magic level 16
+test Chatterbone sells Summon Creature (line 88): taught at level 1, magic level 16
 player vocation="sorcerer" premium=yes level=1 maglevel=16 gold=2000
 say hi
 say "summon creature"
@@ -611,7 +611,7 @@ expect "... You want 'Summon Creature' for 2000 gold?"
 say yes
 expect "... Here..."
 
-test Chatterbone sells Energy Wall (line 86): refused at magic level 17
+test Chatterbone sells Energy Wall (line 89): refused at magic level 17
 player vocation="sorcerer" premium=yes level=1 maglevel=17 gold=2500
 say hi
 say "energy wall"
@@ -619,7 +619,7 @@ expect "... You want 'Energy Wall' for 2500 gold?"
 say yes
 expect "... not magic level 18..."
 
-test Chatterbone sells Energy Wall (line 86): refused with 2499 gold
+test Chatterbone sells Energy Wall (line 89): refused with 2499 gold
 player vocation="sorcerer" premium=yes level=1 maglevel=18 gold=2499
 say hi
 say "energy wall"
@@ -627,7 +627,7 @@ expect "... You want 'Energy Wall' for 2500 gold?"
 say yes
 expect "... More money."
 
-test Chatterbone sells Energy Wall (line 86): taught at level 1, magic level 18
+test Chatterbone sells Energy Wall (line 89): taught at level 1, magic level 18
 player vocation="sorcerer" premium=yes level=1 maglevel=18 gold=2500
 say hi
 say "energy wall"
@@ -635,7 +635,7 @@ expect "... You want 'Energy Wall' for 2500 gold?"
 say yes
 expect "... Here..."
 
-test Chatterbone sells Energy Wave (line 87): refused at magic level 19
+test Chatterbone sells Energy Wave (line 90): refused at magic level 19
 player vocation="sorcerer" premium=yes level=1 maglevel=19 gold=2500
 say hi
 say "energy wave"
@@ -643,7 +643,7 @@ expect "... You want 'Energy Wave' for 2500 gold?"
 say yes
 expect "... not magic level 20..."
 
-test Chatterbone sells Energy Wave (line 87): refused with 2499 gold
+test Chatterbone sells Energy Wave (line 90): refused with 2499 gold
 player vocation="sorcerer" premium=yes level=1 maglevel=20 gold=2499
 say hi
 say "energy wave"
@@ -651,7 +651,7 @@ expect "... You want 'Energy Wave' for 2500 gold?"
 say yes
 expect "... More money."
 
-test Chatterbone sells Energy Wave (line 87): taught at level 1, magic level 20
+test Chatterbone sells Energy Wave (line 90): taught at level 1, magic level 20
 player vocation="sorcerer" premium=yes level=1 maglevel=20 gold=2500
 say hi
 say "energy wave"
@@ -659,7 +659,7 @@ expect "... You want 'Energy Wave' for 2500 gold?"
 say yes
 expect "... Here..."
 
-test Chatterbone sells Sudden Death (line 88): refused at magic level 24
+test Chatterbone sells Sudden Death (line 91): refused at magic level 24
 player vocation="sorcerer" premium=yes level=1 maglevel=24 gold=3000
 say hi
 say "sudden death"
@@ -667,7 +667,7 @@ expect "... You want 'Sudden Death' for 3000 gold?"
 say yes
 expect "... not magic level 25..."
 
-test Chatterbone sells Sudden Death (line 88): refused with 2999 gold
+test Chatterbone sells Sudden Death (line 91): refused with 2999 gold
 player vocation="sorcerer" premium=yes level=1 maglevel=25 gold=2999
 say hi
 say "sudden death"
@@ -675,11 +675,59 @@ expect "... You want 'Sudden Death' for 3000 gold?"
 say yes
 expect "... More money."
 
-test Chatterbone sells Sudden Death (line 88): taught at level 1, magic level 25
+test Chatterbone sells Sudden Death (line 91): taught at level 1, magic level 25
 player vocation="sorcerer" premium=yes level=1 maglevel=25 gold=3000
 say hi
 say "sudden death"
 expect "... You want 'Sudden Death' for 3000 gold?"
 say yes
 expect "... Here..."
+
+test Chatterbone lists spells by requirement (sorcerer, topic 2)
+player vocation="sorcerer" premium=yes
+say hi
+say spell
+expect "... Spells... rune spells... instant spells... what you want? ... Or for which magic level?"
+say 0
+expect "... For magic level 0 ... 'Find Person' and 'Light'."
+say 1
+expect "... For magic level 1 ... 'Light Healing' and 'Light Magic Missile'."
+say 2
+expect "... For magic level 2 ... 'Antidote', 'Intense Healing' and 'Poison Field'."
+say 3
+expect "... For magic level 3 ... 'Great Light', 'Fire Field' and 'Heavy Magic Missile'."
+say 4
+expect "... For magic level 4 ... 'Magic Shield'."
+say 5
+expect "... For magic level 5 ... 'Fireball' and 'Energy Field'."
+say 6
+expect "... For magic level 6 ... 'Destroy Field'."
+say 7
+expect "... For magic level 7 ... 'Fire Wave'."
+say 8
+expect "... For magic level 8 ... 'Ultimate Healing'."
+say 9
+expect "... For magic level 9 ... 'Great Fireball' and 'Firebomb'."
+say 10
+expect "... For magic level 10 ... 'Energy Beam' and 'Creature Illusion'."
+say 11
+expect "... For magic level 11 ... 'Poison Wall'."
+say 12
+expect "... For magic level 12 ... 'Explosion'."
+say 13
+expect "... For magic level 13 ... 'Fire Wall'."
+say 14
+expect "... For magic level 14 ... 'Great Energy Beam'."
+say 15
+expect "... For magic level 15 ... 'Invisible'."
+say 16
+expect "... For magic level 16 ... 'Summon Creature'."
+say 18
+expect "... For magic level 18 ... 'Energy Wall'."
+say 20
+expect "... For magic level 20 ... 'Energy Wave'."
+say 25
+expect "... For magic level 25 ... 'Sudden Death'."
+say 99
+expect "... No spells for this magic level ... but for many ... from 0 to 25."
 

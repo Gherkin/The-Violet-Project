@@ -3,7 +3,7 @@
 
 npc Ustan
 
-test Ustan sells Find Person (line 75): refused at level 7
+test Ustan sells Find Person (line 78): refused at level 7
 player vocation="druid" premium=yes level=7 maglevel=0 gold=80
 say hi
 say "find person"
@@ -11,7 +11,7 @@ expect "Do you want to buy the spell 'Find Person' for 80 gold?"
 say yes
 expect "You have to be level 8 to learn this spell."
 
-test Ustan sells Find Person (line 75): refused with 79 gold
+test Ustan sells Find Person (line 78): refused with 79 gold
 player vocation="druid" premium=yes level=8 maglevel=0 gold=79
 say hi
 say "find person"
@@ -19,7 +19,7 @@ expect "Do you want to buy the spell 'Find Person' for 80 gold?"
 say yes
 expect "Sorry, you do not have enough gold."
 
-test Ustan sells Find Person (line 75): taught at level 8, magic level 0
+test Ustan sells Find Person (line 78): taught at level 8, magic level 0
 player vocation="druid" premium=yes level=8 maglevel=0 gold=80
 say hi
 say "find person"
@@ -27,7 +27,7 @@ expect "Do you want to buy the spell 'Find Person' for 80 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Ustan sells Light (line 76): refused at level 7
+test Ustan sells Light (line 79): refused at level 7
 player vocation="druid" premium=yes level=7 maglevel=0 gold=100
 say hi
 say "light"
@@ -35,7 +35,7 @@ expect "Do you want to buy the spell 'Light' for 100 gold?"
 say yes
 expect "You have to be level 8 to learn this spell."
 
-test Ustan sells Light (line 76): refused with 99 gold
+test Ustan sells Light (line 79): refused with 99 gold
 player vocation="druid" premium=yes level=8 maglevel=0 gold=99
 say hi
 say "light"
@@ -43,7 +43,7 @@ expect "Do you want to buy the spell 'Light' for 100 gold?"
 say yes
 expect "Sorry, you do not have enough gold."
 
-test Ustan sells Light (line 76): taught at level 8, magic level 0
+test Ustan sells Light (line 79): taught at level 8, magic level 0
 player vocation="druid" premium=yes level=8 maglevel=0 gold=100
 say hi
 say "light"
@@ -51,7 +51,7 @@ expect "Do you want to buy the spell 'Light' for 100 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Ustan sells Food (line 77): refused at level 13
+test Ustan sells Food (line 80): refused at level 13
 player vocation="druid" premium=yes level=13 maglevel=0 gold=300
 say hi
 say "food"
@@ -59,7 +59,7 @@ expect "Do you want to buy the spell 'Food' for 300 gold?"
 say yes
 expect "You have to be level 14 to learn this spell."
 
-test Ustan sells Food (line 77): refused with 299 gold
+test Ustan sells Food (line 80): refused with 299 gold
 player vocation="druid" premium=yes level=14 maglevel=0 gold=299
 say hi
 say "food"
@@ -67,7 +67,7 @@ expect "Do you want to buy the spell 'Food' for 300 gold?"
 say yes
 expect "Sorry, you do not have enough gold."
 
-test Ustan sells Food (line 77): taught at level 14, magic level 0
+test Ustan sells Food (line 80): taught at level 14, magic level 0
 player vocation="druid" premium=yes level=14 maglevel=0 gold=300
 say hi
 say "food"
@@ -75,7 +75,7 @@ expect "Do you want to buy the spell 'Food' for 300 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Ustan sells Light Healing (line 78): refused at level 8
+test Ustan sells Light Healing (line 81): refused at level 8
 player vocation="druid" premium=yes level=8 maglevel=0 gold=170
 say hi
 say "light healing"
@@ -83,7 +83,7 @@ expect "Do you want to buy the spell 'Light Healing' for 170 gold?"
 say yes
 expect "You have to be level 9 to learn this spell."
 
-test Ustan sells Light Healing (line 78): refused with 169 gold
+test Ustan sells Light Healing (line 81): refused with 169 gold
 player vocation="druid" premium=yes level=9 maglevel=0 gold=169
 say hi
 say "light healing"
@@ -91,7 +91,7 @@ expect "Do you want to buy the spell 'Light Healing' for 170 gold?"
 say yes
 expect "Sorry, you do not have enough gold."
 
-test Ustan sells Light Healing (line 78): taught at level 9, magic level 0
+test Ustan sells Light Healing (line 81): taught at level 9, magic level 0
 player vocation="druid" premium=yes level=9 maglevel=0 gold=170
 say hi
 say "light healing"
@@ -99,7 +99,7 @@ expect "Do you want to buy the spell 'Light Healing' for 170 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Ustan sells Light Magic Missile (line 79): refused at level 14
+test Ustan sells Light Magic Missile (line 82): refused at level 14
 player vocation="druid" premium=yes level=14 maglevel=0 gold=500
 say hi
 say "light missile"
@@ -107,7 +107,7 @@ expect "Do you want to buy the spell 'Light Magic Missile' for 500 gold?"
 say yes
 expect "You have to be level 15 to learn this spell."
 
-test Ustan sells Light Magic Missile (line 79): refused with 499 gold
+test Ustan sells Light Magic Missile (line 82): refused with 499 gold
 player vocation="druid" premium=yes level=15 maglevel=0 gold=499
 say hi
 say "light missile"
@@ -115,7 +115,7 @@ expect "Do you want to buy the spell 'Light Magic Missile' for 500 gold?"
 say yes
 expect "Sorry, you do not have enough gold."
 
-test Ustan sells Light Magic Missile (line 79): taught at level 15, magic level 0
+test Ustan sells Light Magic Missile (line 82): taught at level 15, magic level 0
 player vocation="druid" premium=yes level=15 maglevel=0 gold=500
 say hi
 say "light missile"
@@ -123,7 +123,7 @@ expect "Do you want to buy the spell 'Light Magic Missile' for 500 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Ustan sells Antidote (line 80): refused at level 9
+test Ustan sells Antidote (line 83): refused at level 9
 player vocation="druid" premium=yes level=9 maglevel=0 gold=150
 say hi
 say "antidote"
@@ -131,7 +131,7 @@ expect "Do you want to buy the spell 'Antidote' for 150 gold?"
 say yes
 expect "You have to be level 10 to learn this spell."
 
-test Ustan sells Antidote (line 80): refused with 149 gold
+test Ustan sells Antidote (line 83): refused with 149 gold
 player vocation="druid" premium=yes level=10 maglevel=0 gold=149
 say hi
 say "antidote"
@@ -139,7 +139,7 @@ expect "Do you want to buy the spell 'Antidote' for 150 gold?"
 say yes
 expect "Sorry, you do not have enough gold."
 
-test Ustan sells Antidote (line 80): taught at level 10, magic level 0
+test Ustan sells Antidote (line 83): taught at level 10, magic level 0
 player vocation="druid" premium=yes level=10 maglevel=0 gold=150
 say hi
 say "antidote"
@@ -147,7 +147,7 @@ expect "Do you want to buy the spell 'Antidote' for 150 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Ustan sells Intense Healing (line 81): refused at level 10
+test Ustan sells Intense Healing (line 84): refused at level 10
 player vocation="druid" premium=yes level=10 maglevel=0 gold=350
 say hi
 say "intense healing"
@@ -155,7 +155,7 @@ expect "Do you want to buy the spell 'Intense Healing' for 350 gold?"
 say yes
 expect "You have to be level 11 to learn this spell."
 
-test Ustan sells Intense Healing (line 81): refused with 349 gold
+test Ustan sells Intense Healing (line 84): refused with 349 gold
 player vocation="druid" premium=yes level=11 maglevel=0 gold=349
 say hi
 say "intense healing"
@@ -163,7 +163,7 @@ expect "Do you want to buy the spell 'Intense Healing' for 350 gold?"
 say yes
 expect "Sorry, you do not have enough gold."
 
-test Ustan sells Intense Healing (line 81): taught at level 11, magic level 0
+test Ustan sells Intense Healing (line 84): taught at level 11, magic level 0
 player vocation="druid" premium=yes level=11 maglevel=0 gold=350
 say hi
 say "intense healing"
@@ -171,7 +171,7 @@ expect "Do you want to buy the spell 'Intense Healing' for 350 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Ustan sells Poison Field (line 82): refused at level 13
+test Ustan sells Poison Field (line 85): refused at level 13
 player vocation="druid" premium=yes level=13 maglevel=0 gold=300
 say hi
 say "poison field"
@@ -179,7 +179,7 @@ expect "Do you want to buy the spell 'Poison Field' for 300 gold?"
 say yes
 expect "You have to be level 14 to learn this spell."
 
-test Ustan sells Poison Field (line 82): refused with 299 gold
+test Ustan sells Poison Field (line 85): refused with 299 gold
 player vocation="druid" premium=yes level=14 maglevel=0 gold=299
 say hi
 say "poison field"
@@ -187,7 +187,7 @@ expect "Do you want to buy the spell 'Poison Field' for 300 gold?"
 say yes
 expect "Sorry, you do not have enough gold."
 
-test Ustan sells Poison Field (line 82): taught at level 14, magic level 0
+test Ustan sells Poison Field (line 85): taught at level 14, magic level 0
 player vocation="druid" premium=yes level=14 maglevel=0 gold=300
 say hi
 say "poison field"
@@ -195,7 +195,7 @@ expect "Do you want to buy the spell 'Poison Field' for 300 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Ustan sells Great Light (line 83): refused at level 12
+test Ustan sells Great Light (line 86): refused at level 12
 player vocation="druid" premium=yes level=12 maglevel=0 gold=500
 say hi
 say "great light"
@@ -203,7 +203,7 @@ expect "Do you want to buy the spell 'Great Light' for 500 gold?"
 say yes
 expect "You have to be level 13 to learn this spell."
 
-test Ustan sells Great Light (line 83): refused with 499 gold
+test Ustan sells Great Light (line 86): refused with 499 gold
 player vocation="druid" premium=yes level=13 maglevel=0 gold=499
 say hi
 say "great light"
@@ -211,7 +211,7 @@ expect "Do you want to buy the spell 'Great Light' for 500 gold?"
 say yes
 expect "Sorry, you do not have enough gold."
 
-test Ustan sells Great Light (line 83): taught at level 13, magic level 0
+test Ustan sells Great Light (line 86): taught at level 13, magic level 0
 player vocation="druid" premium=yes level=13 maglevel=0 gold=500
 say hi
 say "great light"
@@ -219,7 +219,7 @@ expect "Do you want to buy the spell 'Great Light' for 500 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Ustan sells Fire Field (line 84): refused at level 14
+test Ustan sells Fire Field (line 87): refused at level 14
 player vocation="druid" premium=yes level=14 maglevel=0 gold=500
 say hi
 say "fire field"
@@ -227,7 +227,7 @@ expect "Do you want to buy the spell 'Fire Field' for 500 gold?"
 say yes
 expect "You have to be level 15 to learn this spell."
 
-test Ustan sells Fire Field (line 84): refused with 499 gold
+test Ustan sells Fire Field (line 87): refused with 499 gold
 player vocation="druid" premium=yes level=15 maglevel=0 gold=499
 say hi
 say "fire field"
@@ -235,7 +235,7 @@ expect "Do you want to buy the spell 'Fire Field' for 500 gold?"
 say yes
 expect "Sorry, you do not have enough gold."
 
-test Ustan sells Fire Field (line 84): taught at level 15, magic level 0
+test Ustan sells Fire Field (line 87): taught at level 15, magic level 0
 player vocation="druid" premium=yes level=15 maglevel=0 gold=500
 say hi
 say "fire field"
@@ -243,7 +243,7 @@ expect "Do you want to buy the spell 'Fire Field' for 500 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Ustan sells Heavy Magic Missile (line 85): refused at level 24
+test Ustan sells Heavy Magic Missile (line 88): refused at level 24
 player vocation="druid" premium=yes level=24 maglevel=0 gold=1500
 say hi
 say "heavy missile"
@@ -251,7 +251,7 @@ expect "Do you want to buy the spell 'Heavy Magic Missile' for 1500 gold?"
 say yes
 expect "You have to be level 25 to learn this spell."
 
-test Ustan sells Heavy Magic Missile (line 85): refused with 1499 gold
+test Ustan sells Heavy Magic Missile (line 88): refused with 1499 gold
 player vocation="druid" premium=yes level=25 maglevel=0 gold=1499
 say hi
 say "heavy missile"
@@ -259,7 +259,7 @@ expect "Do you want to buy the spell 'Heavy Magic Missile' for 1500 gold?"
 say yes
 expect "Sorry, you do not have enough gold."
 
-test Ustan sells Heavy Magic Missile (line 85): taught at level 25, magic level 0
+test Ustan sells Heavy Magic Missile (line 88): taught at level 25, magic level 0
 player vocation="druid" premium=yes level=25 maglevel=0 gold=1500
 say hi
 say "heavy missile"
@@ -267,7 +267,7 @@ expect "Do you want to buy the spell 'Heavy Magic Missile' for 1500 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Ustan sells Magic Shield (line 86): refused at level 13
+test Ustan sells Magic Shield (line 89): refused at level 13
 player vocation="druid" premium=yes level=13 maglevel=0 gold=450
 say hi
 say "magic shield"
@@ -275,7 +275,7 @@ expect "Do you want to buy the spell 'Magic Shield' for 450 gold?"
 say yes
 expect "You have to be level 14 to learn this spell."
 
-test Ustan sells Magic Shield (line 86): refused with 449 gold
+test Ustan sells Magic Shield (line 89): refused with 449 gold
 player vocation="druid" premium=yes level=14 maglevel=0 gold=449
 say hi
 say "magic shield"
@@ -283,7 +283,7 @@ expect "Do you want to buy the spell 'Magic Shield' for 450 gold?"
 say yes
 expect "Sorry, you do not have enough gold."
 
-test Ustan sells Magic Shield (line 86): taught at level 14, magic level 0
+test Ustan sells Magic Shield (line 89): taught at level 14, magic level 0
 player vocation="druid" premium=yes level=14 maglevel=0 gold=450
 say hi
 say "magic shield"
@@ -291,7 +291,7 @@ expect "Do you want to buy the spell 'Magic Shield' for 450 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Ustan sells Intense Healing Rune (line 87): refused at level 14
+test Ustan sells Intense Healing Rune (line 90): refused at level 14
 player vocation="druid" premium=yes level=14 maglevel=0 gold=600
 say hi
 say "intense healing rune"
@@ -299,7 +299,7 @@ expect "Do you want to buy the spell 'Intense Healing Rune' for 600 gold?"
 say yes
 expect "You have to be level 15 to learn this spell."
 
-test Ustan sells Intense Healing Rune (line 87): refused with 599 gold
+test Ustan sells Intense Healing Rune (line 90): refused with 599 gold
 player vocation="druid" premium=yes level=15 maglevel=0 gold=599
 say hi
 say "intense healing rune"
@@ -307,7 +307,7 @@ expect "Do you want to buy the spell 'Intense Healing Rune' for 600 gold?"
 say yes
 expect "Sorry, you do not have enough gold."
 
-test Ustan sells Intense Healing Rune (line 87): taught at level 15, magic level 0
+test Ustan sells Intense Healing Rune (line 90): taught at level 15, magic level 0
 player vocation="druid" premium=yes level=15 maglevel=0 gold=600
 say hi
 say "intense healing rune"
@@ -315,7 +315,7 @@ expect "Do you want to buy the spell 'Intense Healing Rune' for 600 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Ustan sells Antidote Rune (line 88): refused at level 14
+test Ustan sells Antidote Rune (line 91): refused at level 14
 player vocation="druid" premium=yes level=14 maglevel=0 gold=600
 say hi
 say "antidote rune"
@@ -323,7 +323,7 @@ expect "Do you want to buy the spell 'Antidote Rune' for 600 gold?"
 say yes
 expect "You have to be level 15 to learn this spell."
 
-test Ustan sells Antidote Rune (line 88): refused with 599 gold
+test Ustan sells Antidote Rune (line 91): refused with 599 gold
 player vocation="druid" premium=yes level=15 maglevel=0 gold=599
 say hi
 say "antidote rune"
@@ -331,7 +331,7 @@ expect "Do you want to buy the spell 'Antidote Rune' for 600 gold?"
 say yes
 expect "Sorry, you do not have enough gold."
 
-test Ustan sells Antidote Rune (line 88): taught at level 15, magic level 0
+test Ustan sells Antidote Rune (line 91): taught at level 15, magic level 0
 player vocation="druid" premium=yes level=15 maglevel=0 gold=600
 say hi
 say "antidote rune"
@@ -339,7 +339,7 @@ expect "Do you want to buy the spell 'Antidote Rune' for 600 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Ustan sells Fireball (line 89): refused at level 16
+test Ustan sells Fireball (line 92): refused at level 16
 player vocation="druid" premium=yes level=16 maglevel=0 gold=800
 say hi
 say "fireball"
@@ -347,7 +347,7 @@ expect "Do you want to buy the spell 'Fireball' for 800 gold?"
 say yes
 expect "You have to be level 17 to learn this spell."
 
-test Ustan sells Fireball (line 89): refused with 799 gold
+test Ustan sells Fireball (line 92): refused with 799 gold
 player vocation="druid" premium=yes level=17 maglevel=0 gold=799
 say hi
 say "fireball"
@@ -355,7 +355,7 @@ expect "Do you want to buy the spell 'Fireball' for 800 gold?"
 say yes
 expect "Sorry, you do not have enough gold."
 
-test Ustan sells Fireball (line 89): taught at level 17, magic level 0
+test Ustan sells Fireball (line 92): taught at level 17, magic level 0
 player vocation="druid" premium=yes level=17 maglevel=0 gold=800
 say hi
 say "fireball"
@@ -363,7 +363,7 @@ expect "Do you want to buy the spell 'Fireball' for 800 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Ustan sells Energy Field (line 90): refused at level 17
+test Ustan sells Energy Field (line 93): refused at level 17
 player vocation="druid" premium=yes level=17 maglevel=0 gold=700
 say hi
 say "energy field"
@@ -371,7 +371,7 @@ expect "Do you want to buy the spell 'Energy Field' for 700 gold?"
 say yes
 expect "You have to be level 18 to learn this spell."
 
-test Ustan sells Energy Field (line 90): refused with 699 gold
+test Ustan sells Energy Field (line 93): refused with 699 gold
 player vocation="druid" premium=yes level=18 maglevel=0 gold=699
 say hi
 say "energy field"
@@ -379,7 +379,7 @@ expect "Do you want to buy the spell 'Energy Field' for 700 gold?"
 say yes
 expect "Sorry, you do not have enough gold."
 
-test Ustan sells Energy Field (line 90): taught at level 18, magic level 0
+test Ustan sells Energy Field (line 93): taught at level 18, magic level 0
 player vocation="druid" premium=yes level=18 maglevel=0 gold=700
 say hi
 say "energy field"
@@ -387,7 +387,7 @@ expect "Do you want to buy the spell 'Energy Field' for 700 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Ustan sells Destroy Field (line 91): refused at level 16
+test Ustan sells Destroy Field (line 94): refused at level 16
 player vocation="druid" premium=yes level=16 maglevel=0 gold=700
 say hi
 say "destroy field"
@@ -395,7 +395,7 @@ expect "Do you want to buy the spell 'Destroy Field' for 700 gold?"
 say yes
 expect "You have to be level 17 to learn this spell."
 
-test Ustan sells Destroy Field (line 91): refused with 699 gold
+test Ustan sells Destroy Field (line 94): refused with 699 gold
 player vocation="druid" premium=yes level=17 maglevel=0 gold=699
 say hi
 say "destroy field"
@@ -403,7 +403,7 @@ expect "Do you want to buy the spell 'Destroy Field' for 700 gold?"
 say yes
 expect "Sorry, you do not have enough gold."
 
-test Ustan sells Destroy Field (line 91): taught at level 17, magic level 0
+test Ustan sells Destroy Field (line 94): taught at level 17, magic level 0
 player vocation="druid" premium=yes level=17 maglevel=0 gold=700
 say hi
 say "destroy field"
@@ -411,7 +411,7 @@ expect "Do you want to buy the spell 'Destroy Field' for 700 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Ustan sells Ultimate Healing (line 92): refused at level 19
+test Ustan sells Ultimate Healing (line 95): refused at level 19
 player vocation="druid" premium=yes level=19 maglevel=0 gold=1000
 say hi
 say "ultimate healing"
@@ -419,7 +419,7 @@ expect "Do you want to buy the spell 'Ultimate Healing' for 1000 gold?"
 say yes
 expect "You have to be level 20 to learn this spell."
 
-test Ustan sells Ultimate Healing (line 92): refused with 999 gold
+test Ustan sells Ultimate Healing (line 95): refused with 999 gold
 player vocation="druid" premium=yes level=20 maglevel=0 gold=999
 say hi
 say "ultimate healing"
@@ -427,7 +427,7 @@ expect "Do you want to buy the spell 'Ultimate Healing' for 1000 gold?"
 say yes
 expect "Sorry, you do not have enough gold."
 
-test Ustan sells Ultimate Healing (line 92): taught at level 20, magic level 0
+test Ustan sells Ultimate Healing (line 95): taught at level 20, magic level 0
 player vocation="druid" premium=yes level=20 maglevel=0 gold=1000
 say hi
 say "ultimate healing"
@@ -435,7 +435,7 @@ expect "Do you want to buy the spell 'Ultimate Healing' for 1000 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Ustan sells Great Fireball (line 93): refused at level 22
+test Ustan sells Great Fireball (line 96): refused at level 22
 player vocation="druid" premium=yes level=22 maglevel=0 gold=1200
 say hi
 say "great fireball"
@@ -443,7 +443,7 @@ expect "Do you want to buy the spell 'Great Fireball' for 1200 gold?"
 say yes
 expect "You have to be level 23 to learn this spell."
 
-test Ustan sells Great Fireball (line 93): refused with 1199 gold
+test Ustan sells Great Fireball (line 96): refused with 1199 gold
 player vocation="druid" premium=yes level=23 maglevel=0 gold=1199
 say hi
 say "great fireball"
@@ -451,7 +451,7 @@ expect "Do you want to buy the spell 'Great Fireball' for 1200 gold?"
 say yes
 expect "Sorry, you do not have enough gold."
 
-test Ustan sells Great Fireball (line 93): taught at level 23, magic level 0
+test Ustan sells Great Fireball (line 96): taught at level 23, magic level 0
 player vocation="druid" premium=yes level=23 maglevel=0 gold=1200
 say hi
 say "great fireball"
@@ -459,7 +459,7 @@ expect "Do you want to buy the spell 'Great Fireball' for 1200 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Ustan sells Firebomb (line 94): refused at level 26
+test Ustan sells Firebomb (line 97): refused at level 26
 player vocation="druid" premium=yes level=26 maglevel=0 gold=1500
 say hi
 say "fire bomb"
@@ -467,7 +467,7 @@ expect "Do you want to buy the spell 'Fire Bomb' for 1500 gold?"
 say yes
 expect "You have to be level 27 to learn this spell."
 
-test Ustan sells Firebomb (line 94): refused with 1499 gold
+test Ustan sells Firebomb (line 97): refused with 1499 gold
 player vocation="druid" premium=yes level=27 maglevel=0 gold=1499
 say hi
 say "fire bomb"
@@ -475,7 +475,7 @@ expect "Do you want to buy the spell 'Fire Bomb' for 1500 gold?"
 say yes
 expect "Sorry, you do not have enough gold."
 
-test Ustan sells Firebomb (line 94): taught at level 27, magic level 0
+test Ustan sells Firebomb (line 97): taught at level 27, magic level 0
 player vocation="druid" premium=yes level=27 maglevel=0 gold=1500
 say hi
 say "fire bomb"
@@ -483,7 +483,7 @@ expect "Do you want to buy the spell 'Fire Bomb' for 1500 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Ustan sells Creature Illusion (line 95): refused at level 22
+test Ustan sells Creature Illusion (line 98): refused at level 22
 player vocation="druid" premium=yes level=22 maglevel=0 gold=1000
 say hi
 say "creature illusion"
@@ -491,7 +491,7 @@ expect "Do you want to buy the spell 'Creature Illusion' for 1000 gold?"
 say yes
 expect "You have to be level 23 to learn this spell."
 
-test Ustan sells Creature Illusion (line 95): refused with 999 gold
+test Ustan sells Creature Illusion (line 98): refused with 999 gold
 player vocation="druid" premium=yes level=23 maglevel=0 gold=999
 say hi
 say "creature illusion"
@@ -499,7 +499,7 @@ expect "Do you want to buy the spell 'Creature Illusion' for 1000 gold?"
 say yes
 expect "Sorry, you do not have enough gold."
 
-test Ustan sells Creature Illusion (line 95): taught at level 23, magic level 0
+test Ustan sells Creature Illusion (line 98): taught at level 23, magic level 0
 player vocation="druid" premium=yes level=23 maglevel=0 gold=1000
 say hi
 say "creature illusion"
@@ -507,7 +507,7 @@ expect "Do you want to buy the spell 'Creature Illusion' for 1000 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Ustan sells Convince Creature (line 96): refused at level 15
+test Ustan sells Convince Creature (line 99): refused at level 15
 player vocation="druid" premium=yes level=15 maglevel=0 gold=800
 say hi
 say "convince creature"
@@ -515,7 +515,7 @@ expect "Do you want to buy the spell 'Convince Creature' for 800 gold?"
 say yes
 expect "You have to be level 16 to learn this spell."
 
-test Ustan sells Convince Creature (line 96): refused with 799 gold
+test Ustan sells Convince Creature (line 99): refused with 799 gold
 player vocation="druid" premium=yes level=16 maglevel=0 gold=799
 say hi
 say "convince creature"
@@ -523,7 +523,7 @@ expect "Do you want to buy the spell 'Convince Creature' for 800 gold?"
 say yes
 expect "Sorry, you do not have enough gold."
 
-test Ustan sells Convince Creature (line 96): taught at level 16, magic level 0
+test Ustan sells Convince Creature (line 99): taught at level 16, magic level 0
 player vocation="druid" premium=yes level=16 maglevel=0 gold=800
 say hi
 say "convince creature"
@@ -531,7 +531,7 @@ expect "Do you want to buy the spell 'Convince Creature' for 800 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Ustan sells Ultimate Healing Rune (line 97): refused at level 23
+test Ustan sells Ultimate Healing Rune (line 100): refused at level 23
 player vocation="druid" premium=yes level=23 maglevel=0 gold=1500
 say hi
 say "ultimate healing rune"
@@ -539,7 +539,7 @@ expect "Do you want to buy the spell 'Ultimate Healing Rune' for 1500 gold?"
 say yes
 expect "You have to be level 24 to learn this spell."
 
-test Ustan sells Ultimate Healing Rune (line 97): refused with 1499 gold
+test Ustan sells Ultimate Healing Rune (line 100): refused with 1499 gold
 player vocation="druid" premium=yes level=24 maglevel=0 gold=1499
 say hi
 say "ultimate healing rune"
@@ -547,7 +547,7 @@ expect "Do you want to buy the spell 'Ultimate Healing Rune' for 1500 gold?"
 say yes
 expect "Sorry, you do not have enough gold."
 
-test Ustan sells Ultimate Healing Rune (line 97): taught at level 24, magic level 0
+test Ustan sells Ultimate Healing Rune (line 100): taught at level 24, magic level 0
 player vocation="druid" premium=yes level=24 maglevel=0 gold=1500
 say hi
 say "ultimate healing rune"
@@ -555,7 +555,7 @@ expect "Do you want to buy the spell 'Ultimate Healing Rune' for 1500 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Ustan sells Chameleon (line 98): refused at level 26
+test Ustan sells Chameleon (line 101): refused at level 26
 player vocation="druid" premium=yes level=26 maglevel=1 gold=1300
 say hi
 say "chameleon"
@@ -563,7 +563,7 @@ expect "Do you want to buy the spell 'Chameleon' for 1300 gold?"
 say yes
 expect "You have to be level 27 to learn this spell."
 
-test Ustan sells Chameleon (line 98): refused at magic level 0
+test Ustan sells Chameleon (line 101): refused at magic level 0
 player vocation="druid" premium=yes level=27 maglevel=0 gold=1300
 say hi
 say "chameleon"
@@ -571,7 +571,7 @@ expect "Do you want to buy the spell 'Chameleon' for 1300 gold?"
 say yes
 expect "You have to be magic level 1 to learn this spell."
 
-test Ustan sells Chameleon (line 98): refused with 1299 gold
+test Ustan sells Chameleon (line 101): refused with 1299 gold
 player vocation="druid" premium=yes level=27 maglevel=1 gold=1299
 say hi
 say "chameleon"
@@ -579,7 +579,7 @@ expect "Do you want to buy the spell 'Chameleon' for 1300 gold?"
 say yes
 expect "Sorry, you do not have enough gold."
 
-test Ustan sells Chameleon (line 98): taught at level 27, magic level 1
+test Ustan sells Chameleon (line 101): taught at level 27, magic level 1
 player vocation="druid" premium=yes level=27 maglevel=1 gold=1300
 say hi
 say "chameleon"
@@ -587,7 +587,7 @@ expect "Do you want to buy the spell 'Chameleon' for 1300 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Ustan sells Poison Wall (line 99): refused at level 28
+test Ustan sells Poison Wall (line 102): refused at level 28
 player vocation="druid" premium=yes level=28 maglevel=0 gold=1600
 say hi
 say "poison wall"
@@ -595,7 +595,7 @@ expect "Do you want to buy the spell 'Poison Wall' for 1600 gold?"
 say yes
 expect "You have to be level 29 to learn this spell."
 
-test Ustan sells Poison Wall (line 99): refused with 1599 gold
+test Ustan sells Poison Wall (line 102): refused with 1599 gold
 player vocation="druid" premium=yes level=29 maglevel=0 gold=1599
 say hi
 say "poison wall"
@@ -603,7 +603,7 @@ expect "Do you want to buy the spell 'Poison Wall' for 1600 gold?"
 say yes
 expect "Sorry, you do not have enough gold."
 
-test Ustan sells Poison Wall (line 99): taught at level 29, magic level 0
+test Ustan sells Poison Wall (line 102): taught at level 29, magic level 0
 player vocation="druid" premium=yes level=29 maglevel=0 gold=1600
 say hi
 say "poison wall"
@@ -611,7 +611,7 @@ expect "Do you want to buy the spell 'Poison Wall' for 1600 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Ustan sells Explosion (line 100): refused at level 26
+test Ustan sells Explosion (line 103): refused at level 26
 player vocation="druid" premium=yes level=26 maglevel=0 gold=1800
 say hi
 say "explosion"
@@ -619,7 +619,7 @@ expect "Do you want to buy the spell 'Explosion' for 1800 gold?"
 say yes
 expect "You have to be level 27 to learn this spell."
 
-test Ustan sells Explosion (line 100): refused with 1799 gold
+test Ustan sells Explosion (line 103): refused with 1799 gold
 player vocation="druid" premium=yes level=27 maglevel=0 gold=1799
 say hi
 say "explosion"
@@ -627,7 +627,7 @@ expect "Do you want to buy the spell 'Explosion' for 1800 gold?"
 say yes
 expect "Sorry, you do not have enough gold."
 
-test Ustan sells Explosion (line 100): taught at level 27, magic level 0
+test Ustan sells Explosion (line 103): taught at level 27, magic level 0
 player vocation="druid" premium=yes level=27 maglevel=0 gold=1800
 say hi
 say "explosion"
@@ -635,7 +635,7 @@ expect "Do you want to buy the spell 'Explosion' for 1800 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Ustan sells Fire Wall (line 101): refused at level 32
+test Ustan sells Fire Wall (line 104): refused at level 32
 player vocation="druid" premium=yes level=32 maglevel=0 gold=2000
 say hi
 say "fire wall"
@@ -643,7 +643,7 @@ expect "Do you want to buy the spell 'Fire Wall' for 2000 gold?"
 say yes
 expect "You have to be level 33 to learn this spell."
 
-test Ustan sells Fire Wall (line 101): refused with 1999 gold
+test Ustan sells Fire Wall (line 104): refused with 1999 gold
 player vocation="druid" premium=yes level=33 maglevel=0 gold=1999
 say hi
 say "fire wall"
@@ -651,7 +651,7 @@ expect "Do you want to buy the spell 'Fire Wall' for 2000 gold?"
 say yes
 expect "Sorry, you do not have enough gold."
 
-test Ustan sells Fire Wall (line 101): taught at level 33, magic level 0
+test Ustan sells Fire Wall (line 104): taught at level 33, magic level 0
 player vocation="druid" premium=yes level=33 maglevel=0 gold=2000
 say hi
 say "fire wall"
@@ -659,7 +659,7 @@ expect "Do you want to buy the spell 'Fire Wall' for 2000 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Ustan sells Invisibility (line 102): refused at level 34
+test Ustan sells Invisibility (line 105): refused at level 34
 player vocation="druid" premium=yes level=34 maglevel=0 gold=2000
 say hi
 say "Invisible"
@@ -667,7 +667,7 @@ expect "Do you want to buy the spell 'Invisible' for 2000 gold?"
 say yes
 expect "You have to be level 35 to learn this spell."
 
-test Ustan sells Invisibility (line 102): refused with 1999 gold
+test Ustan sells Invisibility (line 105): refused with 1999 gold
 player vocation="druid" premium=yes level=35 maglevel=0 gold=1999
 say hi
 say "Invisible"
@@ -675,7 +675,7 @@ expect "Do you want to buy the spell 'Invisible' for 2000 gold?"
 say yes
 expect "Sorry, you do not have enough gold."
 
-test Ustan sells Invisibility (line 102): taught at level 35, magic level 0
+test Ustan sells Invisibility (line 105): taught at level 35, magic level 0
 player vocation="druid" premium=yes level=35 maglevel=0 gold=2000
 say hi
 say "Invisible"
@@ -683,7 +683,7 @@ expect "Do you want to buy the spell 'Invisible' for 2000 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Ustan sells Summon Creature (line 103): refused at level 24
+test Ustan sells Summon Creature (line 106): refused at level 24
 player vocation="druid" premium=yes level=24 maglevel=0 gold=2000
 say hi
 say "summon creature"
@@ -691,7 +691,7 @@ expect "Do you want to buy the spell 'Summon Creature' for 2000 gold?"
 say yes
 expect "You have to be level 25 to learn this spell."
 
-test Ustan sells Summon Creature (line 103): refused with 1999 gold
+test Ustan sells Summon Creature (line 106): refused with 1999 gold
 player vocation="druid" premium=yes level=25 maglevel=0 gold=1999
 say hi
 say "summon creature"
@@ -699,7 +699,7 @@ expect "Do you want to buy the spell 'Summon Creature' for 2000 gold?"
 say yes
 expect "Sorry, you do not have enough gold."
 
-test Ustan sells Summon Creature (line 103): taught at level 25, magic level 0
+test Ustan sells Summon Creature (line 106): taught at level 25, magic level 0
 player vocation="druid" premium=yes level=25 maglevel=0 gold=2000
 say hi
 say "summon creature"
@@ -707,7 +707,7 @@ expect "Do you want to buy the spell 'Summon Creature' for 2000 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Ustan sells Energy Wall (line 104): refused at level 40
+test Ustan sells Energy Wall (line 107): refused at level 40
 player vocation="druid" premium=yes level=40 maglevel=0 gold=2500
 say hi
 say "energy wall"
@@ -715,7 +715,7 @@ expect "Do you want to buy the spell 'Energy Wall' for 2500 gold?"
 say yes
 expect "You have to be level 41 to learn this spell."
 
-test Ustan sells Energy Wall (line 104): refused with 2499 gold
+test Ustan sells Energy Wall (line 107): refused with 2499 gold
 player vocation="druid" premium=yes level=41 maglevel=0 gold=2499
 say hi
 say "energy wall"
@@ -723,11 +723,59 @@ expect "Do you want to buy the spell 'Energy Wall' for 2500 gold?"
 say yes
 expect "Sorry, you do not have enough gold."
 
-test Ustan sells Energy Wall (line 104): taught at level 41, magic level 0
+test Ustan sells Energy Wall (line 107): taught at level 41, magic level 0
 player vocation="druid" premium=yes level=41 maglevel=0 gold=2500
 say hi
 say "energy wall"
 expect "Do you want to buy the spell 'Energy Wall' for 2500 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
+
+test Ustan lists spells by requirement (druid, topic 2)
+player vocation="druid" premium=yes
+say hi
+say spell
+expect "I can teach you rune spells and instant spells. What kind of spell do you wish to learn? You can also tell me for which level you would like to learn a spell, if you prefer that."
+say 8
+expect "For level 8 I have 'Find Person' and 'Light'."
+say 9
+expect "For level 9 I have 'Light Healing'."
+say 10
+expect "For level 10 I have 'Antidote'."
+say 11
+expect "For level 11 I have 'Intense Healing'."
+say 13
+expect "For level 13 I have 'Great Light'."
+say 14
+expect "For level 14 I have 'Food', 'Poison Field' and 'Magic Shield'."
+say 15
+expect "For level 15 I have 'Fire Field', 'Intense Healing Rune', 'Antidote Rune' and 'Light Magic Missile'."
+say 16
+expect "For level 16 I have 'Convince Creature'."
+say 17
+expect "For level 17 I have 'Fireball' and 'Destroy Field'."
+say 18
+expect "For level 18 I have 'Energy Field'."
+say 20
+expect "For level 20 I have 'Ultimate Healing'."
+say 23
+expect "For level 23 I have 'Great Fireball' and 'Creature Illusion'."
+say 24
+expect "For level 24 I have 'Ultimate Healing Rune'."
+say 25
+expect "For level 25 I have 'Summon Creature' and 'Heavy Magic Missile'."
+say 27
+expect "For level 27 I have 'Firebomb' and 'Chameleon'."
+say 29
+expect "For level 29 I have 'Poison Wall'."
+say 31
+expect "For level 31 I have 'Explosion'."
+say 33
+expect "For level 33 I have 'Fire Wall'."
+say 35
+expect "For level 35 I have 'Invisible'."
+say 41
+expect "For level 41 I have 'Energy Wall'."
+say 99
+expect "Sorry, I have only spells for level 8 to 11, 13 to 18, 20, 23 to 25 as well as for the levels 27, 29, 31, 33, 35 and 41."
 

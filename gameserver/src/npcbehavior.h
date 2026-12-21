@@ -59,6 +59,8 @@ enum NpcBehaviourType_t
 	BEHAVIOUR_TYPE_FEMALE, // is player female
 	BEHAVIOUR_TYPE_PZLOCKED, // is player pz locked
 	BEHAVIOUR_TYPE_PROMOTED, // check if player promoted
+	BEHAVIOUR_TYPE_LEVELRULES, // spellRequirementSystem is "level"
+	BEHAVIOUR_TYPE_MAGICLEVELRULES, // spellRequirementSystem is "magiclevel"
 	BEHAVIOUR_TYPE_PROFESSION, // get/set profession
 	BEHAVIOUR_TYPE_PROMOTE, // promote the player
 	BEHAVIOUR_TYPE_SUMMON, // summons a monster

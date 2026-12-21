@@ -3,7 +3,7 @@
 
 npc Duria
 
-test Duria sells Find Person (line 33): refused with 79 gold
+test Duria sells Find Person (line 35): refused with 79 gold
 player vocation="knight" premium=yes level=1 maglevel=0 gold=79
 say hi
 say "find person"
@@ -11,7 +11,7 @@ expect "Do you want to buy the spell 'Find Person' for 80 gold?"
 say yes
 expect "Hey! Whereisyourgold?"
 
-test Duria sells Find Person (line 33): taught at level 1, magic level 0
+test Duria sells Find Person (line 35): taught at level 1, magic level 0
 player vocation="knight" premium=yes level=1 maglevel=0 gold=80
 say hi
 say "find person"
@@ -19,7 +19,7 @@ expect "Do you want to buy the spell 'Find Person' for 80 gold?"
 say yes
 expect "Hereyouare. It's now in your spellbook, jawoll."
 
-test Duria sells Light (line 34): refused with 99 gold
+test Duria sells Light (line 36): refused with 99 gold
 player vocation="knight" premium=yes level=1 maglevel=0 gold=99
 say hi
 say "light"
@@ -27,7 +27,7 @@ expect "Do you want to buy the spell 'Light' for 100 gold?"
 say yes
 expect "Hey! Whereisyourgold?"
 
-test Duria sells Light (line 34): taught at level 1, magic level 0
+test Duria sells Light (line 36): taught at level 1, magic level 0
 player vocation="knight" premium=yes level=1 maglevel=0 gold=100
 say hi
 say "light"
@@ -35,7 +35,7 @@ expect "Do you want to buy the spell 'Light' for 100 gold?"
 say yes
 expect "Hereyouare. It's now in your spellbook, jawoll."
 
-test Duria sells Light Healing (line 35): refused at magic level 0
+test Duria sells Light Healing (line 37): refused at magic level 0
 player vocation="knight" premium=yes level=1 maglevel=0 gold=170
 say hi
 say "light healing"
@@ -43,7 +43,7 @@ expect "Do you want to buy the spell 'Light Healing' for 170 gold?"
 say yes
 expect "Nah, you havetobe magic level 1 to learn this one."
 
-test Duria sells Light Healing (line 35): refused with 169 gold
+test Duria sells Light Healing (line 37): refused with 169 gold
 player vocation="knight" premium=yes level=1 maglevel=1 gold=169
 say hi
 say "light healing"
@@ -51,7 +51,7 @@ expect "Do you want to buy the spell 'Light Healing' for 170 gold?"
 say yes
 expect "Hey! Whereisyourgold?"
 
-test Duria sells Light Healing (line 35): taught at level 1, magic level 1
+test Duria sells Light Healing (line 37): taught at level 1, magic level 1
 player vocation="knight" premium=yes level=1 maglevel=1 gold=170
 say hi
 say "light healing"
@@ -59,7 +59,7 @@ expect "Do you want to buy the spell 'Light Healing' for 170 gold?"
 say yes
 expect "Hereyouare. It's now in your spellbook, jawoll."
 
-test Duria sells Antidote (line 36): refused at magic level 1
+test Duria sells Antidote (line 38): refused at magic level 1
 player vocation="knight" premium=yes level=1 maglevel=1 gold=150
 say hi
 say "antidote"
@@ -67,7 +67,7 @@ expect "Do you want to buy the spell 'Antidote' for 150 gold?"
 say yes
 expect "Nah, you havetobe magic level 2 to learn this one."
 
-test Duria sells Antidote (line 36): refused with 149 gold
+test Duria sells Antidote (line 38): refused with 149 gold
 player vocation="knight" premium=yes level=1 maglevel=2 gold=149
 say hi
 say "antidote"
@@ -75,7 +75,7 @@ expect "Do you want to buy the spell 'Antidote' for 150 gold?"
 say yes
 expect "Hey! Whereisyourgold?"
 
-test Duria sells Antidote (line 36): taught at level 1, magic level 2
+test Duria sells Antidote (line 38): taught at level 1, magic level 2
 player vocation="knight" premium=yes level=1 maglevel=2 gold=150
 say hi
 say "antidote"
@@ -83,7 +83,7 @@ expect "Do you want to buy the spell 'Antidote' for 150 gold?"
 say yes
 expect "Hereyouare. It's now in your spellbook, jawoll."
 
-test Duria sells Great Light (line 37): refused at magic level 2
+test Duria sells Great Light (line 39): refused at magic level 2
 player vocation="knight" premium=yes level=1 maglevel=2 gold=500
 say hi
 say "great light"
@@ -91,7 +91,7 @@ expect "Do you want to buy the spell 'Great Light' for 500 gold?"
 say yes
 expect "Nah, you havetobe magic level 3 to learn this one."
 
-test Duria sells Great Light (line 37): refused with 499 gold
+test Duria sells Great Light (line 39): refused with 499 gold
 player vocation="knight" premium=yes level=1 maglevel=3 gold=499
 say hi
 say "great light"
@@ -99,11 +99,27 @@ expect "Do you want to buy the spell 'Great Light' for 500 gold?"
 say yes
 expect "Hey! Whereisyourgold?"
 
-test Duria sells Great Light (line 37): taught at level 1, magic level 3
+test Duria sells Great Light (line 39): taught at level 1, magic level 3
 player vocation="knight" premium=yes level=1 maglevel=3 gold=500
 say hi
 say "great light"
 expect "Do you want to buy the spell 'Great Light' for 500 gold?"
 say yes
 expect "Hereyouare. It's now in your spellbook, jawoll."
+
+test Duria lists spells by requirement (knight, topic 2)
+player vocation="knight" premium=yes
+say hi
+say spell
+expect "Can teach ye healing spells and support spells. What kind of spell you like? Or for which magic level you want a spell?"
+say 0
+expect "For magic level 0 I have 'Find Person' and 'Light'."
+say 1
+expect "For magic level 1 I have 'Light Healing'."
+say 2
+expect "For magic level 2 I have 'Antidote'."
+say 3
+expect "For magic level 3 I have 'Great Light'."
+say 99
+expect "Sorry, I have only spells for magic level 0 to 3."
 

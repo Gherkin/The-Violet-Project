@@ -58,11 +58,13 @@ spell-teacher NPC files and that list, and writes:
   requirement (allowed).
 - `generated/<mode>/teacher_<npc>.test`: for every spell every spell-teacher
   NPC sells: refused one level and one magic level too low, refused one gold
-  short, and taught at the requirement.
+  short, and taught at the requirement. Also the "for which level" menu, for
+  NPCs that have one: every number in it, and one that is not.
 
 `python3 tests/tools/spelltests.py check` fails if a spell script's
 `classicMagicLevel` differs from the list, if a listed spell has no script
-or no value, or if the generated files are not what `generate` writes. After
+or no value, if an NPC's magic level menu lists a spell at the wrong magic
+level, or if the generated files are not what `generate` writes. After
 changing a spell script or a spell-teacher NPC, run `generate` and commit the
 result.
 

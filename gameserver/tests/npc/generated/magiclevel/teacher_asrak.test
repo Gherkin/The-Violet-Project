@@ -3,7 +3,7 @@
 
 npc Asrak
 
-test Asrak sells Find Person (line 74): refused with 79 gold
+test Asrak sells Find Person (line 84): refused with 79 gold
 player vocation="knight" premium=yes level=1 maglevel=0 gold=79
 say hi
 say "find person"
@@ -11,7 +11,7 @@ expect "Do you want to buy the spell 'Find Person' for 80 gold?"
 say yes
 expect "Return when you have enough gold."
 
-test Asrak sells Find Person (line 74): taught at level 1, magic level 0
+test Asrak sells Find Person (line 84): taught at level 1, magic level 0
 player vocation="knight" premium=yes level=1 maglevel=0 gold=80
 say hi
 say "find person"
@@ -19,7 +19,7 @@ expect "Do you want to buy the spell 'Find Person' for 80 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Asrak sells Light (line 75): refused with 99 gold
+test Asrak sells Light (line 85): refused with 99 gold
 player vocation="knight" premium=yes level=1 maglevel=0 gold=99
 say hi
 say "light"
@@ -27,7 +27,7 @@ expect "Do you want to buy the spell 'Light' for 100 gold?"
 say yes
 expect "Return when you have enough gold."
 
-test Asrak sells Light (line 75): taught at level 1, magic level 0
+test Asrak sells Light (line 85): taught at level 1, magic level 0
 player vocation="knight" premium=yes level=1 maglevel=0 gold=100
 say hi
 say "light"
@@ -35,7 +35,7 @@ expect "Do you want to buy the spell 'Light' for 100 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Asrak sells Light Healing (line 76): refused at magic level 0
+test Asrak sells Light Healing (line 86): refused at magic level 0
 player vocation="knight" premium=yes level=1 maglevel=0 gold=170
 say hi
 say "light healing"
@@ -43,7 +43,7 @@ expect "Do you want to buy the spell 'Light Healing' for 170 gold?"
 say yes
 expect "You have to be magic level 1 to learn this spell."
 
-test Asrak sells Light Healing (line 76): refused with 169 gold
+test Asrak sells Light Healing (line 86): refused with 169 gold
 player vocation="knight" premium=yes level=1 maglevel=1 gold=169
 say hi
 say "light healing"
@@ -51,7 +51,7 @@ expect "Do you want to buy the spell 'Light Healing' for 170 gold?"
 say yes
 expect "Return when you have enough gold."
 
-test Asrak sells Light Healing (line 76): taught at level 1, magic level 1
+test Asrak sells Light Healing (line 86): taught at level 1, magic level 1
 player vocation="knight" premium=yes level=1 maglevel=1 gold=170
 say hi
 say "light healing"
@@ -59,7 +59,7 @@ expect "Do you want to buy the spell 'Light Healing' for 170 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Asrak sells Antidote (line 77): refused at magic level 1
+test Asrak sells Antidote (line 87): refused at magic level 1
 player vocation="knight" premium=yes level=1 maglevel=1 gold=150
 say hi
 say "antidote"
@@ -67,7 +67,7 @@ expect "Do you want to buy the spell 'Antidote' for 150 gold?"
 say yes
 expect "You have to be magic level 2 to learn this spell."
 
-test Asrak sells Antidote (line 77): refused with 149 gold
+test Asrak sells Antidote (line 87): refused with 149 gold
 player vocation="knight" premium=yes level=1 maglevel=2 gold=149
 say hi
 say "antidote"
@@ -75,7 +75,7 @@ expect "Do you want to buy the spell 'Antidote' for 150 gold?"
 say yes
 expect "Return when you have enough gold."
 
-test Asrak sells Antidote (line 77): taught at level 1, magic level 2
+test Asrak sells Antidote (line 87): taught at level 1, magic level 2
 player vocation="knight" premium=yes level=1 maglevel=2 gold=150
 say hi
 say "antidote"
@@ -83,7 +83,7 @@ expect "Do you want to buy the spell 'Antidote' for 150 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Asrak sells Great Light (line 78): refused at magic level 2
+test Asrak sells Great Light (line 88): refused at magic level 2
 player vocation="knight" premium=yes level=1 maglevel=2 gold=500
 say hi
 say "great light"
@@ -91,7 +91,7 @@ expect "Do you want to buy the spell 'Great Light' for 500 gold?"
 say yes
 expect "You have to be magic level 3 to learn this spell."
 
-test Asrak sells Great Light (line 78): refused with 499 gold
+test Asrak sells Great Light (line 88): refused with 499 gold
 player vocation="knight" premium=yes level=1 maglevel=3 gold=499
 say hi
 say "great light"
@@ -99,7 +99,7 @@ expect "Do you want to buy the spell 'Great Light' for 500 gold?"
 say yes
 expect "Return when you have enough gold."
 
-test Asrak sells Great Light (line 78): taught at level 1, magic level 3
+test Asrak sells Great Light (line 88): taught at level 1, magic level 3
 player vocation="knight" premium=yes level=1 maglevel=3 gold=500
 say hi
 say "great light"
@@ -107,7 +107,7 @@ expect "Do you want to buy the spell 'Great Light' for 500 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Asrak sells Find Person (line 104): refused with 79 gold
+test Asrak sells Find Person (line 127): refused with 79 gold
 player vocation="paladin" premium=yes level=1 maglevel=0 gold=79
 say hi
 say "find person"
@@ -115,7 +115,7 @@ expect "Do you want to buy the spell 'Find Person' for 80 gold?"
 say yes
 expect "Return when you have enough gold."
 
-test Asrak sells Find Person (line 104): taught at level 1, magic level 0
+test Asrak sells Find Person (line 127): taught at level 1, magic level 0
 player vocation="paladin" premium=yes level=1 maglevel=0 gold=80
 say hi
 say "find person"
@@ -123,7 +123,7 @@ expect "Do you want to buy the spell 'Find Person' for 80 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Asrak sells Light (line 105): refused with 99 gold
+test Asrak sells Light (line 128): refused with 99 gold
 player vocation="paladin" premium=yes level=1 maglevel=0 gold=99
 say hi
 say "light"
@@ -131,7 +131,7 @@ expect "Do you want to buy the spell 'Light' for 100 gold?"
 say yes
 expect "Return when you have enough gold."
 
-test Asrak sells Light (line 105): taught at level 1, magic level 0
+test Asrak sells Light (line 128): taught at level 1, magic level 0
 player vocation="paladin" premium=yes level=1 maglevel=0 gold=100
 say hi
 say "light"
@@ -139,7 +139,7 @@ expect "Do you want to buy the spell 'Light' for 100 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Asrak sells Food (line 106): refused with 299 gold
+test Asrak sells Food (line 129): refused with 299 gold
 player vocation="paladin" premium=yes level=1 maglevel=0 gold=299
 say hi
 say "food"
@@ -147,7 +147,7 @@ expect "Do you want to buy the spell 'Food' for 300 gold?"
 say yes
 expect "Return when you have enough gold."
 
-test Asrak sells Food (line 106): taught at level 1, magic level 0
+test Asrak sells Food (line 129): taught at level 1, magic level 0
 player vocation="paladin" premium=yes level=1 maglevel=0 gold=300
 say hi
 say "food"
@@ -155,7 +155,7 @@ expect "Do you want to buy the spell 'Food' for 300 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Asrak sells Light Healing (line 107): refused at magic level 0
+test Asrak sells Light Healing (line 130): refused at magic level 0
 player vocation="paladin" premium=yes level=1 maglevel=0 gold=170
 say hi
 say "light healing"
@@ -163,7 +163,7 @@ expect "Do you want to buy the spell 'Light Healing' for 170 gold?"
 say yes
 expect "You have to be magic level 1 to learn this spell."
 
-test Asrak sells Light Healing (line 107): refused with 169 gold
+test Asrak sells Light Healing (line 130): refused with 169 gold
 player vocation="paladin" premium=yes level=1 maglevel=1 gold=169
 say hi
 say "light healing"
@@ -171,7 +171,7 @@ expect "Do you want to buy the spell 'Light Healing' for 170 gold?"
 say yes
 expect "Return when you have enough gold."
 
-test Asrak sells Light Healing (line 107): taught at level 1, magic level 1
+test Asrak sells Light Healing (line 130): taught at level 1, magic level 1
 player vocation="paladin" premium=yes level=1 maglevel=1 gold=170
 say hi
 say "light healing"
@@ -179,7 +179,7 @@ expect "Do you want to buy the spell 'Light Healing' for 170 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Asrak sells Light Magic Missile (line 108): refused at magic level 0
+test Asrak sells Light Magic Missile (line 131): refused at magic level 0
 player vocation="paladin" premium=yes level=1 maglevel=0 gold=500
 say hi
 say "light missile"
@@ -187,7 +187,7 @@ expect "Do you want to buy the spell 'Light Magic Missile' for 500 gold?"
 say yes
 expect "You have to be magic level 1 to learn this spell."
 
-test Asrak sells Light Magic Missile (line 108): refused with 499 gold
+test Asrak sells Light Magic Missile (line 131): refused with 499 gold
 player vocation="paladin" premium=yes level=1 maglevel=1 gold=499
 say hi
 say "light missile"
@@ -195,7 +195,7 @@ expect "Do you want to buy the spell 'Light Magic Missile' for 500 gold?"
 say yes
 expect "Return when you have enough gold."
 
-test Asrak sells Light Magic Missile (line 108): taught at level 1, magic level 1
+test Asrak sells Light Magic Missile (line 131): taught at level 1, magic level 1
 player vocation="paladin" premium=yes level=1 maglevel=1 gold=500
 say hi
 say "light missile"
@@ -203,7 +203,7 @@ expect "Do you want to buy the spell 'Light Magic Missile' for 500 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Asrak sells Antidote (line 109): refused at magic level 1
+test Asrak sells Antidote (line 132): refused at magic level 1
 player vocation="paladin" premium=yes level=1 maglevel=1 gold=150
 say hi
 say "antidote"
@@ -211,7 +211,7 @@ expect "Do you want to buy the spell 'Antidote' for 150 gold?"
 say yes
 expect "You have to be magic level 2 to learn this spell."
 
-test Asrak sells Antidote (line 109): refused with 149 gold
+test Asrak sells Antidote (line 132): refused with 149 gold
 player vocation="paladin" premium=yes level=1 maglevel=2 gold=149
 say hi
 say "antidote"
@@ -219,7 +219,7 @@ expect "Do you want to buy the spell 'Antidote' for 150 gold?"
 say yes
 expect "Return when you have enough gold."
 
-test Asrak sells Antidote (line 109): taught at level 1, magic level 2
+test Asrak sells Antidote (line 132): taught at level 1, magic level 2
 player vocation="paladin" premium=yes level=1 maglevel=2 gold=150
 say hi
 say "antidote"
@@ -227,7 +227,7 @@ expect "Do you want to buy the spell 'Antidote' for 150 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Asrak sells Intense Healing (line 110): refused at magic level 1
+test Asrak sells Intense Healing (line 133): refused at magic level 1
 player vocation="paladin" premium=yes level=1 maglevel=1 gold=350
 say hi
 say "intense healing"
@@ -235,7 +235,7 @@ expect "Do you want to buy the spell 'Intense Healing' for 350 gold?"
 say yes
 expect "You have to be magic level 2 to learn this spell."
 
-test Asrak sells Intense Healing (line 110): refused with 349 gold
+test Asrak sells Intense Healing (line 133): refused with 349 gold
 player vocation="paladin" premium=yes level=1 maglevel=2 gold=349
 say hi
 say "intense healing"
@@ -243,7 +243,7 @@ expect "Do you want to buy the spell 'Intense Healing' for 350 gold?"
 say yes
 expect "Return when you have enough gold."
 
-test Asrak sells Intense Healing (line 110): taught at level 1, magic level 2
+test Asrak sells Intense Healing (line 133): taught at level 1, magic level 2
 player vocation="paladin" premium=yes level=1 maglevel=2 gold=350
 say hi
 say "intense healing"
@@ -251,7 +251,7 @@ expect "Do you want to buy the spell 'Intense Healing' for 350 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Asrak sells Conjure Arrow (line 111): refused at magic level 1
+test Asrak sells Conjure Arrow (line 134): refused at magic level 1
 player vocation="paladin" premium=yes level=1 maglevel=1 gold=450
 say hi
 say "conjure arrow"
@@ -259,7 +259,7 @@ expect "Do you want to buy the spell 'Conjure Arrow' for 450 gold?"
 say yes
 expect "You have to be magic level 2 to learn this spell."
 
-test Asrak sells Conjure Arrow (line 111): refused with 449 gold
+test Asrak sells Conjure Arrow (line 134): refused with 449 gold
 player vocation="paladin" premium=yes level=1 maglevel=2 gold=449
 say hi
 say "conjure arrow"
@@ -267,7 +267,7 @@ expect "Do you want to buy the spell 'Conjure Arrow' for 450 gold?"
 say yes
 expect "Return when you have enough gold."
 
-test Asrak sells Conjure Arrow (line 111): taught at level 1, magic level 2
+test Asrak sells Conjure Arrow (line 134): taught at level 1, magic level 2
 player vocation="paladin" premium=yes level=1 maglevel=2 gold=450
 say hi
 say "conjure arrow"
@@ -275,7 +275,7 @@ expect "Do you want to buy the spell 'Conjure Arrow' for 450 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Asrak sells Great Light (line 112): refused at magic level 2
+test Asrak sells Great Light (line 135): refused at magic level 2
 player vocation="paladin" premium=yes level=1 maglevel=2 gold=500
 say hi
 say "great light"
@@ -283,7 +283,7 @@ expect "Do you want to buy the spell 'Great Light' for 500 gold?"
 say yes
 expect "You have to be magic level 3 to learn this spell."
 
-test Asrak sells Great Light (line 112): refused with 499 gold
+test Asrak sells Great Light (line 135): refused with 499 gold
 player vocation="paladin" premium=yes level=1 maglevel=3 gold=499
 say hi
 say "great light"
@@ -291,7 +291,7 @@ expect "Do you want to buy the spell 'Great Light' for 500 gold?"
 say yes
 expect "Return when you have enough gold."
 
-test Asrak sells Great Light (line 112): taught at level 1, magic level 3
+test Asrak sells Great Light (line 135): taught at level 1, magic level 3
 player vocation="paladin" premium=yes level=1 maglevel=3 gold=500
 say hi
 say "great light"
@@ -299,7 +299,7 @@ expect "Do you want to buy the spell 'Great Light' for 500 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Asrak sells Heavy Magic Missile (line 113): refused at magic level 2
+test Asrak sells Heavy Magic Missile (line 136): refused at magic level 2
 player vocation="paladin" premium=yes level=1 maglevel=2 gold=1500
 say hi
 say "heavy missile"
@@ -307,7 +307,7 @@ expect "Do you want to buy the spell 'Heavy Magic Missile' for 1500 gold?"
 say yes
 expect "You have to be magic level 3 to learn this spell."
 
-test Asrak sells Heavy Magic Missile (line 113): refused with 1499 gold
+test Asrak sells Heavy Magic Missile (line 136): refused with 1499 gold
 player vocation="paladin" premium=yes level=1 maglevel=3 gold=1499
 say hi
 say "heavy missile"
@@ -315,7 +315,7 @@ expect "Do you want to buy the spell 'Heavy Magic Missile' for 1500 gold?"
 say yes
 expect "Return when you have enough gold."
 
-test Asrak sells Heavy Magic Missile (line 113): taught at level 1, magic level 3
+test Asrak sells Heavy Magic Missile (line 136): taught at level 1, magic level 3
 player vocation="paladin" premium=yes level=1 maglevel=3 gold=1500
 say hi
 say "heavy missile"
@@ -323,7 +323,7 @@ expect "Do you want to buy the spell 'Heavy Magic Missile' for 1500 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Asrak sells Magic Shield (line 114): refused at magic level 3
+test Asrak sells Magic Shield (line 137): refused at magic level 3
 player vocation="paladin" premium=yes level=1 maglevel=3 gold=450
 say hi
 say "magic shield"
@@ -331,7 +331,7 @@ expect "Do you want to buy the spell 'Magic Shield' for 450 gold?"
 say yes
 expect "You have to be magic level 4 to learn this spell."
 
-test Asrak sells Magic Shield (line 114): refused with 449 gold
+test Asrak sells Magic Shield (line 137): refused with 449 gold
 player vocation="paladin" premium=yes level=1 maglevel=4 gold=449
 say hi
 say "magic shield"
@@ -339,7 +339,7 @@ expect "Do you want to buy the spell 'Magic Shield' for 450 gold?"
 say yes
 expect "Return when you have enough gold."
 
-test Asrak sells Magic Shield (line 114): taught at level 1, magic level 4
+test Asrak sells Magic Shield (line 137): taught at level 1, magic level 4
 player vocation="paladin" premium=yes level=1 maglevel=4 gold=450
 say hi
 say "magic shield"
@@ -347,7 +347,7 @@ expect "Do you want to buy the spell 'Magic Shield' for 450 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Asrak sells Fireball (line 115): refused at magic level 4
+test Asrak sells Fireball (line 138): refused at magic level 4
 player vocation="paladin" premium=yes level=1 maglevel=4 gold=800
 say hi
 say "fireball"
@@ -355,7 +355,7 @@ expect "Do you want to buy the spell 'Fireball' for 800 gold?"
 say yes
 expect "You have to be magic level 5 to learn this spell."
 
-test Asrak sells Fireball (line 115): refused with 799 gold
+test Asrak sells Fireball (line 138): refused with 799 gold
 player vocation="paladin" premium=yes level=1 maglevel=5 gold=799
 say hi
 say "fireball"
@@ -363,7 +363,7 @@ expect "Do you want to buy the spell 'Fireball' for 800 gold?"
 say yes
 expect "Return when you have enough gold."
 
-test Asrak sells Fireball (line 115): taught at level 1, magic level 5
+test Asrak sells Fireball (line 138): taught at level 1, magic level 5
 player vocation="paladin" premium=yes level=1 maglevel=5 gold=800
 say hi
 say "fireball"
@@ -371,7 +371,7 @@ expect "Do you want to buy the spell 'Fireball' for 800 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Asrak sells Poisoned Arrow (line 116): refused at magic level 4
+test Asrak sells Poisoned Arrow (line 139): refused at magic level 4
 player vocation="paladin" premium=yes level=1 maglevel=4 gold=700
 say hi
 say "poison arrow"
@@ -379,7 +379,7 @@ expect "Do you want to buy the spell 'Poisoned Arrow' for 700 gold?"
 say yes
 expect "You have to be magic level 5 to learn this spell."
 
-test Asrak sells Poisoned Arrow (line 116): refused with 699 gold
+test Asrak sells Poisoned Arrow (line 139): refused with 699 gold
 player vocation="paladin" premium=yes level=1 maglevel=5 gold=699
 say hi
 say "poison arrow"
@@ -387,7 +387,7 @@ expect "Do you want to buy the spell 'Poisoned Arrow' for 700 gold?"
 say yes
 expect "Return when you have enough gold."
 
-test Asrak sells Poisoned Arrow (line 116): taught at level 1, magic level 5
+test Asrak sells Poisoned Arrow (line 139): taught at level 1, magic level 5
 player vocation="paladin" premium=yes level=1 maglevel=5 gold=700
 say hi
 say "poison arrow"
@@ -395,7 +395,7 @@ expect "Do you want to buy the spell 'Poisoned Arrow' for 700 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Asrak sells Destroy Field (line 117): refused at magic level 5
+test Asrak sells Destroy Field (line 140): refused at magic level 5
 player vocation="paladin" premium=yes level=1 maglevel=5 gold=700
 say hi
 say "destroy field"
@@ -403,7 +403,7 @@ expect "Do you want to buy the spell 'Destroy Field' for 700 gold?"
 say yes
 expect "You have to be magic level 6 to learn this spell."
 
-test Asrak sells Destroy Field (line 117): refused with 699 gold
+test Asrak sells Destroy Field (line 140): refused with 699 gold
 player vocation="paladin" premium=yes level=1 maglevel=6 gold=699
 say hi
 say "destroy field"
@@ -411,7 +411,7 @@ expect "Do you want to buy the spell 'Destroy Field' for 700 gold?"
 say yes
 expect "Return when you have enough gold."
 
-test Asrak sells Destroy Field (line 117): taught at level 1, magic level 6
+test Asrak sells Destroy Field (line 140): taught at level 1, magic level 6
 player vocation="paladin" premium=yes level=1 maglevel=6 gold=700
 say hi
 say "destroy field"
@@ -419,7 +419,7 @@ expect "Do you want to buy the spell 'Destroy Field' for 700 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Asrak sells Ultimate Healing (line 118): refused at magic level 7
+test Asrak sells Ultimate Healing (line 141): refused at magic level 7
 player vocation="paladin" premium=yes level=1 maglevel=7 gold=1000
 say hi
 say "ultimate healing"
@@ -427,7 +427,7 @@ expect "Do you want to buy the spell 'Ultimate Healing' for 1000 gold?"
 say yes
 expect "You have to be magic level 8 to learn this spell."
 
-test Asrak sells Ultimate Healing (line 118): refused with 999 gold
+test Asrak sells Ultimate Healing (line 141): refused with 999 gold
 player vocation="paladin" premium=yes level=1 maglevel=8 gold=999
 say hi
 say "ultimate healing"
@@ -435,7 +435,7 @@ expect "Do you want to buy the spell 'Ultimate Healing' for 1000 gold?"
 say yes
 expect "Return when you have enough gold."
 
-test Asrak sells Ultimate Healing (line 118): taught at level 1, magic level 8
+test Asrak sells Ultimate Healing (line 141): taught at level 1, magic level 8
 player vocation="paladin" premium=yes level=1 maglevel=8 gold=1000
 say hi
 say "ultimate healing"
@@ -443,7 +443,7 @@ expect "Do you want to buy the spell 'Ultimate Healing' for 1000 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Asrak sells Explosive Arrow (line 119): refused at magic level 9
+test Asrak sells Explosive Arrow (line 142): refused at magic level 9
 player vocation="paladin" premium=yes level=1 maglevel=9 gold=1000
 say hi
 say "explosive arrow"
@@ -451,7 +451,7 @@ expect "Do you want to buy the spell 'Explosive Arrow' for 1000 gold?"
 say yes
 expect "You have to be magic level 10 to learn this spell."
 
-test Asrak sells Explosive Arrow (line 119): refused with 999 gold
+test Asrak sells Explosive Arrow (line 142): refused with 999 gold
 player vocation="paladin" premium=yes level=1 maglevel=10 gold=999
 say hi
 say "explosive arrow"
@@ -459,7 +459,7 @@ expect "Do you want to buy the spell 'Explosive Arrow' for 1000 gold?"
 say yes
 expect "Return when you have enough gold."
 
-test Asrak sells Explosive Arrow (line 119): taught at level 1, magic level 10
+test Asrak sells Explosive Arrow (line 142): taught at level 1, magic level 10
 player vocation="paladin" premium=yes level=1 maglevel=10 gold=1000
 say hi
 say "explosive arrow"
@@ -467,7 +467,7 @@ expect "Do you want to buy the spell 'Explosive Arrow' for 1000 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
 
-test Asrak sells Invisibility (line 120): refused at magic level 14
+test Asrak sells Invisibility (line 143): refused at magic level 14
 player vocation="paladin" premium=yes level=1 maglevel=14 gold=2000
 say hi
 say "invisible"
@@ -475,7 +475,7 @@ expect "Do you want to buy the spell 'Invisible' for 2000 gold?"
 say yes
 expect "You have to be magic level 15 to learn this spell."
 
-test Asrak sells Invisibility (line 120): refused with 1999 gold
+test Asrak sells Invisibility (line 143): refused with 1999 gold
 player vocation="paladin" premium=yes level=1 maglevel=15 gold=1999
 say hi
 say "invisible"
@@ -483,11 +483,55 @@ expect "Do you want to buy the spell 'Invisible' for 2000 gold?"
 say yes
 expect "Return when you have enough gold."
 
-test Asrak sells Invisibility (line 120): taught at level 1, magic level 15
+test Asrak sells Invisibility (line 143): taught at level 1, magic level 15
 player vocation="paladin" premium=yes level=1 maglevel=15 gold=2000
 say hi
 say "invisible"
 expect "Do you want to buy the spell 'Invisible' for 2000 gold?"
 say yes
 expect "Here you are. Look in your spellbook for the pronunciation of this spell."
+
+test Asrak lists spells by requirement (knight, topic 2)
+player vocation="knight" premium=yes
+say hi
+say spell
+expect "I can teach you healing spells and support spells. What kind of spell do you wish to learn? You can also tell me for which magic level you would like to learn a spell, if you prefer that."
+say 0
+expect "For magic level 0 I have 'Find Person' and 'Light'."
+say 1
+expect "For magic level 1 I have 'Light Healing'."
+say 2
+expect "For magic level 2 I have 'Antidote'."
+say 3
+expect "For magic level 3 I have 'Great Light'."
+say 99
+expect "Sorry, I have only spells for magic level 0 to 3."
+
+test Asrak lists spells by requirement (paladin, topic 3)
+player vocation="paladin" premium=yes
+say hi
+say spell
+expect "I can teach you rune spells and instant spells. What kind of spell do you wish to learn? You can also tell me for which magic level you would like to learn a spell, if you prefer that."
+say 0
+expect "For magic level 0 I have 'Find Person', 'Light' and 'Food'."
+say 1
+expect "For magic level 1 I have 'Light Healing' and 'Light Magic Missile'."
+say 2
+expect "For magic level 2 I have 'Antidote', 'Intense Healing' and 'Conjure Arrow'."
+say 3
+expect "For magic level 3 I have 'Great Light' and 'Heavy Magic Missile'."
+say 4
+expect "For magic level 4 I have 'Magic Shield'."
+say 5
+expect "For magic level 5 I have 'Poisoned Arrow' and 'Fireball'."
+say 6
+expect "For magic level 6 I have 'Destroy Field'."
+say 8
+expect "For magic level 8 I have 'Ultimate Healing'."
+say 10
+expect "For magic level 10 I have 'Explosive Arrow'."
+say 15
+expect "For magic level 15 I have 'Invisible'."
+say 99
+expect "Sorry, I have only spells for magic level 0 to 6, 8, 10 and 15."
 
