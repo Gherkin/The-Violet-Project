@@ -48,7 +48,7 @@ knight,premium,promoted,"challenge"         -> String="Challenge", Price=2000, "
 druid,premium,promoted,"wild","growth"      -> String="Wild Growth", Price=2000, "Do you want to learn the spell 'Wild Growth' for %P gold?", Topic=1
 "wild","growth" -> "I am sorry but this spell is only for elder druids."
 
-paladin,premium,promoted,"power","bolt"     -> String="Power Bolt", Price=2000, "Do you want to learn the spell 'Power Bolt' for %P gold?", Topic=1
+paladin,premium,promoted,"power","bolt"     -> String="Conjure Power Bolt", Price=2000, "Do you want to learn the spell 'Power Bolt' for %P gold?", Topic=1
 "power","bolt" -> "I am sorry but this spell is only for royal paladins."
 
 "teleport"  -> "Should I teleport you back to Pemaret?",Topic=2
