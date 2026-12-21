@@ -1139,4 +1139,5 @@ class Player final : public Creature, public Cylinder
 		friend class ProtocolStatus;
 		friend class Party;
 		friend class Combat;
+		friend class NpcTester;
 };

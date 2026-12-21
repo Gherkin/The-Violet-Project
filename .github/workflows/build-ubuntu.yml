@@ -28,6 +28,11 @@ jobs:
       - name: Build
         run: cmake --build gameserver/build --parallel "$(nproc)"
 
+      # NPC dialogue tests (gameserver/tests/npc). No database or map needed.
+      - name: NPC tests
+        working-directory: gameserver
+        run: ./build/tfs --npc-test=tests/npc/common --npc-test=tests/npc/level
+
       - uses: actions/upload-artifact@v4
         with:
           name: gameserver-ubuntu-24.04

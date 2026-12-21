@@ -1,0 +1,101 @@
+# Spell-teacher NPCs: dialogue that is the same in both spell modes.
+# The player in these tests meets every level requirement, so only
+# greetings, money and "already known" are checked.
+
+test Elane greets a paladin by name
+npc Elane
+player name=Tester vocation=paladin level=100 maglevel=50
+say hi
+expect "Hi, Tester! What can I do for you?"
+
+test Elane greets a non-paladin as a guest
+npc Elane
+player vocation=knight level=100 maglevel=50
+say hi
+expect "Welcome to the paladins, Tester!"
+
+test Elane names the price of Ultimate Healing
+npc Elane
+player vocation=paladin level=100 maglevel=50 gold=5000
+say hi
+expect "Hi, Tester!"
+say ultimate healing
+expect "Do you want to buy the spell 'Ultimate Healing' for 1000 gold?"
+
+test Elane refuses without enough money
+npc Elane
+player vocation=paladin level=100 maglevel=50 gold=999
+say hi
+say ultimate healing
+say yes
+expect "Oh. You do not have enough money."
+
+test Elane teaches a spell and then knows the player has it
+npc Elane
+player vocation=paladin level=100 maglevel=50 gold=1000
+say hi
+say ultimate healing
+say yes
+expect "Here you are. Look in your spellbook"
+say ultimate healing
+say yes
+expect "You already know how to cast this spell."
+
+test Elane takes the price, so the next spell is too expensive
+npc Elane
+player vocation=paladin level=100 maglevel=50 gold=1100
+say hi
+say ultimate healing
+say yes
+expect "Here you are."
+say light
+expect "for 100 gold?"
+say yes
+expect "Here you are."
+say light healing
+say yes
+expect "Oh. You do not have enough money."
+
+test Elane says no when the player says no
+npc Elane
+player vocation=paladin level=100 maglevel=50 gold=5000
+say hi
+say ultimate healing
+say no
+expect "Ok. Then not."
+
+test Elane checks a known spell before the price
+npc Elane
+player vocation=paladin level=100 maglevel=50 gold=0 knows="Ultimate Healing"
+say hi
+say ultimate healing
+say yes
+expect "You already know how to cast this spell."
+
+test Muriel teaches Energy Beam to a sorcerer
+npc Muriel
+player vocation=sorcerer level=100 maglevel=50 gold=1000
+say hi
+expect "Welcome back, Tester!"
+say energy beam
+expect "Do you want to buy the spell 'Energy Beam' for 1000 gold?"
+say yes
+expect "Here you are."
+
+test Muriel does not offer Energy Beam to a druid
+npc Muriel
+player vocation=druid level=100 maglevel=50 gold=1000
+say hi
+expect "Greetings, Tester!"
+say energy beam
+silent
+
+test Marvik teaches Magic Shield to a druid
+npc Marvik
+player vocation=druid level=100 maglevel=50 gold=450
+say hi
+expect "Nice to see you again, Tester!"
+say magic shield
+expect "Do you want to buy the spell 'Magic Shield' for 450 gold?"
+say yes
+expect "Here you are."

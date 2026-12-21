@@ -15,6 +15,7 @@ extern LuaEnvironment g_luaEnvironment;
 
 uint32_t Npc::npcAutoID = 0x80000000;
 NpcScriptInterface* Npc::scriptInterface = nullptr;
+std::function<void(Npc*, const std::string&)> Npc::sayHook;
 
 void Npcs::reload()
 {
@@ -423,6 +424,10 @@ void Npc::onThink(uint32_t interval)
 void Npc::doSay(const std::string& text)
 {
 	behaviorConversationTimeout = OTSYS_TIME() + 60000;
+	if (sayHook) {
+		sayHook(this, text);
+		return;
+	}
 	g_game.internalCreatureSay(this, TALKTYPE_SAY, text, false);
 }
 

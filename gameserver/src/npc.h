@@ -146,6 +146,10 @@ class Npc final : public Creature
 		NpcScriptInterface* getScriptInterface();
 
 		static uint32_t npcAutoID;
+
+		// Set only by the NPC test runner (npctest.cpp): doSay hands the text
+		// to it instead of saying it on the map.
+		static std::function<void(Npc*, const std::string&)> sayHook;
 	private:
 		explicit Npc(const std::string& name);
 
@@ -211,4 +215,5 @@ class Npc final : public Creature
 		friend class Npcs;
 		friend class NpcScriptInterface;
 		friend class NpcBehavior;
+		friend class NpcTester;
 };

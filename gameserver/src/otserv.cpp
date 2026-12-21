@@ -16,6 +16,7 @@
 #include "scheduler.h"
 #include "databasetasks.h"
 #include "script.h"
+#include "npctest.h"
 #include <fstream>
 #include <fmt/format.h>
 #include <boost/algorithm/string.hpp>
@@ -37,6 +38,11 @@ RSA g_RSA;
 std::mutex g_loaderLock;
 std::condition_variable g_loaderSignal;
 std::unique_lock<std::mutex> g_loaderUniqueLock(g_loaderLock);
+
+// --npc-test=<path>: run NPC dialogue tests instead of starting the server.
+// The exit code is 0 if all pass, 1 if any fail, 2 if they could not run.
+std::vector<std::string> g_npcTestPaths;
+int g_exitCode = 0;
 
 void startupErrorMessage(const std::string& errorStr)
 {
@@ -67,6 +73,11 @@ int main(int argc, char* argv[])
 
 	ServiceManager serviceManager;
 
+	if (!g_npcTestPaths.empty()) {
+		// Stays 2 unless the tests run to the end.
+		g_exitCode = 2;
+	}
+
 	g_dispatcher.start();
 	g_scheduler.start();
 
@@ -78,7 +89,9 @@ int main(int argc, char* argv[])
 		std::cout << ">> " << g_config.getString(ConfigManager::SERVER_NAME) << " Server Online!" << std::endl << std::endl;
 		serviceManager.run();
 	} else {
-		std::cout << ">> No services running. The server is NOT online." << std::endl;
+		if (g_npcTestPaths.empty()) {
+			std::cout << ">> No services running. The server is NOT online." << std::endl;
+		}
 		g_scheduler.shutdown();
 		g_databaseTasks.shutdown();
 		g_dispatcher.shutdown();
@@ -87,7 +100,7 @@ int main(int argc, char* argv[])
 	g_scheduler.join();
 	g_databaseTasks.join();
 	g_dispatcher.join();
-	return 0;
+	return g_exitCode;
 }
 
 void printServerVersion()
@@ -192,28 +205,34 @@ void mainLoader(int, char*[], ServiceManager* services)
 		return;
 	}
 
-	std::cout << ">> Establishing database connection..." << std::flush;
+	const bool npcTestMode = !g_npcTestPaths.empty();
+	if (npcTestMode) {
+		// NPC tests only need the data files, not the database.
+		std::cout << ">> NPC test mode: no database, no map, no network" << std::endl;
+	} else {
+		std::cout << ">> Establishing database connection..." << std::flush;
 
-	if (!Database::getInstance().connect()) {
-		startupErrorMessage("Failed to connect to database.");
-		return;
-	}
+		if (!Database::getInstance().connect()) {
+			startupErrorMessage("Failed to connect to database.");
+			return;
+		}
 
-	std::cout << " MySQL " << Database::getClientVersion() << std::endl;
+		std::cout << " MySQL " << Database::getClientVersion() << std::endl;
 
-	// run database manager
-	std::cout << ">> Running database manager" << std::endl;
+		// run database manager
+		std::cout << ">> Running database manager" << std::endl;
 
-	if (!DatabaseManager::isDatabaseSetup()) {
-		startupErrorMessage("The database you have specified in config.lua is empty, please import the schema.sql to your database.");
-		return;
-	}
-	g_databaseTasks.start();
+		if (!DatabaseManager::isDatabaseSetup()) {
+			startupErrorMessage("The database you have specified in config.lua is empty, please import the schema.sql to your database.");
+			return;
+		}
+		g_databaseTasks.start();
 
-	DatabaseManager::updateDatabase();
+		DatabaseManager::updateDatabase();
 
-	if (g_config.getBoolean(ConfigManager::OPTIMIZE_DATABASE) && !DatabaseManager::optimizeTables()) {
-		std::cout << "> No tables were optimized." << std::endl;
+		if (g_config.getBoolean(ConfigManager::OPTIMIZE_DATABASE) && !DatabaseManager::optimizeTables()) {
+			std::cout << "> No tables were optimized." << std::endl;
+		}
 	}
 
 	//load vocations
@@ -282,6 +301,19 @@ void mainLoader(int, char*[], ServiceManager* services)
 	}
 	std::cout << boost::algorithm::to_upper_copy(worldType) << std::endl;
 
+	if (npcTestMode) {
+		if (!g_game.groups.load()) {
+			startupErrorMessage("Unable to load groups!");
+			return;
+		}
+
+		std::cout << ">> Running NPC tests" << std::endl << std::endl;
+		const int failed = runNpcTests(g_npcTestPaths);
+		g_exitCode = failed < 0 ? 2 : (failed > 0 ? 1 : 0);
+		g_loaderSignal.notify_all();
+		return;
+	}
+
 	std::cout << ">> Loading map" << std::endl;
 	if (!g_game.loadMainMap(g_config.getString(ConfigManager::MAP_NAME))) {
 		startupErrorMessage("Failed to load map");
@@ -339,7 +371,9 @@ bool argumentsHandler(const StringVector& args)
 			"\t--ip=$1\t\t\tIP address of the server.\n"
 			"\t\t\t\tShould be equal to the global IP.\n"
 			"\t--login-port=$1\tPort for login server to listen on.\n"
-			"\t--game-port=$1\tPort for game server to listen on.\n";
+			"\t--game-port=$1\tPort for game server to listen on.\n"
+			"\t--npc-test=$1\t\tRun the NPC tests in a .test file or folder and exit.\n"
+			"\t\t\t\tMay be given more than once.\n";
 			return false;
 		} else if (arg == "--version") {
 			printServerVersion();
@@ -356,6 +390,8 @@ bool argumentsHandler(const StringVector& args)
 			g_config.setNumber(ConfigManager::LOGIN_PORT, std::stoi(tmp[1]));
 		else if (tmp[0] == "--game-port")
 			g_config.setNumber(ConfigManager::GAME_PORT, std::stoi(tmp[1]));
+		else if (tmp[0] == "--npc-test" && tmp.size() > 1)
+			g_npcTestPaths.push_back(tmp[1]);
 	}
 
 	return true;
