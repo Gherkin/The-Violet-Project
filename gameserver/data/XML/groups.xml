@@ -1,14 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <groups>
-	<group id="1" name="player" access="0" maxdepotitems="0" maxvipentries="0" />
+	<group id="1" name="player" access="0" maxdepotitems="0" maxvipentries="0">
+		<flags>
+			<flag hasinfinitesoul="1" />
+		</flags>
+	</group>
 	<group id="2" name="tutor" access="0" maxdepotitems="0" maxvipentries="0">
 		<flags>
 			<flag talkorangehelpchannel="1" />
 			<flag cannotbemuted="1" />
+			<flag hasinfinitesoul="1" />
 		</flags>
 	</group>
 	<group id="3" name="senior tutor" access="0" maxdepotitems="0" maxvipentries="0">
 		<flags>
+			<flag hasinfinitesoul="1" />
 			<flag talkorangehelpchannel="1" />
 			<flag cantalkredprivate="1" />
 			<flag cantalkredchannel="1" />
@@ -28,7 +34,7 @@
 			<flag ignoredbymonsters="1" />
 			<flag notgaininfight="1" />
 			<flag hasinfinitemana="0" />
-			<flag hasinfinitesoul="0" />
+			<flag hasinfinitesoul="1" />
 			<flag hasnoexhaustion="1" />
 			<flag cannotusespells="1" />
 			<flag cannotpickupitem="1" />
