@@ -1,0 +1,23 @@
+# Lua side of the spell requirement switch with spellRequirementSystem = "level".
+
+test Lua: canLearnSpell needs the character level
+player vocation=paladin level=19 maglevel=50
+lua return player:canLearnSpell("Ultimate Healing") == false
+player level=20 maglevel=0
+lua return player:canLearnSpell("Ultimate Healing") == true
+
+test Lua: canLearnSpell still checks the normal magic level
+player vocation=druid level=100 maglevel=0
+lua return player:canLearnSpell("Magic Rope") == false
+player maglevel=1
+lua return player:canLearnSpell("Magic Rope") == true
+
+test Lua: the spell list gives the character level and classic = false
+player vocation=paladin level=100 maglevel=0 knows="Ultimate Healing"
+lua for _, s in ipairs(player:getInstantSpells()) do if s.name == "Ultimate Healing" then return s.level == 20 and s.mlevel == 0 and s.classic == false, s.level .. "/" .. s.mlevel .. "/" .. tostring(s.classic) end end return false, "not listed"
+
+test spellbook: spells are listed by character level
+player vocation=paladin level=100 maglevel=0 knows="Ultimate Healing" knows=Light knows="Find Person"
+luafile tests/npc/lua/spellbook.lua
+lua local t = spellbookText() return t:find("Spells for Level 8\n", 1, true) ~= nil and t:find("Spells for Level 20\n", 1, true) ~= nil and t:find("Magic Level", 1, true) == nil, t
+lua local t = spellbookText() local at8, at20 = t:find("Spells for Level 8\n", 1, true), t:find("Spells for Level 20\n", 1, true) return at8 < t:find("Light", 1, true) and t:find("Light", 1, true) < at20 and at20 < t:find("Ultimate Healing", 1, true), t

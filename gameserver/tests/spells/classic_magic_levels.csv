@@ -1,0 +1,72 @@
+# Magic level each spell needed before Tibia 7.6 (column "Mag Lvl").
+# Source: the official tibia.com spell list, Wayback Machine snapshot of 27 Nov 2005
+# (page last changed 13 Sep 2005):
+# https://web.archive.org/web/20051127005458/http://www.tibia.com/library/?subtopic=magic
+# Rebuild with: python3 tests/tools/spelltests.py reference <saved page>
+name,words,maglevel
+Animate Dead,adana mort,7
+Antidote,exana pox,2
+Antidote Rune,adana pox,5
+Berserk,exori,5
+Cancel Invisibility,exana ina,12
+Challenge,exeta res,4
+Chameleon,adevo ina,11
+Conjure Arrow,exevo con,2
+Conjure Bolt,exevo con mort,6
+Convince Creature,adeta sio,10
+Creature Illusion,utevo res ina [creature],10
+Desintegrate,adito tera,8
+Destroy Field,adito grav,6
+Enchant Staff,exeta vis,22
+Energy Beam,exevo vis lux,10
+Energy Field,adevo grav vis,5
+Energy Strike,exori vis,3
+Energy Wall,adevo mas grav vis,18
+Energy Wave,exevo mort hur,20
+Energybomb,adevo mas vis,18
+Envenom,adevo res pox,7
+Explosion,adevo mas hur,12
+Explosive Arrow,exevo con flam,10
+Find Person,exiva [name],0
+Fire Field,adevo grav flam,3
+Fire Wall,adevo mas grav flam,13
+Fire Wave,exevo flam hur,7
+Fireball,adori flam,5
+Firebomb,adevo mas flam,9
+Flame Strike,exori flam,3
+Food,exevo pan,0
+Force Strike,exori mort,2
+Great Energy Beam,exevo gran vis lux,14
+Great Fireball,adori gran flam,9
+Great Light,utevo gran lux,3
+Haste,utani hur,4
+Heal Friend,exura sio [name],7
+Heavy Magic Missile,adori gran,3
+Intense Healing,exura gran,2
+Intense Healing Rune,adura gran,4
+Invisible,utana vid,15
+Levitate,exani hur [up|down],3
+Light,utevo lux,0
+Light Healing,exura,1
+Light Magic Missile,adori,1
+Magic Rope,exani tera,1
+Magic Shield,utamo vita,4
+Magic Wall,adevo grav tera,14
+Mass Healing,exura gran mas res,19
+Paralyze,adana ani,35
+Poison Bomb,adevo mas pox,8
+Poison Field,adevo grav pox,2
+Poison Storm,exevo gran mas pox,28
+Poison Wall,adevo mas grav pox,11
+Poisoned Arrow,exevo con pox,5
+Power Bolt,exevo con vis,14
+Soulfire,adevo res flam,13
+Strong Haste,utani gran hur,8
+Sudden Death,adori vita vis,25
+Summon Creature,utevo res [creature],16
+Ultimate Explosion,exevo gran mas vis,40
+Ultimate Healing,exura vita,8
+Ultimate Healing Rune,adura vita,11
+Ultimate Light,utevo vis lux,12
+Undead Legion,exana mas mort,15
+Wild Growth,exevo grav vita,13
