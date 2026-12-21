@@ -59,7 +59,7 @@ paladin,premium,promoted,"power","bolt"     -> String="Conjure Power Bolt", Pric
 
 Topic=1,"yes",SpellKnown(String)=1        -> "You already know how to cast this spell."
 Topic=1,"yes",Level<SpellLevel(String) -> Amount=SpellLevel(String), "You must be have level %A  or better to learn this spell."
-Topic=1,"yes",MagicLevel<SpellMagicLevel(String) -> Amount=SpellMagicLevel(String), "You must be have magic level %A  or better to learn this spell."
+Topic=1,"yes",MagicLevel<SpellMagicLevel(String) -> Amount=SpellMagicLevel(String), "You must have magic level %A or better to learn this spell."
 Topic=1,"yes",CountMoney<Price            -> "Oh. You do not have enough money."
 Topic=1,"yes"                             -> "Here you are. Look in your spellbook for the pronounciation of this spell.", DeleteMoney, EffectOpp(13), TeachSpell(String)
 Topic=1                                   -> "Fine. Do as you please."
