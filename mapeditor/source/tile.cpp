@@ -226,6 +226,19 @@ Item* Tile::getItemAt(int index) const
 	return nullptr;
 }
 
+// Sort key for the items at the bottom of a tile. Some borders, such as wooden
+// floor edges, have no top order in items.otb. The game server sends those after
+// the items with top order 1 (sea borders and others), so they are drawn on top
+// of them. Sort them between top order 1 and 2 to show the same in the editor.
+static int getBottomSortKey(const Item* item)
+{
+	const int topOrder = item->getTopOrder();
+	if(topOrder == 0 && item->isBorder()) {
+		return 3;
+	}
+	return topOrder * 2;
+}
+
 void Tile::addItem(Item* item)
 {
 	if(!item) return;
@@ -251,7 +264,7 @@ void Tile::addItem(Item* item)
 				if(it == items.end()) {
 					break;
 				} else if((*it)->isAlwaysOnBottom()) {
-					if(item->getTopOrder() < (*it)->getTopOrder()) {
+					if(getBottomSortKey(item) < getBottomSortKey(*it)) {
 						break;
 					}
 				} else { // Always on top
