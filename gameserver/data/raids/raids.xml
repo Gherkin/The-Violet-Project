@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <raids>
+	<!--
+	When a raid runs (use one of these):
+	  interval="1209600"      again and again, this many seconds apart (plus some random hours)
+	  yearly="10-31 14:00"    once a year, as MM-DD HH:MM in the server's local time
+	  date="1130763600"       a fixed Unix time; a date in the past runs after every server start
+	-->
 	<raid name="abdendrielbadgers" log="true" interval="1209600" file="abdendrielbadgers.xml"/>
 	<raid name="abdendrielwolfattack" log="true" interval="2592000" file="abdendrielwolfattack.xml"/>
 	<raid name="ankrahmunscarabinvasion" log="true" interval="15552000" file="ankrahmunscarabinvasion.xml"/>
@@ -18,7 +24,7 @@
 	<raid name="edronorshabaal" log="true" interval="31104000" file="edronorshabaal.xml"/>
 	<raid name="edronskunks" log="true" interval="2592000" file="edronskunks.xml"/>
 	<raid name="foldayetis" log="true" interval="2592000" file="foldayetis.xml"/>
-	<raid name="halloweenhare" log="true" date="1130763600" file="halloweenhare.xml"/>
+	<raid name="halloweenhare" log="true" yearly="10-31 14:00" file="halloweenhare.xml"/>
 	<raid name="kazordoonhornedfox" log="true" interval="1209600" file="kazordoonhornedfox.xml"/>
 	<raid name="kazordoonspiderplague" log="true" interval="1209600" file="kazordoonspiderplague.xml"/>
 	<raid name="mintwalinminogeneral" log="true" interval="1209600" file="mintwalinminogeneral.xml"/>

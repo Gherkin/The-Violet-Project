@@ -27,6 +27,7 @@ WORKDIR /srv/tvp
 COPY data ./data
 COPY config.lua.dist key.pem ./
 COPY tests ./tests
+COPY src ./src
 RUN tests/run-tests.sh /build/tfs
 
 # Runtime stage: only the binary, its shared libraries and the server data.
