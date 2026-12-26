@@ -230,8 +230,14 @@ Item* Tile::getItemAt(int index) const
 // floor edges, have no top order in items.otb. The game server sends those after
 // the items with top order 1 (sea borders and others), so they are drawn on top
 // of them. Sort them between top order 1 and 2 to show the same in the editor.
+// Borders that are ground items in items.otb, such as sandstone edges, are drawn
+// below everything else on the tile.
 static int getBottomSortKey(const Item* item)
 {
+	if(item->isBorder() && (item->isGroundTile() || item->getGroundEquivalent() != 0)) {
+		return -1;
+	}
+
 	const int topOrder = item->getTopOrder();
 	if(topOrder == 0 && item->isBorder()) {
 		return 3;
