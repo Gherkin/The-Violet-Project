@@ -500,11 +500,16 @@ void Tile::addBorderItem(Item* item)
 	if(!item) return;
 	ASSERT(item->isBorder());
 
-	// Use the same order as addItem, but go below other borders with the same sort
-	// key, since borders are added from the top one to the bottom one.
+	// Sort by the same key as addItem, but go below other borders with the same key,
+	// since borders are added from the top one to the bottom one. Only borders without
+	// a top order go past other items, so that cleanBorders finds the rest again.
 	const int sortKey = getBottomSortKey(item);
+	const bool passOtherItems = item->getTopOrder() == 0;
 	ItemVector::iterator it = items.begin();
 	while(it != items.end() && (*it)->isAlwaysOnBottom() && getBottomSortKey(*it) < sortKey) {
+		if(!passOtherItems && !(*it)->isBorder()) {
+			break;
+		}
 		++it;
 	}
 	items.insert(it, item);
@@ -520,15 +525,23 @@ GroundBrush* Tile::getGroundBrush() const
 	return nullptr;
 }
 
+bool Tile::isAutoBorder(const Item* item, bool& leading)
+{
+	if(!item->isBorder()) {
+		leading = false;
+		return false;
+	}
+	return leading || item->getTopOrder() == 0;
+}
+
 void Tile::cleanBorders()
 {
-	// Borders can be behind other items with top order 1, see getBottomSortKey.
-	// Go through all items instead of stopping at the first one that is not a border.
 	ItemVector::iterator it;
+	bool leading = true;
 
 	it = items.begin();
 	while(it != items.end()) {
-		if((*it)->isBorder()) {
+		if(isAutoBorder(*it, leading)) {
 			delete *it;
 			it = items.erase(it);
 		} else ++it;
