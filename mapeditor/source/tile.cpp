@@ -514,6 +514,8 @@ GroundBrush* Tile::getGroundBrush() const
 
 void Tile::cleanBorders()
 {
+	// Borders can be behind other items with top order 1, see getBottomSortKey.
+	// Go through all items instead of stopping at the first one that is not a border.
 	ItemVector::iterator it;
 
 	it = items.begin();
@@ -521,10 +523,7 @@ void Tile::cleanBorders()
 		if((*it)->isBorder()) {
 			delete *it;
 			it = items.erase(it);
-		} else {
-			// Borders should only be on the bottom, we can ignore the rest of the items
-			return;
-		}
+		} else ++it;
 	}
 }
 
@@ -649,8 +648,6 @@ void Tile::selectGround()
 		if((*it)->isBorder()) {
 			(*it)->select();
 			selected_ = true;
-		} else {
-			break;
 		}
 		++it;
 	}
@@ -667,8 +664,6 @@ void Tile::deselectGround()
 	while(it != items.end()) {
 		if((*it)->isBorder()) {
 			(*it)->deselect();
-		} else {
-			break;
 		}
 		++it;
 	}
