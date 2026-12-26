@@ -8,6 +8,7 @@
 # 2. Runs the NPC and spell tests with spellRequirementSystem unset, "level",
 #    "magiclevel", a mixed-case value and an invalid value. The invalid value
 #    must print a warning and behave like "level".
+# 3. Compiles and runs the test of yearly raid dates (tests/raids).
 # Exits non-zero on the first failure and prints that run's full output.
 
 set -euo pipefail
@@ -21,7 +22,8 @@ MAGICLEVEL_TESTS=(--npc-test=tests/npc/common --npc-test=tests/npc/generated/com
 	--npc-test=tests/npc/magiclevel --npc-test=tests/npc/generated/magiclevel)
 
 LOG=$(mktemp)
-trap 'rm -f "$LOG"' EXIT
+YEARLY_TEST=$(mktemp -d)
+trap 'rm -rf "$LOG" "$YEARLY_TEST"' EXIT
 
 # run <description> <spellRequirementSystem value, or "" for unset> <tfs arguments...>
 run() {
@@ -68,5 +70,9 @@ if TVP_SPELL_REQUIREMENT_SYSTEM=magiclevel "$TFS" "${LEVEL_TESTS[@]}" >"$LOG" 2>
 	exit 1
 fi
 grep -E "^>> NPC tests:" "$LOG"
+
+echo ">> yearly raid dates"
+"${CXX:-g++}" -std=c++20 -Wall -Werror -Isrc tests/raids/yearlydate_test.cpp -o "$YEARLY_TEST/yearlydate_test"
+"$YEARLY_TEST/yearlydate_test"
 
 echo ">> all tests passed"

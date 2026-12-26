@@ -48,6 +48,7 @@ bool Raids::loadFromXml()
 		std::string name, file;
 		uint32_t interval = 0;
 		time_t date = 0;
+		std::optional<YearlyDate> yearlyDate;
 		bool log = false;
 
 		pugi::xml_attribute attr;
@@ -69,19 +70,30 @@ bool Raids::loadFromXml()
 			log = attr.as_bool();
 		}
 
-		if ((attr = raidNode.attribute("date"))) {
+		if ((attr = raidNode.attribute("yearly"))) {
+			yearlyDate = YearlyDate::parse(attr.as_string());
+			if (!yearlyDate) {
+				std::cout << "[Error - Raids::loadFromXml] Invalid yearly date \"" << attr.as_string() << "\" for raid "
+				          << name << ". Use \"MM-DD HH:MM\"." << std::endl;
+				continue;
+			}
+			date = yearlyDate->current(std::time(nullptr));
+		} else if ((attr = raidNode.attribute("date"))) {
 			date = pugi::cast<time_t>(attr.value());
 		} else if ((attr = raidNode.attribute("interval"))) {
 			interval = pugi::cast<uint32_t>(attr.value());
 		}
 
 		if (interval == 0 && date == 0) {
-			std::cout << "[Warning - Raids::loadFromXml] No date or interval set for raid " << name << "." << std::endl;
+			std::cout << "[Warning - Raids::loadFromXml] No date, yearly date or interval set for raid " << name << "." << std::endl;
 			continue;
 		}
 
 		Raid* newRaid = new Raid(name, interval);
 		newRaid->setDateTime(date);
+		if (yearlyDate) {
+			newRaid->setYearlyDate(*yearlyDate);
+		}
 		newRaid->setLogged(log);
 		if (newRaid->loadFromXml("data/raids/" + file)) {
 			raidList.push_back(newRaid);
@@ -97,7 +109,16 @@ bool Raids::loadFromXml()
 
 		Database& db = Database::getInstance();
 		if (auto queryResult = db.storeQuery(fmt::format("SELECT `date` FROM `raids` WHERE `name` = {:s}", db.escapeString(raid->getName())))) {
-			raid->setDateTime(queryResult->getNumber<time_t>("date"));
+			const time_t savedDate = queryResult->getNumber<time_t>("date");
+			raid->setDateTime(savedDate);
+			if (raid->getYearlyDate()) {
+				raid->setDateTime(raid->getYearlyDate()->fromSaved(savedDate, std::time(nullptr)));
+				if (raid->getDateTime() != savedDate) {
+					g_databaseTasks.addTask(fmt::format("UPDATE `raids` SET `date` = {:d} WHERE `name` = {:s}",
+					                                    raid->getDateTime(), db.escapeString(raid->getName())));
+				}
+			}
+
 			if (raid->isLogged()) {
 				std::cout << ">> [Raids] " << raid->getName() << " scheduled to happen somewhere around "
 				          << formatDate(raid->getDateTime()) << std::endl;
@@ -111,7 +132,8 @@ bool Raids::loadFromXml()
 			}
 
 			time_t currentDateTime = raid->getDateTime();
-			if (prevRaidDate != 0 && raid->getDateTime() - prevRaidDate <= std::time(nullptr) + 24 * 60 * 60) {
+			// A yearly raid keeps its exact date
+			if (!raid->getYearlyDate() && prevRaidDate != 0 && raid->getDateTime() - prevRaidDate <= std::time(nullptr) + 24 * 60 * 60) {
 				raid->setDateTime(raid->getDateTime() +
 				                  uniform_random(3 * 24 * 60 * 60, 30 * 24 * 60 * 60));
 			}
@@ -149,9 +171,13 @@ void Raids::checkRaids()
 			Raid* raid = *it;
 			if (!raid->hasExecuted() && std::time(nullptr) >= raid->getDateTime()) {
 				// Update the raid next execution date
-				if (raid->getInterval() != 0) {
-					raid->setDateTime(std::time(nullptr) + raid->getInterval() +
-					                  normal_random(1 * 60 * 60, 20 * 60 * 60));
+				if (raid->getYearlyDate() || raid->getInterval() != 0) {
+					if (raid->getYearlyDate()) {
+						raid->setDateTime(raid->getYearlyDate()->nextYear(std::time(nullptr)));
+					} else {
+						raid->setDateTime(std::time(nullptr) + raid->getInterval() +
+						                  normal_random(1 * 60 * 60, 20 * 60 * 60));
+					}
 
 					if (raid->isLogged()) {
 						std::cout << ">> [Raids] " << raid->getName() << " re-scheduled to happen somewhere around "
@@ -165,7 +191,9 @@ void Raids::checkRaids()
 
 				setRunning(raid);
 				raid->startRaid();
-				raid->setExecuted();
+				if (!raid->getYearlyDate()) {
+					raid->setExecuted();
+				}
 				break;
 			}
 		}

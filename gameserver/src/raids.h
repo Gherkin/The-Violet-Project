@@ -7,6 +7,7 @@
 #include "position.h"
 #include "baseevents.h"
 #include "monsters.h"
+#include "yearlydate.h"
 
 struct MonsterSpawn {
 	MonsterSpawn(std::string name, uint32_t minAmount, uint32_t maxAmount, uint32_t spread, uint64_t lifetime) :
@@ -114,6 +115,13 @@ class Raid
 			datetime = time;
 		}
 
+		void setYearlyDate(const YearlyDate& date) {
+			yearlyDate = date;
+		}
+		const std::optional<YearlyDate>& getYearlyDate() const {
+			return yearlyDate;
+		}
+
 		void setLogged(bool v) { 
 			log = v;
 		}
@@ -134,6 +142,7 @@ class Raid
 		std::vector<RaidEvent*> raidEvents;
 		std::string name;
 	    time_t datetime = 0;
+		std::optional<YearlyDate> yearlyDate;
 		uint32_t interval;
 		uint32_t nextEvent = 0;
 		uint32_t nextEventEvent = 0;
