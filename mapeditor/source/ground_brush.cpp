@@ -937,9 +937,10 @@ void GroundBrush::doBorders(BaseMap* map, Tile* tile)
 			}
 			*/
 			uint32_t matches = 0;
+			bool leading = true;
 			for(Item* item : tile->items) {
-				if(!item->isBorder()) {
-					break;
+				if(!Tile::isAutoBorder(item, leading)) {
+					continue;
 				}
 
 				if(specificCaseBlock->match_group > 0) {
@@ -964,12 +965,14 @@ void GroundBrush::doBorders(BaseMap* map, Tile* tile)
 			if(matches == specificCaseBlock->items_to_match.size()) {
 				auto& tileItems = tile->items;
 				auto it = tileItems.begin();
+				leading = true;
 				if(specificCaseBlock->delete_all) {
 					// Delete all matching borders
 					while(it != tileItems.end()) {
 						Item* item = *it;
-						if(!item->isBorder()) {
-							break;
+						if(!Tile::isAutoBorder(item, leading)) {
+							++it;
+							continue;
 						}
 
 						bool inc = true;
@@ -990,8 +993,9 @@ void GroundBrush::doBorders(BaseMap* map, Tile* tile)
 					// All matched, replace!
 					while(it != tileItems.end()) {
 						Item* item = *it;
-						if(!item->isBorder()) {
-							return;
+						if(!Tile::isAutoBorder(item, leading)) {
+							++it;
+							continue;
 						}
 
 						if(item->getID() == specificCaseBlock->to_replace_id) {

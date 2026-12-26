@@ -141,10 +141,16 @@ public: //Functions
 	// Get the border brush of this tile
 	GroundBrush* getGroundBrush() const;
 
-	// Remove all borders (for autoborder)
+	// Remove the borders that autoborder replaces, see isAutoBorder
 	void cleanBorders();
 
-	// Add a border item (added at the bottom of all items)
+	// Does autoborder replace this item? It replaces the borders before the first
+	// other item, and all borders without a top order, since addItem sorts those
+	// behind other items. Other borders behind an item are kept, they can be placed
+	// by hand. Call it for each item in order, with leading set to true at the start.
+	static bool isAutoBorder(const Item* item, bool& leading);
+
+	// Add a border item (added below other borders with the same sort key)
 	void addBorderItem(Item* item);
 
 	// Borderize this tile

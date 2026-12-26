@@ -226,6 +226,25 @@ Item* Tile::getItemAt(int index) const
 	return nullptr;
 }
 
+// Sort key for the items at the bottom of a tile. Some borders, such as wooden
+// floor edges, have no top order in items.otb. The game server sends those after
+// the items with top order 1 (sea borders and others), so they are drawn on top
+// of them. Sort them between top order 1 and 2 to show the same in the editor.
+// Borders that are ground items in items.otb, such as sandstone edges, are drawn
+// below everything else on the tile.
+static int getBottomSortKey(const Item* item)
+{
+	if(item->isBorder() && (item->isGroundTile() || item->getGroundEquivalent() != 0)) {
+		return -1;
+	}
+
+	const int topOrder = item->getTopOrder();
+	if(topOrder == 0 && item->isBorder()) {
+		return 3;
+	}
+	return topOrder * 2;
+}
+
 void Tile::addItem(Item* item)
 {
 	if(!item) return;
@@ -251,7 +270,7 @@ void Tile::addItem(Item* item)
 				if(it == items.end()) {
 					break;
 				} else if((*it)->isAlwaysOnBottom()) {
-					if(item->getTopOrder() < (*it)->getTopOrder()) {
+					if(getBottomSortKey(item) < getBottomSortKey(*it)) {
 						break;
 					}
 				} else { // Always on top
@@ -486,7 +505,20 @@ void Tile::addBorderItem(Item* item)
 {
 	if(!item) return;
 	ASSERT(item->isBorder());
-	items.insert(items.begin(), item);
+
+	// Sort by the same key as addItem, but go below other borders with the same key,
+	// since borders are added from the top one to the bottom one. Only borders without
+	// a top order go past other items, so that cleanBorders finds the rest again.
+	const int sortKey = getBottomSortKey(item);
+	const bool passOtherItems = item->getTopOrder() == 0;
+	ItemVector::iterator it = items.begin();
+	while(it != items.end() && (*it)->isAlwaysOnBottom() && getBottomSortKey(*it) < sortKey) {
+		if(!passOtherItems && !(*it)->isBorder()) {
+			break;
+		}
+		++it;
+	}
+	items.insert(it, item);
 }
 
 GroundBrush* Tile::getGroundBrush() const
@@ -499,19 +531,26 @@ GroundBrush* Tile::getGroundBrush() const
 	return nullptr;
 }
 
+bool Tile::isAutoBorder(const Item* item, bool& leading)
+{
+	if(!item->isBorder()) {
+		leading = false;
+		return false;
+	}
+	return leading || item->getTopOrder() == 0;
+}
+
 void Tile::cleanBorders()
 {
 	ItemVector::iterator it;
+	bool leading = true;
 
 	it = items.begin();
 	while(it != items.end()) {
-		if((*it)->isBorder()) {
+		if(isAutoBorder(*it, leading)) {
 			delete *it;
 			it = items.erase(it);
-		} else {
-			// Borders should only be on the bottom, we can ignore the rest of the items
-			return;
-		}
+		} else ++it;
 	}
 }
 
@@ -636,8 +675,6 @@ void Tile::selectGround()
 		if((*it)->isBorder()) {
 			(*it)->select();
 			selected_ = true;
-		} else {
-			break;
 		}
 		++it;
 	}
@@ -654,8 +691,6 @@ void Tile::deselectGround()
 	while(it != items.end()) {
 		if((*it)->isBorder()) {
 			(*it)->deselect();
-		} else {
-			break;
 		}
 		++it;
 	}
