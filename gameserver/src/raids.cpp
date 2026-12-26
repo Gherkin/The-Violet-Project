@@ -173,7 +173,8 @@ void Raids::checkRaids()
 				// Update the raid next execution date
 				if (raid->getYearlyDate() || raid->getInterval() != 0) {
 					if (raid->getYearlyDate()) {
-						raid->setDateTime(raid->getYearlyDate()->nextYear(std::time(nullptr)));
+						// Count from the planned date: a raid due on 31 December can start after midnight
+						raid->setDateTime(raid->getYearlyDate()->nextYear(raid->getDateTime()));
 					} else {
 						raid->setDateTime(std::time(nullptr) + raid->getInterval() +
 						                  normal_random(1 * 60 * 60, 20 * 60 * 60));

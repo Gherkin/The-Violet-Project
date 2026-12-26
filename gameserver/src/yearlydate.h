@@ -39,9 +39,10 @@ class YearlyDate
 			return inYear(local.tm_year + (today > month * 100 + day ? 1 : 0));
 		}
 
-		// Next year's date. This is the one to save after a run.
-		time_t nextYear(time_t now) const {
-			return inYear(std::localtime(&now)->tm_year + 1);
+		// The date in the year after "time". After a run, save the one that
+		// follows the planned date.
+		time_t nextYear(time_t time) const {
+			return inYear(std::localtime(&time)->tm_year + 1);
 		}
 
 		// The date to use when "saved" was stored earlier. Next year's date

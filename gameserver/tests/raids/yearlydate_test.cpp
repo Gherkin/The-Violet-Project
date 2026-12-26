@@ -50,6 +50,12 @@ static void testDates(const char* zone)
 	const YearlyDate newYear = *YearlyDate::parse("01-01 00:00");
 	check(newYear.current(at(2026, 12, 31, 23, 59)) == at(2027, 1, 1, 0, 0), "1 January, seen from 31 December" + in);
 	check(newYear.current(at(2027, 1, 1, 0, 0)) == at(2027, 1, 1, 0, 0), "1 January, at the exact time" + in);
+
+	// Due on 31 December, but started after midnight because another raid was running
+	const YearlyDate yearEnd = *YearlyDate::parse("12-31 23:50");
+	const time_t end2027 = at(2027, 12, 31, 23, 50);
+	check(yearEnd.nextYear(at(2026, 12, 31, 23, 50)) == end2027, "31 December, after the run: next year" + in);
+	check(yearEnd.fromSaved(end2027, at(2027, 1, 1, 0, 15)) == end2027, "31 December, restart after a late run keeps the date" + in);
 }
 
 int main()
