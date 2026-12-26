@@ -144,7 +144,7 @@ public: //Functions
 	// Remove all borders (for autoborder)
 	void cleanBorders();
 
-	// Add a border item (added at the bottom of all items)
+	// Add a border item (added below other borders with the same sort key)
 	void addBorderItem(Item* item);
 
 	// Borderize this tile

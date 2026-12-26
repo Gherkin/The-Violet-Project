@@ -939,7 +939,7 @@ void GroundBrush::doBorders(BaseMap* map, Tile* tile)
 			uint32_t matches = 0;
 			for(Item* item : tile->items) {
 				if(!item->isBorder()) {
-					break;
+					continue;
 				}
 
 				if(specificCaseBlock->match_group > 0) {
@@ -969,7 +969,8 @@ void GroundBrush::doBorders(BaseMap* map, Tile* tile)
 					while(it != tileItems.end()) {
 						Item* item = *it;
 						if(!item->isBorder()) {
-							break;
+							++it;
+							continue;
 						}
 
 						bool inc = true;
@@ -991,7 +992,8 @@ void GroundBrush::doBorders(BaseMap* map, Tile* tile)
 					while(it != tileItems.end()) {
 						Item* item = *it;
 						if(!item->isBorder()) {
-							return;
+							++it;
+							continue;
 						}
 
 						if(item->getID() == specificCaseBlock->to_replace_id) {

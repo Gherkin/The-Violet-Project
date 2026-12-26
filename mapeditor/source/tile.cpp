@@ -499,7 +499,15 @@ void Tile::addBorderItem(Item* item)
 {
 	if(!item) return;
 	ASSERT(item->isBorder());
-	items.insert(items.begin(), item);
+
+	// Use the same order as addItem, but go below other borders with the same sort
+	// key, since borders are added from the top one to the bottom one.
+	const int sortKey = getBottomSortKey(item);
+	ItemVector::iterator it = items.begin();
+	while(it != items.end() && (*it)->isAlwaysOnBottom() && getBottomSortKey(*it) < sortKey) {
+		++it;
+	}
+	items.insert(it, item);
 }
 
 GroundBrush* Tile::getGroundBrush() const
