@@ -49,7 +49,8 @@ class Party
 		}
 		bool canOpenCorpse(uint32_t ownerId) const;
 
-		void shareExperience(uint64_t experience, Creature* source = nullptr);
+		// Splits the experience between the given players. The caller picks them, see getSharingPlayers.
+		void shareExperience(uint64_t experience, const PlayerVector& sharingPlayers, Creature* source = nullptr);
 		bool setSharedExperience(Player* player, bool sharedExpActive);
 		bool isSharedExperienceActive() const {
 			return sharedExpActive;
@@ -57,14 +58,19 @@ class Party
 		bool isSharedExperienceEnabled() const {
 			return sharedExpEnabled;
 		}
+		// Level and distance rules. One member who fails them turns off sharing for the whole party.
 		bool canUseSharedExperience(const Player* player) const;
+		// Has attacked a monster or healed a party member recently. Inactive members are left out of the sharing.
+		bool isMemberActive(const Player* player) const;
+		// The leader and members who are active, and so get a part of the shared experience
+		PlayerVector getSharingPlayers() const;
 		void updateSharedExperience();
 
 		void updatePlayerTicks(Player* player, uint32_t points);
 		void clearPlayerPoints(Player* player);
 
 	private:
-		bool canEnableSharedExperience();
+		bool canEnableSharedExperience() const;
 
 		std::map<uint32_t, int64_t> ticksMap;
 

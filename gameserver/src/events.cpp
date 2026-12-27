@@ -366,9 +366,9 @@ bool Events::eventPartyOnDisband(Party* party)
 	return scriptInterface.callFunction(1);
 }
 
-void Events::eventPartyOnShareExperience(Party* party, uint64_t& exp)
+void Events::eventPartyOnShareExperience(Party* party, uint64_t& exp, const std::vector<Player*>& sharingPlayers)
 {
-	// Party:onShareExperience(exp) or Party.onShareExperience(self, exp)
+	// Party:onShareExperience(exp, sharingPlayers) or Party.onShareExperience(self, exp, sharingPlayers)
 	if (info.partyOnShareExperience == -1) {
 		return;
 	}
@@ -389,7 +389,15 @@ void Events::eventPartyOnShareExperience(Party* party, uint64_t& exp)
 
 	lua_pushnumber(L, exp);
 
-	if (scriptInterface.protectedCall(L, 2, 1) != 0) {
+	int index = 0;
+	lua_createtable(L, sharingPlayers.size(), 0);
+	for (Player* player : sharingPlayers) {
+		LuaScriptInterface::pushUserdata<Player>(L, player);
+		LuaScriptInterface::setMetatable(L, -1, "Player");
+		lua_rawseti(L, -2, ++index);
+	}
+
+	if (scriptInterface.protectedCall(L, 3, 1) != 0) {
 		LuaScriptInterface::reportError(nullptr, LuaScriptInterface::popString(L));
 	} else {
 		exp = LuaScriptInterface::getNumber<uint64_t>(L, -1);

@@ -3255,12 +3255,6 @@ void Player::onGainExperience(uint64_t gainExp, Creature* target)
 		return;
 	}
 
-	if (target && !target->getPlayer() && party && party->isSharedExperienceActive() && party->isSharedExperienceEnabled()) {
-		party->shareExperience(gainExp, target);
-		//We will get a share of the experience through the sharing mechanism
-		return;
-	}
-
 	g_events->eventPlayerOnGainExperience(this, target, gainExp, gainExp);
 
 	Creature::onGainExperience(gainExp, target);

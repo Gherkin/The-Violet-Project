@@ -326,15 +326,18 @@ bool Party::setSharedExperience(Player* player, bool sharedExpActive)
 	return true;
 }
 
-void Party::shareExperience(uint64_t experience, Creature* source/* = nullptr*/)
+void Party::shareExperience(uint64_t experience, const PlayerVector& sharingPlayers, Creature* source/* = nullptr*/)
 {
-	uint64_t shareExperience = experience;
-	g_events->eventPartyOnShareExperience(this, shareExperience);
-
-	for (Player* member : memberList) {
-		member->onGainSharedExperience(shareExperience, source);
+	if (sharingPlayers.empty()) {
+		return;
 	}
-	leader->onGainSharedExperience(shareExperience, source);
+
+	uint64_t shareExperience = experience;
+	g_events->eventPartyOnShareExperience(this, shareExperience, sharingPlayers);
+
+	for (Player* player : sharingPlayers) {
+		player->onGainSharedExperience(shareExperience, source);
+	}
 }
 
 bool Party::canUseSharedExperience(const Player* player) const
@@ -359,6 +362,11 @@ bool Party::canUseSharedExperience(const Player* player) const
 		return false;
 	}
 
+	return true;
+}
+
+bool Party::isMemberActive(const Player* player) const
+{
 	//check if the player has healed/attacked anything recently
 	auto it = ticksMap.find(player->getID());
 	if (it == ticksMap.end()) {
@@ -373,7 +381,22 @@ bool Party::canUseSharedExperience(const Player* player) const
 	return true;
 }
 
-bool Party::canEnableSharedExperience()
+PlayerVector Party::getSharingPlayers() const
+{
+	PlayerVector players;
+	for (Player* member : memberList) {
+		if (isMemberActive(member)) {
+			players.push_back(member);
+		}
+	}
+
+	if (isMemberActive(leader)) {
+		players.push_back(leader);
+	}
+	return players;
+}
+
+bool Party::canEnableSharedExperience() const
 {
 	if (!canUseSharedExperience(leader)) {
 		return false;
@@ -384,7 +407,9 @@ bool Party::canEnableSharedExperience()
 			return false;
 		}
 	}
-	return true;
+
+	// With fewer than two active members there is nobody to share with
+	return getSharingPlayers().size() >= 2;
 }
 
 void Party::updatePlayerTicks(Player* player, uint32_t points)
