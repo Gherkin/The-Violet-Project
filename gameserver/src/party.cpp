@@ -326,16 +326,14 @@ bool Party::setSharedExperience(Player* player, bool sharedExpActive)
 	return true;
 }
 
-void Party::shareExperience(uint64_t experience, Creature* source/* = nullptr*/)
+void Party::shareExperience(uint64_t experience, const PlayerVector& sharingPlayers, Creature* source/* = nullptr*/)
 {
-	// Taken before anyone gains experience, a level up can change the sharing state
-	const PlayerVector sharingPlayers = getSharingPlayers();
 	if (sharingPlayers.empty()) {
 		return;
 	}
 
 	uint64_t shareExperience = experience;
-	g_events->eventPartyOnShareExperience(this, shareExperience);
+	g_events->eventPartyOnShareExperience(this, shareExperience, sharingPlayers);
 
 	for (Player* player : sharingPlayers) {
 		player->onGainSharedExperience(shareExperience, source);

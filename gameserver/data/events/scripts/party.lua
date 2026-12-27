@@ -22,13 +22,12 @@ function Party:onDisband()
 	end
 end
 
-function Party:onShareExperience(exp)
+function Party:onShareExperience(exp, sharingPlayers)
 	local sharedExperienceMultiplier = 1.20 --20%
 	local vocationsIds = {}
 	local rawExp = exp
 
 	-- Inactive members get no shared experience, so they do not count here
-	local sharingPlayers = self:getSharingPlayers()
 	for _, player in ipairs(sharingPlayers) do
 		local vocationId = player:getVocation():getBase():getId()
 		if not table.contains(vocationsIds, vocationId) and vocationId ~= VOCATION_NONE then

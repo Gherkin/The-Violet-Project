@@ -1332,7 +1332,6 @@ class LuaScriptInterface
 		static int luaPartySetLeader(lua_State* L);
 
 		static int luaPartyGetMembers(lua_State* L);
-		static int luaPartyGetSharingPlayers(lua_State* L);
 		static int luaPartyGetMemberCount(lua_State* L);
 
 		static int luaPartyGetInvitees(lua_State* L);

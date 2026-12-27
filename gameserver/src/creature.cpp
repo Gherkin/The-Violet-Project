@@ -326,16 +326,38 @@ void Creature::distributeExperiencePoints()
 		return;
 	}
 
-	std::map<Party*, uint64_t> sharedExperience;
+	struct PartyShare {
+		PlayerVector players;
+		uint64_t experience = 0;
+	};
+	std::map<Party*, PartyShare> partyShares;
 
-	// Members can become inactive without any event, so refresh the sharing state first
+	// Decide once per party who shares, before anyone is paid.
+	// A level up or time running out during the payout must not change it.
 	for (const auto& it : damageMap) {
 		if (it.CreatureID == 0) continue;
-		if (Player* attackerPlayer = g_game.getPlayerByID(it.CreatureID)) {
-			if (Party* party = attackerPlayer->getParty()) {
-				party->updateSharedExperience();
-			}
+		Player* attackerPlayer = g_game.getPlayerByID(it.CreatureID);
+		Party* party = attackerPlayer ? attackerPlayer->getParty() : nullptr;
+		if (!party || partyShares.find(party) != partyShares.end()) {
+			continue;
 		}
+
+		// Members can become inactive without any event, so refresh the sharing state first
+		party->updateSharedExperience();
+		if (!party->isSharedExperienceActive() || !party->isSharedExperienceEnabled()) {
+			continue;
+		}
+
+		PlayerVector players = party->getSharingPlayers();
+		if (players.size() < 2) {
+			continue;
+		}
+
+		// Experience from players goes to the leader, but not to an inactive one
+		if (thisPlayer && std::find(players.begin(), players.end(), party->getLeader()) == players.end()) {
+			continue;
+		}
+		partyShares[party].players = std::move(players);
 	}
 
 	for (auto& it : damageMap) {
@@ -362,16 +384,12 @@ void Creature::distributeExperiencePoints()
 				}
 			}
 
-			if (Party* party = attackerPlayer->getParty()) {
+			auto shareIt = partyShares.find(attackerPlayer->getParty());
+			if (shareIt != partyShares.end()) {
 				// An inactive member is not part of the sharing and keeps the experience for their own damage
-				if (party->isSharedExperienceActive() && party->isSharedExperienceEnabled() && party->isMemberActive(attackerPlayer)) {
-					auto it = sharedExperience.find(party);
-					if (it == sharedExperience.end()) {
-						sharedExperience[party] = gainedExperience;
-					}
-					else {
-						it->second += gainedExperience;
-					}
+				PartyShare& share = shareIt->second;
+				if (std::find(share.players.begin(), share.players.end(), attackerPlayer) != share.players.end()) {
+					share.experience += gainedExperience;
 					partySharing = true;
 				}
 			}
@@ -383,12 +401,16 @@ void Creature::distributeExperiencePoints()
 	}
 
 	// Takes care of sharing experience within a party
-	for (auto& it : sharedExperience) {
+	for (const auto& [party, share] : partyShares) {
+		if (share.experience == 0) {
+			continue;
+		}
+
 		if (thisPlayer) {
 			// Experience from players is not shared, it goes to the leader
-			it.first->getLeader()->onGainExperience(it.second, this);
+			party->getLeader()->onGainExperience(share.experience, this);
 		} else {
-			it.first->shareExperience(it.second, this);
+			party->shareExperience(share.experience, share.players, this);
 		}
 	}
 }

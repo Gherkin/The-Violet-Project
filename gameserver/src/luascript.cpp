@@ -2674,7 +2674,6 @@ void LuaScriptInterface::registerFunctions()
 	registerMethod("Party", "setLeader", LuaScriptInterface::luaPartySetLeader);
 
 	registerMethod("Party", "getMembers", LuaScriptInterface::luaPartyGetMembers);
-	registerMethod("Party", "getSharingPlayers", LuaScriptInterface::luaPartyGetSharingPlayers);
 	registerMethod("Party", "getMemberCount", LuaScriptInterface::luaPartyGetMemberCount);
 
 	registerMethod("Party", "getInvitees", LuaScriptInterface::luaPartyGetInvitees);
@@ -13769,28 +13768,6 @@ int LuaScriptInterface::luaPartyGetMembers(lua_State* L)
 	return 1;
 }
 
-int LuaScriptInterface::luaPartyGetSharingPlayers(lua_State* L)
-{
-	// party:getSharingPlayers()
-	// The active members, including the leader if active
-	Party* party = getUserdata<Party>(L, 1);
-	if (!party) {
-		lua_pushnil(L);
-		return 1;
-	}
-
-	const PlayerVector players = party->getSharingPlayers();
-
-	int index = 0;
-	lua_createtable(L, players.size(), 0);
-	for (Player* player : players) {
-		pushUserdata<Player>(L, player);
-		setMetatable(L, -1, "Player");
-		lua_rawseti(L, -2, ++index);
-	}
-	return 1;
-}
-
 int LuaScriptInterface::luaPartyGetMemberCount(lua_State* L)
 {
 	// party:getMemberCount()
@@ -13916,7 +13893,7 @@ int LuaScriptInterface::luaPartyShareExperience(lua_State* L)
 	uint64_t experience = getNumber<uint64_t>(L, 2);
 	Party* party = getUserdata<Party>(L, 1);
 	if (party) {
-		party->shareExperience(experience);
+		party->shareExperience(experience, party->getSharingPlayers());
 		pushBoolean(L, true);
 	} else {
 		lua_pushnil(L);

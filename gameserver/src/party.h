@@ -49,7 +49,8 @@ class Party
 		}
 		bool canOpenCorpse(uint32_t ownerId) const;
 
-		void shareExperience(uint64_t experience, Creature* source = nullptr);
+		// Splits the experience between the given players. The caller picks them, see getSharingPlayers.
+		void shareExperience(uint64_t experience, const PlayerVector& sharingPlayers, Creature* source = nullptr);
 		bool setSharedExperience(Player* player, bool sharedExpActive);
 		bool isSharedExperienceActive() const {
 			return sharedExpActive;
