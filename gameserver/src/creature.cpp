@@ -328,6 +328,16 @@ void Creature::distributeExperiencePoints()
 
 	std::map<Party*, uint64_t> sharedExperience;
 
+	// Members can become inactive without any event, so refresh the sharing state first
+	for (const auto& it : damageMap) {
+		if (it.CreatureID == 0) continue;
+		if (Player* attackerPlayer = g_game.getPlayerByID(it.CreatureID)) {
+			if (Party* party = attackerPlayer->getParty()) {
+				party->updateSharedExperience();
+			}
+		}
+	}
+
 	for (auto& it : damageMap) {
 		if (it.CreatureID == 0) continue;
 		Creature* creature = g_game.getCreatureByID(it.CreatureID);
@@ -353,7 +363,8 @@ void Creature::distributeExperiencePoints()
 			}
 
 			if (Party* party = attackerPlayer->getParty()) {
-				if (party->isSharedExperienceActive() && party->isSharedExperienceEnabled()) {
+				// An inactive member is not part of the sharing and keeps the experience for their own damage
+				if (party->isSharedExperienceActive() && party->isSharedExperienceEnabled() && party->isMemberActive(attackerPlayer)) {
 					auto it = sharedExperience.find(party);
 					if (it == sharedExperience.end()) {
 						sharedExperience[party] = gainedExperience;
@@ -373,7 +384,12 @@ void Creature::distributeExperiencePoints()
 
 	// Takes care of sharing experience within a party
 	for (auto& it : sharedExperience) {
-		it.first->getLeader()->onGainExperience(it.second, this);
+		if (thisPlayer) {
+			// Experience from players is not shared, it goes to the leader
+			it.first->getLeader()->onGainExperience(it.second, this);
+		} else {
+			it.first->shareExperience(it.second, this);
+		}
 	}
 }
 

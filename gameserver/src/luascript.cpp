@@ -2674,6 +2674,7 @@ void LuaScriptInterface::registerFunctions()
 	registerMethod("Party", "setLeader", LuaScriptInterface::luaPartySetLeader);
 
 	registerMethod("Party", "getMembers", LuaScriptInterface::luaPartyGetMembers);
+	registerMethod("Party", "getSharingPlayers", LuaScriptInterface::luaPartyGetSharingPlayers);
 	registerMethod("Party", "getMemberCount", LuaScriptInterface::luaPartyGetMemberCount);
 
 	registerMethod("Party", "getInvitees", LuaScriptInterface::luaPartyGetInvitees);
@@ -13761,6 +13762,28 @@ int LuaScriptInterface::luaPartyGetMembers(lua_State* L)
 	int index = 0;
 	lua_createtable(L, party->getMemberCount(), 0);
 	for (Player* player : party->getMembers()) {
+		pushUserdata<Player>(L, player);
+		setMetatable(L, -1, "Player");
+		lua_rawseti(L, -2, ++index);
+	}
+	return 1;
+}
+
+int LuaScriptInterface::luaPartyGetSharingPlayers(lua_State* L)
+{
+	// party:getSharingPlayers()
+	// The active members, including the leader if active
+	Party* party = getUserdata<Party>(L, 1);
+	if (!party) {
+		lua_pushnil(L);
+		return 1;
+	}
+
+	const PlayerVector players = party->getSharingPlayers();
+
+	int index = 0;
+	lua_createtable(L, players.size(), 0);
+	for (Player* player : players) {
 		pushUserdata<Player>(L, player);
 		setMetatable(L, -1, "Player");
 		lua_rawseti(L, -2, ++index);

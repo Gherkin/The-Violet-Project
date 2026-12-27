@@ -328,13 +328,18 @@ bool Party::setSharedExperience(Player* player, bool sharedExpActive)
 
 void Party::shareExperience(uint64_t experience, Creature* source/* = nullptr*/)
 {
+	// Taken before anyone gains experience, a level up can change the sharing state
+	const PlayerVector sharingPlayers = getSharingPlayers();
+	if (sharingPlayers.empty()) {
+		return;
+	}
+
 	uint64_t shareExperience = experience;
 	g_events->eventPartyOnShareExperience(this, shareExperience);
 
-	for (Player* member : memberList) {
-		member->onGainSharedExperience(shareExperience, source);
+	for (Player* player : sharingPlayers) {
+		player->onGainSharedExperience(shareExperience, source);
 	}
-	leader->onGainSharedExperience(shareExperience, source);
 }
 
 bool Party::canUseSharedExperience(const Player* player) const
@@ -359,6 +364,11 @@ bool Party::canUseSharedExperience(const Player* player) const
 		return false;
 	}
 
+	return true;
+}
+
+bool Party::isMemberActive(const Player* player) const
+{
 	//check if the player has healed/attacked anything recently
 	auto it = ticksMap.find(player->getID());
 	if (it == ticksMap.end()) {
@@ -373,7 +383,22 @@ bool Party::canUseSharedExperience(const Player* player) const
 	return true;
 }
 
-bool Party::canEnableSharedExperience()
+PlayerVector Party::getSharingPlayers() const
+{
+	PlayerVector players;
+	for (Player* member : memberList) {
+		if (isMemberActive(member)) {
+			players.push_back(member);
+		}
+	}
+
+	if (isMemberActive(leader)) {
+		players.push_back(leader);
+	}
+	return players;
+}
+
+bool Party::canEnableSharedExperience() const
 {
 	if (!canUseSharedExperience(leader)) {
 		return false;
@@ -384,7 +409,9 @@ bool Party::canEnableSharedExperience()
 			return false;
 		}
 	}
-	return true;
+
+	// With fewer than two active members there is nobody to share with
+	return getSharingPlayers().size() >= 2;
 }
 
 void Party::updatePlayerTicks(Player* player, uint32_t points)
