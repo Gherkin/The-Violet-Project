@@ -532,6 +532,9 @@ class Player final : public Creature, public Cylinder
 		void onAttackedCreature(Creature* target, bool addFightTicks = true) override;
 		void onAttacked() override;
 		void onAttackedCreatureDrainHealth(Creature* target, int32_t points) override;
+		// Marks this player as active for shared experience if target is a hostile
+		// monster. Called for damage by the player and by the player's summons.
+		void updatePartyActivity(const Creature* target, int32_t points);
 		void onTargetCreatureGainHealth(Creature* target, int32_t points) override;
 		bool onKilledCreature(Creature* target, bool lastHit = true) override;
 		void onGainExperience(uint64_t gainExp, Creature* target) override;

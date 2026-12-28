@@ -776,6 +776,10 @@ void Creature::onAttackedCreatureDrainHealth(Creature* target, int32_t points)
 	} else {
 		target->addDamagePoints(this, points / 2);
 		target->addDamagePoints(master, points / 2);
+
+		if (Player* masterPlayer = master->getPlayer()) {
+			masterPlayer->updatePartyActivity(target, points);
+		}
 	}
 }
 
