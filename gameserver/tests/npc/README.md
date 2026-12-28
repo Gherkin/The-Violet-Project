@@ -76,7 +76,8 @@ One command per line. `#` starts a comment line.
     npc <Name>            load data/npc/<name>.xml (must have a behavior file)
     player key=value ...  set up the test player (see below)
     config <name> <value> change a config value for this test only:
-                          needLearnSpells or noSpellRequirements (true/false)
+                          needLearnSpells, noSpellRequirements or
+                          changeCoinsOnUse (true/false)
     say <text>            the player says <text> to the NPC
     expect <text>         the next NPC reply must contain <text>
     silent                the NPC must not have said anything (else) to the last line

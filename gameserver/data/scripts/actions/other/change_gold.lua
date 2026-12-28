@@ -8,6 +8,10 @@ local config = {
 local action = Action()
 
 function action.onUse(player, item, fromPosition, target, toPosition)
+	if not configManager.getBoolean(configKeys.CHANGE_COINS_ON_USE) then
+		return false
+	end
+
 	local coin = config[item:getId()]
 	if coin.changeTo and item.type == 100 then
 		item:remove()

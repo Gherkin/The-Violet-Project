@@ -1,0 +1,64 @@
+# Changing coins by using them (data/scripts/actions/other/change_gold.lua).
+# coins() is "gold/platinum/crystal".
+
+test coins: changing by use is on by default
+lua return player:addItem(ITEM_GOLD_COIN, 100) ~= nil
+luafile tests/npc/lua/change_gold.lua
+lua return useCoin(ITEM_GOLD_COIN) == true
+lua return coins() == "0/1/0", coins()
+
+test coins on: 100 platinum become 1 crystal
+config changeCoinsOnUse true
+lua return player:addItem(ITEM_PLATINUM_COIN, 100) ~= nil
+luafile tests/npc/lua/change_gold.lua
+lua return useCoin(ITEM_PLATINUM_COIN) == true
+lua return coins() == "0/0/1", coins()
+
+test coins on: 1 platinum becomes 100 gold
+config changeCoinsOnUse true
+player gold=100
+luafile tests/npc/lua/change_gold.lua
+lua return useCoin(ITEM_PLATINUM_COIN) == true
+lua return coins() == "100/0/0", coins()
+
+test coins on: 1 crystal becomes 100 platinum
+config changeCoinsOnUse true
+player gold=10000
+luafile tests/npc/lua/change_gold.lua
+lua return useCoin(ITEM_CRYSTAL_COIN) == true
+lua return coins() == "0/100/0", coins()
+
+test coins on: fewer than 100 gold cannot be changed
+config changeCoinsOnUse true
+player gold=99
+luafile tests/npc/lua/change_gold.lua
+lua return useCoin(ITEM_GOLD_COIN) == false
+lua return coins() == "99/0/0", coins()
+
+test coins off: 100 gold stay gold
+config changeCoinsOnUse false
+lua return player:addItem(ITEM_GOLD_COIN, 100) ~= nil
+luafile tests/npc/lua/change_gold.lua
+lua return useCoin(ITEM_GOLD_COIN) == false
+lua return coins() == "100/0/0", coins()
+
+test coins off: 100 platinum stay platinum
+config changeCoinsOnUse false
+lua return player:addItem(ITEM_PLATINUM_COIN, 100) ~= nil
+luafile tests/npc/lua/change_gold.lua
+lua return useCoin(ITEM_PLATINUM_COIN) == false
+lua return coins() == "0/100/0", coins()
+
+test coins off: 1 platinum stays platinum
+config changeCoinsOnUse false
+player gold=100
+luafile tests/npc/lua/change_gold.lua
+lua return useCoin(ITEM_PLATINUM_COIN) == false
+lua return coins() == "0/1/0", coins()
+
+test coins off: 1 crystal stays crystal
+config changeCoinsOnUse false
+player gold=10000
+luafile tests/npc/lua/change_gold.lua
+lua return useCoin(ITEM_CRYSTAL_COIN) == false
+lua return coins() == "0/0/1", coins()

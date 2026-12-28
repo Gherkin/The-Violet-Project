@@ -68,6 +68,7 @@ class ConfigManager
 			HOUSES_ONLY_PREMIUM,
 			UPON_MAP_UPDATE_SENDPLAYERS_TO_TEMPLE,
 			ITEMS_DECAY_INSIDE_DEPOTS,
+			CHANGE_COINS_ON_USE,
 
 			LAST_BOOLEAN_CONFIG /* this must be the last one */
 		};
