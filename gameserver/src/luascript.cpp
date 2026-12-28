@@ -14785,12 +14785,8 @@ int LuaScriptInterface::luaActionRegister(lua_State* L)
 			pushBoolean(L, false);
 			return 1;
 		}
+		// registerLuaEvent copies and then deletes the event: do not use it after this
 		pushBoolean(L, g_actions->registerLuaEvent(action));
-#ifndef DEBUG
-		action->clearActionIdRange();
-		action->clearItemIdRange();
-		action->clearUniqueIdRange();
-#endif
 	} else {
 		lua_pushnil(L);
 	}
@@ -15154,13 +15150,8 @@ int LuaScriptInterface::luaMoveEventRegister(lua_State* L)
 			pushBoolean(L, g_moveEvents->registerLuaFunction(moveevent));
 			return 1;
 		}
+		// registerLuaEvent copies and then deletes the event: do not use it after this
 		pushBoolean(L, g_moveEvents->registerLuaEvent(moveevent));
-#ifndef DEBUG
-		moveevent->clearItemIdRange();
-		moveevent->clearActionIdRange();
-		moveevent->clearUniqueIdRange();
-		moveevent->clearPosList();
-#endif
 	} else {
 		lua_pushnil(L);
 	}
