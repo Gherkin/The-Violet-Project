@@ -3169,15 +3169,19 @@ void Player::onPlacedCreature()
 void Player::onAttackedCreatureDrainHealth(Creature* target, int32_t points)
 {
 	Creature::onAttackedCreatureDrainHealth(target, points);
+	updatePartyActivity(target, points);
+}
 
-	if (target) {
-		if (party && !Combat::isPlayerCombat(target)) {
-			Monster* tmpMonster = target->getMonster();
-			if (tmpMonster && tmpMonster->isHostile()) {
-				//We have fulfilled a requirement for shared experience
-				party->updatePlayerTicks(this, points);
-			}
-		}
+void Player::updatePartyActivity(const Creature* target, int32_t points)
+{
+	if (!party || Combat::isPlayerCombat(target)) {
+		return;
+	}
+
+	const Monster* monster = target->getMonster();
+	if (monster && monster->isHostile()) {
+		//We have fulfilled a requirement for shared experience
+		party->updatePlayerTicks(this, points);
 	}
 }
 

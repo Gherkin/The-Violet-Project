@@ -77,7 +77,8 @@ One command per line. `#` starts a comment line.
     player key=value ...  set up the test player (see below)
     config <name> <value> change a config value for this test only:
                           needLearnSpells, noSpellRequirements or
-                          changeCoinsOnUse (true/false)
+                          changeCoinsOnUse (true/false), or pzLocked
+                          (milliseconds)
     say <text>            the player says <text> to the NPC
     expect <text>         the next NPC reply must contain <text>
     silent                the NPC must not have said anything (else) to the last line
@@ -89,6 +90,25 @@ One command per line. `#` starts a comment line.
                           true. The test player is in the global "player". A
                           second return value is printed when the check fails.
     luafile <path>        the same, for a Lua file
+    otherplayer <name>    make another player
+    party <leader> <member> ...
+                          put players in a party with shared experience turned
+                          on; players that do not exist yet are made
+    monster <name> <type> [master=<name>]
+                          make a monster, e.g. monster target demon. With a
+                          master (a player or a monster) it is a summon.
+    damage <attacker> <target> <points>
+                          take health from the target. Armor and immunities are
+                          skipped. The target must survive.
+    wait <milliseconds>   wait, at most 5000
+    expectactive <player> <yes|no>
+                          the player counts as active for shared experience
+    expectshared <player> <yes|no>
+                          the player's party can share experience now
+
+Names in these last commands are case-sensitive. The test player is `Tester`,
+unless `player name=` changed it. Quote a name with spaces:
+`monster summon "fire elemental" master=Tester`.
 
 `npc`, `player` and `config` lines before the first `test` apply to every
 test in the file. Inside a test, `player` changes only the keys it names.
@@ -116,3 +136,5 @@ Because there is no map, walk steps are skipped, and NPC actions that need a
 map (teleports, summons, items that do not fit and drop to the floor) are
 untested and may not work. `cast` only runs the requirement check: what a
 spell does when cast (damage, healing, conjured items) is not tested.
+`damage` calls the server's damage function directly, so monster behavior,
+targeting and deaths are not tested either.

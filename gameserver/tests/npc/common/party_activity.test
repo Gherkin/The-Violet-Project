@@ -1,0 +1,103 @@
+# Who counts as active for party shared experience
+# (Player::updatePartyActivity, Party::isMemberActive).
+
+test party: nobody is active before a fight
+party Leader Tester
+expectactive Leader no
+expectactive Tester no
+expectshared Tester no
+
+test party: own damage to a hostile monster is activity
+party Leader Tester
+monster target demon
+damage Tester target 10
+expectactive Tester yes
+expectactive Leader no
+expectshared Tester no
+damage Leader target 10
+expectactive Leader yes
+expectshared Tester yes
+
+test party: summon damage is activity for the master
+party Leader Tester
+monster target demon
+monster summon "fire elemental" master=Tester
+damage Leader target 10
+expectshared Tester no
+damage summon target 10
+expectactive Tester yes
+expectshared Tester yes
+
+test party: a summon hit of 1 damage is activity
+party Leader Tester
+monster target demon
+monster summon "fire elemental" master=Tester
+damage summon target 1
+expectactive Tester yes
+
+test party: a summon hit without damage is not activity
+party Leader Tester
+monster target demon
+monster summon "fire elemental" master=Tester
+damage summon target 0
+expectactive Tester no
+
+test party: the master becomes inactive after pzLocked
+party Leader Tester
+monster target demon
+monster summon "fire elemental" master=Tester
+damage Leader target 10
+damage summon target 10
+expectshared Tester yes
+config pzLocked 50
+wait 100
+expectactive Tester no
+expectshared Tester no
+
+test party: summon damage to a player is not activity
+party Leader Tester
+otherplayer Victim
+monster summon "fire elemental" master=Tester
+damage summon Victim 10
+expectactive Tester no
+
+test party: summon damage to a player's summon is not activity
+party Leader Tester
+otherplayer Victim
+monster target demon master=Victim
+monster summon "fire elemental" master=Tester
+damage summon target 10
+expectactive Tester no
+
+test party: summon damage to a non-hostile monster is not activity
+party Leader Tester
+monster target deer
+monster summon "fire elemental" master=Tester
+damage summon target 10
+expectactive Tester no
+
+test party: summon of a monster makes no player active
+party Leader Tester
+monster master demon
+monster summon "fire elemental" master=master
+monster target demon
+damage summon target 10
+expectactive Leader no
+expectactive Tester no
+
+test party: summon of a player without a party
+party Leader Tester
+otherplayer Loner
+monster summon "fire elemental" master=Loner
+monster target demon
+damage summon target 10
+expectactive Leader no
+expectactive Tester no
+
+test party: an inactive member does not stop the others from sharing
+party Leader Tester Idle
+monster target demon
+damage Leader target 10
+damage Tester target 10
+expectactive Idle no
+expectshared Tester yes
