@@ -13,24 +13,29 @@ ec.onDropLoot = function(self, corpse)
 			corpse:addItemEx(lootBag)
 			
 			local monsterLoot = mType:getLoot()
+			local extraStacks = {}
 			
 			for i = 1, #monsterLoot do
 				local itemType = ItemType(monsterLoot[i].itemId)
 				if itemType:getWeaponType() == WEAPON_SHIELD or itemType:getWeaponType() == WEAPON_WAND or 
 					itemType:getWeaponType() == WEAPON_DISTANCE or itemType:getDuration() > 0 or 
 					itemType:getCharges() > 0 or itemType:hasStopDuration() then
-					local item = lootBag:createLootItem(monsterLoot[i])
+					local item = lootBag:createLootItem(monsterLoot[i], extraStacks)
 					if not item then
 						print('[Warning] DropLoot:', 'Could not add loot item to loot bag.')
 					end
 				else
-					local item = corpse:createLootItem(monsterLoot[i])
+					local item = corpse:createLootItem(monsterLoot[i], extraStacks)
 					if not item then
 						print('[Warning] DropLoot:', 'Could not add loot item to corpse.')
 					end
 				end
 			end
 			
+			-- stacks above 100, in slots no other loot needed
+			lootBag:addExtraLootStacks(extraStacks)
+			corpse:addExtraLootStacks(extraStacks)
+
 			if lootBag:getSize() == 0 then
 				lootBag:remove()
 			end
