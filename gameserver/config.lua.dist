@@ -247,6 +247,7 @@ rookTownName = "Rookgaard"
 -------------------
 -- Rate Settings --
 -------------------
+-- rateLoot: multiplies the drop chance of loot. For stackable items, the part above 100% gives a larger amount
 -- rateSpawn: increases respawn time by the given percentage, 50 = 50% faster respawn time
 rateExp = 1
 rateSkill = 1

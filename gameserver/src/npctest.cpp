@@ -6,6 +6,7 @@
 #include "npctest.h"
 
 #include "configmanager.h"
+#include "container.h"
 #include "game.h"
 #include "luascript.h"
 #include "monster.h"
@@ -20,6 +21,8 @@
 #include <deque>
 #include <filesystem>
 #include <fstream>
+#include <memory>
+#include <set>
 #include <sstream>
 #include <thread>
 
@@ -120,6 +123,7 @@ bool parseFile(const std::string& path, std::vector<Command>& header, std::vecto
 	static const std::vector<std::string> knownCommands = {
 		"test", "npc", "player", "config", "say", "expect", "silent", "cast", "expectcast", "lua", "luafile",
 		"party", "otherplayer", "monster", "damage", "wait", "expectactive", "expectshared",
+		"corpse", "loot", "kill",
 	};
 
 	std::string raw;
@@ -209,7 +213,7 @@ std::string where(const Command& command)
 
 } // namespace
 
-// Friend of Creature, Npc and Player, so it can place them without a map and
+// Friend of Monster, Npc and Player, so it can place them without a map and
 // set what a test needs (level, magic level, ...) without a database.
 class NpcTester
 {
@@ -254,6 +258,10 @@ class NpcTester
 			};
 
 			player = createPlayer("Tester");
+			lootMonster = std::make_unique<MonsterType>();
+			lootMonster->name = "loot test monster";
+			lootMonster->info.lookcorpse = 2881; // dead dragon, 15 slots
+			raidLoot.clear();
 
 			std::string error;
 			for (const Command& command : header) {
@@ -330,6 +338,12 @@ class NpcTester
 				return expectActive(words, error);
 			} else if (command.name == "expectshared") {
 				return expectShared(words, error);
+			} else if (command.name == "corpse") {
+				return setCorpse(words, error);
+			} else if (command.name == "loot") {
+				return addLoot(words, error);
+			} else if (command.name == "kill") {
+				return kill(words, error);
 			}
 			error = "unknown command \"" + command.name + "\"";
 			return false;
@@ -341,6 +355,7 @@ class NpcTester
 				{"needlearnspells", ConfigManager::NEED_LEARN_SPELLS},
 				{"nospellrequirements", ConfigManager::NO_SPELL_REQUIREMENTS},
 				{"changecoinsonuse", ConfigManager::CHANGE_COINS_ON_USE},
+				{"monstersspawnwithloot", ConfigManager::MONSTERS_SPAWN_WITH_LOOT},
 			};
 			return keys;
 		}
@@ -349,6 +364,7 @@ class NpcTester
 		static const std::vector<std::pair<std::string, ConfigManager::integer_config_t>>& numberConfigKeys() {
 			static const std::vector<std::pair<std::string, ConfigManager::integer_config_t>> keys = {
 				{"pzlocked", ConfigManager::PZ_LOCKED},
+				{"rateloot", ConfigManager::RATE_LOOT},
 			};
 			return keys;
 		}
@@ -682,6 +698,101 @@ class NpcTester
 			return true;
 		}
 
+		// The corpse of the test's own monster.
+		bool setCorpse(const std::vector<std::string>& words, std::string& error) {
+			int32_t itemId;
+			if (words.size() != 1 || !parseNumber(words[0], itemId) || !Item::items[itemId].isContainer()) {
+				error = "usage: corpse <id of a container item>";
+				return false;
+			}
+			lootMonster->info.lookcorpse = static_cast<uint16_t>(itemId);
+			return true;
+		}
+
+		// Adds loot to the test's own monster.
+		bool addLoot(const std::vector<std::string>& words, std::string& error) {
+			int32_t itemId, countMax, chance;
+			const bool isRaidLoot = words.size() == 4 && words[3] == "raid";
+			if ((words.size() != 3 && !isRaidLoot) || !parseNumber(words[0], itemId) || !parseNumber(words[1], countMax) || !parseNumber(words[2], chance)) {
+				error = "usage: loot <item id> <max count> <chance> [raid]";
+				return false;
+			}
+			if (Item::items[itemId].id == 0) {
+				error = "unknown item " + words[0];
+				return false;
+			}
+			LootBlock lootBlock;
+			lootBlock.id = static_cast<uint16_t>(itemId);
+			lootBlock.countmax = countMax;
+			lootBlock.chance = chance;
+			(isRaidLoot ? raidLoot : lootMonster->info.lootItems).push_back(lootBlock);
+			return true;
+		}
+
+		// Makes monsters and drops their loot into corpses. The result goes in
+		// the Lua global "drops": for each item id the average amount per kill,
+		// the share of kills that had the item, and the largest stack.
+		bool kill(const std::vector<std::string>& words, std::string& error) {
+			int32_t kills;
+			if (words.empty() || words.size() > 2 || !parseNumber(words[0], kills) || kills == 0) {
+				error = "usage: kill <times> [monster type]";
+				return false;
+			}
+
+			struct Drop {
+				uint64_t amount = 0;
+				uint32_t kills = 0;
+				uint32_t maxStack = 0;
+			};
+			std::map<uint16_t, Drop> drops;
+			for (int32_t i = 0; i < kills; ++i) {
+				Monster* monster = words.size() == 2 ? Monster::createMonster(words[1]) : new Monster(lootMonster.get(), &raidLoot);
+				if (!monster) {
+					error = "unknown monster type \"" + words[1] + "\"";
+					return false;
+				}
+				monster->incrementReferenceCounter();
+				monster->setID();
+
+				Item* corpseItem = Item::CreateItem(monster->getLookCorpse());
+				Container* corpse = corpseItem ? corpseItem->getContainer() : nullptr;
+				if (!corpse) {
+					error = "the monster has no corpse that holds items";
+					if (corpseItem) {
+						corpseItem->decrementReferenceCounter();
+					}
+					monster->decrementReferenceCounter();
+					return false;
+				}
+				monster->dropLoot(corpse, nullptr);
+
+				std::set<uint16_t> seen;
+				for (ContainerIterator it = corpse->iterator(); it.hasNext(); it.advance()) {
+					const Item* item = *it;
+					Drop& drop = drops[item->getID()];
+					drop.amount += item->getItemCount();
+					drop.maxStack = std::max<uint32_t>(drop.maxStack, item->getItemCount());
+					if (seen.insert(item->getID()).second) {
+						++drop.kills;
+					}
+				}
+				corpse->decrementReferenceCounter();
+				monster->decrementReferenceCounter();
+			}
+
+			lua_State* L = g_luaEnvironment.getLuaState();
+			lua_createtable(L, 0, drops.size());
+			for (const auto& [itemId, drop] : drops) {
+				lua_createtable(L, 0, 3);
+				LuaScriptInterface::setField(L, "amount", static_cast<double>(drop.amount) / kills);
+				LuaScriptInterface::setField(L, "share", static_cast<double>(drop.kills) / kills);
+				LuaScriptInterface::setField(L, "maxStack", drop.maxStack);
+				lua_rawseti(L, -2, itemId);
+			}
+			lua_setglobal(L, "drops");
+			return true;
+		}
+
 		bool createNpc(const std::string& name, std::string& error) {
 			releaseNpc();
 			npc = Npc::createNpc(name);
@@ -893,6 +1004,8 @@ class NpcTester
 		Player* player = nullptr;
 		std::map<std::string, Creature*> others; // extra players and monsters, by name in the test
 		std::vector<Party*> parties;
+		std::unique_ptr<MonsterType> lootMonster; // the test's own monster, for "loot" and "kill"
+		std::vector<LootBlock> raidLoot;
 		std::deque<std::string> replies;
 		std::string castResult;
 		ReturnValue lastCancel = RETURNVALUE_NOERROR;

@@ -50,4 +50,5 @@ shops by name.
 ## Limits
 
 The numbers are calculated, not measured in game. Items that no shop buys count
-as 0. Prices between players, armor, danger and travel are not included.
+as 0. Stacks above 100 are assumed to fit in the corpse. Prices between players,
+armor, danger and travel are not included.

@@ -76,9 +76,9 @@ One command per line. `#` starts a comment line.
     npc <Name>            load data/npc/<name>.xml (must have a behavior file)
     player key=value ...  set up the test player (see below)
     config <name> <value> change a config value for this test only:
-                          needLearnSpells, noSpellRequirements or
-                          changeCoinsOnUse (true/false), or pzLocked
-                          (milliseconds)
+                          needLearnSpells, noSpellRequirements,
+                          changeCoinsOnUse or monstersSpawnWithLoot
+                          (true/false), pzLocked (milliseconds) or rateLoot
     say <text>            the player says <text> to the NPC
     expect <text>         the next NPC reply must contain <text>
     silent                the NPC must not have said anything (else) to the last line
@@ -105,6 +105,17 @@ One command per line. `#` starts a comment line.
                           the player counts as active for shared experience
     expectshared <player> <yes|no>
                           the player's party can share experience now
+    loot <item id> <max count> <chance> [raid]
+                          add loot to the test's own monster; "raid" adds it as
+                          the extra loot of a raid. A chance of 100000 is 100%.
+    corpse <item id>      the corpse of the test's own monster (default: 2881,
+                          with 15 slots)
+    kill <times> [monster type]
+                          make that many monsters and drop their loot into
+                          corpses: the test's own monster, or a type from
+                          data/monster. The result is in the Lua global "drops":
+                          drops[item id].amount (average per kill), .share (part
+                          of the kills that had the item) and .maxStack.
 
 Names in these last commands are case-sensitive. The test player is `Tester`,
 unless `player name=` changed it. Quote a name with spaces:

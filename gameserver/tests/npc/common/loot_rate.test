@@ -1,0 +1,206 @@
+# rateLoot and the amount of stackable items, with and without
+# monstersSpawnWithLoot (Monster::addLoot, data/lib/core/container.lua).
+# 2148 is a gold coin (stackable), 2457 a steel helmet, 2463 a plate armor,
+# 2647 plate legs, 2643 leather boots, 2376 a sword.
+
+test spawn with loot: rate 1, 60% of 1-100
+config monstersSpawnWithLoot true
+config rateLoot 1
+luafile tests/npc/lua/loot.lua
+loot 2148 100 60000
+kill 50000
+lua return amountIs(2148, 30.3)
+lua return shareIs(2148, 0.6)
+
+test spawn with loot: rate 2, 60% of 1-100 is twice as much
+config monstersSpawnWithLoot true
+config rateLoot 2
+luafile tests/npc/lua/loot.lua
+loot 2148 100 60000
+kill 50000
+lua return amountIs(2148, 60.6)
+lua return drops[2148].share == 1
+lua return drops[2148].maxStack == 100
+
+test spawn with loot: rate 2, below 100% only the chance changes
+config monstersSpawnWithLoot true
+config rateLoot 2
+luafile tests/npc/lua/loot.lua
+loot 2148 50 40000
+kill 50000
+lua return amountIs(2148, 20.4)
+lua return shareIs(2148, 0.8)
+lua return drops[2148].maxStack == 50
+
+test spawn with loot: rate 5, 100% of 1-100 fills several stacks
+config monstersSpawnWithLoot true
+config rateLoot 5
+luafile tests/npc/lua/loot.lua
+loot 2148 100 100000
+kill 50000
+lua return amountIs(2148, 252.5)
+lua return drops[2148].maxStack == 100
+
+test spawn with loot: rate 2, non-stackable items drop once
+config monstersSpawnWithLoot true
+config rateLoot 2
+luafile tests/npc/lua/loot.lua
+loot 2376 1 60000
+loot 2457 1 30000
+kill 50000
+lua return drops[2376].amount == 1
+lua return shareIs(2457, 0.6)
+lua return drops[2457].amount == drops[2457].share
+
+test spawn with loot: dragon lord gold at rate 1
+config monstersSpawnWithLoot true
+config rateLoot 1
+luafile tests/npc/lua/loot.lua
+kill 50000 "dragon lord"
+lua return amountIs(2148, 80.9)
+
+test spawn with loot: dragon lord gold at rate 2
+config monstersSpawnWithLoot true
+config rateLoot 2
+luafile tests/npc/lua/loot.lua
+kill 50000 "dragon lord"
+lua return amountIs(2148, 161.8)
+
+test spawn with loot: extra stacks do not push loot out of a full corpse
+config monstersSpawnWithLoot true
+config rateLoot 10
+luafile tests/npc/lua/loot.lua
+# This corpse has 5 slots.
+corpse 2813
+loot 2148 100 100000
+loot 2457 1 100000
+loot 2463 1 100000
+loot 2647 1 100000
+loot 2643 1 100000
+kill 1000
+lua return drops[2457].share == 1
+lua return drops[2463].share == 1
+lua return drops[2647].share == 1
+lua return drops[2643].share == 1
+lua return drops[2148].share == 1
+
+test spawn with loot: extra stacks do not push loot out of a full bag
+config monstersSpawnWithLoot true
+config rateLoot 20
+luafile tests/npc/lua/loot.lua
+loot 2148 100 100000
+loot 2376 1 100000
+loot 2376 1 100000
+loot 2376 1 100000
+loot 2376 1 100000
+loot 2376 1 100000
+loot 2376 1 100000
+loot 2376 1 100000
+loot 2376 1 100000
+kill 1000
+lua return drops[2376].amount == 8, drops[2376].amount
+lua return drops[2148].share == 1
+
+test loot made at death: rate 1, 60% of 1-100
+config monstersSpawnWithLoot false
+config rateLoot 1
+luafile tests/npc/lua/loot.lua
+loot 2148 100 60000
+kill 50000
+lua return amountIs(2148, 30.3)
+lua return shareIs(2148, 0.6)
+
+test loot made at death: rate 2, 60% of 1-100 is twice as much
+config monstersSpawnWithLoot false
+config rateLoot 2
+luafile tests/npc/lua/loot.lua
+loot 2148 100 60000
+kill 50000
+lua return amountIs(2148, 60.6)
+lua return drops[2148].share == 1
+lua return drops[2148].maxStack == 100
+
+test loot made at death: rate 2, below 100% only the chance changes
+config monstersSpawnWithLoot false
+config rateLoot 2
+luafile tests/npc/lua/loot.lua
+loot 2148 50 40000
+kill 50000
+lua return amountIs(2148, 20.4)
+lua return shareIs(2148, 0.8)
+lua return drops[2148].maxStack == 50
+
+test loot made at death: rate 5, 100% of 1-100 fills several stacks
+config monstersSpawnWithLoot false
+config rateLoot 5
+luafile tests/npc/lua/loot.lua
+loot 2148 100 100000
+kill 50000
+lua return amountIs(2148, 252.5)
+lua return drops[2148].maxStack == 100
+
+test loot made at death: rate 2, non-stackable items drop once
+config monstersSpawnWithLoot false
+config rateLoot 2
+luafile tests/npc/lua/loot.lua
+loot 2376 1 60000
+loot 2457 1 30000
+kill 50000
+lua return drops[2376].amount == 1
+lua return shareIs(2457, 0.6)
+lua return drops[2457].amount == drops[2457].share
+
+test loot made at death: dragon lord gold at rate 1
+config monstersSpawnWithLoot false
+config rateLoot 1
+luafile tests/npc/lua/loot.lua
+kill 50000 "dragon lord"
+lua return amountIs(2148, 80.9)
+
+test loot made at death: dragon lord gold at rate 2
+config monstersSpawnWithLoot false
+config rateLoot 2
+luafile tests/npc/lua/loot.lua
+kill 50000 "dragon lord"
+lua return amountIs(2148, 161.8)
+
+test loot made at death: extra stacks do not push loot out of a full corpse
+config monstersSpawnWithLoot false
+config rateLoot 10
+luafile tests/npc/lua/loot.lua
+# This corpse has 5 slots. The bag for weapons takes one.
+corpse 2813
+loot 2148 100 100000
+loot 2457 1 100000
+loot 2463 1 100000
+loot 2647 1 100000
+kill 1000
+lua return drops[2457].share == 1
+lua return drops[2463].share == 1
+lua return drops[2647].share == 1
+lua return drops[2148].share == 1
+
+test loot made at death: extra stacks do not push loot out of a full bag
+config monstersSpawnWithLoot false
+config rateLoot 20
+luafile tests/npc/lua/loot.lua
+loot 2148 100 100000
+loot 2376 1 100000
+loot 2376 1 100000
+loot 2376 1 100000
+loot 2376 1 100000
+loot 2376 1 100000
+loot 2376 1 100000
+loot 2376 1 100000
+loot 2376 1 100000
+kill 1000
+lua return drops[2376].amount == 8, drops[2376].amount
+lua return drops[2148].share == 1
+
+test spawn with loot: raid loot at rate 2
+config monstersSpawnWithLoot true
+config rateLoot 2
+luafile tests/npc/lua/loot.lua
+loot 2148 100 60000 raid
+kill 50000
+lua return amountIs(2148, 60.6)

@@ -165,7 +165,8 @@ def load_monsters(items, stack, shops, rate):
         for l, k in zip(loot, keep):
             offer = shops.get(l['id'], [])
             price = 1 if l['id'] == GOLD else offer[0][0] if offer else 0
-            cnt = (1+l['cmax'])/2 if l['id'] in stack else 1
+            # for stackable items, the chance above 100% gives a larger amount (Monster::addLoot)
+            cnt = (1+l['cmax'])/2 * max(1, l['chance']*rate/100000) if l['id'] in stack else 1
             p = min(1, (l['chance']*rate+1)/100001) * k
             rows.append(dict(id=l['id'], name=items.get(l['id'], {}).get('name', '?'), p=p, cnt=cnt, price=price,
                              ev=p*cnt*price, buyers='' if l['id'] == GOLD else ', '.join(

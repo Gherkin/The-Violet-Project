@@ -85,6 +85,80 @@ void Monster::addMonsterItemInventory(Container* bagItem, Item* item)
 	}
 }
 
+// Rolls one loot entry and gives the monster the item, if it drops.
+// Stacks after the first go in extraStacks, see addExtraStacks.
+void Monster::addLoot(const LootBlock& lootInfo, Container* bagItem, std::vector<Item*>& extraStacks)
+{
+	const ItemType& itemType = Item::items.getItemType(lootInfo.id);
+	const int64_t configRate = std::max<int64_t>(1, g_config.getNumber(ConfigManager::RATE_LOOT));
+	const int64_t lootrate = std::min<int64_t>(MAX_LOOTCHANCE, lootInfo.chance) * configRate;
+
+	uint32_t amount = 0;
+	if (itemType.stackable && lootrate > MAX_LOOTCHANCE) {
+		// A chance cannot go above 100%, so the rest becomes more rolls of the
+		// amount: 250% is two rolls and a 50% chance of a third.
+		int64_t rolls = lootrate / MAX_LOOTCHANCE;
+		if (uniform_random(1, MAX_LOOTCHANCE) <= lootrate % MAX_LOOTCHANCE) {
+			++rolls;
+		}
+
+		for (; rolls > 0; --rolls) {
+			amount += random(1, static_cast<int32_t>(lootInfo.countmax));
+		}
+	} else if (uniform_random(0, MAX_LOOTCHANCE) <= lootrate) {
+		amount = random(1, static_cast<int32_t>(lootInfo.countmax));
+	}
+
+	bool firstStack = true;
+	while (amount > 0) {
+		const uint32_t count = itemType.stackable ? std::min<uint32_t>(100, amount) : amount;
+		amount -= count;
+
+		Item* item = Item::CreateItem(lootInfo.id, static_cast<uint16_t>(count));
+		if (!item) {
+			return;
+		}
+
+		if (itemType.charges > 0) {
+			item->setCharges(static_cast<uint16_t>(itemType.charges));
+		}
+
+		if (itemType.isFluidContainer()) {
+			item->setSubType(FLUID_NONE);
+		}
+
+		if (firstStack) {
+			addMonsterItemInventory(bagItem, item);
+			firstStack = false;
+		} else {
+			extraStacks.push_back(item);
+		}
+	}
+}
+
+// Puts the extra stacks in the bag, after all other loot, so they only use
+// slots that are left. Stacks that do not fit are lost.
+void Monster::addExtraStacks(Container* bagItem, const std::vector<Item*>& extraStacks)
+{
+	size_t freeSlots = bagItem->capacity() - bagItem->size();
+	if (bagItem->empty()) {
+		// An empty bag is not dropped. With a stack in it, it needs a slot in the corpse.
+		const size_t usedSlots = std::count_if(std::begin(inventory), std::end(inventory), [](const Item* item) { return item != nullptr; });
+		if (usedSlots >= Item::items.getItemType(mType->info.lookcorpse).maxItems) {
+			freeSlots = 0;
+		}
+	}
+
+	for (Item* item : extraStacks) {
+		if (freeSlots > 0) {
+			bagItem->addItemBack(item);
+			--freeSlots;
+		} else {
+			item->decrementReferenceCounter();
+		}
+	}
+}
+
 Monster::Monster(MonsterType* mType, const std::vector<LootBlock>* extraLoot /* = nullptr*/) :
 	Creature(),
 	nameDescription(mType->nameDescription),
@@ -120,52 +194,18 @@ Monster::Monster(MonsterType* mType, const std::vector<LootBlock>* extraLoot /* 
 		return;
 	}
 
-	const int32_t configRate = g_config.getNumber(ConfigManager::RATE_LOOT);
+	std::vector<Item*> extraStacks;
 	for (auto lootInfo = mType->info.lootItems.rbegin(); lootInfo != mType->info.lootItems.rend(); ++lootInfo) {
-		const int32_t lootrate = lootInfo->chance * (configRate > 0 ? configRate : 1);
-
-		if (uniform_random(0, MAX_LOOTCHANCE) <= lootrate) {
-			Item* item = Item::CreateItem(lootInfo->id, static_cast<uint16_t>(random(1, static_cast<int32_t>(lootInfo->countmax))));
-			if (!item) {
-				continue;
-			}
-
-			const ItemType& itemType = Item::items.getItemType(lootInfo->id);
-			if (itemType.charges > 0) {
-				item->setCharges(static_cast<uint16_t>(itemType.charges));
-			}
-
-			if (itemType.isFluidContainer()) {
-				item->setSubType(FLUID_NONE);
-			}
-
-			addMonsterItemInventory(bagItem, item);
-		}
+		addLoot(*lootInfo, bagItem, extraStacks);
 	}
 
 	if (extraLoot) {
-		for (auto& lootInfo : *extraLoot) {
-			const int32_t lootrate = lootInfo.chance * (configRate > 0 ? configRate : 1);
-
-			if (uniform_random(0, MAX_LOOTCHANCE) <= lootrate) {
-				Item* item = Item::CreateItem(lootInfo.id, static_cast<uint16_t>(random(1, static_cast<int32_t>(lootInfo.countmax))));
-				if (!item) {
-					continue;
-				}
-
-				const ItemType& itemType = Item::items.getItemType(lootInfo.id);
-				if (itemType.charges > 0) {
-					item->setCharges(static_cast<uint16_t>(itemType.charges));
-				}
-
-				if (itemType.isFluidContainer()) {
-					item->setSubType(FLUID_NONE);
-				}
-
-				addMonsterItemInventory(bagItem, item);
-			}
+		for (const LootBlock& lootInfo : *extraLoot) {
+			addLoot(lootInfo, bagItem, extraStacks);
 		}
 	}
+
+	addExtraStacks(bagItem, extraStacks);
 
 	if (bagItem->getItemHoldingCount() != 0) {
 		inventory[CONST_SLOT_BACKPACK] = bagItem;

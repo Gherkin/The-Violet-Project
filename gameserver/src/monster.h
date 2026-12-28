@@ -201,6 +201,8 @@ class Monster final : public Creature
 		std::array<Item*, CONST_SLOT_LAST + 1> inventory{};
 
 		void addMonsterItemInventory(Container* bagItem, Item* item);
+		void addLoot(const LootBlock& lootInfo, Container* bagItem, std::vector<Item*>& extraStacks);
+		void addExtraStacks(Container* bagItem, const std::vector<Item*>& extraStacks);
 
 		void onCreatureEnter(Creature* creature);
 		void onCreatureLeave(Creature* creature);
@@ -253,4 +255,5 @@ class Monster final : public Creature
 		friend class Game;
 		friend class Tile;
 		friend class MagicField;
+		friend class NpcTester;
 };
