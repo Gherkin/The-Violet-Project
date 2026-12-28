@@ -286,6 +286,7 @@ class NpcTester
 			static const std::vector<std::pair<std::string, ConfigManager::boolean_config_t>> keys = {
 				{"needlearnspells", ConfigManager::NEED_LEARN_SPELLS},
 				{"nospellrequirements", ConfigManager::NO_SPELL_REQUIREMENTS},
+				{"changecoinsonuse", ConfigManager::CHANGE_COINS_ON_USE},
 			};
 			return keys;
 		}

@@ -298,6 +298,7 @@ bool ConfigManager::load()
 	boolean[HOUSES_ONLY_PREMIUM] = getGlobalBoolean(L, "housesOnlyPremium", true);
 	boolean[UPON_MAP_UPDATE_SENDPLAYERS_TO_TEMPLE] = getGlobalBoolean(L, "uponMapUpdateSendPlayersToTemple", true);
 	boolean[ITEMS_DECAY_INSIDE_DEPOTS] = getGlobalBoolean(L, "itemsDecayInsideDepots", false);
+	boolean[CHANGE_COINS_ON_USE] = getGlobalBoolean(L, "changeCoinsOnUse", true);
 
 	string[DEFAULT_PRIORITY] = getGlobalString(L, "defaultPriority", "high");
 	string[SERVER_NAME] = getGlobalString(L, "serverName", "");

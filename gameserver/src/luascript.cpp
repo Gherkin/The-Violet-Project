@@ -1778,6 +1778,7 @@ void LuaScriptInterface::registerFunctions()
 	registerEnumIn("configKeys", ConfigManager::MONSTERS_SPAWN_WITH_LOOT)
 	registerEnumIn("configKeys", ConfigManager::GUILHALLS_ONLYFOR_LEADERS)
 	registerEnumIn("configKeys", ConfigManager::HOUSES_ONLY_PREMIUM)
+	registerEnumIn("configKeys", ConfigManager::CHANGE_COINS_ON_USE)
 
 	registerEnumIn("configKeys", ConfigManager::MAP_NAME)
 	registerEnumIn("configKeys", ConfigManager::HOUSE_RENT_PERIOD)

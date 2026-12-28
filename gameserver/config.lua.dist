@@ -231,6 +231,12 @@ uponMapUpdateSendPlayersToTemple = true
 -- True: the items decay at all times even if the player is not around
 itemsDecayInsideDepots = false
 
+-- Allow players to change coins by using them?
+-- True: using 100 gold coins gives 1 platinum coin, using a platinum coin gives 100 gold coins,
+--       and the same between platinum and crystal coins
+-- False: coins cannot be used; players change money at an NPC
+changeCoinsOnUse = true
+
 --------------------
 -- Rooking System --
 --------------------
