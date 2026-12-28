@@ -65,3 +65,6 @@ lua local spell = Spell("aleta sio"); return spell ~= nil and spell:classicMagic
 test Lua: canLearnSpell refuses the wrong vocation in both modes
 player vocation=knight level=1000 maglevel=100
 lua return player:canLearnSpell("Ultimate Healing") == false
+
+test Lua: the paralyze rune costs as much mana as its conjure spell
+lua return Spell("Paralyze"):mana() == 900 and Spell(2278):mana() == 900, Spell("Paralyze"):mana() .. " and " .. Spell(2278):mana()

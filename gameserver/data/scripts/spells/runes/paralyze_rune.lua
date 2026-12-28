@@ -1,6 +1,8 @@
+local manaCost = 900 -- the conjure spell and the rune cost the same
+
 local spell = Spell(SPELL_INSTANT)
 
-spell:mana(900)
+spell:mana(manaCost)
 spell:level(54)
 spell:classicMagicLevel(35) -- magic level before Tibia 7.6
 spell:soul(3)
@@ -11,7 +13,7 @@ spell:vocation("Druid", "Elder Druid")
 spell:words("ad,ana, ani")
 
 function spell.onCastSpell(creature, variant)
-	return creature:conjureItem(900, 2260, 2278, 1)
+	return creature:conjureItem(manaCost, 2260, 2278, 1)
 end
 
 spell:register()
@@ -49,6 +51,6 @@ rune:blockWalls(true)
 rune:checkFloor(true)
 rune:needTarget(true)
 rune:cooldownSpellTime(false)
-rune:mana(spell:mana())
+rune:mana(manaCost)
 rune:vocation("Druid", "Elder Druid")
 rune:register()
