@@ -8,16 +8,20 @@
 #include "configmanager.h"
 #include "game.h"
 #include "luascript.h"
+#include "monster.h"
 #include "npc.h"
+#include "party.h"
 #include "player.h"
 #include "spells.h"
 #include "vocation.h"
 
 #include <algorithm>
+#include <chrono>
 #include <deque>
 #include <filesystem>
 #include <fstream>
 #include <sstream>
+#include <thread>
 
 extern ConfigManager g_config;
 extern Game g_game;
@@ -35,7 +39,7 @@ const Position PLAYER_POSITION(1001, 1000, 7);
 struct Command {
 	std::string file;
 	int line = 0;
-	std::string name;     // npc, player, say, expect, silent
+	std::string name;     // npc, player, say, expect, silent, ...
 	std::string argument; // the rest of the line
 };
 
@@ -115,6 +119,7 @@ bool parseFile(const std::string& path, std::vector<Command>& header, std::vecto
 
 	static const std::vector<std::string> knownCommands = {
 		"test", "npc", "player", "config", "say", "expect", "silent", "cast", "expectcast", "lua", "luafile",
+		"party", "otherplayer", "monster", "damage", "wait", "expectactive", "expectshared",
 	};
 
 	std::string raw;
@@ -160,6 +165,43 @@ bool parseFile(const std::string& path, std::vector<Command>& header, std::vecto
 	return true;
 }
 
+// Splits text into words; a word may be in double quotes to hold spaces.
+bool splitWords(const std::string& text, std::vector<std::string>& words, std::string& error)
+{
+	size_t i = 0;
+	while ((i = text.find_first_not_of(" \t", i)) != std::string::npos) {
+		const bool quoted = text[i] == '"';
+		if (quoted) {
+			++i;
+		}
+		const size_t end = quoted ? text.find('"', i) : text.find_first_of(" \t", i);
+		if (quoted && end == std::string::npos) {
+			error = "missing closing quote";
+			return false;
+		}
+		words.push_back(text.substr(i, end == std::string::npos ? std::string::npos : end - i));
+		if (end == std::string::npos) {
+			break;
+		}
+		i = end + 1;
+	}
+	return true;
+}
+
+// Reads a whole number from 0 to 1000000000.
+bool parseNumber(const std::string& text, int32_t& number)
+{
+	if (text.empty() || text.size() > 10 || text.find_first_not_of("0123456789") != std::string::npos) {
+		return false;
+	}
+	const int64_t value = std::stoll(text);
+	if (value > 1000000000) {
+		return false;
+	}
+	number = static_cast<int32_t>(value);
+	return true;
+}
+
 std::string where(const Command& command)
 {
 	return command.file + ":" + std::to_string(command.line);
@@ -177,12 +219,16 @@ class NpcTester
 			for (const auto& [name, key] : configKeys()) {
 				loadedConfig[key] = g_config.getBoolean(key);
 			}
+			for (const auto& [name, key] : numberConfigKeys()) {
+				loadedNumberConfig[key] = g_config.getNumber(key);
+			}
 		}
 
 		~NpcTester() {
 			Npc::sayHook = nullptr;
 			Player::cancelMessageHook = nullptr;
 			releaseNpc();
+			releaseOthers();
 			releasePlayer();
 			restoreConfig();
 		}
@@ -192,6 +238,7 @@ class NpcTester
 			replies.clear();
 			castResult.clear();
 			releaseNpc();
+			releaseOthers();
 			releasePlayer();
 			restoreConfig();
 
@@ -206,20 +253,7 @@ class NpcTester
 				}
 			};
 
-			player = new Player(nullptr);
-			player->incrementReferenceCounter();
-			player->setID();
-			player->setName("Tester");
-			player->setGroup(g_game.groups.getGroup(1));
-			player->setVocation(VOCATION_NONE);
-			player->position = PLAYER_POSITION;
-			// Enough mana and soul for any spell, so a cast test only meets
-			// the checks it sets up itself.
-			player->mana = player->manaMax = 100000;
-			player->soul = 200;
-			// Spell checks read the zone of the player's tile. There is no map,
-			// so the player stands on a plain tile of its own.
-			player->currentTile = playerTile();
+			player = createPlayer("Tester");
 
 			std::string error;
 			for (const Command& command : header) {
@@ -277,6 +311,26 @@ class NpcTester
 				code << in.rdbuf();
 				return runLua(code.str(), "@" + path, error);
 			}
+
+			std::vector<std::string> words;
+			if (!splitWords(command.argument, words, error)) {
+				return false;
+			}
+			if (command.name == "party") {
+				return createParty(words, error);
+			} else if (command.name == "otherplayer") {
+				return createOtherPlayer(words, error);
+			} else if (command.name == "monster") {
+				return createMonster(words, error);
+			} else if (command.name == "damage") {
+				return damage(words, error);
+			} else if (command.name == "wait") {
+				return wait(words, error);
+			} else if (command.name == "expectactive") {
+				return expectActive(words, error);
+			} else if (command.name == "expectshared") {
+				return expectShared(words, error);
+			}
 			error = "unknown command \"" + command.name + "\"";
 			return false;
 		}
@@ -287,6 +341,14 @@ class NpcTester
 				{"needlearnspells", ConfigManager::NEED_LEARN_SPELLS},
 				{"nospellrequirements", ConfigManager::NO_SPELL_REQUIREMENTS},
 				{"changecoinsonuse", ConfigManager::CHANGE_COINS_ON_USE},
+			};
+			return keys;
+		}
+
+		// The number config values a test may change with "config <name> <number>".
+		static const std::vector<std::pair<std::string, ConfigManager::integer_config_t>>& numberConfigKeys() {
+			static const std::vector<std::pair<std::string, ConfigManager::integer_config_t>> keys = {
+				{"pzlocked", ConfigManager::PZ_LOCKED},
 			};
 			return keys;
 		}
@@ -305,6 +367,17 @@ class NpcTester
 					return true;
 				}
 			}
+			for (const auto& [keyName, key] : numberConfigKeys()) {
+				if (keyName == name) {
+					int32_t number;
+					if (!parseNumber(value, number)) {
+						error = "bad number for config " + name + ": \"" + value + "\"";
+						return false;
+					}
+					g_config.setNumber(key, number);
+					return true;
+				}
+			}
 			error = "config \"" + name + "\" cannot be set in a test";
 			return false;
 		}
@@ -312,6 +385,9 @@ class NpcTester
 		void restoreConfig() {
 			for (const auto& [key, value] : loadedConfig) {
 				g_config.setBoolean(key, value);
+			}
+			for (const auto& [key, value] : loadedNumberConfig) {
+				g_config.setNumber(key, value);
 			}
 		}
 
@@ -403,6 +479,207 @@ class NpcTester
 				g_game.map.setTile(PLAYER_POSITION, tile);
 			}
 			return tile;
+		}
+
+		static Player* createPlayer(const std::string& name) {
+			Player* newPlayer = new Player(nullptr);
+			newPlayer->incrementReferenceCounter();
+			newPlayer->setID();
+			newPlayer->setName(name);
+			newPlayer->setGroup(g_game.groups.getGroup(1));
+			newPlayer->setVocation(VOCATION_NONE);
+			newPlayer->position = PLAYER_POSITION;
+			// Enough mana and soul for any spell, so a cast test only meets
+			// the checks it sets up itself.
+			newPlayer->mana = newPlayer->manaMax = 100000;
+			newPlayer->soul = 200;
+			// Spell checks read the zone of the player's tile. There is no map,
+			// so the player stands on a plain tile of its own.
+			newPlayer->currentTile = playerTile();
+			return newPlayer;
+		}
+
+		// The test player, or a player or monster a test line has made.
+		// Returns nullptr and sets the error if there is none with that name.
+		Creature* findCreature(const std::string& name, std::string& error) const {
+			if (name == player->getName()) {
+				return player;
+			}
+			auto it = others.find(name);
+			if (it == others.end()) {
+				error = "no player or monster named \"" + name + "\" in this test";
+				return nullptr;
+			}
+			return it->second;
+		}
+
+		bool isNameFree(const std::string& name, std::string& error) const {
+			if (name.empty() || name == player->getName() || others.find(name) != others.end()) {
+				error = "the name \"" + name + "\" is empty or already used in this test";
+				return false;
+			}
+			return true;
+		}
+
+		bool createOtherPlayer(const std::vector<std::string>& words, std::string& error) {
+			if (words.size() != 1) {
+				error = "usage: otherplayer <name>";
+				return false;
+			}
+			if (!isNameFree(words[0], error)) {
+				return false;
+			}
+			others[words[0]] = createPlayer(words[0]);
+			return true;
+		}
+
+		// The first player is the leader. Players that do not exist are made.
+		// Shared experience is turned on.
+		bool createParty(const std::vector<std::string>& words, std::string& error) {
+			if (words.size() < 2) {
+				error = "usage: party <leader> <member> [<member> ...]";
+				return false;
+			}
+
+			Party* newParty = nullptr;
+			for (const std::string& name : words) {
+				if (name != player->getName() && others.find(name) == others.end() && !createOtherPlayer({name}, error)) {
+					return false;
+				}
+				Creature* creature = findCreature(name, error);
+				Player* member = creature ? creature->getPlayer() : nullptr;
+				if (!member) {
+					error = "\"" + name + "\" is not a player";
+					return false;
+				}
+				if (member->getParty()) {
+					error = "\"" + name + "\" is already in a party";
+					return false;
+				}
+
+				if (!newParty) {
+					newParty = new Party(member);
+					parties.push_back(newParty);
+				} else if (!newParty->invitePlayer(*member) || !newParty->joinParty(*member)) {
+					error = "\"" + name + "\" could not join the party";
+					return false;
+				}
+			}
+			newParty->setSharedExperience(newParty->getLeader(), true);
+			return true;
+		}
+
+		bool createMonster(const std::vector<std::string>& words, std::string& error) {
+			static const std::string masterKey = "master=";
+			const bool hasMaster = words.size() == 3 && words[2].compare(0, masterKey.size(), masterKey) == 0;
+			if (words.size() != 2 && !hasMaster) {
+				error = "usage: monster <name> <type> [master=<name>]";
+				return false;
+			}
+			if (!isNameFree(words[0], error)) {
+				return false;
+			}
+
+			Creature* master = nullptr;
+			if (hasMaster) {
+				master = findCreature(words[2].substr(masterKey.size()), error);
+				if (!master) {
+					return false;
+				}
+			}
+
+			Monster* monster = Monster::createMonster(words[1]);
+			if (!monster) {
+				error = "unknown monster type \"" + words[1] + "\"";
+				return false;
+			}
+			monster->incrementReferenceCounter();
+			monster->setID();
+			if (master) {
+				monster->setMaster(master);
+			}
+			others[words[0]] = monster;
+			return true;
+		}
+
+		// Takes health from the target, with the attacker as the source. This
+		// is the step after armor, shielding and immunities.
+		bool damage(const std::vector<std::string>& words, std::string& error) {
+			int32_t points;
+			if (words.size() != 3 || !parseNumber(words[2], points)) {
+				error = "usage: damage <attacker> <target> <points>";
+				return false;
+			}
+			Creature* attacker = findCreature(words[0], error);
+			Creature* target = attacker ? findCreature(words[1], error) : nullptr;
+			if (!target) {
+				return false;
+			}
+			// A death needs a map (corpse, removal), so a test may not cause one.
+			if (points >= target->getHealth()) {
+				error = "\"" + words[1] + "\" has " + std::to_string(target->getHealth()) + " health and would die";
+				return false;
+			}
+			target->drainHealth(attacker, points);
+			return true;
+		}
+
+		static bool wait(const std::vector<std::string>& words, std::string& error) {
+			int32_t milliseconds;
+			if (words.size() != 1 || !parseNumber(words[0], milliseconds) || milliseconds > 5000) {
+				error = "usage: wait <milliseconds, at most 5000>";
+				return false;
+			}
+			std::this_thread::sleep_for(std::chrono::milliseconds(milliseconds));
+			return true;
+		}
+
+		// Reads "<player> <yes|no>" and finds the player's party.
+		Party* readPartyCheck(const std::string& command, const std::vector<std::string>& words, bool& expected, std::string& error) const {
+			if (words.size() != 2 || (words[1] != "yes" && words[1] != "no")) {
+				error = "usage: " + command + " <player> <yes|no>";
+				return nullptr;
+			}
+			expected = words[1] == "yes";
+
+			Creature* creature = findCreature(words[0], error);
+			if (!creature) {
+				return nullptr;
+			}
+			const Player* member = creature->getPlayer();
+			Party* memberParty = member ? member->getParty() : nullptr;
+			if (!memberParty) {
+				error = "\"" + words[0] + "\" is not in a party";
+			}
+			return memberParty;
+		}
+
+		bool expectActive(const std::vector<std::string>& words, std::string& error) const {
+			bool expected;
+			const Party* memberParty = readPartyCheck("expectactive", words, expected, error);
+			if (!memberParty) {
+				return false;
+			}
+			if (memberParty->isMemberActive(findCreature(words[0], error)->getPlayer()) != expected) {
+				error = "expected " + words[0] + " to be " + (expected ? "active" : "inactive") + " in the party";
+				return false;
+			}
+			return true;
+		}
+
+		bool expectShared(const std::vector<std::string>& words, std::string& error) const {
+			bool expected;
+			Party* memberParty = readPartyCheck("expectshared", words, expected, error);
+			if (!memberParty) {
+				return false;
+			}
+			// The server also refreshes this right before it pays out a kill.
+			memberParty->updateSharedExperience();
+			if (memberParty->isSharedExperienceEnabled() != expected) {
+				error = "expected shared experience to be " + std::string(expected ? "on" : "off") + " in the party of " + words[0];
+				return false;
+			}
+			return true;
 		}
 
 		bool createNpc(const std::string& name, std::string& error) {
@@ -576,6 +853,27 @@ class NpcTester
 			}
 		}
 
+		// Releases the parties, monsters and other players of a test. Must run
+		// before releasePlayer: the test player can be a party member or a master.
+		void releaseOthers() {
+			for (Party* party : parties) {
+				party->disband(); // deletes the party
+			}
+			parties.clear();
+
+			// A summon and its master hold references to each other.
+			for (const auto& [name, creature] : others) {
+				creature->setMaster(nullptr);
+			}
+			for (const auto& [name, creature] : others) {
+				if (Player* otherPlayer = creature->getPlayer()) {
+					otherPlayer->currentTile = nullptr;
+				}
+				creature->decrementReferenceCounter();
+			}
+			others.clear();
+		}
+
 		void releasePlayer() {
 			if (player) {
 				player->currentTile = nullptr;
@@ -586,10 +884,13 @@ class NpcTester
 
 		Npc* npc = nullptr;
 		Player* player = nullptr;
+		std::map<std::string, Creature*> others; // extra players and monsters, by name in the test
+		std::vector<Party*> parties;
 		std::deque<std::string> replies;
 		std::string castResult;
 		ReturnValue lastCancel = RETURNVALUE_NOERROR;
 		std::map<ConfigManager::boolean_config_t, bool> loadedConfig;
+		std::map<ConfigManager::integer_config_t, int32_t> loadedNumberConfig;
 };
 
 int runNpcTests(const std::vector<std::string>& paths)
