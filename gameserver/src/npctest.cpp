@@ -869,6 +869,13 @@ class NpcTester
 				if (Player* otherPlayer = creature->getPlayer()) {
 					otherPlayer->currentTile = nullptr;
 				}
+				// A monster that took damage is in the server's list of creatures
+				// to check, which holds a reference. The checks never run here.
+				for (auto& checkList : g_game.checkCreatureLists) {
+					if (checkList.remove(creature) != 0) {
+						creature->decrementReferenceCounter();
+					}
+				}
 				creature->decrementReferenceCounter();
 			}
 			others.clear();
