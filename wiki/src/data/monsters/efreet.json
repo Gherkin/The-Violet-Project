@@ -11,6 +11,7 @@
  "summonMana": null,
  "convinceMana": null,
  "hostile": true,
+ "keepsLook": true,
  "illusionable": false,
  "pushable": false,
  "pushesItems": true,
@@ -23,15 +24,18 @@
   "energy",
   "poison",
   "life drain",
-  "paralysis",
-  "outfit change"
+  "paralysis"
  ],
  "attacks": [
   {
    "kind": "melee",
    "max": 112,
    "skill": 55,
-   "attack": 35
+   "attack": 35,
+   "training": {
+    "hits": 100,
+    "max": 114
+   }
   },
   {
    "kind": "condition",

@@ -11,6 +11,7 @@
  "summonMana": 485,
  "convinceMana": 485,
  "hostile": true,
+ "keepsLook": false,
  "illusionable": true,
  "pushable": false,
  "pushesItems": true,
@@ -27,6 +28,10 @@
    "max": 94,
    "skill": 40,
    "attack": 38,
+   "training": {
+    "hits": 100,
+    "max": 95
+   },
    "poison": [
     15,
     30

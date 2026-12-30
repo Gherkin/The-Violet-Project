@@ -17,6 +17,8 @@ const ability = z.strictObject({
 	into: z.string().optional(),
 	skill: z.number().optional(),
 	attack: z.number().optional(),
+	// Melee only: the maximum after this many melee attacks.
+	training: z.strictObject({ hits: z.number(), max: z.number() }).optional(),
 	poison: z.tuple([z.number(), z.number()]).optional(),
 });
 
@@ -36,6 +38,7 @@ const monsters = defineCollection({
 		summonMana: z.number().nullable(),
 		convinceMana: z.number().nullable(),
 		hostile: z.boolean(),
+		keepsLook: z.boolean(),
 		illusionable: z.boolean(),
 		pushable: z.boolean(),
 		pushesItems: z.boolean(),

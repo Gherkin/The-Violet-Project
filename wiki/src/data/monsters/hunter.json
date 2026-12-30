@@ -11,6 +11,7 @@
  "summonMana": null,
  "convinceMana": 530,
  "hostile": true,
+ "keepsLook": false,
  "illusionable": true,
  "pushable": false,
  "pushesItems": true,

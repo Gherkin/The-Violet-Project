@@ -11,6 +11,7 @@
  "summonMana": null,
  "convinceMana": null,
  "hostile": true,
+ "keepsLook": true,
  "illusionable": false,
  "pushable": false,
  "pushesItems": true,
@@ -22,15 +23,18 @@
   "fire",
   "energy",
   "poison",
-  "paralysis",
-  "outfit change"
+  "paralysis"
  ],
  "attacks": [
   {
    "kind": "melee",
    "max": 258,
    "skill": 80,
-   "attack": 58
+   "attack": 58,
+   "training": {
+    "hits": 100,
+    "max": 261
+   }
   },
   {
    "kind": "damage",

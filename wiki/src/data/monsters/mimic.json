@@ -11,6 +11,7 @@
  "summonMana": null,
  "convinceMana": null,
  "hostile": true,
+ "keepsLook": true,
  "illusionable": false,
  "pushable": true,
  "pushesItems": false,
@@ -18,15 +19,17 @@
  "keepsDistance": null,
  "fleesAt": null,
  "seesInvisible": false,
- "immunities": [
-  "outfit change"
- ],
+ "immunities": [],
  "attacks": [
   {
    "kind": "melee",
    "max": 14,
    "skill": 23,
-   "attack": 9
+   "attack": 9,
+   "training": {
+    "hits": 50,
+    "max": 15
+   }
   }
  ],
  "abilities": [],

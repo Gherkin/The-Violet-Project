@@ -14,6 +14,8 @@ const m = monster.data;
 const note = await getEntry('notes', `monsters/${monster.id}`);
 const written = note?.body?.trim() ? await render(note) : undefined;
 
+const melee = m.attacks.find((a) => a.kind === 'melee');
+
 const stats: [string, string][] = [
 	['Health', n(m.health)],
 	['Experience', n(m.experience)],
@@ -34,6 +36,7 @@ const behaviour = [
 	m.pushesCreatures && 'Pushes other creatures out of the way.',
 	m.pushesItems && 'Pushes items out of the way.',
 	m.pushable ? 'Can be pushed.' : 'Cannot be pushed.',
+	m.keepsLook && 'Cannot be turned into another creature by magic.',
 	m.illusionable && 'Players can take its look with the creature illusion spell.',
 	m.shownAs !== m.name && `Is called "${m.shownAs}" in the game.`,
 ].filter((line) => typeof line === 'string');
@@ -64,7 +67,10 @@ const headings = [
 	{m.attacks.length > 0 && (<>
 		<h2 id="attacks">Attacks</h2>
 		<AbilityTable abilities={m.attacks} />
-		<p class="small">Damage is before your armor, shield and protection. Melee damage is for a monster that has just spawned: its skill rises as it fights.</p>
+		<p class="small">Damage is before your armor, shield and protection.</p>
+		{melee?.training && (
+			<p class="small">Like players, it gets better at melee by fighting. After {melee.training.hits} melee attacks its maximum goes from {n(melee.max!)} to {n(melee.training.max)}. The next steps take longer.</p>
+		)}
 	</>)}
 
 	{m.abilities.length > 0 && (<>

@@ -19,7 +19,7 @@ ELEMENT = {'physical': 'physical', 'bleed': 'physical', 'poison': 'poison', 'ear
            'energy': 'energy', 'lifedrain': 'life drain', 'manadrain': 'mana drain'}
 IMMUNITY = {'fire': 'fire', 'energy': 'energy', 'poison': 'poison', 'earth': 'poison', 'physical': 'physical',
             'lifedrain': 'life drain', 'manadrain': 'mana drain', 'paralyze': 'paralysis', 'drunk': 'drunkenness',
-            'outfit': 'outfit change', 'bleed': 'bleeding'}
+            'bleed': 'bleeding'}
 
 
 def slug(name):
@@ -66,6 +66,10 @@ def ability(node, items):
     if name == 'melee':
         skill, attack = num(node, 'skill'), num(node, 'attack')
         out.update(max=max_melee(skill, attack), skill=skill, attack=attack)
+        # Monster::addSkillPoint: every melee attack counts, and after skillnextlevel of them the skill goes up.
+        hits, add = num(node, 'skillnextlevel'), num(node, 'skilladdcount')
+        if hits and add and max_melee(skill + add, attack) > out['max']:
+            out['training'] = dict(hits=hits, max=max_melee(skill + add, attack))
         if num(node, 'poisoncycles'):
             c = num(node, 'poisoncycles')
             out['poison'] = over_time('poison', c, c//2)
@@ -133,6 +137,7 @@ def monster(ref, node, items, stack, shops, value):
         summonMana=mana if flag(flags.get('summonable')) else None,
         convinceMana=mana if flag(flags.get('convinceable')) else None,
         hostile=flag(flags.get('hostile', '1')),
+        keepsLook='outfit' in immune,
         illusionable=flag(flags.get('illusionable')),
         # The server makes monsters that push others unpushable.
         pushable=flag(flags.get('pushable')) and not push_creatures and num(node, 'speed') != 0,

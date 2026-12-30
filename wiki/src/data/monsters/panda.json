@@ -11,6 +11,7 @@
  "summonMana": 300,
  "convinceMana": 300,
  "hostile": true,
+ "keepsLook": false,
  "illusionable": true,
  "pushable": false,
  "pushesItems": false,
@@ -26,7 +27,11 @@
    "kind": "melee",
    "max": 17,
    "skill": 14,
-   "attack": 15
+   "attack": 15,
+   "training": {
+    "hits": 100,
+    "max": 18
+   }
   }
  ],
  "abilities": [],

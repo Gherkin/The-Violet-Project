@@ -31,6 +31,11 @@ class Abilities(unittest.TestCase):
         a = ab('<attack name="speed" delay="4" duration="20000" speed="-90" speedvariation="20"/>')
         self.assertEqual((a['kind'], a['min'], a['max'], a['seconds']), ('paralyze', -100, -70, 20))
 
+    def test_melee_training(self):
+        a = ab('<attack name="melee" skillfactor="1100" skillnextlevel="100" skilladdcount="2" skill="71" attack="56"/>')
+        self.assertEqual((a['max'], a['training']), (224, dict(hits=100, max=230)))
+        self.assertNotIn('training', ab('<attack name="melee" skillnextlevel="0" skilladdcount="0" skill="71" attack="56"/>'))
+
     def test_unknown_attack_is_an_error(self):
         with self.assertRaises(ValueError):
             ab('<attack name="laser" delay="4"/>')

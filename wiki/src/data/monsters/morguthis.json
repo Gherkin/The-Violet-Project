@@ -11,6 +11,7 @@
  "summonMana": null,
  "convinceMana": null,
  "hostile": true,
+ "keepsLook": true,
  "illusionable": false,
  "pushable": false,
  "pushesItems": true,
@@ -21,8 +22,7 @@
  "immunities": [
   "poison",
   "life drain",
-  "paralysis",
-  "outfit change"
+  "paralysis"
  ],
  "attacks": [
   {
@@ -30,6 +30,10 @@
    "max": 673,
    "skill": 150,
    "attack": 85,
+   "training": {
+    "hits": 100,
+    "max": 677
+   },
    "poison": [
     32,
     65
