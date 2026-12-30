@@ -2,6 +2,7 @@
  "name": "Troll",
  "shownAs": "Troll",
  "article": "a troll",
+ "look": 15,
  "health": 50,
  "experience": 20,
  "speed": 126,

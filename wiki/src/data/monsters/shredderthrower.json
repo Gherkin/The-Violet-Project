@@ -2,6 +2,7 @@
  "name": "Shredderthrower",
  "shownAs": "Shredderthrower",
  "article": "a shredderthrower",
+ "look": 0,
  "health": 100,
  "experience": 18,
  "speed": 0,

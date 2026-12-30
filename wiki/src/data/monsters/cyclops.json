@@ -2,6 +2,7 @@
  "name": "Cyclops",
  "shownAs": "Cyclops",
  "article": "a cyclops",
+ "look": 22,
  "health": 260,
  "experience": 150,
  "speed": 190,

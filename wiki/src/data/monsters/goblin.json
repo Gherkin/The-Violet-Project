@@ -2,6 +2,7 @@
  "name": "Goblin",
  "shownAs": "Goblin",
  "article": "a goblin",
+ "look": 61,
  "health": 50,
  "experience": 25,
  "speed": 120,

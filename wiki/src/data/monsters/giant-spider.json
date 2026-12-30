@@ -2,6 +2,7 @@
  "name": "Giant Spider",
  "shownAs": "Giant Spider",
  "article": "a giant spider",
+ "look": 38,
  "health": 1300,
  "experience": 900,
  "speed": 240,

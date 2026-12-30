@@ -2,6 +2,7 @@
  "name": "Ferumbras",
  "shownAs": "Ferumbras",
  "article": "a ferumbras",
+ "look": 130,
  "health": 28000,
  "experience": 9999,
  "speed": 390,

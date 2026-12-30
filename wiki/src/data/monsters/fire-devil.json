@@ -2,6 +2,7 @@
  "name": "Fire Devil",
  "shownAs": "Fire Devil",
  "article": "a fire devil",
+ "look": 40,
  "health": 200,
  "experience": 110,
  "speed": 180,

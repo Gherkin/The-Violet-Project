@@ -2,6 +2,7 @@
  "name": "Yellow Butterfly",
  "shownAs": "Butterfly",
  "article": "a butterfly",
+ "look": 10,
  "health": 2,
  "experience": 0,
  "speed": 440,

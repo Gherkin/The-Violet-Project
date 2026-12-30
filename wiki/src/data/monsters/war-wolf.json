@@ -2,6 +2,7 @@
  "name": "War Wolf",
  "shownAs": "War Wolf",
  "article": "a war wolf",
+ "look": 3,
  "health": 140,
  "experience": 55,
  "speed": 264,

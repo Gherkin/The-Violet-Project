@@ -2,6 +2,7 @@
  "name": "Witch",
  "shownAs": "Witch",
  "article": "a witch",
+ "look": 54,
  "health": 300,
  "experience": 120,
  "speed": 204,

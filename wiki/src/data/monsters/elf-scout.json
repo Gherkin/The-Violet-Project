@@ -2,6 +2,7 @@
  "name": "Elf Scout",
  "shownAs": "Elf Scout",
  "article": "an elf scout",
+ "look": 64,
  "health": 160,
  "experience": 75,
  "speed": 220,

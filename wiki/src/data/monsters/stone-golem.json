@@ -2,6 +2,7 @@
  "name": "Stone Golem",
  "shownAs": "Stone Golem",
  "article": "a stone golem",
+ "look": 67,
  "health": 270,
  "experience": 160,
  "speed": 180,

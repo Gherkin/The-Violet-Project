@@ -2,6 +2,7 @@
  "name": "Deer",
  "shownAs": "Deer",
  "article": "a deer",
+ "look": 31,
  "health": 25,
  "experience": 0,
  "speed": 196,

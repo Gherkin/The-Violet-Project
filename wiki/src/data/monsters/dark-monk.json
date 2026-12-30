@@ -2,6 +2,7 @@
  "name": "Dark Monk",
  "shownAs": "Dark Monk",
  "article": "a dark monk",
+ "look": 225,
  "health": 190,
  "experience": 145,
  "speed": 230,

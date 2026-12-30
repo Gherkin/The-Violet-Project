@@ -2,6 +2,7 @@
  "name": "Bat",
  "shownAs": "Bat",
  "article": "a bat",
+ "look": 122,
  "health": 30,
  "experience": 10,
  "speed": 200,

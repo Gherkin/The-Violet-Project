@@ -2,6 +2,7 @@
  "name": "Hydra",
  "shownAs": "Hydra",
  "article": "a hydra",
+ "look": 121,
  "health": 2250,
  "experience": 2100,
  "speed": 200,

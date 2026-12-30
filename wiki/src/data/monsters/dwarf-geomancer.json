@@ -2,6 +2,7 @@
  "name": "Dwarf Geomancer",
  "shownAs": "Dwarf Geomancer",
  "article": "a dwarf geomancer",
+ "look": 66,
  "health": 380,
  "experience": 245,
  "speed": 200,

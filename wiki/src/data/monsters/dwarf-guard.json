@@ -2,6 +2,7 @@
  "name": "Dwarf Guard",
  "shownAs": "Dwarf Guard",
  "article": "a dwarf guard",
+ "look": 70,
  "health": 245,
  "experience": 165,
  "speed": 206,

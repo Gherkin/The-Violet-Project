@@ -2,6 +2,7 @@
  "name": "Gargoyle",
  "shownAs": "Gargoyle",
  "article": "a gargoyle",
+ "look": 95,
  "health": 250,
  "experience": 150,
  "speed": 200,

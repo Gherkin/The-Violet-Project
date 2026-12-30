@@ -2,6 +2,7 @@
  "name": "Wolf",
  "shownAs": "Wolf",
  "article": "a wolf",
+ "look": 27,
  "health": 25,
  "experience": 18,
  "speed": 164,

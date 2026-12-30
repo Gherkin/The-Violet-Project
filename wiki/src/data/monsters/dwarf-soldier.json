@@ -2,6 +2,7 @@
  "name": "Dwarf Soldier",
  "shownAs": "Dwarf Soldier",
  "article": "a dwarf soldier",
+ "look": 71,
  "health": 135,
  "experience": 70,
  "speed": 176,

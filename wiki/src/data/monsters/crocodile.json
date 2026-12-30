@@ -2,6 +2,7 @@
  "name": "Crocodile",
  "shownAs": "Crocodile",
  "article": "a crocodile",
+ "look": 119,
  "health": 105,
  "experience": 40,
  "speed": 156,

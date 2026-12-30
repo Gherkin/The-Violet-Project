@@ -2,6 +2,7 @@
  "name": "Yeti",
  "shownAs": "Yeti",
  "article": "a yeti",
+ "look": 110,
  "health": 950,
  "experience": 460,
  "speed": 250,

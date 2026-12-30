@@ -2,6 +2,7 @@
  "name": "Snake",
  "shownAs": "Snake",
  "article": "a snake",
+ "look": 28,
  "health": 15,
  "experience": 10,
  "speed": 120,

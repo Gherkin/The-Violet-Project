@@ -2,6 +2,7 @@
  "name": "Mummy",
  "shownAs": "Mummy",
  "article": "a mummy",
+ "look": 65,
  "health": 240,
  "experience": 150,
  "speed": 150,

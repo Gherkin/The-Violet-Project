@@ -2,6 +2,7 @@
  "name": "Elder Beholder",
  "shownAs": "Elder Beholder",
  "article": "an elder beholder",
+ "look": 108,
  "health": 500,
  "experience": 280,
  "speed": 170,

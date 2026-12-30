@@ -1,5 +1,6 @@
 ---
 // The drops of a monster: <LootTable monster="dragon" />
+import { itemPicture } from '../lib/pictures';
 import { cap, findMonster, n, percent } from '../lib/monsters';
 const { monster } = Astro.props as { monster: string };
 const { loot } = findMonster(monster).data;
@@ -9,7 +10,7 @@ const { loot } = findMonster(monster).data;
 	<tbody>
 		{loot.map((l) => (
 			<tr>
-				<td>{cap(l.name)}</td>
+				<td><span class="item"><img class="sprite" {...itemPicture(l.id)} alt="" loading="lazy" />{cap(l.name)}</span></td>
 				<td>{l.max > 1 ? `1–${l.max}` : '1'}</td>
 				<td>{percent(l.chance)}</td>
 				<td>{l.price ? `${n(l.price)} gp` : ''}</td>

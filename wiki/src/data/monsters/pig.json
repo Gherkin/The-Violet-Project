@@ -2,6 +2,7 @@
  "name": "Pig",
  "shownAs": "Pig",
  "article": "a pig",
+ "look": 60,
  "health": 25,
  "experience": 0,
  "speed": 114,

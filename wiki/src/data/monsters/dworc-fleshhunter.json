@@ -2,6 +2,7 @@
  "name": "Dworc Fleshhunter",
  "shownAs": "Dworc Fleshhunter",
  "article": "a dworc fleshhunter",
+ "look": 215,
  "health": 85,
  "experience": 35,
  "speed": 148,

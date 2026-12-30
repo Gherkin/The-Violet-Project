@@ -2,6 +2,7 @@
 import { getCollection } from 'astro:content';
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 import { allMonsters, monsterUrl, n } from '../../lib/monsters';
+import { monsterPicture } from '../../lib/pictures';
 
 // A note for a monster that does not exist would never be shown, so stop the build.
 for (const note of await getCollection('notes')) {
@@ -17,11 +18,12 @@ const columns = ['Name', 'Health', 'Experience', 'Exp per health', 'Loot value']
 	<p><label>Filter by name: <input id="filter" type="search" autocomplete="off" /></label></p>
 	<table id="monsters">
 		<thead>
-			<tr>{columns.map((c, i) => <th aria-sort={i === 0 ? 'ascending' : 'none'}><button type="button">{c}</button></th>)}</tr>
+			<tr><td></td>{columns.map((c, i) => <th aria-sort={i === 0 ? 'ascending' : 'none'}><button type="button">{c}</button></th>)}</tr>
 		</thead>
 		<tbody>
 			{allMonsters.map(({ id, data: m }) => (
 				<tr>
+					<td class="picture">{m.look > 0 && <img class="sprite" {...monsterPicture(id)} alt="" loading="lazy" />}</td>
 					<td data-value={m.name}><a href={monsterUrl(id)}>{m.name}</a></td>
 					<td data-value={m.health}>{n(m.health)}</td>
 					<td data-value={m.experience}>{n(m.experience)}</td>
@@ -38,7 +40,8 @@ const columns = ['Name', 'Health', 'Experience', 'Exp per health', 'Loot value']
 	const table = document.querySelector<HTMLTableElement>('#monsters')!;
 	const body = table.tBodies[0]!;
 	const heads = [...table.querySelectorAll('th')];
-	const value = (row: HTMLTableRowElement, i: number) => row.cells[i]!.dataset.value!;
+	// The first cell is the picture.
+	const value = (row: HTMLTableRowElement, i: number) => row.cells[i + 1]!.dataset.value!;
 
 	heads.forEach((head, i) => {
 		head.querySelector('button')!.addEventListener('click', () => {

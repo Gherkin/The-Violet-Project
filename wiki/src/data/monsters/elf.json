@@ -2,6 +2,7 @@
  "name": "Elf",
  "shownAs": "Elf",
  "article": "an elf",
+ "look": 62,
  "health": 100,
  "experience": 42,
  "speed": 190,

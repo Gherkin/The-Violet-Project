@@ -2,6 +2,7 @@
  "name": "Thalas",
  "shownAs": "Thalas",
  "article": "a thalas",
+ "look": 89,
  "health": 4100,
  "experience": 2950,
  "speed": 260,

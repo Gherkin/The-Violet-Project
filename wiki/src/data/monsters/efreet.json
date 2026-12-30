@@ -2,6 +2,7 @@
  "name": "Efreet",
  "shownAs": "Efreet",
  "article": "an efreet",
+ "look": 103,
  "health": 550,
  "experience": 300,
  "speed": 234,

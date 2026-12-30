@@ -2,6 +2,7 @@
  "name": "Polar Bear",
  "shownAs": "Polar Bear",
  "article": "a polar bear",
+ "look": 42,
  "health": 85,
  "experience": 28,
  "speed": 156,

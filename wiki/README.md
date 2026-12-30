@@ -59,6 +59,22 @@ and commit the result. It needs Python 3, and `gameserver/data/world/spawns.xml`
 from `gameserver/data/world.7z`. `python3 generate/monsters.py --check` tells
 whether the files are up to date.
 
+## Pictures
+
+`public/img` holds a walking animation for each monster and an icon for each
+dropped item. They are made from the files of a Tibia 8.00 client, which are not
+in this repository. After adding a monster, a drop or a new look, run
+`npm run generate` first, and then (needs Pillow):
+
+```sh
+python3 generate/sprites.py /path/to/tibia-8.00
+```
+
+The build stops if a picture is missing. The artwork is copyright CipSoft GmbH and
+is not covered by the license of this repository.
+
+## Rates
+
 Drop chances and loot values are for `rateLoot = 1`, and experience for
 `rateExp = 1`.
 

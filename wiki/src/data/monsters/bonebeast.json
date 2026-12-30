@@ -2,6 +2,7 @@
  "name": "Bonebeast",
  "shownAs": "Bonebeast",
  "article": "a bonebeast",
+ "look": 101,
  "health": 515,
  "experience": 580,
  "speed": 218,

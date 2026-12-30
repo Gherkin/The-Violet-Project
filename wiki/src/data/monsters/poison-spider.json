@@ -2,6 +2,7 @@
  "name": "Poison Spider",
  "shownAs": "Poison Spider",
  "article": "a poison spider",
+ "look": 36,
  "health": 26,
  "experience": 22,
  "speed": 160,

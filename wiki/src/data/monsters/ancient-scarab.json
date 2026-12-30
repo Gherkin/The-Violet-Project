@@ -2,6 +2,7 @@
  "name": "Ancient Scarab",
  "shownAs": "Ancient Scarab",
  "article": "an ancient scarab",
+ "look": 79,
  "health": 1000,
  "experience": 720,
  "speed": 218,

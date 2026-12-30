@@ -2,6 +2,7 @@
  "name": "General Murius",
  "shownAs": "General Murius",
  "article": "a general murius",
+ "look": 207,
  "health": 550,
  "experience": 300,
  "speed": 250,

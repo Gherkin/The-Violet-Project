@@ -127,6 +127,7 @@ def monster(ref, node, items, stack, shops, value):
         name=ref.get('name'),
         shownAs=node.get('name'),
         article=node.get('nameDescription') or 'a ' + node.get('name').lower(),
+        look=num(node.find('look'), 'type'),  # 0: no picture
         health=num(node.find('health'), 'max'),
         experience=num(node, 'experience'),
         # Creature::getSpeed

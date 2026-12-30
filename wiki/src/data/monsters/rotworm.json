@@ -2,6 +2,7 @@
  "name": "Rotworm",
  "shownAs": "Rotworm",
  "article": "a rotworm",
+ "look": 26,
  "health": 65,
  "experience": 40,
  "speed": 116,

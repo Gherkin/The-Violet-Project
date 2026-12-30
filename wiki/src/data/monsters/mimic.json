@@ -2,6 +2,7 @@
  "name": "Mimic",
  "shownAs": "Mimic",
  "article": "a mimic",
+ "look": 92,
  "health": 29,
  "experience": 18,
  "speed": 160,

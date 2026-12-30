@@ -2,6 +2,7 @@
  "name": "Warlock",
  "shownAs": "Warlock",
  "article": "a warlock",
+ "look": 130,
  "health": 3200,
  "experience": 4000,
  "speed": 230,

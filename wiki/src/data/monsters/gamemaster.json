@@ -2,6 +2,7 @@
  "name": "Gamemaster",
  "shownAs": "Gamemaster",
  "article": "a Gamemaster",
+ "look": 75,
  "health": 8200,
  "experience": 0,
  "speed": 478,

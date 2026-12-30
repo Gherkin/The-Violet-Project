@@ -2,6 +2,7 @@
  "name": "Bandit",
  "shownAs": "Bandit",
  "article": "a bandit",
+ "look": 129,
  "health": 245,
  "experience": 65,
  "speed": 180,

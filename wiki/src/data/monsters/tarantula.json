@@ -2,6 +2,7 @@
  "name": "Tarantula",
  "shownAs": "Tarantula",
  "article": "a tarantula",
+ "look": 219,
  "health": 225,
  "experience": 120,
  "speed": 214,

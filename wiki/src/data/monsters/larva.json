@@ -2,6 +2,7 @@
  "name": "Larva",
  "shownAs": "Larva",
  "article": "a larva",
+ "look": 82,
  "health": 70,
  "experience": 44,
  "speed": 124,

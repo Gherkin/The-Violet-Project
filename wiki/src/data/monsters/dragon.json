@@ -2,6 +2,7 @@
  "name": "Dragon",
  "shownAs": "Dragon",
  "article": "a dragon",
+ "look": 34,
  "health": 1000,
  "experience": 700,
  "speed": 170,

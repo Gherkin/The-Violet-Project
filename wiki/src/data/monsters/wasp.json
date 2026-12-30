@@ -2,6 +2,7 @@
  "name": "Wasp",
  "shownAs": "Wasp",
  "article": "a wasp",
+ "look": 44,
  "health": 35,
  "experience": 24,
  "speed": 320,

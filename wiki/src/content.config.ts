@@ -29,6 +29,7 @@ const monsters = defineCollection({
 		name: z.string(),
 		shownAs: z.string(),
 		article: z.string(),
+		look: z.number(),
 		health: z.number().positive(),
 		experience: z.number(),
 		speed: z.number(),

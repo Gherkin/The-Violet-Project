@@ -2,6 +2,7 @@
  "name": "Assassin",
  "shownAs": "Assassin",
  "article": "an assassin",
+ "look": 129,
  "health": 175,
  "experience": 105,
  "speed": 224,

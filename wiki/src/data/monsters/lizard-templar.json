@@ -2,6 +2,7 @@
  "name": "Lizard Templar",
  "shownAs": "Lizard Templar",
  "article": "a lizard templar",
+ "look": 113,
  "health": 410,
  "experience": 145,
  "speed": 174,

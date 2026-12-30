@@ -2,6 +2,7 @@
  "name": "Scarab",
  "shownAs": "Scarab",
  "article": "a scarab",
+ "look": 83,
  "health": 320,
  "experience": 120,
  "speed": 160,

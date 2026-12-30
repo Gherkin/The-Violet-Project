@@ -2,6 +2,7 @@
  "name": "Demon",
  "shownAs": "Demon",
  "article": "a demon",
+ "look": 35,
  "health": 8200,
  "experience": 6000,
  "speed": 240,

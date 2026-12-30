@@ -2,6 +2,7 @@
  "name": "Beholder",
  "shownAs": "Beholder",
  "article": "a beholder",
+ "look": 17,
  "health": 260,
  "experience": 170,
  "speed": 150,

@@ -2,6 +2,7 @@
  "name": "Lizard Snakecharmer",
  "shownAs": "Lizard Snakecharmer",
  "article": "a lizard snakecharmer",
+ "look": 115,
  "health": 325,
  "experience": 200,
  "speed": 184,

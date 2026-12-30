@@ -2,6 +2,7 @@
  "name": "Dipthrah",
  "shownAs": "Dipthrah",
  "article": "a dipthrah",
+ "look": 87,
  "health": 4200,
  "experience": 2900,
  "speed": 320,

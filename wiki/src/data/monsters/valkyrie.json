@@ -2,6 +2,7 @@
  "name": "Valkyrie",
  "shownAs": "Valkyrie",
  "article": "a valkyrie",
+ "look": 139,
  "health": 190,
  "experience": 85,
  "speed": 176,

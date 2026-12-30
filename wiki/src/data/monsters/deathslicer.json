@@ -2,6 +2,7 @@
  "name": "Deathslicer",
  "shownAs": "Deathslicer",
  "article": "a deathslicer",
+ "look": 102,
  "health": 8200,
  "experience": 0,
  "speed": 478,

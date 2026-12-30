@@ -2,6 +2,7 @@
  "name": "Dog",
  "shownAs": "Dog",
  "article": "a dog",
+ "look": 32,
  "health": 20,
  "experience": 0,
  "speed": 124,

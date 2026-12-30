@@ -2,6 +2,7 @@
  "name": "Minotaur Mage",
  "shownAs": "Minotaur Mage",
  "article": "a minotaur mage",
+ "look": 23,
  "health": 155,
  "experience": 150,
  "speed": 170,

@@ -2,6 +2,7 @@
  "name": "Priestess",
  "shownAs": "Priestess",
  "article": "a priestess",
+ "look": 58,
  "health": 390,
  "experience": 420,
  "speed": 170,

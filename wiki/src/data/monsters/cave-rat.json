@@ -2,6 +2,7 @@
  "name": "Cave Rat",
  "shownAs": "Cave Rat",
  "article": "a cave rat",
+ "look": 56,
  "health": 30,
  "experience": 10,
  "speed": 150,

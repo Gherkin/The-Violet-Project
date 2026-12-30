@@ -2,6 +2,7 @@
  "name": "Omruc",
  "shownAs": "Omruc",
  "article": "a omruc",
+ "look": 90,
  "health": 4300,
  "experience": 2950,
  "speed": 310,

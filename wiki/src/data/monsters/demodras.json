@@ -2,6 +2,7 @@
  "name": "Demodras",
  "shownAs": "Demodras",
  "article": "a demodras",
+ "look": 204,
  "health": 3750,
  "experience": 4000,
  "speed": 234,

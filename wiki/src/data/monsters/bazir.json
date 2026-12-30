@@ -2,6 +2,7 @@
  "name": "Bazir",
  "shownAs": "Bazir",
  "article": "a bazir",
+ "look": 35,
  "health": 110000,
  "experience": 30000,
  "speed": 530,

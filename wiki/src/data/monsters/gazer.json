@@ -2,6 +2,7 @@
  "name": "Gazer",
  "shownAs": "Gazer",
  "article": "a gazer",
+ "look": 109,
  "health": 120,
  "experience": 90,
  "speed": 140,

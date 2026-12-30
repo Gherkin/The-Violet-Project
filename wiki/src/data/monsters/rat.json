@@ -2,6 +2,7 @@
  "name": "Rat",
  "shownAs": "Rat",
  "article": "a rat",
+ "look": 21,
  "health": 20,
  "experience": 5,
  "speed": 134,

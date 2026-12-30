@@ -2,6 +2,7 @@
  "name": "Apocalypse",
  "shownAs": "Apocalypse",
  "article": "a apocalypse",
+ "look": 35,
  "health": 125000,
  "experience": 30000,
  "speed": 540,

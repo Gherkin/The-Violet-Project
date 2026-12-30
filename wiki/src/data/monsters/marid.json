@@ -2,6 +2,7 @@
  "name": "Marid",
  "shownAs": "Marid",
  "article": "a marid",
+ "look": 104,
  "health": 550,
  "experience": 300,
  "speed": 234,

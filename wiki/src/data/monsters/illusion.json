@@ -2,6 +2,7 @@
  "name": "Illusion",
  "shownAs": "Demon",
  "article": "a demon",
+ "look": 107,
  "health": 50,
  "experience": 25,
  "speed": 120,

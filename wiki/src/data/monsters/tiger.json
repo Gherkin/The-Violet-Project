@@ -2,6 +2,7 @@
  "name": "Tiger",
  "shownAs": "Tiger",
  "article": "a tiger",
+ "look": 125,
  "health": 75,
  "experience": 40,
  "speed": 200,

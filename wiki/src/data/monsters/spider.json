@@ -2,6 +2,7 @@
  "name": "Spider",
  "shownAs": "Spider",
  "article": "a spider",
+ "look": 30,
  "health": 20,
  "experience": 12,
  "speed": 152,

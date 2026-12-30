@@ -2,6 +2,7 @@
  "name": "Carniphila",
  "shownAs": "Carniphila",
  "article": "a carniphila",
+ "look": 120,
  "health": 255,
  "experience": 150,
  "speed": 110,

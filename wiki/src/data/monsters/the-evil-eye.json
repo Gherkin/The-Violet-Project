@@ -2,6 +2,7 @@
  "name": "The Evil Eye",
  "shownAs": "The Evil Eye",
  "article": "a the evil eye",
+ "look": 210,
  "health": 1100,
  "experience": 500,
  "speed": 190,

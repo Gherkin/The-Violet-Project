@@ -2,6 +2,7 @@
  "name": "Vashresamun",
  "shownAs": "Vashresamun",
  "article": "a vashresamun",
+ "look": 85,
  "health": 4000,
  "experience": 2950,
  "speed": 310,

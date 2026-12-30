@@ -2,6 +2,7 @@
  "name": "Panda",
  "shownAs": "Panda",
  "article": "a panda",
+ "look": 123,
  "health": 80,
  "experience": 23,
  "speed": 156,

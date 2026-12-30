@@ -2,6 +2,7 @@
  "name": "Stalker",
  "shownAs": "Stalker",
  "article": "a stalker",
+ "look": 128,
  "health": 120,
  "experience": 90,
  "speed": 260,

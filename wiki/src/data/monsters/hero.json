@@ -2,6 +2,7 @@
  "name": "Hero",
  "shownAs": "Hero",
  "article": "a hero",
+ "look": 73,
  "health": 1400,
  "experience": 1200,
  "speed": 280,

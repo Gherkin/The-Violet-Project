@@ -2,6 +2,7 @@
  "name": "Wild Warrior",
  "shownAs": "Wild Warrior",
  "article": "a wild warrior",
+ "look": 131,
  "health": 135,
  "experience": 60,
  "speed": 190,

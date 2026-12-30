@@ -2,6 +2,7 @@
  "name": "Hyaena",
  "shownAs": "Hyaena",
  "article": "a hyaena",
+ "look": 94,
  "health": 60,
  "experience": 20,
  "speed": 196,

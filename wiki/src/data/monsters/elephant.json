@@ -2,6 +2,7 @@
  "name": "Elephant",
  "shownAs": "Elephant",
  "article": "an elephant",
+ "look": 211,
  "health": 320,
  "experience": 160,
  "speed": 190,

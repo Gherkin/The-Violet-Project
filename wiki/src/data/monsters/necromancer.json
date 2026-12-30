@@ -2,6 +2,7 @@
  "name": "Necromancer",
  "shownAs": "Necromancer",
  "article": "a necromancer",
+ "look": 9,
  "health": 580,
  "experience": 580,
  "speed": 188,

@@ -2,6 +2,7 @@
  "name": "Hunter",
  "shownAs": "Hunter",
  "article": "a hunter",
+ "look": 129,
  "health": 150,
  "experience": 150,
  "speed": 210,

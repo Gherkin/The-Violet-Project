@@ -2,6 +2,7 @@
  "name": "Orshabaal",
  "shownAs": "Orshabaal",
  "article": "a orshabaal",
+ "look": 201,
  "health": 22500,
  "experience": 9999,
  "speed": 380,

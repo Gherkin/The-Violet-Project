@@ -2,6 +2,7 @@
  "name": "Skunk",
  "shownAs": "Skunk",
  "article": "a skunk",
+ "look": 106,
  "health": 20,
  "experience": 3,
  "speed": 136,

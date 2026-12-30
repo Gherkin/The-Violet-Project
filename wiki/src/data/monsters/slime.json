@@ -2,6 +2,7 @@
  "name": "Slime",
  "shownAs": "Slime",
  "article": "a slime",
+ "look": 19,
  "health": 150,
  "experience": 160,
  "speed": 120,

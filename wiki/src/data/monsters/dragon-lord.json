@@ -2,6 +2,7 @@
  "name": "Dragon Lord",
  "shownAs": "Dragon Lord",
  "article": "a dragon lord",
+ "look": 39,
  "health": 1900,
  "experience": 2100,
  "speed": 200,

@@ -2,6 +2,7 @@
  "name": "Crab",
  "shownAs": "Crab",
  "article": "a crab",
+ "look": 112,
  "health": 55,
  "experience": 30,
  "speed": 200,

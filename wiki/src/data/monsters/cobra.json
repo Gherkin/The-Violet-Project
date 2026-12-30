@@ -2,6 +2,7 @@
  "name": "Cobra",
  "shownAs": "Cobra",
  "article": "a cobra",
+ "look": 81,
  "health": 65,
  "experience": 30,
  "speed": 120,

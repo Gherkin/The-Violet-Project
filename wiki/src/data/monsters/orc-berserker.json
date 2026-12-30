@@ -2,6 +2,7 @@
  "name": "Orc Berserker",
  "shownAs": "Orc Berserker",
  "article": "an orc berserker",
+ "look": 8,
  "health": 210,
  "experience": 195,
  "speed": 250,

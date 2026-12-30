@@ -2,6 +2,7 @@
  "name": "Winter Wolf",
  "shownAs": "Winter Wolf",
  "article": "a winter wolf",
+ "look": 52,
  "health": 30,
  "experience": 20,
  "speed": 170,

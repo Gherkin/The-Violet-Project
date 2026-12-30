@@ -2,6 +2,7 @@
  "name": "Badger",
  "shownAs": "Badger",
  "article": "a badger",
+ "look": 105,
  "health": 23,
  "experience": 5,
  "speed": 140,

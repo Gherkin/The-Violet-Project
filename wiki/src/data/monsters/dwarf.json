@@ -2,6 +2,7 @@
  "name": "Dwarf",
  "shownAs": "Dwarf",
  "article": "a dwarf",
+ "look": 69,
  "health": 90,
  "experience": 45,
  "speed": 170,

@@ -2,6 +2,7 @@
  "name": "Morguthis",
  "shownAs": "Morguthis",
  "article": "a morguthis",
+ "look": 84,
  "health": 4800,
  "experience": 3000,
  "speed": 430,

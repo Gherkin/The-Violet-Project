@@ -2,6 +2,7 @@
  "name": "Demon Skeleton",
  "shownAs": "Demon Skeleton",
  "article": "a demon skeleton",
+ "look": 37,
  "health": 400,
  "experience": 240,
  "speed": 180,

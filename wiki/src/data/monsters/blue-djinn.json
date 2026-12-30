@@ -2,6 +2,7 @@
  "name": "Blue Djinn",
  "shownAs": "Blue Djinn",
  "article": "a blue djinn",
+ "look": 80,
  "health": 330,
  "experience": 190,
  "speed": 220,

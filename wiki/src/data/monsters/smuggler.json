@@ -2,6 +2,7 @@
  "name": "Smuggler",
  "shownAs": "Smuggler",
  "article": "a smuggler",
+ "look": 134,
  "health": 130,
  "experience": 48,
  "speed": 176,

@@ -2,6 +2,7 @@
  "name": "Orc Leader",
  "shownAs": "Orc Leader",
  "article": "an orc leader",
+ "look": 59,
  "health": 450,
  "experience": 270,
  "speed": 230,

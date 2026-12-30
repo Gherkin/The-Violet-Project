@@ -2,6 +2,7 @@
  "name": "Ghoul",
  "shownAs": "Ghoul",
  "article": "a ghoul",
+ "look": 18,
  "health": 100,
  "experience": 85,
  "speed": 144,

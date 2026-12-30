@@ -2,6 +2,7 @@
  "name": "Serpent Spawn",
  "shownAs": "Serpent Spawn",
  "article": "a serpent spawn",
+ "look": 220,
  "health": 3000,
  "experience": 2000,
  "speed": 234,

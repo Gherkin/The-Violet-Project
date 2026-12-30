@@ -2,6 +2,7 @@
  "name": "Scorpion",
  "shownAs": "Scorpion",
  "article": "a scorpion",
+ "look": 43,
  "health": 45,
  "experience": 45,
  "speed": 150,

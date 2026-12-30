@@ -2,6 +2,7 @@
  "name": "Orc Warrior",
  "shownAs": "Orc Warrior",
  "article": "an orc warrior",
+ "look": 7,
  "health": 125,
  "experience": 50,
  "speed": 190,

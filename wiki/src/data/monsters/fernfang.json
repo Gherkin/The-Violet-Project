@@ -2,6 +2,7 @@
  "name": "Fernfang",
  "shownAs": "Fernfang",
  "article": "a fernfang",
+ "look": 206,
  "health": 400,
  "experience": 400,
  "speed": 270,

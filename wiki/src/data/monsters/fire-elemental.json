@@ -2,6 +2,7 @@
  "name": "Fire Elemental",
  "shownAs": "Fire Elemental",
  "article": "a fire elemental",
+ "look": 49,
  "health": 280,
  "experience": 220,
  "speed": 190,

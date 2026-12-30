@@ -2,6 +2,7 @@
  "name": "Parrot",
  "shownAs": "Parrot",
  "article": "a parrot",
+ "look": 217,
  "health": 25,
  "experience": 0,
  "speed": 320,

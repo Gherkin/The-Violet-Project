@@ -2,6 +2,7 @@
  "name": "Dworc Venomsniper",
  "shownAs": "Dworc Venomsniper",
  "article": "a dworc venomsniper",
+ "look": 216,
  "health": 80,
  "experience": 30,
  "speed": 152,

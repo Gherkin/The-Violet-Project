@@ -2,6 +2,7 @@
  "name": "Minotaur",
  "shownAs": "Minotaur",
  "article": "a minotaur",
+ "look": 25,
  "health": 100,
  "experience": 50,
  "speed": 168,

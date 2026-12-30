@@ -2,6 +2,7 @@
  "name": "Ghost",
  "shownAs": "Ghost",
  "article": "a ghost",
+ "look": 48,
  "health": 150,
  "experience": 120,
  "speed": 160,

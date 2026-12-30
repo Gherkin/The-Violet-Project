@@ -2,6 +2,7 @@
  "name": "Centipede",
  "shownAs": "Centipede",
  "article": "a centipede",
+ "look": 124,
  "health": 70,
  "experience": 30,
  "speed": 166,

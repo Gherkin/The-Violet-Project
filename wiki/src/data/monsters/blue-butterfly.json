@@ -2,6 +2,7 @@
  "name": "Blue Butterfly",
  "shownAs": "Butterfly",
  "article": "a butterfly",
+ "look": 227,
  "health": 2,
  "experience": 0,
  "speed": 320,

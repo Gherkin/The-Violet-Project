@@ -2,6 +2,7 @@
  "name": "Kongra",
  "shownAs": "Kongra",
  "article": "a kongra",
+ "look": 116,
  "health": 340,
  "experience": 110,
  "speed": 184,

@@ -2,6 +2,7 @@
  "name": "Skeleton",
  "shownAs": "Skeleton",
  "article": "a skeleton",
+ "look": 33,
  "health": 50,
  "experience": 35,
  "speed": 154,

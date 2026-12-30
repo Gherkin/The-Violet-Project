@@ -2,6 +2,7 @@
  "name": "Bug",
  "shownAs": "Bug",
  "article": "a bug",
+ "look": 45,
  "health": 29,
  "experience": 18,
  "speed": 160,

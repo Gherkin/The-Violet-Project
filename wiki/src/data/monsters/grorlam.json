@@ -2,6 +2,7 @@
  "name": "Grorlam",
  "shownAs": "Grorlam",
  "article": "a grorlam",
+ "look": 205,
  "health": 2700,
  "experience": 1600,
  "speed": 280,

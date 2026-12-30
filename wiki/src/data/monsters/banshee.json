@@ -2,6 +2,7 @@
  "name": "Banshee",
  "shownAs": "Banshee",
  "article": "a banshee",
+ "look": 78,
  "health": 1000,
  "experience": 900,
  "speed": 220,

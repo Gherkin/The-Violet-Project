@@ -2,6 +2,7 @@
  "name": "Elf Arcanist",
  "shownAs": "Elf Arcanist",
  "article": "an elf arcanist",
+ "look": 63,
  "health": 220,
  "experience": 175,
  "speed": 220,

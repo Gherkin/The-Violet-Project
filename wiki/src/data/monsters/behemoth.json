@@ -2,6 +2,7 @@
  "name": "Behemoth",
  "shownAs": "Behemoth",
  "article": "a behemoth",
+ "look": 55,
  "health": 4000,
  "experience": 2500,
  "speed": 340,

@@ -2,6 +2,7 @@
  "name": "Purple Butterfly",
  "shownAs": "Butterfly",
  "article": "a butterfly",
+ "look": 213,
  "health": 2,
  "experience": 0,
  "speed": 320,

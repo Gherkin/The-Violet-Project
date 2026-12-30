@@ -2,6 +2,7 @@
  "name": "Orc Shaman",
  "shownAs": "Orc Shaman",
  "article": "an orc shaman",
+ "look": 6,
  "health": 115,
  "experience": 110,
  "speed": 140,

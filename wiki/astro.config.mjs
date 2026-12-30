@@ -10,6 +10,7 @@ export default defineConfig({
 			title: 'The Violet Project',
 			// Gives notes the same Markdown features as normal pages, such as :::tip boxes.
 			markdown: { processedDirs: ['./src/content/notes/'] },
+			components: { Footer: './src/components/Footer.astro' },
 			customCss: ['./src/styles/wiki.css'],
 			sidebar: [
 				{ label: 'Monsters', link: '/monsters/' },

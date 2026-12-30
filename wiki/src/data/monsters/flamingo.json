@@ -2,6 +2,7 @@
  "name": "Flamingo",
  "shownAs": "Flamingo",
  "article": "a flamingo",
+ "look": 212,
  "health": 25,
  "experience": 0,
  "speed": 168,

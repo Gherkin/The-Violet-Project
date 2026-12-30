@@ -2,6 +2,7 @@
  "name": "Crypt Shambler",
  "shownAs": "Crypt Shambler",
  "article": "a crypt shambler",
+ "look": 100,
  "health": 330,
  "experience": 195,
  "speed": 140,

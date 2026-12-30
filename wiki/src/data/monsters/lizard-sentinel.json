@@ -2,6 +2,7 @@
  "name": "Lizard Sentinel",
  "shownAs": "Lizard Sentinel",
  "article": "a lizard sentinel",
+ "look": 114,
  "health": 265,
  "experience": 105,
  "speed": 180,

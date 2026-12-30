@@ -2,6 +2,7 @@
  "name": "Necropharus",
  "shownAs": "Necropharus",
  "article": "a necropharus",
+ "look": 209,
  "health": 750,
  "experience": 700,
  "speed": 200,

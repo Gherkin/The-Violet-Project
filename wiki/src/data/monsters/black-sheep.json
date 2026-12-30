@@ -2,6 +2,7 @@
  "name": "Black Sheep",
  "shownAs": "Black Sheep",
  "article": "a black sheep",
+ "look": 13,
  "health": 20,
  "experience": 0,
  "speed": 116,

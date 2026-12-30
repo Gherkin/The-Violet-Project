@@ -2,6 +2,7 @@
  "name": "Lich",
  "shownAs": "Lich",
  "article": "a lich",
+ "look": 99,
  "health": 880,
  "experience": 900,
  "speed": 210,

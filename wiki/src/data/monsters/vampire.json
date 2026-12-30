@@ -2,6 +2,7 @@
  "name": "Vampire",
  "shownAs": "Vampire",
  "article": "a vampire",
+ "look": 68,
  "health": 450,
  "experience": 290,
  "speed": 220,

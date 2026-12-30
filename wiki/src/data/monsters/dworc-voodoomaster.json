@@ -2,6 +2,7 @@
  "name": "Dworc Voodoomaster",
  "shownAs": "Dworc Voodoomaster",
  "article": "a dworc voodoomaster",
+ "look": 214,
  "health": 80,
  "experience": 50,
  "speed": 150,

@@ -2,6 +2,7 @@
  "name": "Minotaur Guard",
  "shownAs": "Minotaur Guard",
  "article": "a minotaur guard",
+ "look": 29,
  "health": 185,
  "experience": 160,
  "speed": 190,

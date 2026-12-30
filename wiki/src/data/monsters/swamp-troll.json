@@ -2,6 +2,7 @@
  "name": "Swamp Troll",
  "shownAs": "Swamp Troll",
  "article": "a swamp troll",
+ "look": 76,
  "health": 55,
  "experience": 25,
  "speed": 128,

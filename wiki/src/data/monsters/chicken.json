@@ -2,6 +2,7 @@
  "name": "Chicken",
  "shownAs": "Chicken",
  "article": "a chicken",
+ "look": 111,
  "health": 15,
  "experience": 0,
  "speed": 128,

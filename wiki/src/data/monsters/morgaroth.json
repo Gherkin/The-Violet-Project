@@ -2,6 +2,7 @@
  "name": "Morgaroth",
  "shownAs": "Morgaroth",
  "article": "a morgaroth",
+ "look": 35,
  "health": 55000,
  "experience": 15000,
  "speed": 450,

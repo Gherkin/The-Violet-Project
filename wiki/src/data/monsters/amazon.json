@@ -2,6 +2,7 @@
  "name": "Amazon",
  "shownAs": "Amazon",
  "article": "an amazon",
+ "look": 137,
  "health": 110,
  "experience": 60,
  "speed": 172,

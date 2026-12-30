@@ -35,3 +35,36 @@ table.stats th {
 #monsters tr[hidden] {
 	display: none;
 }
+
+.legal {
+	margin-top: 2rem;
+	padding-top: 1rem;
+	border-top: 1px solid var(--sl-color-hairline);
+	font-size: var(--sl-text-xs);
+	color: var(--sl-color-gray-3);
+}
+
+/* Game pictures are small, so keep the pixels sharp when they are enlarged. */
+img.sprite {
+	image-rendering: pixelated;
+}
+.item {
+	display: flex;
+	align-items: center;
+	gap: 0.5rem;
+}
+.item img {
+	flex: none;
+}
+#monsters td.picture {
+	width: 3rem;
+	padding-block: 0.25rem;
+}
+#monsters td.picture img {
+	width: 2.5rem;
+	height: 2.5rem;
+	object-fit: contain;
+}
+table:has(img.sprite) td {
+	vertical-align: middle;
+}

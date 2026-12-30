@@ -2,6 +2,7 @@
  "name": "Bear",
  "shownAs": "Bear",
  "article": "a bear",
+ "look": 16,
  "health": 80,
  "experience": 23,
  "speed": 156,

@@ -2,6 +2,7 @@
  "name": "Plaguethrower",
  "shownAs": "Plaguethrower",
  "article": "a plaguethrower",
+ "look": 0,
  "health": 100,
  "experience": 18,
  "speed": 0,

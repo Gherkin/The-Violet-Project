@@ -2,6 +2,7 @@
  "name": "Infernatil",
  "shownAs": "Infernatil",
  "article": "a infernatil",
+ "look": 35,
  "health": 110000,
  "experience": 30000,
  "speed": 500,

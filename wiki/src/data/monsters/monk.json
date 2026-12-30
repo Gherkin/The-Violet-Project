@@ -2,6 +2,7 @@
  "name": "Monk",
  "shownAs": "Monk",
  "article": "a monk",
+ "look": 57,
  "health": 240,
  "experience": 200,
  "speed": 240,
