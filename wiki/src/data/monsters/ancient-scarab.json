@@ -1,0 +1,236 @@
+{
+ "name": "Ancient Scarab",
+ "shownAs": "Ancient Scarab",
+ "article": "an ancient scarab",
+ "health": 1000,
+ "experience": 720,
+ "speed": 218,
+ "armor": 36,
+ "defense": 33,
+ "race": "venom",
+ "summonMana": null,
+ "convinceMana": null,
+ "hostile": true,
+ "illusionable": false,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": true,
+ "keepsDistance": null,
+ "fleesAt": null,
+ "seesInvisible": true,
+ "immunities": [
+  "poison",
+  "life drain",
+  "paralysis",
+  "outfit change"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 222,
+   "skill": 80,
+   "attack": 50,
+   "poison": [
+    50,
+    100
+   ]
+  },
+  {
+   "kind": "paralyze",
+   "every": 4,
+   "shape": {
+    "type": "around",
+    "size": 5
+   },
+   "min": -100,
+   "max": -60,
+   "seconds": 20.0
+  },
+  {
+   "kind": "condition",
+   "every": 6,
+   "shape": {
+    "type": "around",
+    "size": 5
+   },
+   "element": "poison",
+   "min": 50,
+   "max": 450
+  },
+  {
+   "kind": "condition",
+   "every": 6,
+   "shape": {
+    "type": "around",
+    "size": 5
+   },
+   "element": "poison",
+   "min": 50,
+   "max": 450
+  },
+  {
+   "kind": "paralyze",
+   "every": 8,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": -100,
+   "max": -80,
+   "seconds": 25.0
+  },
+  {
+   "kind": "damage",
+   "every": 9,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 15,
+   "max": 135,
+   "element": "poison"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "haste",
+   "every": 13,
+   "shape": {
+    "type": "single"
+   },
+   "min": 80,
+   "max": 90,
+   "seconds": 9.0
+  }
+ ],
+ "maxSummons": 3,
+ "summons": [
+  {
+   "name": "Larva",
+   "max": 3,
+   "every": 8,
+   "slug": "larva"
+  }
+ ],
+ "voices": [],
+ "loot": [
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 22,
+   "chance": 99.9
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 66,
+   "chance": 75.7
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 100,
+   "chance": 44.4
+  },
+  {
+   "id": 2162,
+   "name": "magic light wand",
+   "max": 1,
+   "chance": 10.9,
+   "price": 35,
+   "buyers": [
+    "Haroun (Darashia)"
+   ]
+  },
+  {
+   "id": 2463,
+   "name": "plate armor",
+   "max": 1,
+   "chance": 10.0,
+   "price": 400,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)",
+    "Yanni (Venore)"
+   ]
+  },
+  {
+   "id": 2159,
+   "name": "scarab coin",
+   "max": 2,
+   "chance": 5.0
+  },
+  {
+   "id": 2150,
+   "name": "small amethyst",
+   "max": 4,
+   "chance": 1.2,
+   "price": 200,
+   "buyers": [
+    "Briasol (Ab'Dendriel)",
+    "Gail (Port Hope)",
+    "Hanna (Thais)",
+    "Ishina (Darashia)",
+    "Iwan (Edron)",
+    "Odemara (Venore)",
+    "Tesha (Ankrahmun)",
+    "Tezila (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2142,
+   "name": "ancient amulet",
+   "max": 1,
+   "chance": 1.0
+  },
+  {
+   "id": 2159,
+   "name": "scarab coin",
+   "max": 1,
+   "chance": 1.0
+  },
+  {
+   "id": 2149,
+   "name": "small emerald",
+   "max": 3,
+   "chance": 0.6,
+   "price": 250,
+   "buyers": [
+    "Briasol (Ab'Dendriel)",
+    "Gail (Port Hope)",
+    "Hanna (Thais)",
+    "Ishina (Darashia)",
+    "Iwan (Edron)",
+    "Odemara (Venore)",
+    "Tesha (Ankrahmun)",
+    "Tezila (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2135,
+   "name": "scarab amulet",
+   "max": 1,
+   "chance": 0.5
+  },
+  {
+   "id": 2540,
+   "name": "scarab shield",
+   "max": 1,
+   "chance": 0.5
+  },
+  {
+   "id": 2440,
+   "name": "daramanian waraxe",
+   "max": 1,
+   "chance": 0.3
+  }
+ ],
+ "lootValue": 112.1,
+ "summonedBy": [
+  "Ashmunrah"
+ ]
+}

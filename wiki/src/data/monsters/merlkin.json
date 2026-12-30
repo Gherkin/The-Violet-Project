@@ -1,0 +1,166 @@
+{
+ "name": "Merlkin",
+ "shownAs": "Merlkin",
+ "article": "a merlkin",
+ "health": 230,
+ "experience": 135,
+ "speed": 194,
+ "armor": 16,
+ "defense": 40,
+ "race": "blood",
+ "summonMana": null,
+ "convinceMana": null,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": false,
+ "keepsDistance": 4,
+ "fleesAt": null,
+ "seesInvisible": true,
+ "immunities": [
+  "energy"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 25,
+   "skill": 25,
+   "attack": 15
+  },
+  {
+   "kind": "field",
+   "every": 7,
+   "shape": {
+    "type": "ball",
+    "size": 1
+   },
+   "range": 7,
+   "element": "poison"
+  },
+  {
+   "kind": "damage",
+   "every": 3,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 15,
+   "max": 45,
+   "element": "energy"
+  },
+  {
+   "kind": "damage",
+   "every": 8,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 30,
+   "max": 90,
+   "element": "fire"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "heal",
+   "every": 11,
+   "shape": {
+    "type": "single"
+   },
+   "min": 10,
+   "max": 40
+  }
+ ],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "Ugh! Ugh! Ugh!",
+   "yell": false
+  },
+  {
+   "text": "Holy banana!",
+   "yell": false
+  },
+  {
+   "text": "Chakka! Chakka!",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 25,
+   "chance": 80.0
+  },
+  {
+   "id": 2676,
+   "name": "banana",
+   "max": 2,
+   "chance": 30.0
+  },
+  {
+   "id": 2676,
+   "name": "banana",
+   "max": 10,
+   "chance": 5.0
+  },
+  {
+   "id": 2162,
+   "name": "magic light wand",
+   "max": 1,
+   "chance": 5.0,
+   "price": 35,
+   "buyers": [
+    "Haroun (Darashia)"
+   ]
+  },
+  {
+   "id": 2675,
+   "name": "orange",
+   "max": 5,
+   "chance": 1.0
+  },
+  {
+   "id": 2188,
+   "name": "wand of plague",
+   "max": 1,
+   "chance": 1.0,
+   "price": 1000,
+   "buyers": [
+    "Haroun (Darashia)"
+   ]
+  },
+  {
+   "id": 2150,
+   "name": "small amethyst",
+   "max": 1,
+   "chance": 0.5,
+   "price": 200,
+   "buyers": [
+    "Briasol (Ab'Dendriel)",
+    "Gail (Port Hope)",
+    "Hanna (Thais)",
+    "Ishina (Darashia)",
+    "Iwan (Edron)",
+    "Odemara (Venore)",
+    "Tesha (Ankrahmun)",
+    "Tezila (Kazordoon)"
+   ]
+  },
+  {
+   "id": 3966,
+   "name": "banana staff",
+   "max": 1,
+   "chance": 0.1,
+   "price": 1000,
+   "buyers": [
+    "Brengus (Port Hope)"
+   ]
+  }
+ ],
+ "lootValue": 24.2,
+ "summonedBy": []
+}

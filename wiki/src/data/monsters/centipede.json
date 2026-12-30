@@ -1,0 +1,82 @@
+{
+ "name": "Centipede",
+ "shownAs": "Centipede",
+ "article": "a centipede",
+ "health": 70,
+ "experience": 30,
+ "speed": 166,
+ "armor": 8,
+ "defense": 9,
+ "race": "blood",
+ "summonMana": 335,
+ "convinceMana": 335,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": true,
+ "pushesItems": true,
+ "pushesCreatures": false,
+ "keepsDistance": null,
+ "fleesAt": null,
+ "seesInvisible": false,
+ "immunities": [
+  "poison"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 47,
+   "skill": 30,
+   "attack": 24,
+   "poison": [
+    11,
+    22
+   ]
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [],
+ "loot": [
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 15,
+   "chance": 80.0
+  },
+  {
+   "id": 2398,
+   "name": "mace",
+   "max": 1,
+   "chance": 4.5,
+   "price": 30,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Romella (Venore)",
+    "Sam (Thais)",
+    "Timur (Thais)",
+    "Turvy (Thais)",
+    "Willard (Edron)"
+   ]
+  },
+  {
+   "id": 2376,
+   "name": "sword",
+   "max": 1,
+   "chance": 3.0,
+   "price": 25,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Romella (Venore)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)"
+   ]
+  }
+ ],
+ "lootValue": 8.5,
+ "summonedBy": []
+}

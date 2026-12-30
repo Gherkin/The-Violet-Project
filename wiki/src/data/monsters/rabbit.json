@@ -1,0 +1,47 @@
+{
+ "name": "Rabbit",
+ "shownAs": "Rabbit",
+ "article": "a rabbit",
+ "health": 15,
+ "experience": 0,
+ "speed": 180,
+ "armor": 1,
+ "defense": 2,
+ "race": "blood",
+ "summonMana": 220,
+ "convinceMana": 220,
+ "hostile": false,
+ "illusionable": true,
+ "pushable": true,
+ "pushesItems": false,
+ "pushesCreatures": false,
+ "keepsDistance": null,
+ "fleesAt": 15,
+ "seesInvisible": false,
+ "immunities": [],
+ "attacks": [],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [],
+ "loot": [
+  {
+   "id": 2666,
+   "name": "meat",
+   "max": 2,
+   "chance": 85.0,
+   "price": 2,
+   "buyers": [
+    "Humgolf (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2684,
+   "name": "carrot",
+   "max": 1,
+   "chance": 10.0
+  }
+ ],
+ "lootValue": 2.6,
+ "summonedBy": []
+}

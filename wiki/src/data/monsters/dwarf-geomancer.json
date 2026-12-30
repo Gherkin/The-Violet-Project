@@ -1,0 +1,199 @@
+{
+ "name": "Dwarf Geomancer",
+ "shownAs": "Dwarf Geomancer",
+ "article": "a dwarf geomancer",
+ "health": 380,
+ "experience": 245,
+ "speed": 200,
+ "armor": 15,
+ "defense": 35,
+ "race": "blood",
+ "summonMana": null,
+ "convinceMana": null,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": true,
+ "keepsDistance": 4,
+ "fleesAt": 150,
+ "seesInvisible": true,
+ "immunities": [
+  "fire",
+  "poison"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 89,
+   "skill": 50,
+   "attack": 30
+  },
+  {
+   "kind": "damage",
+   "every": 4,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 50,
+   "max": 80,
+   "element": "mana drain"
+  },
+  {
+   "kind": "damage",
+   "every": 3,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 55,
+   "max": 105,
+   "element": "physical"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "heal",
+   "every": 2,
+   "shape": {
+    "type": "single"
+   },
+   "min": 75,
+   "max": 125
+  }
+ ],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "Hail Durin!",
+   "yell": false
+  },
+  {
+   "text": "Earth is the strongest element.",
+   "yell": false
+  },
+  {
+   "text": "Dust to dust.",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 30,
+   "chance": 70.0
+  },
+  {
+   "id": 2787,
+   "name": "white mushroom",
+   "max": 2,
+   "chance": 60.0
+  },
+  {
+   "id": 1987,
+   "name": "bag",
+   "max": 1,
+   "chance": 50.0
+  },
+  {
+   "id": 2643,
+   "name": "leather boots",
+   "max": 1,
+   "chance": 40.0
+  },
+  {
+   "id": 2468,
+   "name": "studded legs",
+   "max": 1,
+   "chance": 20.0,
+   "price": 15,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  },
+  {
+   "id": 2673,
+   "name": "pear",
+   "max": 2,
+   "chance": 18.0
+  },
+  {
+   "id": 2162,
+   "name": "magic light wand",
+   "max": 1,
+   "chance": 12.0,
+   "price": 35,
+   "buyers": [
+    "Haroun (Darashia)"
+   ]
+  },
+  {
+   "id": 2260,
+   "name": "blank rune",
+   "max": 1,
+   "chance": 10.0,
+   "price": 10,
+   "buyers": [
+    "A Prisoner (Thais)"
+   ]
+  },
+  {
+   "id": 2481,
+   "name": "soldier helmet",
+   "max": 1,
+   "chance": 8.0,
+   "price": 16,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  },
+  {
+   "id": 2423,
+   "name": "clerical mace",
+   "max": 1,
+   "chance": 1.0,
+   "price": 170,
+   "buyers": [
+    "Willard (Edron)"
+   ]
+  },
+  {
+   "id": 2175,
+   "name": "spellbook",
+   "max": 1,
+   "chance": 0.4
+  },
+  {
+   "id": 2213,
+   "name": "dwarven ring",
+   "max": 1,
+   "chance": 0.3,
+   "price": 100,
+   "buyers": [
+    "Yaman (Darashia)"
+   ]
+  },
+  {
+   "id": 2146,
+   "name": "small sapphire",
+   "max": 1,
+   "chance": 0.1,
+   "price": 250,
+   "buyers": [
+    "Briasol (Ab'Dendriel)",
+    "Gail (Port Hope)",
+    "Hanna (Thais)",
+    "Ishina (Darashia)",
+    "Iwan (Edron)",
+    "Odemara (Venore)",
+    "Tesha (Ankrahmun)",
+    "Tezila (Kazordoon)"
+   ]
+  }
+ ],
+ "lootValue": 22.6,
+ "summonedBy": []
+}

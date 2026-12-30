@@ -1,0 +1,122 @@
+{
+ "name": "Yeti",
+ "shownAs": "Yeti",
+ "article": "a yeti",
+ "health": 950,
+ "experience": 460,
+ "speed": 250,
+ "armor": 28,
+ "defense": 43,
+ "race": "blood",
+ "summonMana": null,
+ "convinceMana": null,
+ "hostile": true,
+ "illusionable": false,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": true,
+ "keepsDistance": null,
+ "fleesAt": null,
+ "seesInvisible": true,
+ "immunities": [
+  "energy",
+  "outfit change"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 233,
+   "skill": 79,
+   "attack": 53
+  },
+  {
+   "kind": "damage",
+   "every": 9,
+   "shape": {
+    "type": "wave",
+    "size": 3
+   },
+   "min": 120,
+   "max": 210,
+   "element": "energy"
+  },
+  {
+   "kind": "damage",
+   "every": 7,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 170,
+   "max": 200,
+   "element": "physical"
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "Yooodelaaahooohooo!",
+   "yell": false
+  },
+  {
+   "text": "Yooodelaaaheeeheee!",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2666,
+   "name": "meat",
+   "max": 4,
+   "chance": 75.0,
+   "price": 2,
+   "buyers": [
+    "Humgolf (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 10,
+   "chance": 60.0
+  },
+  {
+   "id": 2111,
+   "name": "snowball",
+   "max": 22,
+   "chance": 50.0
+  },
+  {
+   "id": 2671,
+   "name": "ham",
+   "max": 6,
+   "chance": 35.0,
+   "price": 4,
+   "buyers": [
+    "Humgolf (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 20,
+   "chance": 30.0
+  },
+  {
+   "id": 2129,
+   "name": "wolf tooth chain",
+   "max": 1,
+   "chance": 0.5
+  },
+  {
+   "id": 2644,
+   "name": "bunnyslippers",
+   "max": 1,
+   "chance": 0.1
+  }
+ ],
+ "lootValue": 15.1,
+ "summonedBy": []
+}

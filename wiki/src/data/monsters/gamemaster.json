@@ -1,0 +1,104 @@
+{
+ "name": "Gamemaster",
+ "shownAs": "Gamemaster",
+ "article": "a Gamemaster",
+ "health": 8200,
+ "experience": 0,
+ "speed": 478,
+ "armor": 199,
+ "defense": 199,
+ "race": "blood",
+ "summonMana": null,
+ "convinceMana": null,
+ "hostile": false,
+ "illusionable": false,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": true,
+ "keepsDistance": null,
+ "fleesAt": 20,
+ "seesInvisible": true,
+ "immunities": [
+  "fire",
+  "energy",
+  "poison",
+  "physical",
+  "life drain",
+  "outfit change"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 9013,
+   "skill": 599,
+   "attack": 299
+  },
+  {
+   "kind": "damage",
+   "every": 5,
+   "shape": {
+    "type": "beam",
+    "size": 1
+   },
+   "min": 1750,
+   "max": 2250,
+   "element": "energy"
+  },
+  {
+   "kind": "damage",
+   "every": 4,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 969,
+   "max": 1029,
+   "element": "mana drain"
+  },
+  {
+   "kind": "damage",
+   "every": 3,
+   "shape": {
+    "type": "single"
+   },
+   "range": 1,
+   "min": 1850,
+   "max": 2150,
+   "element": "life drain"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "heal",
+   "every": 2,
+   "shape": {
+    "type": "single"
+   },
+   "min": 4500,
+   "max": 7500
+  }
+ ],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "Watch the rules!",
+   "yell": false
+  },
+  {
+   "text": "Hey, you! I've seen that!",
+   "yell": false
+  },
+  {
+   "text": "Are you AFK or what?",
+   "yell": false
+  },
+  {
+   "text": "Does your mother know what you are doing?",
+   "yell": false
+  }
+ ],
+ "loot": [],
+ "lootValue": 0,
+ "summonedBy": []
+}

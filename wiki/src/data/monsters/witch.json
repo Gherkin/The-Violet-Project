@@ -1,0 +1,174 @@
+{
+ "name": "Witch",
+ "shownAs": "Witch",
+ "article": "a witch",
+ "health": 300,
+ "experience": 120,
+ "speed": 204,
+ "armor": 8,
+ "defense": 12,
+ "race": "blood",
+ "summonMana": null,
+ "convinceMana": null,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": false,
+ "keepsDistance": 4,
+ "fleesAt": 30,
+ "seesInvisible": true,
+ "immunities": [
+  "energy",
+  "poison"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 24,
+   "skill": 18,
+   "attack": 18
+  },
+  {
+   "kind": "field",
+   "every": 8,
+   "shape": {
+    "type": "ball",
+    "size": 1
+   },
+   "range": 7,
+   "element": "fire"
+  },
+  {
+   "kind": "damage",
+   "every": 5,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 25,
+   "max": 55,
+   "element": "fire"
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "Horax pokti!",
+   "yell": false
+  },
+  {
+   "text": "Hihihihi!",
+   "yell": false
+  },
+  {
+   "text": "Herba budinia ex!",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2654,
+   "name": "cape",
+   "max": 1,
+   "chance": 50.0
+  },
+  {
+   "id": 2643,
+   "name": "leather boots",
+   "max": 1,
+   "chance": 50.0
+  },
+  {
+   "id": 2696,
+   "name": "cheese",
+   "max": 1,
+   "chance": 40.0
+  },
+  {
+   "id": 2405,
+   "name": "sickle",
+   "max": 1,
+   "chance": 40.0,
+   "price": 3,
+   "buyers": [
+    "Beatrice (Edron)"
+   ]
+  },
+  {
+   "id": 2687,
+   "name": "cookie",
+   "max": 8,
+   "chance": 30.0
+  },
+  {
+   "id": 2551,
+   "name": "broom",
+   "max": 1,
+   "chance": 20.0
+  },
+  {
+   "id": 2651,
+   "name": "coat",
+   "max": 1,
+   "chance": 20.0,
+   "price": 1,
+   "buyers": [
+    "Hardek (Thais)",
+    "Shanar (Ab'Dendriel)"
+   ]
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 10,
+   "chance": 10.0
+  },
+  {
+   "id": 2129,
+   "name": "wolf tooth chain",
+   "max": 1,
+   "chance": 10.0
+  },
+  {
+   "id": 2800,
+   "name": "star herb",
+   "max": 1,
+   "chance": 9.0
+  },
+  {
+   "id": 2199,
+   "name": "garlic necklace",
+   "max": 1,
+   "chance": 2.5,
+   "price": 50,
+   "buyers": [
+    "Haroun (Darashia)"
+   ]
+  },
+  {
+   "id": 2185,
+   "name": "volcanic rod",
+   "max": 1,
+   "chance": 1.0,
+   "price": 1000,
+   "buyers": [
+    "Yaman (Darashia)"
+   ]
+  },
+  {
+   "id": 2402,
+   "name": "silver dagger",
+   "max": 1,
+   "chance": 0.5,
+   "price": 1,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  }
+ ],
+ "lootValue": 13.2,
+ "summonedBy": []
+}

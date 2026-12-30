@@ -1,0 +1,105 @@
+{
+ "name": "Swamp Troll",
+ "shownAs": "Swamp Troll",
+ "article": "a swamp troll",
+ "health": 55,
+ "experience": 25,
+ "speed": 128,
+ "armor": 6,
+ "defense": 10,
+ "race": "blood",
+ "summonMana": 320,
+ "convinceMana": 320,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": true,
+ "pushesItems": false,
+ "pushesCreatures": false,
+ "keepsDistance": null,
+ "fleesAt": 15,
+ "seesInvisible": false,
+ "immunities": [],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 17,
+   "skill": 20,
+   "attack": 12,
+   "poison": [
+    5,
+    10
+   ]
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "Grrrr",
+   "yell": false
+  },
+  {
+   "text": "Groar!",
+   "yell": false
+  },
+  {
+   "text": "Me strong! Me ate spinach!",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2667,
+   "name": "fish",
+   "max": 1,
+   "chance": 60.0
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 5,
+   "chance": 50.0
+  },
+  {
+   "id": 2379,
+   "name": "dagger",
+   "max": 1,
+   "chance": 30.0,
+   "price": 2,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Romella (Venore)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)"
+   ]
+  },
+  {
+   "id": 2050,
+   "name": "torch",
+   "max": 1,
+   "chance": 15.0
+  },
+  {
+   "id": 2643,
+   "name": "leather boots",
+   "max": 1,
+   "chance": 10.0
+  },
+  {
+   "id": 2580,
+   "name": "fishing rod",
+   "max": 1,
+   "chance": 0.1,
+   "price": 40,
+   "buyers": [
+    "Beatrice (Edron)"
+   ]
+  }
+ ],
+ "lootValue": 2.1,
+ "summonedBy": []
+}

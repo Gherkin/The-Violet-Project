@@ -1,0 +1,66 @@
+{
+ "name": "Fire Elemental",
+ "shownAs": "Fire Elemental",
+ "article": "a fire elemental",
+ "health": 280,
+ "experience": 220,
+ "speed": 190,
+ "armor": 18,
+ "defense": 20,
+ "race": "fire",
+ "summonMana": 690,
+ "convinceMana": 690,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": false,
+ "keepsDistance": null,
+ "fleesAt": null,
+ "seesInvisible": true,
+ "immunities": [
+  "fire",
+  "life drain",
+  "paralysis"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 90,
+   "skill": 38,
+   "attack": 38
+  },
+  {
+   "kind": "field",
+   "every": 3,
+   "shape": {
+    "type": "ball",
+    "size": 1
+   },
+   "range": 7,
+   "element": "fire"
+  },
+  {
+   "kind": "damage",
+   "every": 4,
+   "shape": {
+    "type": "ball",
+    "size": 2
+   },
+   "range": 7,
+   "min": 55,
+   "max": 155,
+   "element": "fire"
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [],
+ "loot": [],
+ "lootValue": 0,
+ "summonedBy": [
+  "Demon",
+  "Mahrdis"
+ ]
+}

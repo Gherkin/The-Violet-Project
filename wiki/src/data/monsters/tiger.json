@@ -1,0 +1,69 @@
+{
+ "name": "Tiger",
+ "shownAs": "Tiger",
+ "article": "a tiger",
+ "health": 75,
+ "experience": 40,
+ "speed": 200,
+ "armor": 5,
+ "defense": 15,
+ "race": "blood",
+ "summonMana": 420,
+ "convinceMana": 420,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": true,
+ "keepsDistance": null,
+ "fleesAt": null,
+ "seesInvisible": false,
+ "immunities": [],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 38,
+   "skill": 42,
+   "attack": 15
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "haste",
+   "every": 9,
+   "shape": {
+    "type": "single"
+   },
+   "min": 70,
+   "max": 100,
+   "seconds": 3.0
+  }
+ ],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [],
+ "loot": [
+  {
+   "id": 2666,
+   "name": "meat",
+   "max": 3,
+   "chance": 55.0,
+   "price": 2,
+   "buyers": [
+    "Humgolf (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2671,
+   "name": "ham",
+   "max": 2,
+   "chance": 22.0,
+   "price": 4,
+   "buyers": [
+    "Humgolf (Kazordoon)"
+   ]
+  }
+ ],
+ "lootValue": 3.5,
+ "summonedBy": []
+}

@@ -1,0 +1,50 @@
+{
+ "name": "Snake",
+ "shownAs": "Snake",
+ "article": "a snake",
+ "health": 15,
+ "experience": 10,
+ "speed": 120,
+ "armor": 0,
+ "defense": 1,
+ "race": "blood",
+ "summonMana": 205,
+ "convinceMana": 205,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": true,
+ "pushesItems": false,
+ "pushesCreatures": false,
+ "keepsDistance": null,
+ "fleesAt": null,
+ "seesInvisible": false,
+ "immunities": [
+  "poison"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 5,
+   "skill": 11,
+   "attack": 5,
+   "poison": [
+    10,
+    20
+   ]
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "Zzzzzzt",
+   "yell": false
+  }
+ ],
+ "loot": [],
+ "lootValue": 0,
+ "summonedBy": [
+  "Orc Shaman"
+ ]
+}

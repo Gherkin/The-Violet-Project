@@ -1,0 +1,63 @@
+{
+ "name": "Hyaena",
+ "shownAs": "Hyaena",
+ "article": "a hyaena",
+ "health": 60,
+ "experience": 20,
+ "speed": 196,
+ "armor": 1,
+ "defense": 5,
+ "race": "blood",
+ "summonMana": 275,
+ "convinceMana": 275,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": true,
+ "pushesItems": false,
+ "pushesCreatures": false,
+ "keepsDistance": null,
+ "fleesAt": 30,
+ "seesInvisible": false,
+ "immunities": [],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 15,
+   "skill": 18,
+   "attack": 11
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "Grrrrrr",
+   "yell": false
+  },
+  {
+   "text": "Hou hou hou!",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2666,
+   "name": "meat",
+   "max": 2,
+   "chance": 50.0,
+   "price": 2,
+   "buyers": [
+    "Humgolf (Kazordoon)"
+   ]
+  },
+  {
+   "id": 3976,
+   "name": "worm",
+   "max": 3,
+   "chance": 50.0
+  }
+ ],
+ "lootValue": 1.5,
+ "summonedBy": []
+}

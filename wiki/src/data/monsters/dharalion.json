@@ -1,0 +1,229 @@
+{
+ "name": "Dharalion",
+ "shownAs": "Dharalion",
+ "article": "a dharalion",
+ "health": 390,
+ "experience": 380,
+ "speed": 224,
+ "armor": 15,
+ "defense": 39,
+ "race": "blood",
+ "summonMana": null,
+ "convinceMana": null,
+ "hostile": true,
+ "illusionable": false,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": true,
+ "keepsDistance": 4,
+ "fleesAt": null,
+ "seesInvisible": true,
+ "immunities": [
+  "poison",
+  "life drain",
+  "outfit change"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 55,
+   "skill": 30,
+   "attack": 28
+  },
+  {
+   "kind": "damage",
+   "every": 10,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 130,
+   "max": 150,
+   "element": "physical"
+  },
+  {
+   "kind": "damage",
+   "every": 8,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 70,
+   "max": 90,
+   "element": "energy"
+  },
+  {
+   "kind": "damage",
+   "every": 7,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 30,
+   "max": 60,
+   "element": "mana drain"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "haste",
+   "every": 15,
+   "shape": {
+    "type": "single"
+   },
+   "min": 80,
+   "max": 90,
+   "seconds": 10.0
+  },
+  {
+   "kind": "heal",
+   "every": 5,
+   "shape": {
+    "type": "single"
+   },
+   "min": 90,
+   "max": 120
+  }
+ ],
+ "maxSummons": 2,
+ "summons": [
+  {
+   "name": "Demon Skeleton",
+   "max": 2,
+   "every": 19,
+   "slug": "demon-skeleton"
+  }
+ ],
+ "voices": [
+  {
+   "text": "You desecrated this temple!",
+   "yell": false
+  },
+  {
+   "text": "Noone will stop my ascension!",
+   "yell": false
+  },
+  {
+   "text": "My powers are divine!",
+   "yell": false
+  },
+  {
+   "text": "Muahahaha!",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 1949,
+   "name": "scroll",
+   "max": 1,
+   "chance": 30.0
+  },
+  {
+   "id": 2682,
+   "name": "melon",
+   "max": 1,
+   "chance": 20.0
+  },
+  {
+   "id": 2260,
+   "name": "blank rune",
+   "max": 1,
+   "chance": 18.0,
+   "price": 10,
+   "buyers": [
+    "A Prisoner (Thais)"
+   ]
+  },
+  {
+   "id": 2689,
+   "name": "bread",
+   "max": 1,
+   "chance": 14.0
+  },
+  {
+   "id": 2401,
+   "name": "staff",
+   "max": 1,
+   "chance": 11.0,
+   "price": 1,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  },
+  {
+   "id": 2047,
+   "name": "candlestick",
+   "max": 1,
+   "chance": 9.0
+  },
+  {
+   "id": 2747,
+   "name": "grave flower",
+   "max": 1,
+   "chance": 9.0
+  },
+  {
+   "id": 2652,
+   "name": "green tunic",
+   "max": 1,
+   "chance": 9.0
+  },
+  {
+   "id": 2600,
+   "name": "inkwell",
+   "max": 1,
+   "chance": 9.0,
+   "price": 8,
+   "buyers": [
+    "Beatrice (Edron)"
+   ]
+  },
+  {
+   "id": 2642,
+   "name": "sandals",
+   "max": 1,
+   "chance": 9.0
+  },
+  {
+   "id": 2802,
+   "name": "sling herb",
+   "max": 1,
+   "chance": 7.0
+  },
+  {
+   "id": 2032,
+   "name": "bowl",
+   "max": 1,
+   "chance": 6.5
+  },
+  {
+   "id": 2198,
+   "name": "elven amulet",
+   "max": 1,
+   "chance": 2.0,
+   "price": 100,
+   "buyers": [
+    "Haroun (Darashia)"
+   ]
+  },
+  {
+   "id": 2177,
+   "name": "life crystal",
+   "max": 1,
+   "chance": 1.5,
+   "price": 85,
+   "buyers": [
+    "Alexander (Edron)"
+   ]
+  },
+  {
+   "id": 2154,
+   "name": "yellow gem",
+   "max": 1,
+   "chance": 0.4
+  }
+ ],
+ "lootValue": 5.9,
+ "summonedBy": []
+}

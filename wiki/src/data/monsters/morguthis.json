@@ -1,0 +1,230 @@
+{
+ "name": "Morguthis",
+ "shownAs": "Morguthis",
+ "article": "a morguthis",
+ "health": 4800,
+ "experience": 3000,
+ "speed": 430,
+ "armor": 75,
+ "defense": 85,
+ "race": "undead",
+ "summonMana": null,
+ "convinceMana": null,
+ "hostile": true,
+ "illusionable": false,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": true,
+ "keepsDistance": null,
+ "fleesAt": null,
+ "seesInvisible": true,
+ "immunities": [
+  "poison",
+  "life drain",
+  "paralysis",
+  "outfit change"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 673,
+   "skill": 150,
+   "attack": 85,
+   "poison": [
+    32,
+    65
+   ]
+  },
+  {
+   "kind": "damage",
+   "every": 16,
+   "shape": {
+    "type": "around",
+    "size": 3
+   },
+   "min": 450,
+   "max": 750,
+   "element": "physical"
+  },
+  {
+   "kind": "damage",
+   "every": 5,
+   "shape": {
+    "type": "around",
+    "size": 3
+   },
+   "min": 300,
+   "max": 600,
+   "element": "physical"
+  },
+  {
+   "kind": "paralyze",
+   "every": 4,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": -100,
+   "max": -90,
+   "seconds": 50.0
+  },
+  {
+   "kind": "damage",
+   "every": 15,
+   "shape": {
+    "type": "single"
+   },
+   "range": 1,
+   "min": 250,
+   "max": 550,
+   "element": "life drain"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "invisible",
+   "every": 13,
+   "shape": {
+    "type": "single"
+   },
+   "seconds": 1.0
+  },
+  {
+   "kind": "haste",
+   "every": 15,
+   "shape": {
+    "type": "single"
+   },
+   "min": 55,
+   "max": 65,
+   "seconds": 5.0
+  },
+  {
+   "kind": "heal",
+   "every": 8,
+   "shape": {
+    "type": "single"
+   },
+   "min": 200,
+   "max": 300
+  }
+ ],
+ "maxSummons": 2,
+ "summons": [
+  {
+   "name": "Hero",
+   "max": 2,
+   "every": 16,
+   "slug": "hero"
+  }
+ ],
+ "voices": [
+  {
+   "text": "Vengeance!",
+   "yell": false
+  },
+  {
+   "text": "You will make a fine trophy.",
+   "yell": false
+  },
+  {
+   "text": "Come and fight me, cowards!",
+   "yell": false
+  },
+  {
+   "text": "I am the supreme warrior!",
+   "yell": false
+  },
+  {
+   "text": "Let me hear the music of battle.",
+   "yell": false
+  },
+  {
+   "text": "Anotherone to bite the dust!",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2350,
+   "name": "sword hilt",
+   "max": 1,
+   "chance": 100.0
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 80,
+   "chance": 70.0
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 85,
+   "chance": 50.0
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 95,
+   "chance": 35.0
+  },
+  {
+   "id": 2144,
+   "name": "black pearl",
+   "max": 1,
+   "chance": 10.0,
+   "price": 280,
+   "buyers": [
+    "Briasol (Ab'Dendriel)",
+    "Gail (Port Hope)",
+    "Hanna (Thais)",
+    "Ishina (Darashia)",
+    "Iwan (Edron)",
+    "Odemara (Venore)",
+    "Tesha (Ankrahmun)",
+    "Tezila (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2430,
+   "name": "knight axe",
+   "max": 1,
+   "chance": 5.0,
+   "price": 2000,
+   "buyers": [
+    "Alesar (Darashia)"
+   ]
+  },
+  {
+   "id": 2197,
+   "name": "stone skin amulet",
+   "max": 1,
+   "chance": 5.0,
+   "price": 500,
+   "buyers": [
+    "Haroun (Darashia)"
+   ]
+  },
+  {
+   "id": 2136,
+   "name": "demonbone amulet",
+   "max": 1,
+   "chance": 0.1
+  },
+  {
+   "id": 2443,
+   "name": "ravager's axe",
+   "max": 1,
+   "chance": 0.1
+  },
+  {
+   "id": 2645,
+   "name": "steel boots",
+   "max": 1,
+   "chance": 0.1
+  }
+ ],
+ "lootValue": 219.7,
+ "summonedBy": []
+}

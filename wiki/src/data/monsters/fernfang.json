@@ -1,0 +1,256 @@
+{
+ "name": "Fernfang",
+ "shownAs": "Fernfang",
+ "article": "a fernfang",
+ "health": 400,
+ "experience": 400,
+ "speed": 270,
+ "armor": 25,
+ "defense": 50,
+ "race": "blood",
+ "summonMana": null,
+ "convinceMana": null,
+ "hostile": true,
+ "illusionable": false,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": true,
+ "keepsDistance": 4,
+ "fleesAt": null,
+ "seesInvisible": true,
+ "immunities": [
+  "poison",
+  "life drain",
+  "outfit change"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 118,
+   "skill": 50,
+   "attack": 40
+  },
+  {
+   "kind": "damage",
+   "every": 10,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 140,
+   "max": 180,
+   "element": "physical"
+  },
+  {
+   "kind": "damage",
+   "every": 8,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 70,
+   "max": 90,
+   "element": "energy"
+  },
+  {
+   "kind": "damage",
+   "every": 9,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 25,
+   "max": 45,
+   "element": "mana drain"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "outfit",
+   "every": 21,
+   "shape": {
+    "type": "single"
+   },
+   "into": "War Wolf",
+   "seconds": 14.0
+  },
+  {
+   "kind": "haste",
+   "every": 15,
+   "shape": {
+    "type": "single"
+   },
+   "min": 80,
+   "max": 90,
+   "seconds": 10.0
+  },
+  {
+   "kind": "heal",
+   "every": 7,
+   "shape": {
+    "type": "single"
+   },
+   "min": 90,
+   "max": 120
+  }
+ ],
+ "maxSummons": 4,
+ "summons": [
+  {
+   "name": "War Wolf",
+   "max": 4,
+   "every": 9,
+   "slug": "war-wolf"
+  }
+ ],
+ "voices": [
+  {
+   "text": "You desecrated this place!",
+   "yell": false
+  },
+  {
+   "text": "I will cleanse this isle!",
+   "yell": false
+  },
+  {
+   "text": "Grrrrrrr",
+   "yell": false
+  },
+  {
+   "text": "Yoooohhuuuu!",
+   "yell": true
+  }
+ ],
+ "loot": [
+  {
+   "id": 2260,
+   "name": "blank rune",
+   "max": 1,
+   "chance": 18.0,
+   "price": 10,
+   "buyers": [
+    "A Prisoner (Thais)"
+   ]
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 18,
+   "chance": 15.0
+  },
+  {
+   "id": 2689,
+   "name": "bread",
+   "max": 1,
+   "chance": 14.0
+  },
+  {
+   "id": 2401,
+   "name": "staff",
+   "max": 1,
+   "chance": 11.0,
+   "price": 1,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  },
+  {
+   "id": 2401,
+   "name": "staff",
+   "max": 1,
+   "chance": 11.0,
+   "price": 1,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  },
+  {
+   "id": 2044,
+   "name": "lamp",
+   "max": 1,
+   "chance": 10.0
+  },
+  {
+   "id": 2129,
+   "name": "wolf tooth chain",
+   "max": 1,
+   "chance": 10.0
+  },
+  {
+   "id": 2015,
+   "name": "brown flask",
+   "max": 1,
+   "chance": 9.0
+  },
+  {
+   "id": 2747,
+   "name": "grave flower",
+   "max": 1,
+   "chance": 9.0
+  },
+  {
+   "id": 2652,
+   "name": "green tunic",
+   "max": 1,
+   "chance": 9.0
+  },
+  {
+   "id": 2642,
+   "name": "sandals",
+   "max": 1,
+   "chance": 9.0
+  },
+  {
+   "id": 2800,
+   "name": "star herb",
+   "max": 1,
+   "chance": 9.0
+  },
+  {
+   "id": 2220,
+   "name": "dirty fur",
+   "max": 1,
+   "chance": 7.7
+  },
+  {
+   "id": 2802,
+   "name": "sling herb",
+   "max": 1,
+   "chance": 7.0
+  },
+  {
+   "id": 2032,
+   "name": "bowl",
+   "max": 1,
+   "chance": 6.5
+  },
+  {
+   "id": 2177,
+   "name": "life crystal",
+   "max": 1,
+   "chance": 2.0,
+   "price": 85,
+   "buyers": [
+    "Alexander (Edron)"
+   ]
+  },
+  {
+   "id": 2166,
+   "name": "power ring",
+   "max": 1,
+   "chance": 0.5,
+   "price": 50,
+   "buyers": [
+    "Haroun (Darashia)"
+   ]
+  },
+  {
+   "id": 2154,
+   "name": "yellow gem",
+   "max": 1,
+   "chance": 0.4
+  }
+ ],
+ "lootValue": 5.4,
+ "summonedBy": []
+}

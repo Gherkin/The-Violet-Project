@@ -1,0 +1,220 @@
+{
+ "name": "Priestess",
+ "shownAs": "Priestess",
+ "article": "a priestess",
+ "health": 390,
+ "experience": 420,
+ "speed": 170,
+ "armor": 30,
+ "defense": 50,
+ "race": "blood",
+ "summonMana": null,
+ "convinceMana": null,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": true,
+ "keepsDistance": 4,
+ "fleesAt": null,
+ "seesInvisible": true,
+ "immunities": [
+  "fire",
+  "energy",
+  "poison"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 34,
+   "skill": 25,
+   "attack": 20,
+   "poison": [
+    125,
+    250
+   ]
+  },
+  {
+   "kind": "damage",
+   "every": 4,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 60,
+   "max": 120,
+   "element": "mana drain"
+  },
+  {
+   "kind": "damage",
+   "every": 4,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 55,
+   "max": 95,
+   "element": "physical"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "heal",
+   "every": 7,
+   "shape": {
+    "type": "single"
+   },
+   "min": 34,
+   "max": 56
+  }
+ ],
+ "maxSummons": 2,
+ "summons": [
+  {
+   "name": "Ghoul",
+   "max": 2,
+   "every": 14,
+   "slug": "ghoul"
+  }
+ ],
+ "voices": [
+  {
+   "text": "Your energy is mine.",
+   "yell": false
+  },
+  {
+   "text": "Now, your life has come to an end, hahahha!",
+   "yell": false
+  },
+  {
+   "text": "Throw the soul on the altar!",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2379,
+   "name": "dagger",
+   "max": 1,
+   "chance": 23.0,
+   "price": 2,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Romella (Venore)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)"
+   ]
+  },
+  {
+   "id": 2032,
+   "name": "bowl",
+   "max": 1,
+   "chance": 20.0
+  },
+  {
+   "id": 2802,
+   "name": "sling herb",
+   "max": 1,
+   "chance": 14.0
+  },
+  {
+   "id": 2760,
+   "name": "goat grass",
+   "max": 1,
+   "chance": 12.0
+  },
+  {
+   "id": 2674,
+   "name": "red apple",
+   "max": 2,
+   "chance": 7.5
+  },
+  {
+   "id": 1977,
+   "name": "book",
+   "max": 1,
+   "chance": 7.0
+  },
+  {
+   "id": 2803,
+   "name": "powder herb",
+   "max": 1,
+   "chance": 6.0
+  },
+  {
+   "id": 2791,
+   "name": "wood mushroom",
+   "max": 1,
+   "chance": 3.5
+  },
+  {
+   "id": 2423,
+   "name": "clerical mace",
+   "max": 1,
+   "chance": 1.5,
+   "price": 170,
+   "buyers": [
+    "Willard (Edron)"
+   ]
+  },
+  {
+   "id": 2070,
+   "name": "wooden flute",
+   "max": 1,
+   "chance": 1.4
+  },
+  {
+   "id": 2192,
+   "name": "crystal ball",
+   "max": 1,
+   "chance": 1.2,
+   "price": 190,
+   "buyers": [
+    "Alexander (Edron)"
+   ]
+  },
+  {
+   "id": 2183,
+   "name": "tempest rod",
+   "max": 1,
+   "chance": 1.0,
+   "price": 3000,
+   "buyers": [
+    "Yaman (Darashia)"
+   ]
+  },
+  {
+   "id": 2151,
+   "name": "talon",
+   "max": 1,
+   "chance": 0.7,
+   "price": 320,
+   "buyers": [
+    "Rachel (Carlin)"
+   ]
+  },
+  {
+   "id": 2125,
+   "name": "crystal necklace",
+   "max": 1,
+   "chance": 0.6
+  },
+  {
+   "id": 2529,
+   "name": "black shield",
+   "max": 1,
+   "chance": 0.2,
+   "price": 800,
+   "buyers": [
+    "Alesar (Darashia)"
+   ]
+  }
+ ],
+ "lootValue": 39.2,
+ "summonedBy": [
+  "Dipthrah"
+ ]
+}

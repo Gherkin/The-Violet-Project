@@ -1,0 +1,158 @@
+{
+ "name": "Smuggler",
+ "shownAs": "Smuggler",
+ "article": "a smuggler",
+ "health": 130,
+ "experience": 48,
+ "speed": 176,
+ "armor": 10,
+ "defense": 13,
+ "race": "blood",
+ "summonMana": 390,
+ "convinceMana": 390,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": false,
+ "keepsDistance": null,
+ "fleesAt": 18,
+ "seesInvisible": false,
+ "immunities": [],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 31,
+   "skill": 23,
+   "attack": 19
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "I will silence you forever!",
+   "yell": false
+  },
+  {
+   "text": "You saw something you shouldn't!",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 10,
+   "chance": 80.0
+  },
+  {
+   "id": 2666,
+   "name": "meat",
+   "max": 1,
+   "chance": 50.0,
+   "price": 2,
+   "buyers": [
+    "Humgolf (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2050,
+   "name": "torch",
+   "max": 1,
+   "chance": 30.0
+  },
+  {
+   "id": 2649,
+   "name": "leather legs",
+   "max": 1,
+   "chance": 15.0,
+   "price": 1,
+   "buyers": [
+    "Hardek (Thais)",
+    "Shanar (Ab'Dendriel)"
+   ]
+  },
+  {
+   "id": 2671,
+   "name": "ham",
+   "max": 1,
+   "chance": 10.0,
+   "price": 4,
+   "buyers": [
+    "Humgolf (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2403,
+   "name": "knife",
+   "max": 1,
+   "chance": 10.0,
+   "price": 1,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  },
+  {
+   "id": 2461,
+   "name": "leather helmet",
+   "max": 1,
+   "chance": 10.0,
+   "price": 4,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)",
+    "Yanni (Venore)"
+   ]
+  },
+  {
+   "id": 2406,
+   "name": "short sword",
+   "max": 1,
+   "chance": 10.0,
+   "price": 10,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Romella (Venore)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)"
+   ]
+  },
+  {
+   "id": 2376,
+   "name": "sword",
+   "max": 1,
+   "chance": 5.0,
+   "price": 25,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Romella (Venore)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)"
+   ]
+  },
+  {
+   "id": 2404,
+   "name": "combat knife",
+   "max": 1,
+   "chance": 4.0,
+   "price": 1,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  }
+ ],
+ "lootValue": 8.7,
+ "summonedBy": []
+}

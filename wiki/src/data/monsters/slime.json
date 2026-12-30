@@ -1,0 +1,55 @@
+{
+ "name": "Slime",
+ "shownAs": "Slime",
+ "article": "a slime",
+ "health": 150,
+ "experience": 160,
+ "speed": 120,
+ "armor": 3,
+ "defense": 10,
+ "race": "venom",
+ "summonMana": null,
+ "convinceMana": null,
+ "hostile": true,
+ "illusionable": false,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": false,
+ "keepsDistance": null,
+ "fleesAt": null,
+ "seesInvisible": false,
+ "immunities": [
+  "poison",
+  "outfit change"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 66,
+   "skill": 22,
+   "attack": 42
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 3,
+ "summons": [
+  {
+   "name": "Slime",
+   "max": 3,
+   "every": 12,
+   "slug": "slime"
+  }
+ ],
+ "voices": [
+  {
+   "text": "Blubb",
+   "yell": false
+  }
+ ],
+ "loot": [],
+ "lootValue": 0,
+ "summonedBy": [
+  "Slime",
+  "Thalas"
+ ]
+}

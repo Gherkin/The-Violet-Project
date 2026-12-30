@@ -1,0 +1,233 @@
+{
+ "name": "Elf Arcanist",
+ "shownAs": "Elf Arcanist",
+ "article": "an elf arcanist",
+ "health": 220,
+ "experience": 175,
+ "speed": 220,
+ "armor": 15,
+ "defense": 20,
+ "race": "blood",
+ "summonMana": null,
+ "convinceMana": null,
+ "hostile": true,
+ "illusionable": false,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": false,
+ "keepsDistance": 4,
+ "fleesAt": null,
+ "seesInvisible": true,
+ "immunities": [
+  "fire",
+  "energy",
+  "poison",
+  "outfit change"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 34,
+   "skill": 25,
+   "attack": 20
+  },
+  {
+   "kind": "damage",
+   "every": 9,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 60,
+   "max": 80,
+   "element": "physical"
+  },
+  {
+   "kind": "damage",
+   "every": 12,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 30,
+   "max": 50,
+   "element": "energy"
+  },
+  {
+   "kind": "damage",
+   "every": 11,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 15,
+   "max": 45,
+   "element": "physical"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "heal",
+   "every": 5,
+   "shape": {
+    "type": "single"
+   },
+   "min": 42,
+   "max": 68
+  }
+ ],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "Feel my wrath!",
+   "yell": false
+  },
+  {
+   "text": "For the Daughter of the Stars!",
+   "yell": false
+  },
+  {
+   "text": "I'll bring balance upon you!",
+   "yell": false
+  },
+  {
+   "text": "Tha'shi Cenath!",
+   "yell": false
+  },
+  {
+   "text": "Vihil Ealuel!",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 1949,
+   "name": "scroll",
+   "max": 1,
+   "chance": 30.0
+  },
+  {
+   "id": 2047,
+   "name": "candlestick",
+   "max": 1,
+   "chance": 22.0
+  },
+  {
+   "id": 2682,
+   "name": "melon",
+   "max": 1,
+   "chance": 22.0
+  },
+  {
+   "id": 2260,
+   "name": "blank rune",
+   "max": 1,
+   "chance": 18.0,
+   "price": 10,
+   "buyers": [
+    "A Prisoner (Thais)"
+   ]
+  },
+  {
+   "id": 2689,
+   "name": "bread",
+   "max": 1,
+   "chance": 14.0
+  },
+  {
+   "id": 2642,
+   "name": "sandals",
+   "max": 1,
+   "chance": 13.0
+  },
+  {
+   "id": 2401,
+   "name": "staff",
+   "max": 1,
+   "chance": 11.0,
+   "price": 1,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  },
+  {
+   "id": 2600,
+   "name": "inkwell",
+   "max": 1,
+   "chance": 9.0,
+   "price": 8,
+   "buyers": [
+    "Beatrice (Edron)"
+   ]
+  },
+  {
+   "id": 2747,
+   "name": "grave flower",
+   "max": 1,
+   "chance": 7.0
+  },
+  {
+   "id": 2652,
+   "name": "green tunic",
+   "max": 1,
+   "chance": 7.0
+  },
+  {
+   "id": 2544,
+   "name": "arrow",
+   "max": 3,
+   "chance": 6.0
+  },
+  {
+   "id": 2032,
+   "name": "bowl",
+   "max": 1,
+   "chance": 5.5
+  },
+  {
+   "id": 2802,
+   "name": "sling herb",
+   "max": 1,
+   "chance": 5.0
+  },
+  {
+   "id": 2198,
+   "name": "elven amulet",
+   "max": 1,
+   "chance": 2.0,
+   "price": 100,
+   "buyers": [
+    "Haroun (Darashia)"
+   ]
+  },
+  {
+   "id": 2177,
+   "name": "life crystal",
+   "max": 1,
+   "chance": 1.0,
+   "price": 85,
+   "buyers": [
+    "Alexander (Edron)"
+   ]
+  },
+  {
+   "id": 2189,
+   "name": "wand of cosmic energy",
+   "max": 1,
+   "chance": 1.0,
+   "price": 2000,
+   "buyers": [
+    "Haroun (Darashia)"
+   ]
+  },
+  {
+   "id": 2154,
+   "name": "yellow gem",
+   "max": 1,
+   "chance": 0.2
+  }
+ ],
+ "lootValue": 25.5,
+ "summonedBy": []
+}

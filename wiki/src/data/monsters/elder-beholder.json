@@ -1,0 +1,259 @@
+{
+ "name": "Elder Beholder",
+ "shownAs": "Elder Beholder",
+ "article": "an elder beholder",
+ "health": 500,
+ "experience": 280,
+ "speed": 170,
+ "armor": 13,
+ "defense": 26,
+ "race": "blood",
+ "summonMana": null,
+ "convinceMana": null,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": false,
+ "keepsDistance": 4,
+ "fleesAt": null,
+ "seesInvisible": true,
+ "immunities": [
+  "poison",
+  "life drain"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 43,
+   "skill": 45,
+   "attack": 16
+  },
+  {
+   "kind": "paralyze",
+   "every": 10,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": -100,
+   "max": -70,
+   "seconds": 20.0
+  },
+  {
+   "kind": "damage",
+   "every": 19,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 20,
+   "max": 40,
+   "element": "mana drain"
+  },
+  {
+   "kind": "damage",
+   "every": 18,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 75,
+   "max": 85,
+   "element": "life drain"
+  },
+  {
+   "kind": "damage",
+   "every": 18,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 75,
+   "max": 85,
+   "element": "life drain"
+  },
+  {
+   "kind": "damage",
+   "every": 13,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 30,
+   "max": 70,
+   "element": "poison"
+  },
+  {
+   "kind": "damage",
+   "every": 12,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 70,
+   "max": 90,
+   "element": "physical"
+  },
+  {
+   "kind": "damage",
+   "every": 15,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 60,
+   "max": 80,
+   "element": "fire"
+  },
+  {
+   "kind": "damage",
+   "every": 14,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 45,
+   "max": 75,
+   "element": "energy"
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 6,
+ "summons": [
+  {
+   "name": "Crypt Shambler",
+   "max": 6,
+   "every": 10,
+   "slug": "crypt-shambler"
+  },
+  {
+   "name": "Gazer",
+   "max": 6,
+   "every": 9,
+   "slug": "gazer"
+  }
+ ],
+ "voices": [
+  {
+   "text": "653768764!",
+   "yell": false
+  },
+  {
+   "text": "Let me take a look at you!",
+   "yell": false
+  },
+  {
+   "text": "Inferior creatures, bow before my power!",
+   "yell": false
+  },
+  {
+   "text": "659978 54764!",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 24,
+   "chance": 90.0
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 32,
+   "chance": 80.0
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 35,
+   "chance": 70.0
+  },
+  {
+   "id": 2397,
+   "name": "longsword",
+   "max": 1,
+   "chance": 12.0,
+   "price": 51,
+   "buyers": [
+    "Hardek (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Uzgod (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2394,
+   "name": "morning star",
+   "max": 1,
+   "chance": 10.0,
+   "price": 100,
+   "buyers": [
+    "Habdel (Darashia)",
+    "Rowenna (Carlin)",
+    "Uzgod (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2509,
+   "name": "steel shield",
+   "max": 1,
+   "chance": 6.0,
+   "price": 80,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)",
+    "Yanni (Venore)"
+   ]
+  },
+  {
+   "id": 2377,
+   "name": "two handed sword",
+   "max": 1,
+   "chance": 6.0,
+   "price": 450,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Romella (Venore)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)"
+   ]
+  },
+  {
+   "id": 2175,
+   "name": "spellbook",
+   "max": 1,
+   "chance": 1.0
+  },
+  {
+   "id": 3972,
+   "name": "beholder helmet",
+   "max": 1,
+   "chance": 0.1,
+   "price": 2200,
+   "buyers": [
+    "Brengus (Port Hope)"
+   ]
+  },
+  {
+   "id": 2518,
+   "name": "beholder shield",
+   "max": 1,
+   "chance": 0.1,
+   "price": 1200,
+   "buyers": [
+    "Nah'Bob (Darashia)"
+   ]
+  }
+ ],
+ "lootValue": 88.4,
+ "summonedBy": []
+}

@@ -1,0 +1,314 @@
+{
+ "name": "Warlock",
+ "shownAs": "Warlock",
+ "article": "a warlock",
+ "health": 3200,
+ "experience": 4000,
+ "speed": 230,
+ "armor": 32,
+ "defense": 50,
+ "race": "blood",
+ "summonMana": null,
+ "convinceMana": null,
+ "hostile": true,
+ "illusionable": false,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": true,
+ "keepsDistance": 4,
+ "fleesAt": 1000,
+ "seesInvisible": true,
+ "immunities": [
+  "fire",
+  "energy",
+  "poison",
+  "paralysis",
+  "outfit change"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 118,
+   "skill": 50,
+   "attack": 40
+  },
+  {
+   "kind": "damage",
+   "every": 8,
+   "shape": {
+    "type": "beam",
+    "size": 8
+   },
+   "min": 145,
+   "max": 205,
+   "element": "energy"
+  },
+  {
+   "kind": "field",
+   "every": 5,
+   "shape": {
+    "type": "ball",
+    "size": 2
+   },
+   "range": 7,
+   "element": "fire"
+  },
+  {
+   "kind": "field",
+   "every": 7,
+   "shape": {
+    "type": "ball",
+    "size": 1
+   },
+   "range": 7,
+   "element": "fire"
+  },
+  {
+   "kind": "damage",
+   "every": 3,
+   "shape": {
+    "type": "ball",
+    "size": 3
+   },
+   "range": 7,
+   "min": 90,
+   "max": 170,
+   "element": "fire"
+  },
+  {
+   "kind": "paralyze",
+   "every": 9,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": -100,
+   "max": -60,
+   "seconds": 40.0
+  },
+  {
+   "kind": "damage",
+   "every": 6,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 35,
+   "max": 75,
+   "element": "mana drain"
+  },
+  {
+   "kind": "damage",
+   "every": 2,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 45,
+   "max": 105,
+   "element": "physical"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "invisible",
+   "every": 10,
+   "shape": {
+    "type": "single"
+   },
+   "seconds": 20.0
+  },
+  {
+   "kind": "heal",
+   "every": 4,
+   "shape": {
+    "type": "single"
+   },
+   "min": 60,
+   "max": 100
+  }
+ ],
+ "maxSummons": 1,
+ "summons": [
+  {
+   "name": "Stone Golem",
+   "max": 1,
+   "every": 11,
+   "slug": "stone-golem"
+  }
+ ],
+ "voices": [
+  {
+   "text": "Learn the secret of our magic! YOUR death!",
+   "yell": false
+  },
+  {
+   "text": "Even a rat is a better mage than you.",
+   "yell": false
+  },
+  {
+   "text": "We don't like intruders!",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 80,
+   "chance": 30.0
+  },
+  {
+   "id": 2679,
+   "name": "cherry",
+   "max": 4,
+   "chance": 20.0
+  },
+  {
+   "id": 2047,
+   "name": "candlestick",
+   "max": 1,
+   "chance": 15.0
+  },
+  {
+   "id": 2600,
+   "name": "inkwell",
+   "max": 1,
+   "chance": 13.0,
+   "price": 8,
+   "buyers": [
+    "Beatrice (Edron)"
+   ]
+  },
+  {
+   "id": 2689,
+   "name": "bread",
+   "max": 1,
+   "chance": 11.0
+  },
+  {
+   "id": 2411,
+   "name": "poison dagger",
+   "max": 1,
+   "chance": 10.0,
+   "price": 50,
+   "buyers": [
+    "Alesar (Darashia)"
+   ]
+  },
+  {
+   "id": 2436,
+   "name": "skull staff",
+   "max": 1,
+   "chance": 7.0,
+   "price": 6000,
+   "buyers": [
+    "Alesar (Darashia)"
+   ]
+  },
+  {
+   "id": 2792,
+   "name": "dark mushroom",
+   "max": 1,
+   "chance": 3.0
+  },
+  {
+   "id": 2167,
+   "name": "energy ring",
+   "max": 1,
+   "chance": 3.0,
+   "price": 100,
+   "buyers": [
+    "Yaman (Darashia)"
+   ]
+  },
+  {
+   "id": 2178,
+   "name": "mind stone",
+   "max": 1,
+   "chance": 2.5,
+   "price": 170,
+   "buyers": [
+    "Alexander (Edron)"
+   ]
+  },
+  {
+   "id": 2656,
+   "name": "blue robe",
+   "max": 1,
+   "chance": 2.0,
+   "price": 10000,
+   "buyers": [
+    "Nah'Bob (Darashia)"
+   ]
+  },
+  {
+   "id": 2146,
+   "name": "small sapphire",
+   "max": 1,
+   "chance": 1.4,
+   "price": 250,
+   "buyers": [
+    "Briasol (Ab'Dendriel)",
+    "Gail (Port Hope)",
+    "Hanna (Thais)",
+    "Ishina (Darashia)",
+    "Iwan (Edron)",
+    "Odemara (Venore)",
+    "Tesha (Ankrahmun)",
+    "Tezila (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2151,
+   "name": "talon",
+   "max": 1,
+   "chance": 1.1,
+   "price": 320,
+   "buyers": [
+    "Rachel (Carlin)"
+   ]
+  },
+  {
+   "id": 2124,
+   "name": "crystal ring",
+   "max": 1,
+   "chance": 1.0
+  },
+  {
+   "id": 2197,
+   "name": "stone skin amulet",
+   "max": 1,
+   "chance": 0.5,
+   "price": 500,
+   "buyers": [
+    "Haroun (Darashia)"
+   ]
+  },
+  {
+   "id": 1986,
+   "name": "red tome",
+   "max": 1,
+   "chance": 0.4
+  },
+  {
+   "id": 2466,
+   "name": "golden armor",
+   "max": 1,
+   "chance": 0.3,
+   "price": 1500,
+   "buyers": [
+    "Hardek (Thais)",
+    "Shanar (Ab'Dendriel)"
+   ]
+  },
+  {
+   "id": 2123,
+   "name": "ring of the sky",
+   "max": 1,
+   "chance": 0.2
+  }
+ ],
+ "lootValue": 659.6,
+ "summonedBy": []
+}

@@ -1,0 +1,186 @@
+{
+ "name": "Lizard Snakecharmer",
+ "shownAs": "Lizard Snakecharmer",
+ "article": "a lizard snakecharmer",
+ "health": 325,
+ "experience": 200,
+ "speed": 184,
+ "armor": 22,
+ "defense": 15,
+ "race": "blood",
+ "summonMana": null,
+ "convinceMana": null,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": true,
+ "pushesItems": true,
+ "pushesCreatures": false,
+ "keepsDistance": 4,
+ "fleesAt": 15,
+ "seesInvisible": true,
+ "immunities": [
+  "poison"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 33,
+   "skill": 28,
+   "attack": 18
+  },
+  {
+   "kind": "damage",
+   "every": 6,
+   "shape": {
+    "type": "ball",
+    "size": 1
+   },
+   "range": 7,
+   "min": 50,
+   "max": 100,
+   "element": "poison"
+  },
+  {
+   "kind": "condition",
+   "every": 9,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "element": "poison",
+   "min": 30,
+   "max": 170
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "heal",
+   "every": 3,
+   "shape": {
+    "type": "single"
+   },
+   "min": 50,
+   "max": 100
+  }
+ ],
+ "maxSummons": 6,
+ "summons": [
+  {
+   "name": "Cobra",
+   "max": 6,
+   "every": 5,
+   "slug": "cobra"
+  }
+ ],
+ "voices": [
+  {
+   "text": "Shhhhhhhh.",
+   "yell": false
+  },
+  {
+   "text": "I ssssmell warm blood!",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 25,
+   "chance": 80.0
+  },
+  {
+   "id": 2817,
+   "name": "dead snake",
+   "max": 1,
+   "chance": 70.0
+  },
+  {
+   "id": 2237,
+   "name": "dirty cape",
+   "max": 1,
+   "chance": 19.9
+  },
+  {
+   "id": 2654,
+   "name": "cape",
+   "max": 1,
+   "chance": 9.0
+  },
+  {
+   "id": 2177,
+   "name": "life crystal",
+   "max": 1,
+   "chance": 1.0,
+   "price": 85,
+   "buyers": [
+    "Alexander (Edron)"
+   ]
+  },
+  {
+   "id": 2181,
+   "name": "quagmire rod",
+   "max": 1,
+   "chance": 1.0,
+   "price": 2000,
+   "buyers": [
+    "Yaman (Darashia)"
+   ]
+  },
+  {
+   "id": 2150,
+   "name": "small amethyst",
+   "max": 1,
+   "chance": 0.5,
+   "price": 200,
+   "buyers": [
+    "Briasol (Ab'Dendriel)",
+    "Gail (Port Hope)",
+    "Hanna (Thais)",
+    "Ishina (Darashia)",
+    "Iwan (Edron)",
+    "Odemara (Venore)",
+    "Tesha (Ankrahmun)",
+    "Tezila (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2168,
+   "name": "life ring",
+   "max": 1,
+   "chance": 0.2,
+   "price": 50,
+   "buyers": [
+    "Yaman (Darashia)"
+   ]
+  },
+  {
+   "id": 2154,
+   "name": "yellow gem",
+   "max": 1,
+   "chance": 0.2
+  },
+  {
+   "id": 3971,
+   "name": "charmer's tiara",
+   "max": 1,
+   "chance": 0.1,
+   "price": 900,
+   "buyers": [
+    "Brengus (Port Hope)"
+   ]
+  },
+  {
+   "id": 2182,
+   "name": "snakebite rod",
+   "max": 1,
+   "chance": 0.1,
+   "price": 100,
+   "buyers": [
+    "Yaman (Darashia)"
+   ]
+  }
+ ],
+ "lootValue": 33.4,
+ "summonedBy": []
+}

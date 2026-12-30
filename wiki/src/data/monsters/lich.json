@@ -1,0 +1,269 @@
+{
+ "name": "Lich",
+ "shownAs": "Lich",
+ "article": "a lich",
+ "health": 880,
+ "experience": 900,
+ "speed": 210,
+ "armor": 50,
+ "defense": 60,
+ "race": "undead",
+ "summonMana": null,
+ "convinceMana": null,
+ "hostile": true,
+ "illusionable": false,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": true,
+ "keepsDistance": null,
+ "fleesAt": null,
+ "seesInvisible": true,
+ "immunities": [
+  "fire",
+  "poison",
+  "life drain",
+  "paralysis",
+  "outfit change"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 99,
+   "skill": 40,
+   "attack": 40,
+   "poison": [
+    200,
+    400
+   ]
+  },
+  {
+   "kind": "condition",
+   "every": 12,
+   "shape": {
+    "type": "beam",
+    "size": 8
+   },
+   "element": "poison",
+   "min": 50,
+   "max": 350
+  },
+  {
+   "kind": "damage",
+   "every": 12,
+   "shape": {
+    "type": "beam",
+    "size": 8
+   },
+   "min": 100,
+   "max": 200,
+   "element": "life drain"
+  },
+  {
+   "kind": "damage",
+   "every": 6,
+   "shape": {
+    "type": "around",
+    "size": 3
+   },
+   "min": 120,
+   "max": 200,
+   "element": "life drain"
+  },
+  {
+   "kind": "paralyze",
+   "every": 7,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": -100,
+   "max": -75,
+   "seconds": 30.0
+  },
+  {
+   "kind": "damage",
+   "every": 30,
+   "shape": {
+    "type": "single"
+   },
+   "range": 1,
+   "min": 50,
+   "max": 250,
+   "element": "life drain"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "heal",
+   "every": 6,
+   "shape": {
+    "type": "single"
+   },
+   "min": 50,
+   "max": 150
+  }
+ ],
+ "maxSummons": 4,
+ "summons": [
+  {
+   "name": "Bonebeast",
+   "max": 4,
+   "every": 7,
+   "slug": "bonebeast"
+  }
+ ],
+ "voices": [
+  {
+   "text": "Death awaits all!",
+   "yell": false
+  },
+  {
+   "text": "Doomed be the living!",
+   "yell": false
+  },
+  {
+   "text": "Death and Decay!",
+   "yell": false
+  },
+  {
+   "text": "You will endure agony beyond thy death!",
+   "yell": false
+  },
+  {
+   "text": "Come to me my children!",
+   "yell": false
+  },
+  {
+   "text": "Pain sweet pain!",
+   "yell": false
+  },
+  {
+   "text": "Thy living flesh offends me!",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2401,
+   "name": "staff",
+   "max": 1,
+   "chance": 60.0,
+   "price": 1,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 40,
+   "chance": 40.0
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 80,
+   "chance": 30.0
+  },
+  {
+   "id": 2237,
+   "name": "dirty cape",
+   "max": 1,
+   "chance": 20.0
+  },
+  {
+   "id": 2175,
+   "name": "spellbook",
+   "max": 1,
+   "chance": 10.0
+  },
+  {
+   "id": 2144,
+   "name": "black pearl",
+   "max": 1,
+   "chance": 5.0,
+   "price": 280,
+   "buyers": [
+    "Briasol (Ab'Dendriel)",
+    "Gail (Port Hope)",
+    "Hanna (Thais)",
+    "Ishina (Darashia)",
+    "Iwan (Edron)",
+    "Odemara (Venore)",
+    "Tesha (Ankrahmun)",
+    "Tezila (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2143,
+   "name": "white pearl",
+   "max": 1,
+   "chance": 2.5,
+   "price": 160,
+   "buyers": [
+    "Briasol (Ab'Dendriel)",
+    "Gail (Port Hope)",
+    "Hanna (Thais)",
+    "Ishina (Darashia)",
+    "Iwan (Edron)",
+    "Odemara (Venore)",
+    "Tesha (Ankrahmun)",
+    "Tezila (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2214,
+   "name": "ring of healing",
+   "max": 1,
+   "chance": 1.0,
+   "price": 100,
+   "buyers": [
+    "Yaman (Darashia)"
+   ]
+  },
+  {
+   "id": 2178,
+   "name": "mind stone",
+   "max": 1,
+   "chance": 0.5,
+   "price": 170,
+   "buyers": [
+    "Alexander (Edron)"
+   ]
+  },
+  {
+   "id": 2479,
+   "name": "strange helmet",
+   "max": 1,
+   "chance": 0.5,
+   "price": 500,
+   "buyers": [
+    "Alesar (Darashia)"
+   ]
+  },
+  {
+   "id": 2535,
+   "name": "castle shield",
+   "max": 1,
+   "chance": 0.2
+  },
+  {
+   "id": 2656,
+   "name": "blue robe",
+   "max": 1,
+   "chance": 0.1,
+   "price": 10000,
+   "buyers": [
+    "Nah'Bob (Darashia)"
+   ]
+  },
+  {
+   "id": 2171,
+   "name": "platinum amulet",
+   "max": 1,
+   "chance": 0.1
+  }
+ ],
+ "lootValue": 53.4,
+ "summonedBy": []
+}

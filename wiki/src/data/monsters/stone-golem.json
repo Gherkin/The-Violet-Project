@@ -1,0 +1,122 @@
+{
+ "name": "Stone Golem",
+ "shownAs": "Stone Golem",
+ "article": "a stone golem",
+ "health": 270,
+ "experience": 160,
+ "speed": 180,
+ "armor": 30,
+ "defense": 25,
+ "race": "undead",
+ "summonMana": 590,
+ "convinceMana": 590,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": true,
+ "keepsDistance": null,
+ "fleesAt": null,
+ "seesInvisible": false,
+ "immunities": [
+  "fire",
+  "poison",
+  "paralysis"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 116,
+   "skill": 52,
+   "attack": 38
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [],
+ "loot": [
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 15,
+   "chance": 16.0
+  },
+  {
+   "id": 1294,
+   "name": "small stone",
+   "max": 4,
+   "chance": 13.0
+  },
+  {
+   "id": 2509,
+   "name": "steel shield",
+   "max": 1,
+   "chance": 7.0,
+   "price": 80,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)",
+    "Yanni (Venore)"
+   ]
+  },
+  {
+   "id": 2050,
+   "name": "torch",
+   "max": 1,
+   "chance": 5.5
+  },
+  {
+   "id": 2166,
+   "name": "power ring",
+   "max": 1,
+   "chance": 5.0,
+   "price": 50,
+   "buyers": [
+    "Haroun (Darashia)"
+   ]
+  },
+  {
+   "id": 2483,
+   "name": "scale armor",
+   "max": 1,
+   "chance": 5.0,
+   "price": 75,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  },
+  {
+   "id": 2395,
+   "name": "carlin sword",
+   "max": 1,
+   "chance": 1.5,
+   "price": 118,
+   "buyers": [
+    "Habdel (Darashia)",
+    "Rowenna (Carlin)",
+    "Uzgod (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2124,
+   "name": "crystal ring",
+   "max": 1,
+   "chance": 0.2
+  },
+  {
+   "id": 2156,
+   "name": "red gem",
+   "max": 1,
+   "chance": 0.1
+  }
+ ],
+ "lootValue": 14.9,
+ "summonedBy": [
+  "Warlock"
+ ]
+}

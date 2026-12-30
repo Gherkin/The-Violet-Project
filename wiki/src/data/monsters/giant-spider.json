@@ -1,0 +1,173 @@
+{
+ "name": "Giant Spider",
+ "shownAs": "Giant Spider",
+ "article": "a giant spider",
+ "health": 1300,
+ "experience": 900,
+ "speed": 240,
+ "armor": 30,
+ "defense": 40,
+ "race": "venom",
+ "summonMana": null,
+ "convinceMana": null,
+ "hostile": true,
+ "illusionable": false,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": true,
+ "keepsDistance": null,
+ "fleesAt": null,
+ "seesInvisible": true,
+ "immunities": [
+  "fire",
+  "poison",
+  "life drain",
+  "outfit change"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 289,
+   "skill": 80,
+   "attack": 65,
+   "poison": [
+    75,
+    150
+   ]
+  },
+  {
+   "kind": "field",
+   "every": 6,
+   "shape": {
+    "type": "ball",
+    "size": 1
+   },
+   "range": 7,
+   "element": "poison"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "haste",
+   "every": 18,
+   "shape": {
+    "type": "single"
+   },
+   "min": 60,
+   "max": 70,
+   "seconds": 20.0
+  }
+ ],
+ "maxSummons": 2,
+ "summons": [
+  {
+   "name": "Poison Spider",
+   "max": 2,
+   "every": 11,
+   "slug": "poison-spider"
+  }
+ ],
+ "voices": [],
+ "loot": [
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 11,
+   "chance": 99.9
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 33,
+   "chance": 66.6
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 55,
+   "chance": 33.3
+  },
+  {
+   "id": 2463,
+   "name": "plate armor",
+   "max": 1,
+   "chance": 10.0,
+   "price": 400,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)",
+    "Yanni (Venore)"
+   ]
+  },
+  {
+   "id": 2478,
+   "name": "brass legs",
+   "max": 1,
+   "chance": 8.0,
+   "price": 49,
+   "buyers": [
+    "Azil (Darashia)",
+    "Cornelia (Carlin)",
+    "Hardek (Thais)",
+    "Kroox (Kazordoon)",
+    "Shanar (Ab'Dendriel)"
+   ]
+  },
+  {
+   "id": 2457,
+   "name": "steel helmet",
+   "max": 1,
+   "chance": 5.0,
+   "price": 293,
+   "buyers": [
+    "Azil (Darashia)",
+    "Cornelia (Carlin)",
+    "Kroox (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2169,
+   "name": "time ring",
+   "max": 1,
+   "chance": 0.7,
+   "price": 100,
+   "buyers": [
+    "Yaman (Darashia)"
+   ]
+  },
+  {
+   "id": 2476,
+   "name": "knight armor",
+   "max": 1,
+   "chance": 0.3,
+   "price": 5000,
+   "buyers": [
+    "Alesar (Darashia)"
+   ]
+  },
+  {
+   "id": 2477,
+   "name": "knight legs",
+   "max": 1,
+   "chance": 0.3,
+   "price": 5000,
+   "buyers": [
+    "Alesar (Darashia)"
+   ]
+  },
+  {
+   "id": 2171,
+   "name": "platinum amulet",
+   "max": 1,
+   "chance": 0.1
+  }
+ ],
+ "lootValue": 116.0,
+ "summonedBy": [
+  "The Old Widow"
+ ]
+}

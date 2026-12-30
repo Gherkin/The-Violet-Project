@@ -1,0 +1,101 @@
+{
+ "name": "Crocodile",
+ "shownAs": "Crocodile",
+ "article": "a crocodile",
+ "health": 105,
+ "experience": 40,
+ "speed": 156,
+ "armor": 13,
+ "defense": 5,
+ "race": "blood",
+ "summonMana": 350,
+ "convinceMana": 350,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": true,
+ "keepsDistance": null,
+ "fleesAt": 10,
+ "seesInvisible": false,
+ "immunities": [],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 49,
+   "skill": 21,
+   "attack": 32
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [],
+ "loot": [
+  {
+   "id": 2666,
+   "name": "meat",
+   "max": 4,
+   "chance": 70.0,
+   "price": 2,
+   "buyers": [
+    "Humgolf (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 10,
+   "chance": 50.0
+  },
+  {
+   "id": 2671,
+   "name": "ham",
+   "max": 2,
+   "chance": 40.0,
+   "price": 4,
+   "buyers": [
+    "Humgolf (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2461,
+   "name": "leather helmet",
+   "max": 1,
+   "chance": 8.0,
+   "price": 4,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)",
+    "Yanni (Venore)"
+   ]
+  },
+  {
+   "id": 2649,
+   "name": "leather legs",
+   "max": 1,
+   "chance": 8.0,
+   "price": 1,
+   "buyers": [
+    "Hardek (Thais)",
+    "Shanar (Ab'Dendriel)"
+   ]
+  },
+  {
+   "id": 3982,
+   "name": "crocodile boots",
+   "max": 1,
+   "chance": 0.1,
+   "price": 100,
+   "buyers": [
+    "Brengus (Port Hope)"
+   ]
+  }
+ ],
+ "lootValue": 9.2,
+ "summonedBy": []
+}

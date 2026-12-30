@@ -1,0 +1,77 @@
+{
+ "name": "Deathslicer",
+ "shownAs": "Deathslicer",
+ "article": "a deathslicer",
+ "health": 8200,
+ "experience": 0,
+ "speed": 478,
+ "armor": 199,
+ "defense": 199,
+ "race": "undead",
+ "summonMana": null,
+ "convinceMana": null,
+ "hostile": false,
+ "illusionable": false,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": true,
+ "keepsDistance": null,
+ "fleesAt": 20,
+ "seesInvisible": true,
+ "immunities": [
+  "fire",
+  "energy",
+  "poison",
+  "physical",
+  "life drain",
+  "outfit change"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 534,
+   "skill": 110,
+   "attack": 90
+  },
+  {
+   "kind": "damage",
+   "every": 4,
+   "shape": {
+    "type": "around",
+    "size": 3
+   },
+   "min": 150,
+   "max": 250,
+   "element": "energy"
+  },
+  {
+   "kind": "damage",
+   "every": 3,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 150,
+   "max": 250,
+   "element": "energy"
+  },
+  {
+   "kind": "damage",
+   "every": 2,
+   "shape": {
+    "type": "single"
+   },
+   "range": 1,
+   "min": 150,
+   "max": 250,
+   "element": "life drain"
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [],
+ "loot": [],
+ "lootValue": 0,
+ "summonedBy": []
+}

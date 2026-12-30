@@ -1,0 +1,137 @@
+{
+ "name": "Ghost",
+ "shownAs": "Ghost",
+ "article": "a ghost",
+ "health": 150,
+ "experience": 120,
+ "speed": 160,
+ "armor": 10,
+ "defense": 20,
+ "race": "undead",
+ "summonMana": null,
+ "convinceMana": null,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": false,
+ "keepsDistance": null,
+ "fleesAt": null,
+ "seesInvisible": false,
+ "immunities": [
+  "poison",
+  "physical",
+  "life drain",
+  "paralysis"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 76,
+   "skill": 45,
+   "attack": 28
+  },
+  {
+   "kind": "damage",
+   "every": 7,
+   "shape": {
+    "type": "single"
+   },
+   "range": 1,
+   "min": 25,
+   "max": 45,
+   "element": "life drain"
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "Huh!",
+   "yell": false
+  },
+  {
+   "text": "Shhhhhh",
+   "yell": false
+  },
+  {
+   "text": "Buuuuuh",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2642,
+   "name": "sandals",
+   "max": 1,
+   "chance": 20.0
+  },
+  {
+   "id": 2804,
+   "name": "shadow herb",
+   "max": 1,
+   "chance": 15.0
+  },
+  {
+   "id": 2394,
+   "name": "morning star",
+   "max": 1,
+   "chance": 11.0,
+   "price": 100,
+   "buyers": [
+    "Habdel (Darashia)",
+    "Rowenna (Carlin)",
+    "Uzgod (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2654,
+   "name": "cape",
+   "max": 1,
+   "chance": 9.0
+  },
+  {
+   "id": 2404,
+   "name": "combat knife",
+   "max": 1,
+   "chance": 7.0,
+   "price": 1,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  },
+  {
+   "id": 1977,
+   "name": "book",
+   "max": 1,
+   "chance": 1.5
+  },
+  {
+   "id": 2532,
+   "name": "ancient shield",
+   "max": 1,
+   "chance": 0.8,
+   "price": 900,
+   "buyers": [
+    "Alesar (Darashia)"
+   ]
+  },
+  {
+   "id": 2165,
+   "name": "stealth ring",
+   "max": 1,
+   "chance": 0.2,
+   "price": 200,
+   "buyers": [
+    "Haroun (Darashia)"
+   ]
+  }
+ ],
+ "lootValue": 18.7,
+ "summonedBy": [
+  "Necromancer",
+  "Necropharus",
+  "The Evil Eye"
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "name": "Badger",
+ "shownAs": "Badger",
+ "article": "a badger",
+ "health": 23,
+ "experience": 5,
+ "speed": 140,
+ "armor": 1,
+ "defense": 3,
+ "race": "blood",
+ "summonMana": 200,
+ "convinceMana": 200,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": true,
+ "pushesItems": false,
+ "pushesCreatures": false,
+ "keepsDistance": null,
+ "fleesAt": 10,
+ "seesInvisible": false,
+ "immunities": [],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 13,
+   "skill": 17,
+   "attack": 10
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [],
+ "loot": [
+  {
+   "id": 2666,
+   "name": "meat",
+   "max": 1,
+   "chance": 40.0,
+   "price": 2,
+   "buyers": [
+    "Humgolf (Kazordoon)"
+   ]
+  },
+  {
+   "id": 3976,
+   "name": "worm",
+   "max": 1,
+   "chance": 10.0
+  }
+ ],
+ "lootValue": 0.8,
+ "summonedBy": []
+}

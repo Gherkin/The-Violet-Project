@@ -1,0 +1,209 @@
+{
+ "name": "Vampire",
+ "shownAs": "Vampire",
+ "article": "a vampire",
+ "health": 450,
+ "experience": 290,
+ "speed": 220,
+ "armor": 27,
+ "defense": 38,
+ "race": "undead",
+ "summonMana": null,
+ "convinceMana": null,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": true,
+ "keepsDistance": null,
+ "fleesAt": null,
+ "seesInvisible": true,
+ "immunities": [
+  "poison",
+  "life drain",
+  "paralysis"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 155,
+   "skill": 65,
+   "attack": 42
+  },
+  {
+   "kind": "paralyze",
+   "every": 9,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": -90,
+   "max": -50,
+   "seconds": 30.0
+  },
+  {
+   "kind": "damage",
+   "every": 5,
+   "shape": {
+    "type": "single"
+   },
+   "range": 1,
+   "min": 55,
+   "max": 105,
+   "element": "life drain"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "outfit",
+   "every": 120,
+   "shape": {
+    "type": "single"
+   },
+   "into": "Bat",
+   "seconds": 6.0
+  }
+ ],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "BLOOD!",
+   "yell": true
+  },
+  {
+   "text": "Let me kiss your neck.",
+   "yell": false
+  },
+  {
+   "text": "I smell warm blood.",
+   "yell": false
+  },
+  {
+   "text": "I call you, my bats! Come!",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2747,
+   "name": "grave flower",
+   "max": 1,
+   "chance": 18.0
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 20,
+   "chance": 15.0
+  },
+  {
+   "id": 2412,
+   "name": "katana",
+   "max": 1,
+   "chance": 15.0,
+   "price": 8,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  },
+  {
+   "id": 2032,
+   "name": "bowl",
+   "max": 1,
+   "chance": 11.0
+  },
+  {
+   "id": 2229,
+   "name": "skull",
+   "max": 1,
+   "chance": 10.0
+  },
+  {
+   "id": 2649,
+   "name": "leather legs",
+   "max": 1,
+   "chance": 8.0,
+   "price": 1,
+   "buyers": [
+    "Hardek (Thais)",
+    "Shanar (Ab'Dendriel)"
+   ]
+  },
+  {
+   "id": 2144,
+   "name": "black pearl",
+   "max": 1,
+   "chance": 1.5,
+   "price": 280,
+   "buyers": [
+    "Briasol (Ab'Dendriel)",
+    "Gail (Port Hope)",
+    "Hanna (Thais)",
+    "Ishina (Darashia)",
+    "Iwan (Edron)",
+    "Odemara (Venore)",
+    "Tesha (Ankrahmun)",
+    "Tezila (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2383,
+   "name": "spike sword",
+   "max": 1,
+   "chance": 1.0,
+   "price": 1000,
+   "buyers": [
+    "Nah'Bob (Darashia)"
+   ]
+  },
+  {
+   "id": 2479,
+   "name": "strange helmet",
+   "max": 1,
+   "chance": 0.4,
+   "price": 500,
+   "buyers": [
+    "Alesar (Darashia)"
+   ]
+  },
+  {
+   "id": 2396,
+   "name": "ice rapier",
+   "max": 1,
+   "chance": 0.3,
+   "price": 1000,
+   "buyers": [
+    "Nah'Bob (Darashia)"
+   ]
+  },
+  {
+   "id": 2172,
+   "name": "bronze amulet",
+   "max": 1,
+   "chance": 0.2,
+   "price": 50,
+   "buyers": [
+    "Haroun (Darashia)"
+   ]
+  },
+  {
+   "id": 2127,
+   "name": "emerald bangle",
+   "max": 1,
+   "chance": 0.2
+  },
+  {
+   "id": 2534,
+   "name": "vampire shield",
+   "max": 1,
+   "chance": 0.1,
+   "price": 15000,
+   "buyers": [
+    "Alesar (Darashia)"
+   ]
+  }
+ ],
+ "lootValue": 37.3,
+ "summonedBy": []
+}

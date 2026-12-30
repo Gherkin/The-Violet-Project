@@ -1,0 +1,212 @@
+{
+ "name": "The Horned Fox",
+ "shownAs": "The Horned Fox",
+ "article": "a the horned fox",
+ "health": 265,
+ "experience": 200,
+ "speed": 210,
+ "armor": 17,
+ "defense": 36,
+ "race": "blood",
+ "summonMana": null,
+ "convinceMana": null,
+ "hostile": true,
+ "illusionable": false,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": true,
+ "keepsDistance": null,
+ "fleesAt": null,
+ "seesInvisible": true,
+ "immunities": [
+  "outfit change"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 120,
+   "skill": 54,
+   "attack": 38
+  },
+  {
+   "kind": "condition",
+   "every": 6,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "element": "poison",
+   "min": 35,
+   "max": 85
+  },
+  {
+   "kind": "damage",
+   "every": 4,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 50,
+   "max": 120,
+   "element": "physical"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "invisible",
+   "every": 11,
+   "shape": {
+    "type": "single"
+   },
+   "seconds": 2.0
+  },
+  {
+   "kind": "heal",
+   "every": 7,
+   "shape": {
+    "type": "single"
+   },
+   "min": 25,
+   "max": 75
+  }
+ ],
+ "maxSummons": 2,
+ "summons": [
+  {
+   "name": "Minotaur Guard",
+   "max": 2,
+   "every": 9,
+   "slug": "minotaur-guard"
+  },
+  {
+   "name": "Minotaur Archer",
+   "max": 2,
+   "every": 9,
+   "slug": "minotaur-archer"
+  }
+ ],
+ "voices": [
+  {
+   "text": "You will never get me!",
+   "yell": false
+  },
+  {
+   "text": "I'll be back!",
+   "yell": false
+  },
+  {
+   "text": "Catch me, if you can!",
+   "yell": false
+  },
+  {
+   "text": "Help me, boys!",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 20,
+   "chance": 60.0
+  },
+  {
+   "id": 2648,
+   "name": "chain legs",
+   "max": 1,
+   "chance": 15.0,
+   "price": 25,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Sam (Thais)",
+    "Turvy (Thais)",
+    "Willard (Edron)",
+    "Yanni (Venore)"
+   ]
+  },
+  {
+   "id": 2465,
+   "name": "brass armor",
+   "max": 1,
+   "chance": 14.0,
+   "price": 150,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)",
+    "Yanni (Venore)"
+   ]
+  },
+  {
+   "id": 2666,
+   "name": "meat",
+   "max": 1,
+   "chance": 10.0,
+   "price": 2,
+   "buyers": [
+    "Humgolf (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2502,
+   "name": "dwarfen helmet",
+   "max": 1,
+   "chance": 9.0
+  },
+  {
+   "id": 2388,
+   "name": "hatchet",
+   "max": 1,
+   "chance": 9.0,
+   "price": 25,
+   "buyers": [
+    "Timur (Thais)"
+   ]
+  },
+  {
+   "id": 2580,
+   "name": "fishing rod",
+   "max": 1,
+   "chance": 5.0,
+   "price": 40,
+   "buyers": [
+    "Beatrice (Edron)"
+   ]
+  },
+  {
+   "id": 2513,
+   "name": "battle shield",
+   "max": 1,
+   "chance": 2.0,
+   "price": 95,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Hardek (Thais)",
+    "Memech (Ankrahmun)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)",
+    "Yanni (Venore)"
+   ]
+  },
+  {
+   "id": 2387,
+   "name": "double axe",
+   "max": 1,
+   "chance": 1.0,
+   "price": 260,
+   "buyers": [
+    "Habdel (Darashia)",
+    "Rowenna (Carlin)",
+    "Uzgod (Kazordoon)"
+   ]
+  }
+ ],
+ "lootValue": 40.0,
+ "summonedBy": []
+}

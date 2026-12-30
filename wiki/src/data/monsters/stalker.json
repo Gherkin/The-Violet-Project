@@ -1,0 +1,154 @@
+{
+ "name": "Stalker",
+ "shownAs": "Stalker",
+ "article": "a stalker",
+ "health": 120,
+ "experience": 90,
+ "speed": 260,
+ "armor": 14,
+ "defense": 20,
+ "race": "blood",
+ "summonMana": null,
+ "convinceMana": null,
+ "hostile": true,
+ "illusionable": false,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": false,
+ "keepsDistance": null,
+ "fleesAt": null,
+ "seesInvisible": true,
+ "immunities": [
+  "life drain",
+  "outfit change"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 74,
+   "skill": 40,
+   "attack": 30
+  },
+  {
+   "kind": "damage",
+   "every": 6,
+   "shape": {
+    "type": "single"
+   },
+   "range": 1,
+   "min": 20,
+   "max": 30,
+   "element": "life drain"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "invisible",
+   "every": 4,
+   "shape": {
+    "type": "single"
+   },
+   "seconds": 30.0
+  }
+ ],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [],
+ "loot": [
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 8,
+   "chance": 13.0
+  },
+  {
+   "id": 2410,
+   "name": "throwing knife",
+   "max": 2,
+   "chance": 11.0,
+   "price": 2,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  },
+  {
+   "id": 2649,
+   "name": "leather legs",
+   "max": 1,
+   "chance": 10.0,
+   "price": 1,
+   "buyers": [
+    "Hardek (Thais)",
+    "Shanar (Ab'Dendriel)"
+   ]
+  },
+  {
+   "id": 2260,
+   "name": "blank rune",
+   "max": 1,
+   "chance": 9.0,
+   "price": 10,
+   "buyers": [
+    "A Prisoner (Thais)"
+   ]
+  },
+  {
+   "id": 2412,
+   "name": "katana",
+   "max": 1,
+   "chance": 6.0,
+   "price": 8,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  },
+  {
+   "id": 2511,
+   "name": "brass shield",
+   "max": 1,
+   "chance": 5.5,
+   "price": 16,
+   "buyers": [
+    "Azil (Darashia)",
+    "Cornelia (Carlin)",
+    "Hardek (Thais)",
+    "Kroox (Kazordoon)",
+    "Shanar (Ab'Dendriel)"
+   ]
+  },
+  {
+   "id": 1988,
+   "name": "backpack",
+   "max": 1,
+   "chance": 4.5
+  },
+  {
+   "id": 2478,
+   "name": "brass legs",
+   "max": 1,
+   "chance": 3.5,
+   "price": 49,
+   "buyers": [
+    "Azil (Darashia)",
+    "Cornelia (Carlin)",
+    "Hardek (Thais)",
+    "Kroox (Kazordoon)",
+    "Shanar (Ab'Dendriel)"
+   ]
+  },
+  {
+   "id": 2425,
+   "name": "obsidian lance",
+   "max": 1,
+   "chance": 1.2,
+   "price": 500,
+   "buyers": [
+    "Nah'Bob (Darashia)"
+   ]
+  }
+ ],
+ "lootValue": 11.0,
+ "summonedBy": [
+  "Omruc"
+ ]
+}

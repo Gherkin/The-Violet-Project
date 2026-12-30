@@ -1,0 +1,157 @@
+{
+ "name": "Demon Skeleton",
+ "shownAs": "Demon Skeleton",
+ "article": "a demon skeleton",
+ "health": 400,
+ "experience": 240,
+ "speed": 180,
+ "armor": 25,
+ "defense": 35,
+ "race": "undead",
+ "summonMana": 620,
+ "convinceMana": 620,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": true,
+ "keepsDistance": null,
+ "fleesAt": null,
+ "seesInvisible": false,
+ "immunities": [
+  "fire",
+  "poison",
+  "life drain",
+  "paralysis"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 178,
+   "skill": 70,
+   "attack": 45
+  },
+  {
+   "kind": "damage",
+   "every": 10,
+   "shape": {
+    "type": "single"
+   },
+   "range": 1,
+   "min": 30,
+   "max": 50,
+   "element": "life drain"
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [],
+ "loot": [
+  {
+   "id": 2050,
+   "name": "torch",
+   "max": 1,
+   "chance": 50.0
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 20,
+   "chance": 40.0
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 25,
+   "chance": 30.0
+  },
+  {
+   "id": 2399,
+   "name": "throwing star",
+   "max": 3,
+   "chance": 10.0,
+   "price": 2,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  },
+  {
+   "id": 2417,
+   "name": "battle hammer",
+   "max": 1,
+   "chance": 3.0,
+   "price": 120,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Romella (Venore)",
+    "Sam (Thais)",
+    "Turvy (Thais)",
+    "Willard (Edron)"
+   ]
+  },
+  {
+   "id": 2459,
+   "name": "iron helmet",
+   "max": 1,
+   "chance": 2.0,
+   "price": 150,
+   "buyers": [
+    "Willard (Edron)"
+   ]
+  },
+  {
+   "id": 2513,
+   "name": "battle shield",
+   "max": 1,
+   "chance": 1.0,
+   "price": 95,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Hardek (Thais)",
+    "Memech (Ankrahmun)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)",
+    "Yanni (Venore)"
+   ]
+  },
+  {
+   "id": 2194,
+   "name": "mysterious fetish",
+   "max": 1,
+   "chance": 0.3,
+   "price": 50,
+   "buyers": [
+    "Yaman (Darashia)"
+   ]
+  },
+  {
+   "id": 2178,
+   "name": "mind stone",
+   "max": 1,
+   "chance": 0.2,
+   "price": 170,
+   "buyers": [
+    "Alexander (Edron)"
+   ]
+  },
+  {
+   "id": 2515,
+   "name": "guardian shield",
+   "max": 1,
+   "chance": 0.1,
+   "price": 2000,
+   "buyers": [
+    "Nah'Bob (Darashia)"
+   ]
+  }
+ ],
+ "lootValue": 18.6,
+ "summonedBy": [
+  "Dharalion",
+  "The Evil Eye"
+ ]
+}

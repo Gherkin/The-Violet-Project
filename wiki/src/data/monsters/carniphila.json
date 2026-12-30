@@ -1,0 +1,141 @@
+{
+ "name": "Carniphila",
+ "shownAs": "Carniphila",
+ "article": "a carniphila",
+ "health": 255,
+ "experience": 150,
+ "speed": 110,
+ "armor": 26,
+ "defense": 20,
+ "race": "venom",
+ "summonMana": null,
+ "convinceMana": null,
+ "hostile": true,
+ "illusionable": false,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": true,
+ "keepsDistance": null,
+ "fleesAt": null,
+ "seesInvisible": true,
+ "immunities": [
+  "poison",
+  "life drain",
+  "outfit change"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 99,
+   "skill": 40,
+   "attack": 40,
+   "poison": [
+    47,
+    95
+   ]
+  },
+  {
+   "kind": "damage",
+   "every": 9,
+   "shape": {
+    "type": "around",
+    "size": 3
+   },
+   "min": 40,
+   "max": 130,
+   "element": "poison"
+  },
+  {
+   "kind": "paralyze",
+   "every": 3,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": -100,
+   "max": -100,
+   "seconds": 30.0
+  },
+  {
+   "kind": "damage",
+   "every": 4,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 60,
+   "max": 90,
+   "element": "poison"
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [],
+ "loot": [
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 30,
+   "chance": 80.0
+  },
+  {
+   "id": 2666,
+   "name": "meat",
+   "max": 2,
+   "chance": 70.0,
+   "price": 2,
+   "buyers": [
+    "Humgolf (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 10,
+   "chance": 40.0
+  },
+  {
+   "id": 2671,
+   "name": "ham",
+   "max": 1,
+   "chance": 40.0,
+   "price": 4,
+   "buyers": [
+    "Humgolf (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2792,
+   "name": "dark mushroom",
+   "max": 1,
+   "chance": 8.0
+  },
+  {
+   "id": 2804,
+   "name": "shadow herb",
+   "max": 1,
+   "chance": 1.0
+  },
+  {
+   "id": 2747,
+   "name": "grave flower",
+   "max": 1,
+   "chance": 0.5
+  },
+  {
+   "id": 2802,
+   "name": "sling herb",
+   "max": 1,
+   "chance": 0.5
+  },
+  {
+   "id": 2802,
+   "name": "sling herb",
+   "max": 1,
+   "chance": 0.5
+  }
+ ],
+ "lootValue": 18.3,
+ "summonedBy": []
+}

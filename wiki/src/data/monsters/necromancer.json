@@ -1,0 +1,184 @@
+{
+ "name": "Necromancer",
+ "shownAs": "Necromancer",
+ "article": "a necromancer",
+ "health": 580,
+ "experience": 580,
+ "speed": 188,
+ "armor": 50,
+ "defense": 40,
+ "race": "blood",
+ "summonMana": null,
+ "convinceMana": null,
+ "hostile": true,
+ "illusionable": false,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": true,
+ "keepsDistance": 4,
+ "fleesAt": null,
+ "seesInvisible": true,
+ "immunities": [
+  "poison",
+  "life drain",
+  "outfit change"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 79,
+   "skill": 30,
+   "attack": 40,
+   "poison": [
+    45,
+    90
+   ]
+  },
+  {
+   "kind": "damage",
+   "every": 6,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 35,
+   "max": 95,
+   "element": "poison"
+  },
+  {
+   "kind": "damage",
+   "every": 5,
+   "shape": {
+    "type": "single"
+   },
+   "range": 1,
+   "min": 60,
+   "max": 100,
+   "element": "life drain"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "heal",
+   "every": 4,
+   "shape": {
+    "type": "single"
+   },
+   "min": 42,
+   "max": 68
+  }
+ ],
+ "maxSummons": 2,
+ "summons": [
+  {
+   "name": "Mummy",
+   "max": 1,
+   "every": 9,
+   "slug": "mummy"
+  },
+  {
+   "name": "Ghost",
+   "max": 1,
+   "every": 8,
+   "slug": "ghost"
+  },
+  {
+   "name": "Ghoul",
+   "max": 2,
+   "every": 7,
+   "slug": "ghoul"
+  }
+ ],
+ "voices": [
+  {
+   "text": "Your corpse will be mine!",
+   "yell": false
+  },
+  {
+   "text": "Taste the sweetness of death!",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 90,
+   "chance": 30.0
+  },
+  {
+   "id": 2406,
+   "name": "short sword",
+   "max": 1,
+   "chance": 15.0,
+   "price": 10,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Romella (Venore)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)"
+   ]
+  },
+  {
+   "id": 2483,
+   "name": "scale armor",
+   "max": 1,
+   "chance": 10.0,
+   "price": 75,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  },
+  {
+   "id": 2796,
+   "name": "green mushroom",
+   "max": 1,
+   "chance": 1.5
+  },
+  {
+   "id": 2423,
+   "name": "clerical mace",
+   "max": 1,
+   "chance": 1.0,
+   "price": 170,
+   "buyers": [
+    "Willard (Edron)"
+   ]
+  },
+  {
+   "id": 2663,
+   "name": "mystic turban",
+   "max": 1,
+   "chance": 0.5,
+   "price": 150,
+   "buyers": [
+    "Alesar (Darashia)"
+   ]
+  },
+  {
+   "id": 2195,
+   "name": "boots of haste",
+   "max": 1,
+   "chance": 0.2,
+   "price": 30000,
+   "buyers": [
+    "Nah'Bob (Darashia)"
+   ]
+  },
+  {
+   "id": 2436,
+   "name": "skull staff",
+   "max": 1,
+   "chance": 0.1,
+   "price": 6000,
+   "buyers": [
+    "Alesar (Darashia)"
+   ]
+  }
+ ],
+ "lootValue": 91.5,
+ "summonedBy": []
+}

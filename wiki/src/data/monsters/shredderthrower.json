@@ -1,0 +1,50 @@
+{
+ "name": "Shredderthrower",
+ "shownAs": "Shredderthrower",
+ "article": "a shredderthrower",
+ "health": 100,
+ "experience": 18,
+ "speed": 0,
+ "armor": 1,
+ "defense": 1,
+ "race": "undead",
+ "summonMana": null,
+ "convinceMana": null,
+ "hostile": true,
+ "illusionable": false,
+ "pushable": false,
+ "pushesItems": false,
+ "pushesCreatures": true,
+ "keepsDistance": null,
+ "fleesAt": 100,
+ "seesInvisible": true,
+ "immunities": [
+  "fire",
+  "energy",
+  "poison",
+  "physical",
+  "life drain",
+  "paralysis",
+  "outfit change"
+ ],
+ "attacks": [
+  {
+   "kind": "damage",
+   "every": 1,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 80,
+   "max": 140,
+   "element": "physical"
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [],
+ "loot": [],
+ "lootValue": 0,
+ "summonedBy": []
+}

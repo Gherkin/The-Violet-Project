@@ -1,0 +1,159 @@
+{
+ "name": "Scarab",
+ "shownAs": "Scarab",
+ "article": "a scarab",
+ "health": 320,
+ "experience": 120,
+ "speed": 160,
+ "armor": 21,
+ "defense": 26,
+ "race": "venom",
+ "summonMana": 395,
+ "convinceMana": 395,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": true,
+ "keepsDistance": null,
+ "fleesAt": 80,
+ "seesInvisible": false,
+ "immunities": [
+  "poison",
+  "paralysis"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 64,
+   "skill": 42,
+   "attack": 25
+  },
+  {
+   "kind": "damage",
+   "every": 6,
+   "shape": {
+    "type": "ball",
+    "size": 1
+   },
+   "range": 1,
+   "min": 15,
+   "max": 25,
+   "element": "poison"
+  },
+  {
+   "kind": "field",
+   "every": 5,
+   "shape": {
+    "type": "around",
+    "size": 1
+   },
+   "element": "poison"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "haste",
+   "every": 20,
+   "shape": {
+    "type": "single"
+   },
+   "min": 40,
+   "max": 50,
+   "seconds": 4.0
+  }
+ ],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [],
+ "loot": [
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 12,
+   "chance": 70.5
+  },
+  {
+   "id": 2666,
+   "name": "meat",
+   "max": 2,
+   "chance": 54.0,
+   "price": 2,
+   "buyers": [
+    "Humgolf (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 40,
+   "chance": 44.5
+  },
+  {
+   "id": 2544,
+   "name": "arrow",
+   "max": 3,
+   "chance": 5.0
+  },
+  {
+   "id": 2159,
+   "name": "scarab coin",
+   "max": 1,
+   "chance": 1.0
+  },
+  {
+   "id": 2442,
+   "name": "heavy machete",
+   "max": 1,
+   "chance": 0.5
+  },
+  {
+   "id": 2150,
+   "name": "small amethyst",
+   "max": 1,
+   "chance": 0.5,
+   "price": 200,
+   "buyers": [
+    "Briasol (Ab'Dendriel)",
+    "Gail (Port Hope)",
+    "Hanna (Thais)",
+    "Ishina (Darashia)",
+    "Iwan (Edron)",
+    "Odemara (Venore)",
+    "Tesha (Ankrahmun)",
+    "Tezila (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2439,
+   "name": "daramanian mace",
+   "max": 1,
+   "chance": 0.3
+  },
+  {
+   "id": 2149,
+   "name": "small emerald",
+   "max": 1,
+   "chance": 0.3,
+   "price": 250,
+   "buyers": [
+    "Briasol (Ab'Dendriel)",
+    "Gail (Port Hope)",
+    "Hanna (Thais)",
+    "Ishina (Darashia)",
+    "Iwan (Edron)",
+    "Odemara (Venore)",
+    "Tesha (Ankrahmun)",
+    "Tezila (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2159,
+   "name": "scarab coin",
+   "max": 1,
+   "chance": 0.1
+  }
+ ],
+ "lootValue": 17.1,
+ "summonedBy": []
+}

@@ -1,0 +1,238 @@
+{
+ "name": "Marid",
+ "shownAs": "Marid",
+ "article": "a marid",
+ "health": 550,
+ "experience": 300,
+ "speed": 234,
+ "armor": 24,
+ "defense": 35,
+ "race": "blood",
+ "summonMana": null,
+ "convinceMana": null,
+ "hostile": true,
+ "illusionable": false,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": false,
+ "keepsDistance": null,
+ "fleesAt": null,
+ "seesInvisible": true,
+ "immunities": [
+  "fire",
+  "energy",
+  "poison",
+  "life drain",
+  "paralysis",
+  "outfit change"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 112,
+   "skill": 55,
+   "attack": 35
+  },
+  {
+   "kind": "condition",
+   "every": 6,
+   "shape": {
+    "type": "around",
+    "size": 3
+   },
+   "element": "energy",
+   "min": 25,
+   "max": 100
+  },
+  {
+   "kind": "outfit",
+   "every": 6,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "into": "Rabbit",
+   "seconds": 20.0
+  },
+  {
+   "kind": "drunk",
+   "every": 5,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "seconds": 60.0
+  },
+  {
+   "kind": "paralyze",
+   "every": 8,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": -100,
+   "max": -50,
+   "seconds": 15.0
+  },
+  {
+   "kind": "damage",
+   "every": 5,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 60,
+   "max": 120,
+   "element": "life drain"
+  },
+  {
+   "kind": "damage",
+   "every": 4,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 65,
+   "max": 115,
+   "element": "energy"
+  },
+  {
+   "kind": "damage",
+   "every": 2,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 40,
+   "max": 110,
+   "element": "fire"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "heal",
+   "every": 7,
+   "shape": {
+    "type": "single"
+   },
+   "min": 50,
+   "max": 80
+  }
+ ],
+ "maxSummons": 2,
+ "summons": [
+  {
+   "name": "Blue Djinn",
+   "max": 2,
+   "every": 8,
+   "slug": "blue-djinn"
+  }
+ ],
+ "voices": [
+  {
+   "text": "Simsalabim",
+   "yell": false
+  },
+  {
+   "text": "Feel the power of my magic, tiny mortal!",
+   "yell": false
+  },
+  {
+   "text": "Be careful what you wish for.",
+   "yell": false
+  },
+  {
+   "text": "Wishes can come true.",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 50,
+   "chance": 70.0
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 80,
+   "chance": 50.0
+  },
+  {
+   "id": 2677,
+   "name": "blueberry",
+   "max": 25,
+   "chance": 25.0
+  },
+  {
+   "id": 2442,
+   "name": "heavy machete",
+   "max": 1,
+   "chance": 20.0
+  },
+  {
+   "id": 2063,
+   "name": "small oil lamp",
+   "max": 1,
+   "chance": 20.0
+  },
+  {
+   "id": 2146,
+   "name": "small sapphire",
+   "max": 2,
+   "chance": 7.0,
+   "price": 250,
+   "buyers": [
+    "Briasol (Ab'Dendriel)",
+    "Gail (Port Hope)",
+    "Hanna (Thais)",
+    "Ishina (Darashia)",
+    "Iwan (Edron)",
+    "Odemara (Venore)",
+    "Tesha (Ankrahmun)",
+    "Tezila (Kazordoon)"
+   ]
+  },
+  {
+   "id": 1872,
+   "name": "blue tapestry",
+   "max": 1,
+   "chance": 2.5
+  },
+  {
+   "id": 2183,
+   "name": "tempest rod",
+   "max": 1,
+   "chance": 0.5,
+   "price": 3000,
+   "buyers": [
+    "Yaman (Darashia)"
+   ]
+  },
+  {
+   "id": 2070,
+   "name": "wooden flute",
+   "max": 1,
+   "chance": 0.3
+  },
+  {
+   "id": 2663,
+   "name": "mystic turban",
+   "max": 1,
+   "chance": 0.2,
+   "price": 150,
+   "buyers": [
+    "Alesar (Darashia)"
+   ]
+  },
+  {
+   "id": 2158,
+   "name": "blue gem",
+   "max": 1,
+   "chance": 0.1
+  }
+ ],
+ "lootValue": 79.7,
+ "summonedBy": []
+}

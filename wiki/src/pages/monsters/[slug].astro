@@ -1,0 +1,106 @@
+---
+import { getEntry, render } from 'astro:content';
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import * as starlight from '@astrojs/starlight/components';
+import AbilityTable from '../../components/AbilityTable.astro';
+import LootTable from '../../components/LootTable.astro';
+import Monster from '../../components/Monster.astro';
+import { allMonsters, cap, n } from '../../lib/monsters';
+
+export const getStaticPaths = () => allMonsters.map((monster) => ({ params: { slug: monster.id }, props: { monster } }));
+
+const { monster } = Astro.props;
+const m = monster.data;
+const note = await getEntry('notes', `monsters/${monster.id}`);
+const written = note?.body?.trim() ? await render(note) : undefined;
+
+const stats: [string, string][] = [
+	['Health', n(m.health)],
+	['Experience', n(m.experience)],
+	['Speed', m.speed ? n(m.speed) : 'does not move'],
+	['Armor', n(m.armor)],
+	['Defense', n(m.defense)],
+	['Race', cap(m.race)],
+	['Immune to', m.immunities.length ? cap(m.immunities.join(', ')) : 'Nothing'],
+	['Summon', m.summonMana === null ? 'No' : `${n(m.summonMana)} mana`],
+	['Convince', m.convinceMana === null ? 'No' : `${n(m.convinceMana)} mana`],
+];
+
+const behaviour = [
+	!m.hostile && 'Does not attack on its own.',
+	m.keepsDistance && `Tries to stay ${m.keepsDistance} tiles away from its target.`,
+	m.fleesAt && m.speed > 0 && (m.fleesAt >= m.health ? 'Always runs away.' : `Runs away at ${n(m.fleesAt)} health or less.`),
+	m.seesInvisible ? 'Can see invisible players.' : 'Cannot see invisible players.',
+	m.pushesCreatures && 'Pushes other creatures out of the way.',
+	m.pushesItems && 'Pushes items out of the way.',
+	m.pushable ? 'Can be pushed.' : 'Cannot be pushed.',
+	m.illusionable && 'Players can take its look with the creature illusion spell.',
+	m.shownAs !== m.name && `Is called "${m.shownAs}" in the game.`,
+].filter((line) => typeof line === 'string');
+
+const heading = (slug: string, text: string) => ({ depth: 2, slug, text });
+const headings = [
+	heading('stats', 'Stats'),
+	...(m.attacks.length ? [heading('attacks', 'Attacks')] : []),
+	...(m.abilities.length ? [heading('abilities', 'Abilities')] : []),
+	...(m.summons.length || m.summonedBy.length ? [heading('summons', 'Summons')] : []),
+	heading('drops', 'Drops'),
+	heading('behaviour', 'Behaviour'),
+	...(m.voices.length ? [heading('sounds', 'Sounds')] : []),
+	...(written ? [heading('notes', 'Notes'), ...written.headings.map((h) => ({ ...h, depth: Math.max(3, h.depth) }))] : []),
+];
+---
+<StarlightPage
+	frontmatter={{ title: m.name, description: note?.data.summary ?? `${m.name}: ${n(m.health)} health, ${n(m.experience)} experience, attacks and drops.` }}
+	headings={headings}
+>
+	{note?.data.summary && <p>{note.data.summary}</p>}
+
+	<h2 id="stats">Stats</h2>
+	<table class="stats">
+		<tbody>{stats.map(([name, value]) => <tr><th scope="row">{name}</th><td>{value}</td></tr>)}</tbody>
+	</table>
+
+	{m.attacks.length > 0 && (<>
+		<h2 id="attacks">Attacks</h2>
+		<AbilityTable abilities={m.attacks} />
+		<p class="small">Damage is before your armor, shield and protection. Melee damage is for a monster that has just spawned: its skill rises as it fights.</p>
+	</>)}
+
+	{m.abilities.length > 0 && (<>
+		<h2 id="abilities">Abilities</h2>
+		<AbilityTable abilities={m.abilities} self />
+	</>)}
+
+	{(m.summons.length > 0 || m.summonedBy.length > 0) && (<>
+		<h2 id="summons">Summons</h2>
+		<ul>
+			{m.summons.map((s) => <li>Summons <Monster name={s.slug} />, up to {Math.min(s.max, m.maxSummons)}, about every {s.every} s.</li>)}
+			{m.summonedBy.map((name) => <li>Summoned by <Monster name={name} />.</li>)}
+		</ul>
+		{m.summons.length > 1 && <p>At most {m.maxSummons} summons in total.</p>}
+	</>)}
+
+	<h2 id="drops">Drops</h2>
+	{m.loot.length > 0 ? (<>
+		<LootTable monster={monster.id} />
+		{m.lootValue > 0 && <p>Average value: <strong>{n(m.lootValue)} gp</strong> per kill, at the best shop prices.</p>}
+		<p class="small">Chances are for loot rate 1. Shops in Rookgaard are not included. Some shops only trade with players who have done a quest.</p>
+	</>) : <p>Drops nothing.</p>}
+
+	<h2 id="behaviour">Behaviour</h2>
+	<ul>{behaviour.map((line) => <li>{line}</li>)}</ul>
+
+	{m.voices.length > 0 && (<>
+		<h2 id="sounds">Sounds</h2>
+		<ul>{m.voices.map((v) => <li>{v.text}{v.yell && ' (yelled)'}</li>)}</ul>
+	</>)}
+
+	{written && (<>
+		<h2 id="notes">Notes</h2>
+		<div class="notes"><written.Content components={{ ...starlight, Monster, LootTable }} /></div>
+	</>)}
+	{import.meta.env.DEV && !written && (
+		<p class="small">No notes yet. Write them in <code>src/content/notes/monsters/{monster.id}.mdx</code>. This line is only shown in dev mode.</p>
+	)}
+</StarlightPage>

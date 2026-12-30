@@ -1,0 +1,54 @@
+{
+ "name": "Wolf",
+ "shownAs": "Wolf",
+ "article": "a wolf",
+ "health": 25,
+ "experience": 18,
+ "speed": 164,
+ "armor": 1,
+ "defense": 4,
+ "race": "blood",
+ "summonMana": 255,
+ "convinceMana": 255,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": true,
+ "pushesItems": false,
+ "pushesCreatures": false,
+ "keepsDistance": null,
+ "fleesAt": 8,
+ "seesInvisible": false,
+ "immunities": [],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 17,
+   "skill": 19,
+   "attack": 12
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [],
+ "loot": [
+  {
+   "id": 2666,
+   "name": "meat",
+   "max": 2,
+   "chance": 50.0,
+   "price": 2,
+   "buyers": [
+    "Humgolf (Kazordoon)"
+   ]
+  },
+  {
+   "id": 3976,
+   "name": "worm",
+   "max": 1,
+   "chance": 10.0
+  }
+ ],
+ "lootValue": 1.5,
+ "summonedBy": []
+}

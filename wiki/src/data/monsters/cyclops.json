@@ -1,0 +1,177 @@
+{
+ "name": "Cyclops",
+ "shownAs": "Cyclops",
+ "article": "a cyclops",
+ "health": 260,
+ "experience": 150,
+ "speed": 190,
+ "armor": 17,
+ "defense": 24,
+ "race": "blood",
+ "summonMana": 490,
+ "convinceMana": 490,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": true,
+ "keepsDistance": null,
+ "fleesAt": null,
+ "seesInvisible": false,
+ "immunities": [],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 89,
+   "skill": 50,
+   "attack": 30
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "Il lorstok human!",
+   "yell": false
+  },
+  {
+   "text": "Toks utat.",
+   "yell": false
+  },
+  {
+   "text": "Human, uh whil dyh!",
+   "yell": false
+  },
+  {
+   "text": "Youh ah trak!",
+   "yell": false
+  },
+  {
+   "text": "Let da mashing begin!",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 10,
+   "chance": 70.0
+  },
+  {
+   "id": 2666,
+   "name": "meat",
+   "max": 1,
+   "chance": 50.0,
+   "price": 2,
+   "buyers": [
+    "Humgolf (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 20,
+   "chance": 40.0
+  },
+  {
+   "id": 2671,
+   "name": "ham",
+   "max": 2,
+   "chance": 20.0,
+   "price": 4,
+   "buyers": [
+    "Humgolf (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2406,
+   "name": "short sword",
+   "max": 1,
+   "chance": 8.0,
+   "price": 10,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Romella (Venore)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)"
+   ]
+  },
+  {
+   "id": 2510,
+   "name": "plate shield",
+   "max": 1,
+   "chance": 2.0,
+   "price": 45,
+   "buyers": [
+    "Azil (Darashia)",
+    "Cornelia (Carlin)",
+    "Kroox (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2513,
+   "name": "battle shield",
+   "max": 1,
+   "chance": 1.5,
+   "price": 95,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Hardek (Thais)",
+    "Memech (Ankrahmun)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)",
+    "Yanni (Venore)"
+   ]
+  },
+  {
+   "id": 2381,
+   "name": "halberd",
+   "max": 1,
+   "chance": 0.7,
+   "price": 400,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Romella (Venore)",
+    "Sam (Thais)",
+    "Turvy (Thais)",
+    "Willard (Edron)"
+   ]
+  },
+  {
+   "id": 2490,
+   "name": "dark helmet",
+   "max": 1,
+   "chance": 0.2,
+   "price": 250,
+   "buyers": [
+    "Alesar (Darashia)"
+   ]
+  },
+  {
+   "id": 2129,
+   "name": "wolf tooth chain",
+   "max": 1,
+   "chance": 0.2
+  },
+  {
+   "id": 2209,
+   "name": "club ring",
+   "max": 1,
+   "chance": 0.1,
+   "price": 100,
+   "buyers": [
+    "Haroun (Darashia)"
+   ]
+  }
+ ],
+ "lootValue": 16.8,
+ "summonedBy": []
+}

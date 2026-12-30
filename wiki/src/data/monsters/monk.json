@@ -1,0 +1,169 @@
+{
+ "name": "Monk",
+ "shownAs": "Monk",
+ "article": "a monk",
+ "health": 240,
+ "experience": 200,
+ "speed": 240,
+ "armor": 25,
+ "defense": 52,
+ "race": "blood",
+ "summonMana": 600,
+ "convinceMana": null,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": true,
+ "keepsDistance": null,
+ "fleesAt": null,
+ "seesInvisible": true,
+ "immunities": [],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 135,
+   "skill": 55,
+   "attack": 42
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "haste",
+   "every": 10,
+   "shape": {
+    "type": "single"
+   },
+   "min": 50,
+   "max": 60,
+   "seconds": 2.0
+  },
+  {
+   "kind": "heal",
+   "every": 6,
+   "shape": {
+    "type": "single"
+   },
+   "min": 30,
+   "max": 50
+  }
+ ],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "I will punish the sinners!",
+   "yell": false
+  },
+  {
+   "text": "A prayer to the almighty one.",
+   "yell": false
+  },
+  {
+   "text": "Repent Heretic!",
+   "yell": true
+  }
+ ],
+ "loot": [
+  {
+   "id": 2689,
+   "name": "bread",
+   "max": 1,
+   "chance": 20.0
+  },
+  {
+   "id": 1949,
+   "name": "scroll",
+   "max": 1,
+   "chance": 20.0
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 18,
+   "chance": 15.0
+  },
+  {
+   "id": 1987,
+   "name": "bag",
+   "max": 1,
+   "chance": 13.0
+  },
+  {
+   "id": 2401,
+   "name": "staff",
+   "max": 1,
+   "chance": 11.0,
+   "price": 1,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  },
+  {
+   "id": 2044,
+   "name": "lamp",
+   "max": 1,
+   "chance": 10.0
+  },
+  {
+   "id": 2015,
+   "name": "brown flask",
+   "max": 1,
+   "chance": 9.0
+  },
+  {
+   "id": 2642,
+   "name": "sandals",
+   "max": 1,
+   "chance": 8.0
+  },
+  {
+   "id": 2467,
+   "name": "leather armor",
+   "max": 1,
+   "chance": 5.5,
+   "price": 12,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)",
+    "Yanni (Venore)"
+   ]
+  },
+  {
+   "id": 2177,
+   "name": "life crystal",
+   "max": 1,
+   "chance": 1.0,
+   "price": 85,
+   "buyers": [
+    "Alexander (Edron)"
+   ]
+  },
+  {
+   "id": 2193,
+   "name": "ankh",
+   "max": 1,
+   "chance": 0.1,
+   "price": 100,
+   "buyers": [
+    "Yaman (Darashia)"
+   ]
+  },
+  {
+   "id": 2166,
+   "name": "power ring",
+   "max": 1,
+   "chance": 0.1,
+   "price": 50,
+   "buyers": [
+    "Haroun (Darashia)"
+   ]
+  }
+ ],
+ "lootValue": 3.2,
+ "summonedBy": []
+}

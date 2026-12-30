@@ -1,0 +1,232 @@
+{
+ "name": "Behemoth",
+ "shownAs": "Behemoth",
+ "article": "a behemoth",
+ "health": 4000,
+ "experience": 2500,
+ "speed": 340,
+ "armor": 50,
+ "defense": 65,
+ "race": "blood",
+ "summonMana": null,
+ "convinceMana": null,
+ "hostile": true,
+ "illusionable": false,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": true,
+ "keepsDistance": null,
+ "fleesAt": null,
+ "seesInvisible": true,
+ "immunities": [
+  "fire",
+  "energy",
+  "poison",
+  "paralysis",
+  "outfit change"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 445,
+   "skill": 110,
+   "attack": 75
+  },
+  {
+   "kind": "damage",
+   "every": 7,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 125,
+   "max": 185,
+   "element": "physical"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "haste",
+   "every": 15,
+   "shape": {
+    "type": "single"
+   },
+   "min": 40,
+   "max": 50,
+   "seconds": 8.0
+  }
+ ],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "You're so little!",
+   "yell": false
+  },
+  {
+   "text": "Human flesh - delicious!",
+   "yell": false
+  },
+  {
+   "text": "Crush the intruders!",
+   "yell": true
+  }
+ ],
+ "loot": [
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 60,
+   "chance": 70.0
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 80,
+   "chance": 50.0
+  },
+  {
+   "id": 2666,
+   "name": "meat",
+   "max": 6,
+   "chance": 40.0,
+   "price": 2,
+   "buyers": [
+    "Humgolf (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2416,
+   "name": "crowbar",
+   "max": 1,
+   "chance": 15.0,
+   "price": 50,
+   "buyers": [
+    "Beatrice (Edron)"
+   ]
+  },
+  {
+   "id": 2023,
+   "name": "amphora",
+   "max": 1,
+   "chance": 11.0
+  },
+  {
+   "id": 2387,
+   "name": "double axe",
+   "max": 1,
+   "chance": 10.0,
+   "price": 260,
+   "buyers": [
+    "Habdel (Darashia)",
+    "Rowenna (Carlin)",
+    "Uzgod (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2231,
+   "name": "big bone",
+   "max": 1,
+   "chance": 7.0
+  },
+  {
+   "id": 2553,
+   "name": "pick",
+   "max": 1,
+   "chance": 6.0,
+   "price": 15,
+   "buyers": [
+    "Beatrice (Edron)"
+   ]
+  },
+  {
+   "id": 2150,
+   "name": "small amethyst",
+   "max": 2,
+   "chance": 4.0,
+   "price": 200,
+   "buyers": [
+    "Briasol (Ab'Dendriel)",
+    "Gail (Port Hope)",
+    "Hanna (Thais)",
+    "Ishina (Darashia)",
+    "Iwan (Edron)",
+    "Odemara (Venore)",
+    "Tesha (Ankrahmun)",
+    "Tezila (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2377,
+   "name": "two handed sword",
+   "max": 1,
+   "chance": 4.0,
+   "price": 450,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Romella (Venore)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)"
+   ]
+  },
+  {
+   "id": 2489,
+   "name": "dark armor",
+   "max": 1,
+   "chance": 3.0,
+   "price": 400,
+   "buyers": [
+    "Alesar (Darashia)"
+   ]
+  },
+  {
+   "id": 2463,
+   "name": "plate armor",
+   "max": 1,
+   "chance": 2.0,
+   "price": 400,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)",
+    "Yanni (Venore)"
+   ]
+  },
+  {
+   "id": 2393,
+   "name": "giant sword",
+   "max": 1,
+   "chance": 1.0,
+   "price": 17000,
+   "buyers": [
+    "Alesar (Darashia)"
+   ]
+  },
+  {
+   "id": 2174,
+   "name": "strange symbol",
+   "max": 1,
+   "chance": 0.8
+  },
+  {
+   "id": 2645,
+   "name": "steel boots",
+   "max": 1,
+   "chance": 0.4
+  },
+  {
+   "id": 2125,
+   "name": "crystal necklace",
+   "max": 1,
+   "chance": 0.3
+  }
+ ],
+ "lootValue": 299.0,
+ "summonedBy": []
+}

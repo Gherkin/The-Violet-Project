@@ -1,0 +1,167 @@
+{
+ "name": "Grorlam",
+ "shownAs": "Grorlam",
+ "article": "a grorlam",
+ "health": 2700,
+ "experience": 1600,
+ "speed": 280,
+ "armor": 55,
+ "defense": 35,
+ "race": "undead",
+ "summonMana": null,
+ "convinceMana": null,
+ "hostile": true,
+ "illusionable": false,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": true,
+ "keepsDistance": null,
+ "fleesAt": null,
+ "seesInvisible": false,
+ "immunities": [
+  "fire",
+  "poison",
+  "paralysis",
+  "outfit change"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 252,
+   "skill": 75,
+   "attack": 60
+  },
+  {
+   "kind": "damage",
+   "every": 7,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 150,
+   "max": 200,
+   "element": "physical"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "haste",
+   "every": 18,
+   "shape": {
+    "type": "single"
+   },
+   "min": 90,
+   "max": 100,
+   "seconds": 6.0
+  },
+  {
+   "kind": "heal",
+   "every": 4,
+   "shape": {
+    "type": "single"
+   },
+   "min": 100,
+   "max": 150
+  }
+ ],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [],
+ "loot": [
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 15,
+   "chance": 16.0
+  },
+  {
+   "id": 1294,
+   "name": "small stone",
+   "max": 4,
+   "chance": 13.0
+  },
+  {
+   "id": 2509,
+   "name": "steel shield",
+   "max": 1,
+   "chance": 7.0,
+   "price": 80,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)",
+    "Yanni (Venore)"
+   ]
+  },
+  {
+   "id": 2150,
+   "name": "small amethyst",
+   "max": 2,
+   "chance": 6.5,
+   "price": 200,
+   "buyers": [
+    "Briasol (Ab'Dendriel)",
+    "Gail (Port Hope)",
+    "Hanna (Thais)",
+    "Ishina (Darashia)",
+    "Iwan (Edron)",
+    "Odemara (Venore)",
+    "Tesha (Ankrahmun)",
+    "Tezila (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2553,
+   "name": "pick",
+   "max": 1,
+   "chance": 6.0,
+   "price": 15,
+   "buyers": [
+    "Beatrice (Edron)"
+   ]
+  },
+  {
+   "id": 2166,
+   "name": "power ring",
+   "max": 1,
+   "chance": 5.5,
+   "price": 50,
+   "buyers": [
+    "Haroun (Darashia)"
+   ]
+  },
+  {
+   "id": 2483,
+   "name": "scale armor",
+   "max": 1,
+   "chance": 5.0,
+   "price": 75,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  },
+  {
+   "id": 2156,
+   "name": "red gem",
+   "max": 1,
+   "chance": 0.5
+  },
+  {
+   "id": 2645,
+   "name": "steel boots",
+   "max": 1,
+   "chance": 0.5
+  },
+  {
+   "id": 2124,
+   "name": "crystal ring",
+   "max": 1,
+   "chance": 0.2
+  }
+ ],
+ "lootValue": 33.8,
+ "summonedBy": []
+}

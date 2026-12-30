@@ -1,0 +1,173 @@
+{
+ "name": "Blue Djinn",
+ "shownAs": "Blue Djinn",
+ "article": "a blue djinn",
+ "health": 330,
+ "experience": 190,
+ "speed": 220,
+ "armor": 20,
+ "defense": 30,
+ "race": "blood",
+ "summonMana": null,
+ "convinceMana": null,
+ "hostile": true,
+ "illusionable": false,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": false,
+ "keepsDistance": null,
+ "fleesAt": null,
+ "seesInvisible": true,
+ "immunities": [
+  "fire",
+  "energy",
+  "poison",
+  "life drain",
+  "paralysis",
+  "outfit change"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 89,
+   "skill": 50,
+   "attack": 30
+  },
+  {
+   "kind": "outfit",
+   "every": 6,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "into": "Rabbit",
+   "seconds": 20.0
+  },
+  {
+   "kind": "drunk",
+   "every": 5,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "seconds": 30.0
+  },
+  {
+   "kind": "damage",
+   "every": 4,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 55,
+   "max": 105,
+   "element": "life drain"
+  },
+  {
+   "kind": "condition",
+   "every": 3,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "element": "energy",
+   "min": 25,
+   "max": 75
+  },
+  {
+   "kind": "damage",
+   "every": 2,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 45,
+   "max": 75,
+   "element": "fire"
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "Simsalabim",
+   "yell": false
+  },
+  {
+   "text": "Feel the power of my magic, tiny mortal!",
+   "yell": false
+  },
+  {
+   "text": "Be careful what you wish for.",
+   "yell": false
+  },
+  {
+   "text": "Wishes can come true.",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 50,
+   "chance": 70.0
+  },
+  {
+   "id": 2684,
+   "name": "carrot",
+   "max": 1,
+   "chance": 25.0
+  },
+  {
+   "id": 2063,
+   "name": "small oil lamp",
+   "max": 1,
+   "chance": 7.5
+  },
+  {
+   "id": 1978,
+   "name": "book",
+   "max": 1,
+   "chance": 2.5
+  },
+  {
+   "id": 2146,
+   "name": "small sapphire",
+   "max": 4,
+   "chance": 2.5,
+   "price": 250,
+   "buyers": [
+    "Briasol (Ab'Dendriel)",
+    "Gail (Port Hope)",
+    "Hanna (Thais)",
+    "Ishina (Darashia)",
+    "Iwan (Edron)",
+    "Odemara (Venore)",
+    "Tesha (Ankrahmun)",
+    "Tezila (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2745,
+   "name": "blue rose",
+   "max": 1,
+   "chance": 0.5
+  },
+  {
+   "id": 2663,
+   "name": "mystic turban",
+   "max": 1,
+   "chance": 0.1,
+   "price": 150,
+   "buyers": [
+    "Alesar (Darashia)"
+   ]
+  }
+ ],
+ "lootValue": 33.6,
+ "summonedBy": [
+  "Marid"
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "name": "Poison Spider",
+ "shownAs": "Poison Spider",
+ "article": "a poison spider",
+ "health": 26,
+ "experience": 22,
+ "speed": 160,
+ "armor": 2,
+ "defense": 6,
+ "race": "venom",
+ "summonMana": 270,
+ "convinceMana": 270,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": true,
+ "pushesItems": false,
+ "pushesCreatures": false,
+ "keepsDistance": null,
+ "fleesAt": 6,
+ "seesInvisible": false,
+ "immunities": [
+  "poison"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 20,
+   "skill": 25,
+   "attack": 12,
+   "poison": [
+    15,
+    30
+   ]
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [],
+ "loot": [
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 4,
+   "chance": 25.0
+  }
+ ],
+ "lootValue": 0.6,
+ "summonedBy": [
+  "Giant Spider"
+ ]
+}

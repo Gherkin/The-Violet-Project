@@ -1,0 +1,154 @@
+{
+ "name": "Dworc Venomsniper",
+ "shownAs": "Dworc Venomsniper",
+ "article": "a dworc venomsniper",
+ "health": 80,
+ "experience": 30,
+ "speed": 152,
+ "armor": 3,
+ "defense": 15,
+ "race": "blood",
+ "summonMana": null,
+ "convinceMana": 300,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": true,
+ "pushesItems": false,
+ "pushesCreatures": false,
+ "keepsDistance": 4,
+ "fleesAt": 15,
+ "seesInvisible": false,
+ "immunities": [
+  "poison"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 14,
+   "skill": 20,
+   "attack": 10
+  },
+  {
+   "kind": "condition",
+   "every": 4,
+   "shape": {
+    "type": "single"
+   },
+   "range": 5,
+   "element": "poison",
+   "min": 6,
+   "max": 20
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "Grak brrretz!",
+   "yell": false
+  },
+  {
+   "text": "Grow truk grrrrr.",
+   "yell": false
+  },
+  {
+   "text": "Prek tars, dekklep zurk.",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 10,
+   "chance": 80.0
+  },
+  {
+   "id": 2467,
+   "name": "leather armor",
+   "max": 1,
+   "chance": 10.0,
+   "price": 12,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)",
+    "Yanni (Venore)"
+   ]
+  },
+  {
+   "id": 2410,
+   "name": "throwing knife",
+   "max": 2,
+   "chance": 8.0,
+   "price": 2,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  },
+  {
+   "id": 2050,
+   "name": "torch",
+   "max": 1,
+   "chance": 5.5
+  },
+  {
+   "id": 2545,
+   "name": "poison arrow",
+   "max": 3,
+   "chance": 5.0
+  },
+  {
+   "id": 2411,
+   "name": "poison dagger",
+   "max": 1,
+   "chance": 1.5,
+   "price": 50,
+   "buyers": [
+    "Alesar (Darashia)"
+   ]
+  },
+  {
+   "id": 2229,
+   "name": "skull",
+   "max": 2,
+   "chance": 1.0
+  },
+  {
+   "id": 3967,
+   "name": "tribal mask",
+   "max": 1,
+   "chance": 0.5,
+   "price": 250,
+   "buyers": [
+    "Brengus (Port Hope)"
+   ]
+  },
+  {
+   "id": 3983,
+   "name": "bast skirt",
+   "max": 1,
+   "chance": 0.1,
+   "price": 750,
+   "buyers": [
+    "Brengus (Port Hope)"
+   ]
+  },
+  {
+   "id": 2172,
+   "name": "bronze amulet",
+   "max": 1,
+   "chance": 0.1,
+   "price": 50,
+   "buyers": [
+    "Haroun (Darashia)"
+   ]
+  }
+ ],
+ "lootValue": 8.7,
+ "summonedBy": []
+}

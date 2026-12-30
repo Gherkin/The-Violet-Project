@@ -1,0 +1,7 @@
+---
+// A link to a monster page: <Monster name="dragon lord" />
+import { findMonster } from '../lib/monsters';
+const { name } = Astro.props as { name: string };
+const monster = findMonster(name);
+---
+<a href={`/monsters/${monster.id}/`}>{monster.data.name}</a>

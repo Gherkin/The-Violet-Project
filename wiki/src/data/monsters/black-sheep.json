@@ -1,0 +1,46 @@
+{
+ "name": "Black Sheep",
+ "shownAs": "Black Sheep",
+ "article": "a black sheep",
+ "health": 20,
+ "experience": 0,
+ "speed": 116,
+ "armor": 1,
+ "defense": 2,
+ "race": "blood",
+ "summonMana": 250,
+ "convinceMana": 250,
+ "hostile": false,
+ "illusionable": true,
+ "pushable": true,
+ "pushesItems": false,
+ "pushesCreatures": false,
+ "keepsDistance": null,
+ "fleesAt": 20,
+ "seesInvisible": false,
+ "immunities": [],
+ "attacks": [],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "Maeh",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2666,
+   "name": "meat",
+   "max": 4,
+   "chance": 70.0,
+   "price": 2,
+   "buyers": [
+    "Humgolf (Kazordoon)"
+   ]
+  }
+ ],
+ "lootValue": 3.5,
+ "summonedBy": []
+}

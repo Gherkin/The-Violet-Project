@@ -1,0 +1,66 @@
+{
+ "name": "Skunk",
+ "shownAs": "Skunk",
+ "article": "a skunk",
+ "health": 20,
+ "experience": 3,
+ "speed": 136,
+ "armor": 1,
+ "defense": 5,
+ "race": "blood",
+ "summonMana": 200,
+ "convinceMana": 200,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": true,
+ "pushesItems": false,
+ "pushesCreatures": false,
+ "keepsDistance": null,
+ "fleesAt": 8,
+ "seesInvisible": false,
+ "immunities": [],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 4,
+   "skill": 15,
+   "attack": 4
+  },
+  {
+   "kind": "damage",
+   "every": 60,
+   "shape": {
+    "type": "ball",
+    "size": 1
+   },
+   "range": 1,
+   "min": 1,
+   "max": 3,
+   "element": "poison"
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [],
+ "loot": [
+  {
+   "id": 3976,
+   "name": "worm",
+   "max": 1,
+   "chance": 5.0
+  },
+  {
+   "id": 2666,
+   "name": "meat",
+   "max": 2,
+   "chance": 1.0,
+   "price": 2,
+   "buyers": [
+    "Humgolf (Kazordoon)"
+   ]
+  }
+ ],
+ "lootValue": 0.0,
+ "summonedBy": []
+}

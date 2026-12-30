@@ -1,0 +1,131 @@
+{
+ "name": "Sibang",
+ "shownAs": "Sibang",
+ "article": "a sibang",
+ "health": 225,
+ "experience": 100,
+ "speed": 214,
+ "armor": 15,
+ "defense": 32,
+ "race": "blood",
+ "summonMana": null,
+ "convinceMana": null,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": false,
+ "keepsDistance": 4,
+ "fleesAt": null,
+ "seesInvisible": true,
+ "immunities": [],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 42,
+   "skill": 33,
+   "attack": 20
+  },
+  {
+   "kind": "damage",
+   "every": 4,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 35,
+   "max": 55,
+   "element": "physical"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "haste",
+   "every": 9,
+   "shape": {
+    "type": "single"
+   },
+   "min": 70,
+   "max": 80,
+   "seconds": 3.0
+  }
+ ],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "Eeeeek! Eeeeek",
+   "yell": false
+  },
+  {
+   "text": "Huh! Huh! Huh!",
+   "yell": false
+  },
+  {
+   "text": "Ahhuuaaa!",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 25,
+   "chance": 80.0
+  },
+  {
+   "id": 2676,
+   "name": "banana",
+   "max": 2,
+   "chance": 30.0
+  },
+  {
+   "id": 1294,
+   "name": "small stone",
+   "max": 3,
+   "chance": 30.0
+  },
+  {
+   "id": 2678,
+   "name": "coconut",
+   "max": 5,
+   "chance": 20.0
+  },
+  {
+   "id": 2675,
+   "name": "orange",
+   "max": 5,
+   "chance": 20.0
+  },
+  {
+   "id": 2682,
+   "name": "melon",
+   "max": 1,
+   "chance": 10.0
+  },
+  {
+   "id": 2676,
+   "name": "banana",
+   "max": 10,
+   "chance": 5.0
+  },
+  {
+   "id": 2458,
+   "name": "chain helmet",
+   "max": 1,
+   "chance": 4.0,
+   "price": 17,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)",
+    "Yanni (Venore)"
+   ]
+  }
+ ],
+ "lootValue": 11.1,
+ "summonedBy": []
+}

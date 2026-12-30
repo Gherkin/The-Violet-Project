@@ -1,0 +1,141 @@
+{
+ "name": "Orc Warrior",
+ "shownAs": "Orc Warrior",
+ "article": "an orc warrior",
+ "health": 125,
+ "experience": 50,
+ "speed": 190,
+ "armor": 8,
+ "defense": 14,
+ "race": "blood",
+ "summonMana": 360,
+ "convinceMana": 360,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": true,
+ "pushesItems": false,
+ "pushesCreatures": false,
+ "keepsDistance": null,
+ "fleesAt": 10,
+ "seesInvisible": false,
+ "immunities": [],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 48,
+   "skill": 42,
+   "attack": 19
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "Grow truk grrrr.",
+   "yell": false
+  },
+  {
+   "text": "Trak grrrr brik.",
+   "yell": false
+  },
+  {
+   "text": "Alk!",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 15,
+   "chance": 65.0
+  },
+  {
+   "id": 2385,
+   "name": "sabre",
+   "max": 1,
+   "chance": 50.0,
+   "price": 12,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Romella (Venore)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)"
+   ]
+  },
+  {
+   "id": 2512,
+   "name": "wooden shield",
+   "max": 1,
+   "chance": 18.0,
+   "price": 5,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)",
+    "Yanni (Venore)"
+   ]
+  },
+  {
+   "id": 2666,
+   "name": "meat",
+   "max": 1,
+   "chance": 15.0,
+   "price": 2,
+   "buyers": [
+    "Humgolf (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2464,
+   "name": "chain armor",
+   "max": 1,
+   "chance": 7.5,
+   "price": 70,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)",
+    "Yanni (Venore)"
+   ]
+  },
+  {
+   "id": 2007,
+   "name": "bottle",
+   "max": 1,
+   "chance": 7.0
+  },
+  {
+   "id": 2530,
+   "name": "copper shield",
+   "max": 1,
+   "chance": 0.5,
+   "price": 10,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  },
+  {
+   "id": 2411,
+   "name": "poison dagger",
+   "max": 1,
+   "chance": 0.1,
+   "price": 50,
+   "buyers": [
+    "Alesar (Darashia)"
+   ]
+  }
+ ],
+ "lootValue": 17.8,
+ "summonedBy": []
+}

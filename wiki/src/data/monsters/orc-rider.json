@@ -1,0 +1,157 @@
+{
+ "name": "Orc Rider",
+ "shownAs": "Orc Rider",
+ "article": "an orc rider",
+ "health": 180,
+ "experience": 110,
+ "speed": 260,
+ "armor": 9,
+ "defense": 20,
+ "race": "blood",
+ "summonMana": null,
+ "convinceMana": 490,
+ "hostile": true,
+ "illusionable": false,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": true,
+ "keepsDistance": null,
+ "fleesAt": null,
+ "seesInvisible": false,
+ "immunities": [
+  "outfit change"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 117,
+   "skill": 48,
+   "attack": 41
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "haste",
+   "every": 15,
+   "shape": {
+    "type": "single"
+   },
+   "min": 40,
+   "max": 50,
+   "seconds": 6.0
+  }
+ ],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "Grrrrrrr",
+   "yell": false
+  },
+  {
+   "text": "Orc arga Huummmak!",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 10,
+   "chance": 50.0
+  },
+  {
+   "id": 1988,
+   "name": "backpack",
+   "max": 1,
+   "chance": 30.0
+  },
+  {
+   "id": 2666,
+   "name": "meat",
+   "max": 3,
+   "chance": 30.0,
+   "price": 2,
+   "buyers": [
+    "Humgolf (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2428,
+   "name": "orcish axe",
+   "max": 1,
+   "chance": 15.0,
+   "price": 12,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  },
+  {
+   "id": 2482,
+   "name": "studded helmet",
+   "max": 1,
+   "chance": 15.0,
+   "price": 2,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  },
+  {
+   "id": 2129,
+   "name": "wolf tooth chain",
+   "max": 1,
+   "chance": 10.0
+  },
+  {
+   "id": 2050,
+   "name": "torch",
+   "max": 1,
+   "chance": 8.0
+  },
+  {
+   "id": 2513,
+   "name": "battle shield",
+   "max": 1,
+   "chance": 1.0,
+   "price": 95,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Hardek (Thais)",
+    "Memech (Ankrahmun)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)",
+    "Yanni (Venore)"
+   ]
+  },
+  {
+   "id": 2425,
+   "name": "obsidian lance",
+   "max": 1,
+   "chance": 1.0,
+   "price": 500,
+   "buyers": [
+    "Nah'Bob (Darashia)"
+   ]
+  },
+  {
+   "id": 2483,
+   "name": "scale armor",
+   "max": 1,
+   "chance": 0.6,
+   "price": 75,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 80,
+   "chance": 0.1
+  }
+ ],
+ "lootValue": 12.5,
+ "summonedBy": []
+}

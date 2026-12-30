@@ -1,0 +1,249 @@
+{
+ "name": "Omruc",
+ "shownAs": "Omruc",
+ "article": "a omruc",
+ "health": 4300,
+ "experience": 2950,
+ "speed": 310,
+ "armor": 60,
+ "defense": 65,
+ "race": "undead",
+ "summonMana": null,
+ "convinceMana": null,
+ "hostile": true,
+ "illusionable": false,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": true,
+ "keepsDistance": 4,
+ "fleesAt": null,
+ "seesInvisible": true,
+ "immunities": [
+  "poison",
+  "life drain",
+  "paralysis",
+  "outfit change"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 273,
+   "skill": 75,
+   "attack": 65,
+   "poison": [
+    32,
+    65
+   ]
+  },
+  {
+   "kind": "paralyze",
+   "every": 4,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": -100,
+   "max": -90,
+   "seconds": 50.0
+  },
+  {
+   "kind": "damage",
+   "every": 5,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 200,
+   "max": 400,
+   "element": "physical"
+  },
+  {
+   "kind": "damage",
+   "every": 8,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 50,
+   "max": 450,
+   "element": "fire"
+  },
+  {
+   "kind": "damage",
+   "every": 5,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 200,
+   "max": 500,
+   "element": "poison"
+  },
+  {
+   "kind": "damage",
+   "every": 20,
+   "shape": {
+    "type": "single"
+   },
+   "range": 1,
+   "min": 50,
+   "max": 350,
+   "element": "life drain"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "invisible",
+   "every": 3,
+   "shape": {
+    "type": "single"
+   },
+   "seconds": 20.0
+  },
+  {
+   "kind": "heal",
+   "every": 6,
+   "shape": {
+    "type": "single"
+   },
+   "min": 100,
+   "max": 200
+  }
+ ],
+ "maxSummons": 4,
+ "summons": [
+  {
+   "name": "Stalker",
+   "max": 4,
+   "every": 8,
+   "slug": "stalker"
+  }
+ ],
+ "voices": [
+  {
+   "text": "Psssst, I am over chhhere.",
+   "yell": false
+  },
+  {
+   "text": "Now chhhou shhhee me ... Now chhhou don't.",
+   "yell": false
+  },
+  {
+   "text": "Chhhhou are marked ashhh my prey.",
+   "yell": false
+  },
+  {
+   "text": "Catchhhh me if chhhou can.",
+   "yell": false
+  },
+  {
+   "text": "Bullshhheye.",
+   "yell": false
+  },
+  {
+   "text": "Die!",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2352,
+   "name": "crystal arrow",
+   "max": 1,
+   "chance": 100.0
+  },
+  {
+   "id": 2674,
+   "name": "red apple",
+   "max": 2,
+   "chance": 80.0
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 80,
+   "chance": 70.0
+  },
+  {
+   "id": 2545,
+   "name": "poison arrow",
+   "max": 20,
+   "chance": 60.0
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 85,
+   "chance": 50.0
+  },
+  {
+   "id": 2546,
+   "name": "burst arrow",
+   "max": 15,
+   "chance": 40.0
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 95,
+   "chance": 35.0
+  },
+  {
+   "id": 2544,
+   "name": "arrow",
+   "max": 25,
+   "chance": 20.0
+  },
+  {
+   "id": 2547,
+   "name": "power bolt",
+   "max": 5,
+   "chance": 10.0
+  },
+  {
+   "id": 2145,
+   "name": "small diamond",
+   "max": 3,
+   "chance": 10.0,
+   "price": 300,
+   "buyers": [
+    "Briasol (Ab'Dendriel)",
+    "Gail (Port Hope)",
+    "Hanna (Thais)",
+    "Ishina (Darashia)",
+    "Iwan (Edron)",
+    "Odemara (Venore)",
+    "Tesha (Ankrahmun)",
+    "Tezila (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2165,
+   "name": "stealth ring",
+   "max": 1,
+   "chance": 5.0,
+   "price": 200,
+   "buyers": [
+    "Haroun (Darashia)"
+   ]
+  },
+  {
+   "id": 2154,
+   "name": "yellow gem",
+   "max": 1,
+   "chance": 1.0
+  },
+  {
+   "id": 2195,
+   "name": "boots of haste",
+   "max": 1,
+   "chance": 0.1,
+   "price": 30000,
+   "buyers": [
+    "Nah'Bob (Darashia)"
+   ]
+  }
+ ],
+ "lootValue": 167.0,
+ "summonedBy": []
+}

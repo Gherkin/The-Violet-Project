@@ -1,0 +1,237 @@
+{
+ "name": "Hydra",
+ "shownAs": "Hydra",
+ "article": "a hydra",
+ "health": 2250,
+ "experience": 2100,
+ "speed": 200,
+ "armor": 27,
+ "defense": 45,
+ "race": "blood",
+ "summonMana": null,
+ "convinceMana": null,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": true,
+ "keepsDistance": null,
+ "fleesAt": 300,
+ "seesInvisible": true,
+ "immunities": [
+  "poison",
+  "life drain",
+  "paralysis"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 224,
+   "skill": 71,
+   "attack": 56
+  },
+  {
+   "kind": "damage",
+   "every": 9,
+   "shape": {
+    "type": "wave",
+    "size": 8
+   },
+   "min": 60,
+   "max": 300,
+   "element": "poison"
+  },
+  {
+   "kind": "damage",
+   "every": 7,
+   "shape": {
+    "type": "wave",
+    "size": 8
+   },
+   "min": 100,
+   "max": 200,
+   "element": "physical"
+  },
+  {
+   "kind": "paralyze",
+   "every": 6,
+   "shape": {
+    "type": "ball",
+    "size": 4
+   },
+   "range": 7,
+   "min": -100,
+   "max": -40,
+   "seconds": 15.0
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "heal",
+   "every": 3,
+   "shape": {
+    "type": "single"
+   },
+   "min": 200,
+   "max": 400
+  }
+ ],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "FCHHHHH",
+   "yell": true
+  },
+  {
+   "text": "HISSSS",
+   "yell": true
+  }
+ ],
+ "loot": [
+  {
+   "id": 2666,
+   "name": "meat",
+   "max": 4,
+   "chance": 90.0,
+   "price": 2,
+   "buyers": [
+    "Humgolf (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 100,
+   "chance": 80.0
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 100,
+   "chance": 60.0
+  },
+  {
+   "id": 2671,
+   "name": "ham",
+   "max": 3,
+   "chance": 60.0,
+   "price": 4,
+   "buyers": [
+    "Humgolf (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 50,
+   "chance": 40.0
+  },
+  {
+   "id": 2146,
+   "name": "small sapphire",
+   "max": 1,
+   "chance": 5.0,
+   "price": 250,
+   "buyers": [
+    "Briasol (Ab'Dendriel)",
+    "Gail (Port Hope)",
+    "Hanna (Thais)",
+    "Ishina (Darashia)",
+    "Iwan (Edron)",
+    "Odemara (Venore)",
+    "Tesha (Ankrahmun)",
+    "Tezila (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2214,
+   "name": "ring of healing",
+   "max": 1,
+   "chance": 1.2,
+   "price": 100,
+   "buyers": [
+    "Yaman (Darashia)"
+   ]
+  },
+  {
+   "id": 2476,
+   "name": "knight armor",
+   "max": 1,
+   "chance": 1.0,
+   "price": 5000,
+   "buyers": [
+    "Alesar (Darashia)"
+   ]
+  },
+  {
+   "id": 2475,
+   "name": "warrior helmet",
+   "max": 1,
+   "chance": 1.0,
+   "price": 5000,
+   "buyers": [
+    "Alesar (Darashia)"
+   ]
+  },
+  {
+   "id": 4850,
+   "name": "hydra egg",
+   "max": 1,
+   "chance": 0.9,
+   "price": 500,
+   "buyers": [
+    "Angus (Port Hope)",
+    "Mortimer (Carlin)"
+   ]
+  },
+  {
+   "id": 2197,
+   "name": "stone skin amulet",
+   "max": 1,
+   "chance": 0.8,
+   "price": 500,
+   "buyers": [
+    "Haroun (Darashia)"
+   ]
+  },
+  {
+   "id": 2177,
+   "name": "life crystal",
+   "max": 1,
+   "chance": 0.6,
+   "price": 85,
+   "buyers": [
+    "Alexander (Edron)"
+   ]
+  },
+  {
+   "id": 2498,
+   "name": "royal helmet",
+   "max": 1,
+   "chance": 0.2,
+   "price": 30000,
+   "buyers": [
+    "Nah'Bob (Darashia)"
+   ]
+  },
+  {
+   "id": 2195,
+   "name": "boots of haste",
+   "max": 1,
+   "chance": 0.1,
+   "price": 30000,
+   "buyers": [
+    "Nah'Bob (Darashia)"
+   ]
+  },
+  {
+   "id": 2536,
+   "name": "medusa shield",
+   "max": 1,
+   "chance": 0.1
+  }
+ ],
+ "lootValue": 303.6,
+ "summonedBy": []
+}

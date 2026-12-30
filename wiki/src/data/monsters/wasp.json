@@ -1,0 +1,48 @@
+{
+ "name": "Wasp",
+ "shownAs": "Wasp",
+ "article": "a wasp",
+ "health": 35,
+ "experience": 24,
+ "speed": 320,
+ "armor": 4,
+ "defense": 8,
+ "race": "venom",
+ "summonMana": 280,
+ "convinceMana": 280,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": true,
+ "pushesItems": false,
+ "pushesCreatures": false,
+ "keepsDistance": null,
+ "fleesAt": null,
+ "seesInvisible": false,
+ "immunities": [
+  "poison"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 19,
+   "skill": 23,
+   "attack": 12,
+   "poison": [
+    12,
+    25
+   ]
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "Bsssssss",
+   "yell": false
+  }
+ ],
+ "loot": [],
+ "lootValue": 0,
+ "summonedBy": []
+}

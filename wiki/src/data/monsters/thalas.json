@@ -1,0 +1,238 @@
+{
+ "name": "Thalas",
+ "shownAs": "Thalas",
+ "article": "a thalas",
+ "health": 4100,
+ "experience": 2950,
+ "speed": 260,
+ "armor": 40,
+ "defense": 60,
+ "race": "undead",
+ "summonMana": null,
+ "convinceMana": null,
+ "hostile": true,
+ "illusionable": false,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": true,
+ "keepsDistance": null,
+ "fleesAt": null,
+ "seesInvisible": true,
+ "immunities": [
+  "poison",
+  "life drain",
+  "paralysis",
+  "outfit change"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 386,
+   "skill": 110,
+   "attack": 65,
+   "poison": [
+    350,
+    700
+   ]
+  },
+  {
+   "kind": "damage",
+   "every": 6,
+   "shape": {
+    "type": "wave",
+    "size": 8
+   },
+   "min": 250,
+   "max": 550,
+   "element": "poison"
+  },
+  {
+   "kind": "paralyze",
+   "every": 7,
+   "shape": {
+    "type": "around",
+    "size": 5
+   },
+   "min": -100,
+   "max": -60,
+   "seconds": 12.0
+  },
+  {
+   "kind": "condition",
+   "every": 7,
+   "shape": {
+    "type": "around",
+    "size": 5
+   },
+   "element": "poison",
+   "min": 150,
+   "max": 550
+  },
+  {
+   "kind": "paralyze",
+   "every": 17,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": -100,
+   "max": -90,
+   "seconds": 50.0
+  },
+  {
+   "kind": "damage",
+   "every": 4,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 300,
+   "max": 650,
+   "element": "poison"
+  },
+  {
+   "kind": "damage",
+   "every": 16,
+   "shape": {
+    "type": "single"
+   },
+   "range": 1,
+   "min": 400,
+   "max": 900,
+   "element": "life drain"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "heal",
+   "every": 5,
+   "shape": {
+    "type": "single"
+   },
+   "min": 150,
+   "max": 450
+  }
+ ],
+ "maxSummons": 8,
+ "summons": [
+  {
+   "name": "Slime",
+   "max": 8,
+   "every": 13,
+   "slug": "slime"
+  }
+ ],
+ "voices": [
+  {
+   "text": "You will become a feast for my maggots.",
+   "yell": false
+  },
+  {
+   "text": "Death and decay!",
+   "yell": false
+  },
+  {
+   "text": "Death awaits you.",
+   "yell": false
+  },
+  {
+   "text": "Your precious life will be wasted.",
+   "yell": false
+  },
+  {
+   "text": "Green is my favourite color.",
+   "yell": false
+  },
+  {
+   "text": "Flesssh to dussst!",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2351,
+   "name": "cobrafang dagger",
+   "max": 1,
+   "chance": 100.0
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 80,
+   "chance": 70.0
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 85,
+   "chance": 50.0
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 95,
+   "chance": 35.0
+  },
+  {
+   "id": 2411,
+   "name": "poison dagger",
+   "max": 1,
+   "chance": 20.0,
+   "price": 50,
+   "buyers": [
+    "Alesar (Darashia)"
+   ]
+  },
+  {
+   "id": 2149,
+   "name": "small emerald",
+   "max": 3,
+   "chance": 10.0,
+   "price": 250,
+   "buyers": [
+    "Briasol (Ab'Dendriel)",
+    "Gail (Port Hope)",
+    "Hanna (Thais)",
+    "Ishina (Darashia)",
+    "Iwan (Edron)",
+    "Odemara (Venore)",
+    "Tesha (Ankrahmun)",
+    "Tezila (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2169,
+   "name": "time ring",
+   "max": 1,
+   "chance": 5.0,
+   "price": 100,
+   "buyers": [
+    "Yaman (Darashia)"
+   ]
+  },
+  {
+   "id": 2409,
+   "name": "serpent sword",
+   "max": 1,
+   "chance": 2.0,
+   "price": 900,
+   "buyers": [
+    "Alesar (Darashia)"
+   ]
+  },
+  {
+   "id": 2451,
+   "name": "djinn blade",
+   "max": 1,
+   "chance": 1.5
+  },
+  {
+   "id": 2155,
+   "name": "green gem",
+   "max": 1,
+   "chance": 1.0
+  }
+ ],
+ "lootValue": 149.7,
+ "summonedBy": []
+}

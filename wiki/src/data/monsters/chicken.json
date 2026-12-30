@@ -1,0 +1,62 @@
+{
+ "name": "Chicken",
+ "shownAs": "Chicken",
+ "article": "a chicken",
+ "health": 15,
+ "experience": 0,
+ "speed": 128,
+ "armor": 1,
+ "defense": 2,
+ "race": "blood",
+ "summonMana": 220,
+ "convinceMana": 220,
+ "hostile": false,
+ "illusionable": true,
+ "pushable": true,
+ "pushesItems": false,
+ "pushesCreatures": false,
+ "keepsDistance": null,
+ "fleesAt": 15,
+ "seesInvisible": false,
+ "immunities": [],
+ "attacks": [],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "Gokgoooook",
+   "yell": false
+  },
+  {
+   "text": "Cluck Cluck",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 3976,
+   "name": "worm",
+   "max": 3,
+   "chance": 30.0
+  },
+  {
+   "id": 2666,
+   "name": "meat",
+   "max": 2,
+   "chance": 2.0,
+   "price": 2,
+   "buyers": [
+    "Humgolf (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2695,
+   "name": "egg",
+   "max": 1,
+   "chance": 1.0
+  }
+ ],
+ "lootValue": 0.1,
+ "summonedBy": []
+}

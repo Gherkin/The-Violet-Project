@@ -1,0 +1,44 @@
+{
+ "name": "Spider",
+ "shownAs": "Spider",
+ "article": "a spider",
+ "health": 20,
+ "experience": 12,
+ "speed": 152,
+ "armor": 2,
+ "defense": 2,
+ "race": "venom",
+ "summonMana": 210,
+ "convinceMana": 210,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": true,
+ "pushesItems": false,
+ "pushesCreatures": false,
+ "keepsDistance": null,
+ "fleesAt": 6,
+ "seesInvisible": false,
+ "immunities": [],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 10,
+   "skill": 19,
+   "attack": 7
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [],
+ "loot": [
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 5,
+   "chance": 35.0
+  }
+ ],
+ "lootValue": 1.1,
+ "summonedBy": []
+}

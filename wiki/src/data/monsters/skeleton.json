@@ -1,0 +1,143 @@
+{
+ "name": "Skeleton",
+ "shownAs": "Skeleton",
+ "article": "a skeleton",
+ "health": 50,
+ "experience": 35,
+ "speed": 154,
+ "armor": 2,
+ "defense": 9,
+ "race": "undead",
+ "summonMana": 300,
+ "convinceMana": 300,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": true,
+ "pushesItems": false,
+ "pushesCreatures": false,
+ "keepsDistance": null,
+ "fleesAt": null,
+ "seesInvisible": false,
+ "immunities": [
+  "poison",
+  "life drain"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 19,
+   "skill": 18,
+   "attack": 14
+  },
+  {
+   "kind": "damage",
+   "every": 12,
+   "shape": {
+    "type": "single"
+   },
+   "range": 1,
+   "min": 7,
+   "max": 13,
+   "element": "life drain"
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [],
+ "loot": [
+  {
+   "id": 2230,
+   "name": "bone",
+   "max": 1,
+   "chance": 50.0
+  },
+  {
+   "id": 2050,
+   "name": "torch",
+   "max": 1,
+   "chance": 50.0
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 10,
+   "chance": 45.0
+  },
+  {
+   "id": 2388,
+   "name": "hatchet",
+   "max": 1,
+   "chance": 25.0,
+   "price": 25,
+   "buyers": [
+    "Timur (Thais)"
+   ]
+  },
+  {
+   "id": 2398,
+   "name": "mace",
+   "max": 1,
+   "chance": 20.0,
+   "price": 30,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Romella (Venore)",
+    "Sam (Thais)",
+    "Timur (Thais)",
+    "Turvy (Thais)",
+    "Willard (Edron)"
+   ]
+  },
+  {
+   "id": 2511,
+   "name": "brass shield",
+   "max": 1,
+   "chance": 12.0,
+   "price": 16,
+   "buyers": [
+    "Azil (Darashia)",
+    "Cornelia (Carlin)",
+    "Hardek (Thais)",
+    "Kroox (Kazordoon)",
+    "Shanar (Ab'Dendriel)"
+   ]
+  },
+  {
+   "id": 2473,
+   "name": "viking helmet",
+   "max": 1,
+   "chance": 8.0,
+   "price": 66,
+   "buyers": [
+    "Azil (Darashia)",
+    "Cornelia (Carlin)",
+    "Hardek (Thais)",
+    "Kroox (Kazordoon)",
+    "Shanar (Ab'Dendriel)",
+    "Timur (Thais)"
+   ]
+  },
+  {
+   "id": 2376,
+   "name": "sword",
+   "max": 1,
+   "chance": 2.0,
+   "price": 25,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Romella (Venore)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)"
+   ]
+  }
+ ],
+ "lootValue": 22.4,
+ "summonedBy": [
+  "Beholder"
+ ]
+}

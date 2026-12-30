@@ -1,0 +1,154 @@
+{
+ "name": "Dworc Fleshhunter",
+ "shownAs": "Dworc Fleshhunter",
+ "article": "a dworc fleshhunter",
+ "health": 85,
+ "experience": 35,
+ "speed": 148,
+ "armor": 3,
+ "defense": 8,
+ "race": "blood",
+ "summonMana": null,
+ "convinceMana": 300,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": true,
+ "pushesItems": false,
+ "pushesCreatures": false,
+ "keepsDistance": null,
+ "fleesAt": 8,
+ "seesInvisible": false,
+ "immunities": [
+  "poison"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 29,
+   "skill": 25,
+   "attack": 17,
+   "poison": [
+    10,
+    20
+   ]
+  },
+  {
+   "kind": "damage",
+   "every": 12,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 5,
+   "max": 15,
+   "element": "physical"
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "Grak brrretz!",
+   "yell": false
+  },
+  {
+   "text": "Grow truk grrrrr.",
+   "yell": false
+  },
+  {
+   "text": "Prek tars, dekklep zurk.",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 10,
+   "chance": 80.0
+  },
+  {
+   "id": 2467,
+   "name": "leather armor",
+   "max": 1,
+   "chance": 11.0,
+   "price": 12,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)",
+    "Yanni (Venore)"
+   ]
+  },
+  {
+   "id": 2568,
+   "name": "cleaver",
+   "max": 1,
+   "chance": 9.0
+  },
+  {
+   "id": 2050,
+   "name": "torch",
+   "max": 1,
+   "chance": 5.5
+  },
+  {
+   "id": 2229,
+   "name": "skull",
+   "max": 3,
+   "chance": 3.0
+  },
+  {
+   "id": 2411,
+   "name": "poison dagger",
+   "max": 1,
+   "chance": 2.0,
+   "price": 50,
+   "buyers": [
+    "Alesar (Darashia)"
+   ]
+  },
+  {
+   "id": 2541,
+   "name": "bone shield",
+   "max": 1,
+   "chance": 1.0
+  },
+  {
+   "id": 3965,
+   "name": "hunting spear",
+   "max": 1,
+   "chance": 0.5,
+   "price": 250,
+   "buyers": [
+    "Brengus (Port Hope)"
+   ]
+  },
+  {
+   "id": 3967,
+   "name": "tribal mask",
+   "max": 1,
+   "chance": 0.5,
+   "price": 250,
+   "buyers": [
+    "Brengus (Port Hope)"
+   ]
+  },
+  {
+   "id": 3964,
+   "name": "ripper lance",
+   "max": 1,
+   "chance": 0.1,
+   "price": 500,
+   "buyers": [
+    "Brengus (Port Hope)"
+   ]
+  }
+ ],
+ "lootValue": 9.7,
+ "summonedBy": []
+}

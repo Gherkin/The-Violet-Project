@@ -1,0 +1,353 @@
+{
+ "name": "Demon",
+ "shownAs": "Demon",
+ "article": "a demon",
+ "health": 8200,
+ "experience": 6000,
+ "speed": 240,
+ "armor": 40,
+ "defense": 65,
+ "race": "fire",
+ "summonMana": null,
+ "convinceMana": null,
+ "hostile": true,
+ "illusionable": false,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": true,
+ "keepsDistance": null,
+ "fleesAt": null,
+ "seesInvisible": true,
+ "immunities": [
+  "fire",
+  "energy",
+  "poison",
+  "life drain",
+  "paralysis",
+  "outfit change"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 514,
+   "skill": 120,
+   "attack": 80
+  },
+  {
+   "kind": "damage",
+   "every": 10,
+   "shape": {
+    "type": "beam",
+    "size": 8
+   },
+   "min": 300,
+   "max": 420,
+   "element": "energy"
+  },
+  {
+   "kind": "field",
+   "every": 7,
+   "shape": {
+    "type": "ball",
+    "size": 1
+   },
+   "range": 7,
+   "element": "fire"
+  },
+  {
+   "kind": "damage",
+   "every": 3,
+   "shape": {
+    "type": "ball",
+    "size": 7
+   },
+   "range": 7,
+   "min": 110,
+   "max": 200,
+   "element": "fire"
+  },
+  {
+   "kind": "damage",
+   "every": 8,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 40,
+   "max": 100,
+   "element": "mana drain"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "heal",
+   "every": 7,
+   "shape": {
+    "type": "single"
+   },
+   "min": 90,
+   "max": 150
+  }
+ ],
+ "maxSummons": 1,
+ "summons": [
+  {
+   "name": "Fire Elemental",
+   "max": 1,
+   "every": 13,
+   "slug": "fire-elemental"
+  }
+ ],
+ "voices": [
+  {
+   "text": "MUHAHAHAHA!",
+   "yell": true
+  },
+  {
+   "text": "I SMELL FEEEEEAAAR!",
+   "yell": true
+  },
+  {
+   "text": "CHAMEK ATH UTHUL ARAK!",
+   "yell": true
+  },
+  {
+   "text": "Your resistance is futile!",
+   "yell": false
+  },
+  {
+   "text": "Your soul will be mine!",
+   "yell": true
+  }
+ ],
+ "loot": [
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 100,
+   "chance": 70.0
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 100,
+   "chance": 60.0
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 100,
+   "chance": 50.0
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 100,
+   "chance": 40.0
+  },
+  {
+   "id": 2387,
+   "name": "double axe",
+   "max": 1,
+   "chance": 20.0,
+   "price": 260,
+   "buyers": [
+    "Habdel (Darashia)",
+    "Rowenna (Carlin)",
+    "Uzgod (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2795,
+   "name": "fire mushroom",
+   "max": 6,
+   "chance": 20.0
+  },
+  {
+   "id": 2149,
+   "name": "small emerald",
+   "max": 1,
+   "chance": 11.0,
+   "price": 250,
+   "buyers": [
+    "Briasol (Ab'Dendriel)",
+    "Gail (Port Hope)",
+    "Hanna (Thais)",
+    "Ishina (Darashia)",
+    "Iwan (Edron)",
+    "Odemara (Venore)",
+    "Tesha (Ankrahmun)",
+    "Tezila (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2432,
+   "name": "fire axe",
+   "max": 1,
+   "chance": 4.0,
+   "price": 8000,
+   "buyers": [
+    "Nah'Bob (Darashia)"
+   ]
+  },
+  {
+   "id": 2151,
+   "name": "talon",
+   "max": 1,
+   "chance": 3.5,
+   "price": 320,
+   "buyers": [
+    "Rachel (Carlin)"
+   ]
+  },
+  {
+   "id": 2176,
+   "name": "orb",
+   "max": 1,
+   "chance": 3.0,
+   "price": 750,
+   "buyers": [
+    "Haroun (Darashia)"
+   ]
+  },
+  {
+   "id": 2393,
+   "name": "giant sword",
+   "max": 1,
+   "chance": 2.0,
+   "price": 17000,
+   "buyers": [
+    "Alesar (Darashia)"
+   ]
+  },
+  {
+   "id": 2418,
+   "name": "golden sickle",
+   "max": 1,
+   "chance": 1.5,
+   "price": 10,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  },
+  {
+   "id": 2165,
+   "name": "stealth ring",
+   "max": 1,
+   "chance": 1.4,
+   "price": 200,
+   "buyers": [
+    "Haroun (Darashia)"
+   ]
+  },
+  {
+   "id": 1982,
+   "name": "purple tome",
+   "max": 1,
+   "chance": 1.3
+  },
+  {
+   "id": 2462,
+   "name": "devil helmet",
+   "max": 1,
+   "chance": 1.2,
+   "price": 450,
+   "buyers": [
+    "Hardek (Thais)",
+    "Kroox (Kazordoon)",
+    "Shanar (Ab'Dendriel)"
+   ]
+  },
+  {
+   "id": 2179,
+   "name": "gold ring",
+   "max": 1,
+   "chance": 1.1
+  },
+  {
+   "id": 2520,
+   "name": "demon shield",
+   "max": 1,
+   "chance": 0.7,
+   "price": 130,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  },
+  {
+   "id": 2171,
+   "name": "platinum amulet",
+   "max": 1,
+   "chance": 0.7
+  },
+  {
+   "id": 2396,
+   "name": "ice rapier",
+   "max": 1,
+   "chance": 0.6,
+   "price": 1000,
+   "buyers": [
+    "Nah'Bob (Darashia)"
+   ]
+  },
+  {
+   "id": 2514,
+   "name": "mastermind shield",
+   "max": 1,
+   "chance": 0.5,
+   "price": 550,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  },
+  {
+   "id": 2214,
+   "name": "ring of healing",
+   "max": 1,
+   "chance": 0.5,
+   "price": 100,
+   "buyers": [
+    "Yaman (Darashia)"
+   ]
+  },
+  {
+   "id": 2470,
+   "name": "golden legs",
+   "max": 1,
+   "chance": 0.4,
+   "price": 120,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  },
+  {
+   "id": 2164,
+   "name": "might ring",
+   "max": 1,
+   "chance": 0.2,
+   "price": 250,
+   "buyers": [
+    "Yaman (Darashia)"
+   ]
+  },
+  {
+   "id": 2472,
+   "name": "magic plate armor",
+   "max": 1,
+   "chance": 0.1,
+   "price": 6400,
+   "buyers": [
+    "Memech (Ankrahmun)",
+    "Sam (Thais)"
+   ]
+  }
+ ],
+ "lootValue": 910.5,
+ "summonedBy": [
+  "Ferumbras",
+  "Infernatil",
+  "Morgaroth",
+  "Orshabaal",
+  "Rahemos"
+ ]
+}

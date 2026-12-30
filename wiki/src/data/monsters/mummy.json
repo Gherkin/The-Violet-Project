@@ -1,0 +1,203 @@
+{
+ "name": "Mummy",
+ "shownAs": "Mummy",
+ "article": "a mummy",
+ "health": 240,
+ "experience": 150,
+ "speed": 150,
+ "armor": 14,
+ "defense": 23,
+ "race": "undead",
+ "summonMana": null,
+ "convinceMana": null,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": false,
+ "keepsDistance": null,
+ "fleesAt": null,
+ "seesInvisible": true,
+ "immunities": [
+  "poison",
+  "life drain",
+  "paralysis"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 95,
+   "skill": 50,
+   "attack": 32,
+   "poison": [
+    32,
+    65
+   ]
+  },
+  {
+   "kind": "paralyze",
+   "every": 13,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": -100,
+   "max": -40,
+   "seconds": 10.0
+  },
+  {
+   "kind": "damage",
+   "every": 7,
+   "shape": {
+    "type": "single"
+   },
+   "range": 1,
+   "min": 30,
+   "max": 40,
+   "element": "life drain"
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "I will ssswallow your sssoul!",
+   "yell": false
+  },
+  {
+   "text": "Ahkahra exura belil mort!",
+   "yell": false
+  },
+  {
+   "text": "Yohag Sssetham!",
+   "yell": false
+  },
+  {
+   "text": "I will tassste life again!",
+   "yell": false
+  },
+  {
+   "text": "Mort ulhegh dakh visss.",
+   "yell": false
+  },
+  {
+   "text": "Flesssh to dussst!",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 3976,
+   "name": "worm",
+   "max": 3,
+   "chance": 70.0
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 80,
+   "chance": 40.0
+  },
+  {
+   "id": 2162,
+   "name": "magic light wand",
+   "max": 1,
+   "chance": 16.0,
+   "price": 35,
+   "buyers": [
+    "Haroun (Darashia)"
+   ]
+  },
+  {
+   "id": 2406,
+   "name": "short sword",
+   "max": 1,
+   "chance": 8.0,
+   "price": 10,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Romella (Venore)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)"
+   ]
+  },
+  {
+   "id": 2161,
+   "name": "strange talisman",
+   "max": 1,
+   "chance": 5.0,
+   "price": 30,
+   "buyers": [
+    "Yaman (Darashia)"
+   ]
+  },
+  {
+   "id": 2134,
+   "name": "silver brooch",
+   "max": 1,
+   "chance": 4.0
+  },
+  {
+   "id": 2411,
+   "name": "poison dagger",
+   "max": 1,
+   "chance": 2.5,
+   "price": 50,
+   "buyers": [
+    "Alesar (Darashia)"
+   ]
+  },
+  {
+   "id": 2124,
+   "name": "crystal ring",
+   "max": 1,
+   "chance": 1.5
+  },
+  {
+   "id": 2144,
+   "name": "black pearl",
+   "max": 1,
+   "chance": 1.0,
+   "price": 280,
+   "buyers": [
+    "Briasol (Ab'Dendriel)",
+    "Gail (Port Hope)",
+    "Hanna (Thais)",
+    "Ishina (Darashia)",
+    "Iwan (Edron)",
+    "Odemara (Venore)",
+    "Tesha (Ankrahmun)",
+    "Tezila (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2529,
+   "name": "black shield",
+   "max": 1,
+   "chance": 0.2,
+   "price": 800,
+   "buyers": [
+    "Alesar (Darashia)"
+   ]
+  },
+  {
+   "id": 2170,
+   "name": "silver amulet",
+   "max": 1,
+   "chance": 0.1,
+   "price": 50,
+   "buyers": [
+    "Yaman (Darashia)"
+   ]
+  }
+ ],
+ "lootValue": 29.8,
+ "summonedBy": [
+  "Necromancer",
+  "Necropharus"
+ ]
+}

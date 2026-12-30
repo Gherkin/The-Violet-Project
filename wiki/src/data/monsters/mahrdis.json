@@ -1,0 +1,248 @@
+{
+ "name": "Mahrdis",
+ "shownAs": "Mahrdis",
+ "article": "a mahrdis",
+ "health": 3900,
+ "experience": 3050,
+ "speed": 300,
+ "armor": 40,
+ "defense": 60,
+ "race": "undead",
+ "summonMana": null,
+ "convinceMana": null,
+ "hostile": true,
+ "illusionable": false,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": true,
+ "keepsDistance": null,
+ "fleesAt": null,
+ "seesInvisible": true,
+ "immunities": [
+  "fire",
+  "poison",
+  "life drain",
+  "paralysis",
+  "outfit change"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 155,
+   "skill": 60,
+   "attack": 45,
+   "poison": [
+    32,
+    65
+   ]
+  },
+  {
+   "kind": "condition",
+   "every": 8,
+   "shape": {
+    "type": "wave",
+    "size": 8
+   },
+   "element": "fire",
+   "min": 50,
+   "max": 450
+  },
+  {
+   "kind": "field",
+   "every": 9,
+   "shape": {
+    "type": "around",
+    "size": 4
+   },
+   "element": "fire"
+  },
+  {
+   "kind": "damage",
+   "every": 3,
+   "shape": {
+    "type": "around",
+    "size": 3
+   },
+   "min": 100,
+   "max": 800,
+   "element": "fire"
+  },
+  {
+   "kind": "paralyze",
+   "every": 8,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": -100,
+   "max": -70,
+   "seconds": 50.0
+  },
+  {
+   "kind": "damage",
+   "every": 16,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 300,
+   "max": 600,
+   "element": "fire"
+  },
+  {
+   "kind": "condition",
+   "every": 4,
+   "shape": {
+    "type": "single"
+   },
+   "range": 1,
+   "element": "fire",
+   "min": 250,
+   "max": 550
+  },
+  {
+   "kind": "damage",
+   "every": 15,
+   "shape": {
+    "type": "single"
+   },
+   "range": 1,
+   "min": 50,
+   "max": 750,
+   "element": "life drain"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "heal",
+   "every": 5,
+   "shape": {
+    "type": "single"
+   },
+   "min": 20,
+   "max": 800
+  }
+ ],
+ "maxSummons": 4,
+ "summons": [
+  {
+   "name": "Fire Elemental",
+   "max": 4,
+   "every": 10,
+   "slug": "fire-elemental"
+  }
+ ],
+ "voices": [
+  {
+   "text": "Burnnnnnnnnn!",
+   "yell": false
+  },
+  {
+   "text": "Fire, Fire!",
+   "yell": false
+  },
+  {
+   "text": "May my flames engulf you!",
+   "yell": false
+  },
+  {
+   "text": "The eternal flame demands its due!",
+   "yell": false
+  },
+  {
+   "text": "I am hotter than hot.",
+   "yell": false
+  },
+  {
+   "text": "Ashes to ashes!",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2353,
+   "name": "burning heart",
+   "max": 1,
+   "chance": 100.0
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 80,
+   "chance": 70.0
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 85,
+   "chance": 50.0
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 95,
+   "chance": 35.0
+  },
+  {
+   "id": 2147,
+   "name": "small ruby",
+   "max": 3,
+   "chance": 10.0,
+   "price": 250,
+   "buyers": [
+    "Briasol (Ab'Dendriel)",
+    "Gail (Port Hope)",
+    "Hanna (Thais)",
+    "Ishina (Darashia)",
+    "Iwan (Edron)",
+    "Odemara (Venore)",
+    "Tesha (Ankrahmun)",
+    "Tezila (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2168,
+   "name": "life ring",
+   "max": 1,
+   "chance": 5.0,
+   "price": 50,
+   "buyers": [
+    "Yaman (Darashia)"
+   ]
+  },
+  {
+   "id": 2156,
+   "name": "red gem",
+   "max": 1,
+   "chance": 1.0
+  },
+  {
+   "id": 2432,
+   "name": "fire axe",
+   "max": 1,
+   "chance": 0.2,
+   "price": 8000,
+   "buyers": [
+    "Nah'Bob (Darashia)"
+   ]
+  },
+  {
+   "id": 2141,
+   "name": "holy falcon",
+   "max": 1,
+   "chance": 0.1
+  },
+  {
+   "id": 2539,
+   "name": "phoenix shield",
+   "max": 1,
+   "chance": 0.1,
+   "price": 16000,
+   "buyers": [
+    "Nah'Bob (Darashia)"
+   ]
+  }
+ ],
+ "lootValue": 151.4,
+ "summonedBy": []
+}

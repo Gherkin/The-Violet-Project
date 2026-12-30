@@ -1,0 +1,134 @@
+{
+ "name": "Elf",
+ "shownAs": "Elf",
+ "article": "an elf",
+ "health": 100,
+ "experience": 42,
+ "speed": 190,
+ "armor": 6,
+ "defense": 12,
+ "race": "blood",
+ "summonMana": 320,
+ "convinceMana": 320,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": true,
+ "pushesItems": false,
+ "pushesCreatures": false,
+ "keepsDistance": null,
+ "fleesAt": null,
+ "seesInvisible": true,
+ "immunities": [],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 17,
+   "skill": 20,
+   "attack": 12
+  },
+  {
+   "kind": "damage",
+   "every": 20,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 15,
+   "max": 35,
+   "element": "physical"
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "Ulathil beia Thratha!",
+   "yell": false
+  },
+  {
+   "text": "Bahaha aka!",
+   "yell": false
+  },
+  {
+   "text": "You are not welcome here.",
+   "yell": false
+  },
+  {
+   "text": "Flee as long as you can.",
+   "yell": false
+  },
+  {
+   "text": "Death to the defilers!",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2674,
+   "name": "red apple",
+   "max": 2,
+   "chance": 20.0
+  },
+  {
+   "id": 2482,
+   "name": "studded helmet",
+   "max": 1,
+   "chance": 15.0,
+   "price": 2,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  },
+  {
+   "id": 2511,
+   "name": "brass shield",
+   "max": 1,
+   "chance": 13.0,
+   "price": 16,
+   "buyers": [
+    "Azil (Darashia)",
+    "Cornelia (Carlin)",
+    "Hardek (Thais)",
+    "Kroox (Kazordoon)",
+    "Shanar (Ab'Dendriel)"
+   ]
+  },
+  {
+   "id": 2643,
+   "name": "leather boots",
+   "max": 1,
+   "chance": 11.0
+  },
+  {
+   "id": 2484,
+   "name": "studded armor",
+   "max": 1,
+   "chance": 11.0,
+   "price": 18,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  },
+  {
+   "id": 2397,
+   "name": "longsword",
+   "max": 1,
+   "chance": 8.0,
+   "price": 51,
+   "buyers": [
+    "Hardek (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Uzgod (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2544,
+   "name": "arrow",
+   "max": 3,
+   "chance": 7.0
+  }
+ ],
+ "lootValue": 8.4,
+ "summonedBy": []
+}

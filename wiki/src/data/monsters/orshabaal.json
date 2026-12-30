@@ -1,0 +1,702 @@
+{
+ "name": "Orshabaal",
+ "shownAs": "Orshabaal",
+ "article": "a orshabaal",
+ "health": 22500,
+ "experience": 9999,
+ "speed": 380,
+ "armor": 90,
+ "defense": 111,
+ "race": "fire",
+ "summonMana": null,
+ "convinceMana": null,
+ "hostile": true,
+ "illusionable": false,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": true,
+ "keepsDistance": null,
+ "fleesAt": 2500,
+ "seesInvisible": true,
+ "immunities": [
+  "fire",
+  "energy",
+  "poison",
+  "life drain",
+  "paralysis",
+  "outfit change"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 1970,
+   "skill": 190,
+   "attack": 199
+  },
+  {
+   "kind": "damage",
+   "every": 7,
+   "shape": {
+    "type": "beam",
+    "size": 8
+   },
+   "min": 500,
+   "max": 850,
+   "element": "energy"
+  },
+  {
+   "kind": "field",
+   "every": 11,
+   "shape": {
+    "type": "ball",
+    "size": 4
+   },
+   "range": 7,
+   "element": "fire"
+  },
+  {
+   "kind": "damage",
+   "every": 3,
+   "shape": {
+    "type": "ball",
+    "size": 7
+   },
+   "range": 7,
+   "min": 310,
+   "max": 600,
+   "element": "fire"
+  },
+  {
+   "kind": "damage",
+   "every": 17,
+   "shape": {
+    "type": "around",
+    "size": 5
+   },
+   "min": 150,
+   "max": 350,
+   "element": "mana drain"
+  },
+  {
+   "kind": "damage",
+   "every": 8,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 300,
+   "max": 600,
+   "element": "mana drain"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "haste",
+   "every": 21,
+   "shape": {
+    "type": "single"
+   },
+   "min": 90,
+   "max": 100,
+   "seconds": 7.0
+  },
+  {
+   "kind": "heal",
+   "every": 6,
+   "shape": {
+    "type": "single"
+   },
+   "min": 600,
+   "max": 1000
+  },
+  {
+   "kind": "heal",
+   "every": 12,
+   "shape": {
+    "type": "single"
+   },
+   "min": 1500,
+   "max": 2500
+  }
+ ],
+ "maxSummons": 4,
+ "summons": [
+  {
+   "name": "Demon",
+   "max": 4,
+   "every": 11,
+   "slug": "demon"
+  }
+ ],
+ "voices": [
+  {
+   "text": "PRAISED BE MY MASTERS, THE RUTHLESS SEVEN!",
+   "yell": true
+  },
+  {
+   "text": "YOU ARE DOOMED!",
+   "yell": true
+  },
+  {
+   "text": "ORSHABAAL IS BACK!",
+   "yell": true
+  },
+  {
+   "text": "Be prepared for the day my masters will come for you!",
+   "yell": false
+  },
+  {
+   "text": "SOULS FOR ORSHABAAL!",
+   "yell": true
+  }
+ ],
+ "loot": [
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 100,
+   "chance": 99.9
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 100,
+   "chance": 88.8
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 100,
+   "chance": 77.7
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 100,
+   "chance": 66.6
+  },
+  {
+   "id": 2387,
+   "name": "double axe",
+   "max": 1,
+   "chance": 20.0,
+   "price": 260,
+   "buyers": [
+    "Habdel (Darashia)",
+    "Rowenna (Carlin)",
+    "Uzgod (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2377,
+   "name": "two handed sword",
+   "max": 1,
+   "chance": 20.0,
+   "price": 450,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Romella (Venore)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)"
+   ]
+  },
+  {
+   "id": 2432,
+   "name": "fire axe",
+   "max": 1,
+   "chance": 17.0,
+   "price": 8000,
+   "buyers": [
+    "Nah'Bob (Darashia)"
+   ]
+  },
+  {
+   "id": 2520,
+   "name": "demon shield",
+   "max": 1,
+   "chance": 15.5,
+   "price": 130,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  },
+  {
+   "id": 2402,
+   "name": "silver dagger",
+   "max": 1,
+   "chance": 15.5,
+   "price": 1,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  },
+  {
+   "id": 2149,
+   "name": "small emerald",
+   "max": 10,
+   "chance": 15.5,
+   "price": 250,
+   "buyers": [
+    "Briasol (Ab'Dendriel)",
+    "Gail (Port Hope)",
+    "Hanna (Thais)",
+    "Ishina (Darashia)",
+    "Iwan (Edron)",
+    "Odemara (Venore)",
+    "Tesha (Ankrahmun)",
+    "Tezila (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2144,
+   "name": "black pearl",
+   "max": 15,
+   "chance": 15.0,
+   "price": 280,
+   "buyers": [
+    "Briasol (Ab'Dendriel)",
+    "Gail (Port Hope)",
+    "Hanna (Thais)",
+    "Ishina (Darashia)",
+    "Iwan (Edron)",
+    "Odemara (Venore)",
+    "Tesha (Ankrahmun)",
+    "Tezila (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2112,
+   "name": "teddy bear",
+   "max": 1,
+   "chance": 14.5
+  },
+  {
+   "id": 2151,
+   "name": "talon",
+   "max": 7,
+   "chance": 14.0,
+   "price": 320,
+   "buyers": [
+    "Rachel (Carlin)"
+   ]
+  },
+  {
+   "id": 2167,
+   "name": "energy ring",
+   "max": 1,
+   "chance": 13.5,
+   "price": 100,
+   "buyers": [
+    "Yaman (Darashia)"
+   ]
+  },
+  {
+   "id": 2150,
+   "name": "small amethyst",
+   "max": 20,
+   "chance": 13.5,
+   "price": 200,
+   "buyers": [
+    "Briasol (Ab'Dendriel)",
+    "Gail (Port Hope)",
+    "Hanna (Thais)",
+    "Ishina (Darashia)",
+    "Iwan (Edron)",
+    "Odemara (Venore)",
+    "Tesha (Ankrahmun)",
+    "Tezila (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2146,
+   "name": "small sapphire",
+   "max": 10,
+   "chance": 13.5,
+   "price": 250,
+   "buyers": [
+    "Briasol (Ab'Dendriel)",
+    "Gail (Port Hope)",
+    "Hanna (Thais)",
+    "Ishina (Darashia)",
+    "Iwan (Edron)",
+    "Odemara (Venore)",
+    "Tesha (Ankrahmun)",
+    "Tezila (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2421,
+   "name": "thunder hammer",
+   "max": 1,
+   "chance": 13.5,
+   "price": 450,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  },
+  {
+   "id": 2214,
+   "name": "ring of healing",
+   "max": 1,
+   "chance": 13.0,
+   "price": 100,
+   "buyers": [
+    "Yaman (Darashia)"
+   ]
+  },
+  {
+   "id": 2170,
+   "name": "silver amulet",
+   "max": 1,
+   "chance": 13.0,
+   "price": 50,
+   "buyers": [
+    "Yaman (Darashia)"
+   ]
+  },
+  {
+   "id": 2393,
+   "name": "giant sword",
+   "max": 1,
+   "chance": 12.5,
+   "price": 17000,
+   "buyers": [
+    "Alesar (Darashia)"
+   ]
+  },
+  {
+   "id": 2143,
+   "name": "white pearl",
+   "max": 15,
+   "chance": 12.5,
+   "price": 160,
+   "buyers": [
+    "Briasol (Ab'Dendriel)",
+    "Gail (Port Hope)",
+    "Hanna (Thais)",
+    "Ishina (Darashia)",
+    "Iwan (Edron)",
+    "Odemara (Venore)",
+    "Tesha (Ankrahmun)",
+    "Tezila (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2176,
+   "name": "orb",
+   "max": 1,
+   "chance": 12.0,
+   "price": 750,
+   "buyers": [
+    "Haroun (Darashia)"
+   ]
+  },
+  {
+   "id": 2162,
+   "name": "magic light wand",
+   "max": 1,
+   "chance": 11.5,
+   "price": 35,
+   "buyers": [
+    "Haroun (Darashia)"
+   ]
+  },
+  {
+   "id": 2462,
+   "name": "devil helmet",
+   "max": 1,
+   "chance": 11.0,
+   "price": 450,
+   "buyers": [
+    "Hardek (Thais)",
+    "Kroox (Kazordoon)",
+    "Shanar (Ab'Dendriel)"
+   ]
+  },
+  {
+   "id": 2145,
+   "name": "small diamond",
+   "max": 5,
+   "chance": 9.5,
+   "price": 300,
+   "buyers": [
+    "Briasol (Ab'Dendriel)",
+    "Gail (Port Hope)",
+    "Hanna (Thais)",
+    "Ishina (Darashia)",
+    "Iwan (Edron)",
+    "Odemara (Venore)",
+    "Tesha (Ankrahmun)",
+    "Tezila (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2165,
+   "name": "stealth ring",
+   "max": 1,
+   "chance": 9.5,
+   "price": 200,
+   "buyers": [
+    "Haroun (Darashia)"
+   ]
+  },
+  {
+   "id": 2179,
+   "name": "gold ring",
+   "max": 1,
+   "chance": 8.0
+  },
+  {
+   "id": 2033,
+   "name": "golden mug",
+   "max": 1,
+   "chance": 7.5
+  },
+  {
+   "id": 2396,
+   "name": "ice rapier",
+   "max": 1,
+   "chance": 7.5,
+   "price": 1000,
+   "buyers": [
+    "Nah'Bob (Darashia)"
+   ]
+  },
+  {
+   "id": 2514,
+   "name": "mastermind shield",
+   "max": 1,
+   "chance": 7.5,
+   "price": 550,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  },
+  {
+   "id": 2124,
+   "name": "crystal ring",
+   "max": 1,
+   "chance": 5.5
+  },
+  {
+   "id": 2470,
+   "name": "golden legs",
+   "max": 1,
+   "chance": 5.0,
+   "price": 120,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  },
+  {
+   "id": 2164,
+   "name": "might ring",
+   "max": 1,
+   "chance": 5.0,
+   "price": 250,
+   "buyers": [
+    "Yaman (Darashia)"
+   ]
+  },
+  {
+   "id": 2436,
+   "name": "skull staff",
+   "max": 1,
+   "chance": 5.0,
+   "price": 6000,
+   "buyers": [
+    "Alesar (Darashia)"
+   ]
+  },
+  {
+   "id": 2434,
+   "name": "dragon hammer",
+   "max": 1,
+   "chance": 4.5,
+   "price": 2000,
+   "buyers": [
+    "Alesar (Darashia)"
+   ]
+  },
+  {
+   "id": 2418,
+   "name": "golden sickle",
+   "max": 1,
+   "chance": 4.5,
+   "price": 10,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  },
+  {
+   "id": 2171,
+   "name": "platinum amulet",
+   "max": 1,
+   "chance": 4.5
+  },
+  {
+   "id": 2200,
+   "name": "protection amulet",
+   "max": 1,
+   "chance": 4.5,
+   "price": 100,
+   "buyers": [
+    "Yaman (Darashia)"
+   ]
+  },
+  {
+   "id": 2195,
+   "name": "boots of haste",
+   "max": 1,
+   "chance": 4.0,
+   "price": 30000,
+   "buyers": [
+    "Nah'Bob (Darashia)"
+   ]
+  },
+  {
+   "id": 2178,
+   "name": "mind stone",
+   "max": 1,
+   "chance": 4.0,
+   "price": 170,
+   "buyers": [
+    "Alexander (Edron)"
+   ]
+  },
+  {
+   "id": 2197,
+   "name": "stone skin amulet",
+   "max": 1,
+   "chance": 4.0,
+   "price": 500,
+   "buyers": [
+    "Haroun (Darashia)"
+   ]
+  },
+  {
+   "id": 2142,
+   "name": "ancient amulet",
+   "max": 1,
+   "chance": 3.5
+  },
+  {
+   "id": 2186,
+   "name": "moonlight rod",
+   "max": 1,
+   "chance": 3.5,
+   "price": 200,
+   "buyers": [
+    "Yaman (Darashia)"
+   ]
+  },
+  {
+   "id": 2123,
+   "name": "ring of the sky",
+   "max": 1,
+   "chance": 3.5
+  },
+  {
+   "id": 2182,
+   "name": "snakebite rod",
+   "max": 1,
+   "chance": 3.5,
+   "price": 100,
+   "buyers": [
+    "Yaman (Darashia)"
+   ]
+  },
+  {
+   "id": 2185,
+   "name": "volcanic rod",
+   "max": 1,
+   "chance": 3.5,
+   "price": 1000,
+   "buyers": [
+    "Yaman (Darashia)"
+   ]
+  },
+  {
+   "id": 2472,
+   "name": "magic plate armor",
+   "max": 1,
+   "chance": 3.0,
+   "price": 6400,
+   "buyers": [
+    "Memech (Ankrahmun)",
+    "Sam (Thais)"
+   ]
+  },
+  {
+   "id": 1982,
+   "name": "purple tome",
+   "max": 1,
+   "chance": 2.6
+  },
+  {
+   "id": 2192,
+   "name": "crystal ball",
+   "max": 1,
+   "chance": 2.5,
+   "price": 190,
+   "buyers": [
+    "Alexander (Edron)"
+   ]
+  },
+  {
+   "id": 2174,
+   "name": "strange symbol",
+   "max": 1,
+   "chance": 2.5
+  },
+  {
+   "id": 2188,
+   "name": "wand of plague",
+   "max": 1,
+   "chance": 2.5,
+   "price": 1000,
+   "buyers": [
+    "Haroun (Darashia)"
+   ]
+  },
+  {
+   "id": 2158,
+   "name": "blue gem",
+   "max": 1,
+   "chance": 1.5
+  },
+  {
+   "id": 2125,
+   "name": "crystal necklace",
+   "max": 1,
+   "chance": 1.5
+  },
+  {
+   "id": 2155,
+   "name": "green gem",
+   "max": 1,
+   "chance": 1.5
+  },
+  {
+   "id": 2177,
+   "name": "life crystal",
+   "max": 1,
+   "chance": 1.0,
+   "price": 85,
+   "buyers": [
+    "Alexander (Edron)"
+   ]
+  },
+  {
+   "id": 3955,
+   "name": "voodoo doll",
+   "max": 1,
+   "chance": 0.1
+  }
+ ],
+ "lootValue": 7489.3,
+ "summonedBy": []
+}

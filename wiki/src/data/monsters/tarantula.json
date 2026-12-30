@@ -1,0 +1,124 @@
+{
+ "name": "Tarantula",
+ "shownAs": "Tarantula",
+ "article": "a tarantula",
+ "health": 225,
+ "experience": 120,
+ "speed": 214,
+ "armor": 20,
+ "defense": 20,
+ "race": "venom",
+ "summonMana": 485,
+ "convinceMana": 485,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": false,
+ "keepsDistance": null,
+ "fleesAt": null,
+ "seesInvisible": false,
+ "immunities": [
+  "poison"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 94,
+   "skill": 40,
+   "attack": 38,
+   "poison": [
+    15,
+    30
+   ]
+  },
+  {
+   "kind": "field",
+   "every": 5,
+   "shape": {
+    "type": "single"
+   },
+   "range": 1,
+   "element": "poison"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "haste",
+   "every": 8,
+   "shape": {
+    "type": "single"
+   },
+   "min": 80,
+   "max": 110,
+   "seconds": 2.0
+  }
+ ],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [],
+ "loot": [
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 10,
+   "chance": 70.0
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 30,
+   "chance": 30.0
+  },
+  {
+   "id": 2478,
+   "name": "brass legs",
+   "max": 1,
+   "chance": 3.0,
+   "price": 49,
+   "buyers": [
+    "Azil (Darashia)",
+    "Cornelia (Carlin)",
+    "Hardek (Thais)",
+    "Kroox (Kazordoon)",
+    "Shanar (Ab'Dendriel)"
+   ]
+  },
+  {
+   "id": 2510,
+   "name": "plate shield",
+   "max": 1,
+   "chance": 2.0,
+   "price": 45,
+   "buyers": [
+    "Azil (Darashia)",
+    "Cornelia (Carlin)",
+    "Kroox (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2457,
+   "name": "steel helmet",
+   "max": 1,
+   "chance": 1.0,
+   "price": 293,
+   "buyers": [
+    "Azil (Darashia)",
+    "Cornelia (Carlin)",
+    "Kroox (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2169,
+   "name": "time ring",
+   "max": 1,
+   "chance": 0.1,
+   "price": 100,
+   "buyers": [
+    "Yaman (Darashia)"
+   ]
+  }
+ ],
+ "lootValue": 13.9,
+ "summonedBy": []
+}

@@ -1,0 +1,203 @@
+{
+ "name": "Vashresamun",
+ "shownAs": "Vashresamun",
+ "article": "a vashresamun",
+ "health": 4000,
+ "experience": 2950,
+ "speed": 310,
+ "armor": 40,
+ "defense": 75,
+ "race": "undead",
+ "summonMana": null,
+ "convinceMana": null,
+ "hostile": true,
+ "illusionable": false,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": true,
+ "keepsDistance": null,
+ "fleesAt": null,
+ "seesInvisible": true,
+ "immunities": [
+  "poison",
+  "life drain",
+  "paralysis",
+  "outfit change"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 155,
+   "skill": 60,
+   "attack": 45,
+   "poison": [
+    32,
+    65
+   ]
+  },
+  {
+   "kind": "damage",
+   "every": 5,
+   "shape": {
+    "type": "around",
+    "size": 5
+   },
+   "min": 250,
+   "max": 550,
+   "element": "life drain"
+  },
+  {
+   "kind": "paralyze",
+   "every": 8,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": -100,
+   "max": -70,
+   "seconds": 50.0
+  },
+  {
+   "kind": "damage",
+   "every": 15,
+   "shape": {
+    "type": "single"
+   },
+   "range": 1,
+   "min": 50,
+   "max": 750,
+   "element": "life drain"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "heal",
+   "every": 5,
+   "shape": {
+    "type": "single"
+   },
+   "min": 250,
+   "max": 450
+  }
+ ],
+ "maxSummons": 2,
+ "summons": [
+  {
+   "name": "Banshee",
+   "max": 2,
+   "every": 6,
+   "slug": "banshee"
+  }
+ ],
+ "voices": [
+  {
+   "text": "Heheheheee!",
+   "yell": false
+  },
+  {
+   "text": "Come my maidens, we have visitors!",
+   "yell": false
+  },
+  {
+   "text": "Are you enjoying my music?",
+   "yell": false
+  },
+  {
+   "text": "Dance a dance of death for me!",
+   "yell": false
+  },
+  {
+   "text": "If music is the food of death, drop dead.",
+   "yell": false
+  },
+  {
+   "text": "Chakka Chakka!",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2349,
+   "name": "blue note",
+   "max": 1,
+   "chance": 100.0
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 80,
+   "chance": 70.0
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 85,
+   "chance": 50.0
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 95,
+   "chance": 35.0
+  },
+  {
+   "id": 2072,
+   "name": "lute",
+   "max": 1,
+   "chance": 10.0
+  },
+  {
+   "id": 2143,
+   "name": "white pearl",
+   "max": 1,
+   "chance": 10.0,
+   "price": 160,
+   "buyers": [
+    "Briasol (Ab'Dendriel)",
+    "Gail (Port Hope)",
+    "Hanna (Thais)",
+    "Ishina (Darashia)",
+    "Iwan (Edron)",
+    "Odemara (Venore)",
+    "Tesha (Ankrahmun)",
+    "Tezila (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2124,
+   "name": "crystal ring",
+   "max": 1,
+   "chance": 1.5
+  },
+  {
+   "id": 2656,
+   "name": "blue robe",
+   "max": 1,
+   "chance": 1.0,
+   "price": 10000,
+   "buyers": [
+    "Nah'Bob (Darashia)"
+   ]
+  },
+  {
+   "id": 2074,
+   "name": "panpipes",
+   "max": 1,
+   "chance": 0.2
+  },
+  {
+   "id": 2139,
+   "name": "ancient tiara",
+   "max": 1,
+   "chance": 0.1
+  },
+  {
+   "id": 2445,
+   "name": "crystal mace",
+   "max": 1,
+   "chance": 0.1
+  }
+ ],
+ "lootValue": 182.8,
+ "summonedBy": []
+}

@@ -1,0 +1,163 @@
+{
+ "name": "Amazon",
+ "shownAs": "Amazon",
+ "article": "an amazon",
+ "health": 110,
+ "experience": 60,
+ "speed": 172,
+ "armor": 11,
+ "defense": 11,
+ "race": "blood",
+ "summonMana": 390,
+ "convinceMana": 390,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": false,
+ "keepsDistance": 4,
+ "fleesAt": 10,
+ "seesInvisible": false,
+ "immunities": [],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 26,
+   "skill": 24,
+   "attack": 16
+  },
+  {
+   "kind": "damage",
+   "every": 10,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 20,
+   "max": 30,
+   "element": "physical"
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "Yeeee ha!",
+   "yell": false
+  },
+  {
+   "text": "Your head will be mine!",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2379,
+   "name": "dagger",
+   "max": 1,
+   "chance": 80.0,
+   "price": 2,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Romella (Venore)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)"
+   ]
+  },
+  {
+   "id": 2229,
+   "name": "skull",
+   "max": 2,
+   "chance": 80.0
+  },
+  {
+   "id": 2467,
+   "name": "leather armor",
+   "max": 1,
+   "chance": 50.0,
+   "price": 12,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)",
+    "Yanni (Venore)"
+   ]
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 10,
+   "chance": 40.0
+  },
+  {
+   "id": 2691,
+   "name": "brown bread",
+   "max": 1,
+   "chance": 30.0
+  },
+  {
+   "id": 2385,
+   "name": "sabre",
+   "max": 1,
+   "chance": 23.0,
+   "price": 12,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Romella (Venore)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)"
+   ]
+  },
+  {
+   "id": 2526,
+   "name": "studded shield",
+   "max": 1,
+   "chance": 5.0,
+   "price": 2,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  },
+  {
+   "id": 2050,
+   "name": "torch",
+   "max": 1,
+   "chance": 5.0
+  },
+  {
+   "id": 2125,
+   "name": "crystal necklace",
+   "max": 1,
+   "chance": 0.2
+  },
+  {
+   "id": 2147,
+   "name": "small ruby",
+   "max": 1,
+   "chance": 0.1,
+   "price": 250,
+   "buyers": [
+    "Briasol (Ab'Dendriel)",
+    "Gail (Port Hope)",
+    "Hanna (Thais)",
+    "Ishina (Darashia)",
+    "Iwan (Edron)",
+    "Odemara (Venore)",
+    "Tesha (Ankrahmun)",
+    "Tezila (Kazordoon)"
+   ]
+  }
+ ],
+ "lootValue": 12.9,
+ "summonedBy": []
+}

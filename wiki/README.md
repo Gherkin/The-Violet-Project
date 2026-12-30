@@ -1,0 +1,68 @@
+# Wiki
+
+A static site built with Astro and Starlight. Part of it is generated from
+`gameserver/data`, and part of it is written by hand.
+
+```sh
+npm install
+npm run dev        # preview while you write
+npm run build      # writes the site to dist/
+npm run check      # type check
+npm test           # tests for the generator
+```
+
+## Writing
+
+| What | Where |
+|---|---|
+| Text on a monster page | `src/content/notes/monsters/<page name>.mdx` |
+| Your own pages | `src/content/docs/`, for example `guides/` |
+
+The page name is the last part of the address: `dragon-lord` for
+`/monsters/dragon-lord/`. A note can have a `summary`, which is shown at the top
+of the page. The rest is shown under "Notes" at the bottom:
+
+```mdx
+---
+summary: One or two sentences.
+---
+
+### A heading
+
+Text, and a link to <Monster name="dragon lord" />.
+
+<LootTable monster="dragon" />
+```
+
+Notes can use `Monster`, `LootTable` and all Starlight components (`Tabs`,
+`Steps`, `Card` and so on) without importing them. Pages in `docs/` must import
+them first. New components go in `src/components/`. To use one in notes without
+an import, add it to the list in `src/pages/monsters/[slug].astro`.
+
+The build stops if a note or a link names a monster that does not exist.
+
+## Generated data
+
+`src/data/monsters/*.json` is written by `generate/monsters.py`. Do not edit it.
+After a change to monsters, items or NPC shops, run:
+
+```sh
+npm run generate
+```
+
+and commit the result. It needs Python 3, and `gameserver/data/world/spawns.xml`
+from `gameserver/data/world.7z`. `python3 generate/monsters.py --check` tells
+whether the files are up to date.
+
+Drop chances and loot values are for `rateLoot = 1`, and experience for
+`rateExp = 1`.
+
+## Docker
+
+Each push to `main` that changes the wiki or its game data builds
+`ghcr.io/gherkin/the-violet-project-wiki:latest`. It serves plain HTTP on port 8080:
+
+```sh
+docker run -d --name violet-wiki --restart unless-stopped -p 8090:8080 \
+    ghcr.io/gherkin/the-violet-project-wiki:latest
+```

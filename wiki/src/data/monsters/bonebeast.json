@@ -1,0 +1,159 @@
+{
+ "name": "Bonebeast",
+ "shownAs": "Bonebeast",
+ "article": "a bonebeast",
+ "health": 515,
+ "experience": 580,
+ "speed": 218,
+ "armor": 40,
+ "defense": 45,
+ "race": "undead",
+ "summonMana": null,
+ "convinceMana": null,
+ "hostile": true,
+ "illusionable": false,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": true,
+ "keepsDistance": null,
+ "fleesAt": null,
+ "seesInvisible": true,
+ "immunities": [
+  "poison",
+  "life drain",
+  "paralysis",
+  "outfit change"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 197,
+   "skill": 75,
+   "attack": 47,
+   "poison": [
+    55,
+    110
+   ]
+  },
+  {
+   "kind": "condition",
+   "every": 8,
+   "shape": {
+    "type": "around",
+    "size": 3
+   },
+   "element": "poison",
+   "min": 10,
+   "max": 70
+  },
+  {
+   "kind": "damage",
+   "every": 7,
+   "shape": {
+    "type": "around",
+    "size": 3
+   },
+   "min": 30,
+   "max": 50,
+   "element": "life drain"
+  },
+  {
+   "kind": "damage",
+   "every": 10,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 25,
+   "max": 65,
+   "element": "poison"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "heal",
+   "every": 9,
+   "shape": {
+    "type": "single"
+   },
+   "min": 30,
+   "max": 60
+  }
+ ],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "Cccchhhhhhhhh!",
+   "yell": false
+  },
+  {
+   "text": "Knooorrrrr!",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2230,
+   "name": "bone",
+   "max": 1,
+   "chance": 50.0
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 90,
+   "chance": 30.0
+  },
+  {
+   "id": 2229,
+   "name": "skull",
+   "max": 1,
+   "chance": 20.0
+  },
+  {
+   "id": 2231,
+   "name": "big bone",
+   "max": 1,
+   "chance": 10.0
+  },
+  {
+   "id": 2463,
+   "name": "plate armor",
+   "max": 1,
+   "chance": 8.0,
+   "price": 400,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)",
+    "Yanni (Venore)"
+   ]
+  },
+  {
+   "id": 2449,
+   "name": "bone club",
+   "max": 1,
+   "chance": 5.0
+  },
+  {
+   "id": 2541,
+   "name": "bone shield",
+   "max": 1,
+   "chance": 2.0
+  },
+  {
+   "id": 2796,
+   "name": "green mushroom",
+   "max": 1,
+   "chance": 1.5
+  }
+ ],
+ "lootValue": 45.7,
+ "summonedBy": [
+  "Lich"
+ ]
+}

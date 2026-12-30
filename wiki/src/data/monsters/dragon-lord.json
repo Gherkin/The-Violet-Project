@@ -1,0 +1,232 @@
+{
+ "name": "Dragon Lord",
+ "shownAs": "Dragon Lord",
+ "article": "a dragon lord",
+ "health": 1900,
+ "experience": 2100,
+ "speed": 200,
+ "armor": 32,
+ "defense": 48,
+ "race": "blood",
+ "summonMana": null,
+ "convinceMana": null,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": true,
+ "keepsDistance": null,
+ "fleesAt": 300,
+ "seesInvisible": true,
+ "immunities": [
+  "fire",
+  "poison",
+  "life drain",
+  "paralysis"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 204,
+   "skill": 65,
+   "attack": 55
+  },
+  {
+   "kind": "damage",
+   "every": 6,
+   "shape": {
+    "type": "wave",
+    "size": 8
+   },
+   "min": 150,
+   "max": 250,
+   "element": "fire"
+  },
+  {
+   "kind": "field",
+   "every": 7,
+   "shape": {
+    "type": "ball",
+    "size": 4
+   },
+   "range": 7,
+   "element": "fire"
+  },
+  {
+   "kind": "damage",
+   "every": 6,
+   "shape": {
+    "type": "ball",
+    "size": 4
+   },
+   "range": 7,
+   "min": 120,
+   "max": 180,
+   "element": "fire"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "heal",
+   "every": 4,
+   "shape": {
+    "type": "single"
+   },
+   "min": 57,
+   "max": 93
+  }
+ ],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "ZCHHHHH",
+   "yell": true
+  },
+  {
+   "text": "YOU WILL BURN!",
+   "yell": true
+  }
+ ],
+ "loot": [
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 100,
+   "chance": 80.0
+  },
+  {
+   "id": 2672,
+   "name": "dragon ham",
+   "max": 5,
+   "chance": 60.0
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 100,
+   "chance": 60.0
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 50,
+   "chance": 40.0
+  },
+  {
+   "id": 2796,
+   "name": "green mushroom",
+   "max": 1,
+   "chance": 12.0
+  },
+  {
+   "id": 1976,
+   "name": "book",
+   "max": 1,
+   "chance": 9.0
+  },
+  {
+   "id": 2547,
+   "name": "power bolt",
+   "max": 1,
+   "chance": 6.0
+  },
+  {
+   "id": 2167,
+   "name": "energy ring",
+   "max": 1,
+   "chance": 5.0,
+   "price": 100,
+   "buyers": [
+    "Yaman (Darashia)"
+   ]
+  },
+  {
+   "id": 2146,
+   "name": "small sapphire",
+   "max": 1,
+   "chance": 5.0,
+   "price": 250,
+   "buyers": [
+    "Briasol (Ab'Dendriel)",
+    "Gail (Port Hope)",
+    "Hanna (Thais)",
+    "Ishina (Darashia)",
+    "Iwan (Edron)",
+    "Odemara (Venore)",
+    "Tesha (Ankrahmun)",
+    "Tezila (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2033,
+   "name": "golden mug",
+   "max": 1,
+   "chance": 3.0
+  },
+  {
+   "id": 2177,
+   "name": "life crystal",
+   "max": 1,
+   "chance": 0.6,
+   "price": 85,
+   "buyers": [
+    "Alexander (Edron)"
+   ]
+  },
+  {
+   "id": 2479,
+   "name": "strange helmet",
+   "max": 1,
+   "chance": 0.4,
+   "price": 500,
+   "buyers": [
+    "Alesar (Darashia)"
+   ]
+  },
+  {
+   "id": 2392,
+   "name": "fire sword",
+   "max": 1,
+   "chance": 0.3,
+   "price": 4000,
+   "buyers": [
+    "Nah'Bob (Darashia)"
+   ]
+  },
+  {
+   "id": 2528,
+   "name": "tower shield",
+   "max": 1,
+   "chance": 0.3,
+   "price": 8000,
+   "buyers": [
+    "Alesar (Darashia)"
+   ]
+  },
+  {
+   "id": 2498,
+   "name": "royal helmet",
+   "max": 1,
+   "chance": 0.2,
+   "price": 30000,
+   "buyers": [
+    "Nah'Bob (Darashia)"
+   ]
+  },
+  {
+   "id": 2492,
+   "name": "dragon scale mail",
+   "max": 1,
+   "chance": 0.1,
+   "price": 280,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  }
+ ],
+ "lootValue": 197.6,
+ "summonedBy": [
+  "Demodras"
+ ]
+}

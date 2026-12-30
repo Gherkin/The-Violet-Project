@@ -1,0 +1,71 @@
+{
+ "name": "Cave Rat",
+ "shownAs": "Cave Rat",
+ "article": "a cave rat",
+ "health": 30,
+ "experience": 10,
+ "speed": 150,
+ "armor": 1,
+ "defense": 4,
+ "race": "blood",
+ "summonMana": 250,
+ "convinceMana": 250,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": true,
+ "pushesItems": false,
+ "pushesCreatures": false,
+ "keepsDistance": null,
+ "fleesAt": 3,
+ "seesInvisible": false,
+ "immunities": [],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 11,
+   "skill": 18,
+   "attack": 8
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "Meeeeep!",
+   "yell": false
+  },
+  {
+   "text": "Meep!",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 2,
+   "chance": 85.0
+  },
+  {
+   "id": 3976,
+   "name": "worm",
+   "max": 3,
+   "chance": 50.0
+  },
+  {
+   "id": 2696,
+   "name": "cheese",
+   "max": 1,
+   "chance": 30.0
+  },
+  {
+   "id": 2687,
+   "name": "cookie",
+   "max": 1,
+   "chance": 1.0
+  }
+ ],
+ "lootValue": 1.3,
+ "summonedBy": []
+}

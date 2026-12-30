@@ -1,0 +1,221 @@
+{
+ "name": "Dworc Voodoomaster",
+ "shownAs": "Dworc Voodoomaster",
+ "article": "a dworc voodoomaster",
+ "health": 80,
+ "experience": 50,
+ "speed": 150,
+ "armor": 3,
+ "defense": 8,
+ "race": "blood",
+ "summonMana": null,
+ "convinceMana": 300,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": true,
+ "pushesItems": false,
+ "pushesCreatures": false,
+ "keepsDistance": 4,
+ "fleesAt": 15,
+ "seesInvisible": false,
+ "immunities": [
+  "poison"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 20,
+   "skill": 22,
+   "attack": 13
+  },
+  {
+   "kind": "field",
+   "every": 8,
+   "shape": {
+    "type": "ball",
+    "size": 1
+   },
+   "range": 7,
+   "element": "poison"
+  },
+  {
+   "kind": "damage",
+   "every": 5,
+   "shape": {
+    "type": "around",
+    "size": 6
+   },
+   "min": 6,
+   "max": 18,
+   "element": "poison"
+  },
+  {
+   "kind": "outfit",
+   "every": 12,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "into": "Chicken",
+   "seconds": 5.0
+  },
+  {
+   "kind": "drunk",
+   "every": 11,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "seconds": 6.0
+  },
+  {
+   "kind": "paralyze",
+   "every": 14,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": -100,
+   "max": -70,
+   "seconds": 5.0
+  },
+  {
+   "kind": "damage",
+   "every": 18,
+   "shape": {
+    "type": "single"
+   },
+   "range": 1,
+   "min": 1,
+   "max": 39,
+   "element": "life drain"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "invisible",
+   "every": 22,
+   "shape": {
+    "type": "single"
+   },
+   "seconds": 3.0
+  },
+  {
+   "kind": "haste",
+   "every": 13,
+   "shape": {
+    "type": "single"
+   },
+   "min": 170,
+   "max": 200,
+   "seconds": 4.0
+  },
+  {
+   "kind": "heal",
+   "every": 10,
+   "shape": {
+    "type": "single"
+   },
+   "min": 3,
+   "max": 9
+  }
+ ],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "Grak brrretz!",
+   "yell": false
+  },
+  {
+   "text": "Grow truk grrrrr.",
+   "yell": false
+  },
+  {
+   "text": "Prek tars, dekklep zurk.",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 10,
+   "chance": 80.0
+  },
+  {
+   "id": 2230,
+   "name": "bone",
+   "max": 1,
+   "chance": 10.0
+  },
+  {
+   "id": 2467,
+   "name": "leather armor",
+   "max": 1,
+   "chance": 10.0,
+   "price": 12,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)",
+    "Yanni (Venore)"
+   ]
+  },
+  {
+   "id": 2231,
+   "name": "big bone",
+   "max": 1,
+   "chance": 7.0
+  },
+  {
+   "id": 2050,
+   "name": "torch",
+   "max": 1,
+   "chance": 5.5
+  },
+  {
+   "id": 2229,
+   "name": "skull",
+   "max": 3,
+   "chance": 3.0
+  },
+  {
+   "id": 2411,
+   "name": "poison dagger",
+   "max": 1,
+   "chance": 1.0,
+   "price": 50,
+   "buyers": [
+    "Alesar (Darashia)"
+   ]
+  },
+  {
+   "id": 2174,
+   "name": "strange symbol",
+   "max": 1,
+   "chance": 0.5
+  },
+  {
+   "id": 3967,
+   "name": "tribal mask",
+   "max": 1,
+   "chance": 0.5,
+   "price": 250,
+   "buyers": [
+    "Brengus (Port Hope)"
+   ]
+  },
+  {
+   "id": 3955,
+   "name": "voodoo doll",
+   "max": 1,
+   "chance": 0.1
+  }
+ ],
+ "lootValue": 7.4,
+ "summonedBy": []
+}

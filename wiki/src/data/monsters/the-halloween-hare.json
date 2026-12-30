@@ -1,0 +1,115 @@
+{
+ "name": "The Halloween Hare",
+ "shownAs": "The Halloween Hare",
+ "article": "a the halloween hare",
+ "health": 2000,
+ "experience": 0,
+ "speed": 320,
+ "armor": 999,
+ "defense": 999,
+ "race": "blood",
+ "summonMana": null,
+ "convinceMana": null,
+ "hostile": false,
+ "illusionable": false,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": false,
+ "keepsDistance": 4,
+ "fleesAt": null,
+ "seesInvisible": true,
+ "immunities": [
+  "fire",
+  "energy",
+  "poison",
+  "physical",
+  "life drain",
+  "paralysis",
+  "outfit change"
+ ],
+ "attacks": [
+  {
+   "kind": "outfit",
+   "every": 60,
+   "shape": {
+    "type": "ball",
+    "size": 4
+   },
+   "range": 5,
+   "into": "Mummy",
+   "seconds": 6000.0
+  },
+  {
+   "kind": "outfit",
+   "every": 60,
+   "shape": {
+    "type": "ball",
+    "size": 4
+   },
+   "range": 5,
+   "into": "Vampire",
+   "seconds": 6000.0
+  },
+  {
+   "kind": "outfit",
+   "every": 60,
+   "shape": {
+    "type": "ball",
+    "size": 4
+   },
+   "range": 5,
+   "into": "Skeleton",
+   "seconds": 6000.0
+  },
+  {
+   "kind": "outfit",
+   "every": 60,
+   "shape": {
+    "type": "ball",
+    "size": 4
+   },
+   "range": 5,
+   "into": "pumpkinhead",
+   "seconds": 6000.0
+  },
+  {
+   "kind": "outfit",
+   "every": 60,
+   "shape": {
+    "type": "ball",
+    "size": 4
+   },
+   "range": 5,
+   "into": "Ghost",
+   "seconds": 6000.0
+  },
+  {
+   "kind": "outfit",
+   "every": 60,
+   "shape": {
+    "type": "ball",
+    "size": 4
+   },
+   "range": 5,
+   "into": "Witch",
+   "seconds": 6000.0
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "outfit",
+   "every": 1,
+   "shape": {
+    "type": "single"
+   },
+   "into": "Rabbit",
+   "seconds": 60.0
+  }
+ ],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [],
+ "loot": [],
+ "lootValue": 0,
+ "summonedBy": []
+}

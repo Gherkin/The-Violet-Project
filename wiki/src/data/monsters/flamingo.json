@@ -1,0 +1,37 @@
+{
+ "name": "Flamingo",
+ "shownAs": "Flamingo",
+ "article": "a flamingo",
+ "health": 25,
+ "experience": 0,
+ "speed": 168,
+ "armor": 1,
+ "defense": 6,
+ "race": "blood",
+ "summonMana": 250,
+ "convinceMana": 250,
+ "hostile": false,
+ "illusionable": true,
+ "pushable": true,
+ "pushesItems": false,
+ "pushesCreatures": false,
+ "keepsDistance": null,
+ "fleesAt": 25,
+ "seesInvisible": false,
+ "immunities": [],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 3,
+   "skill": 9,
+   "attack": 4
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [],
+ "loot": [],
+ "lootValue": 0,
+ "summonedBy": []
+}

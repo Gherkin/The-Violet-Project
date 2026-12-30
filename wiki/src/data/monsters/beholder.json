@@ -1,0 +1,247 @@
+{
+ "name": "Beholder",
+ "shownAs": "Beholder",
+ "article": "a beholder",
+ "health": 260,
+ "experience": 170,
+ "speed": 150,
+ "armor": 5,
+ "defense": 20,
+ "race": "blood",
+ "summonMana": null,
+ "convinceMana": null,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": false,
+ "keepsDistance": 4,
+ "fleesAt": null,
+ "seesInvisible": true,
+ "immunities": [
+  "poison",
+  "life drain"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 26,
+   "skill": 35,
+   "attack": 12
+  },
+  {
+   "kind": "damage",
+   "every": 20,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 5,
+   "max": 25,
+   "element": "mana drain"
+  },
+  {
+   "kind": "damage",
+   "every": 17,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 35,
+   "max": 45,
+   "element": "life drain"
+  },
+  {
+   "kind": "damage",
+   "every": 14,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 5,
+   "max": 45,
+   "element": "poison"
+  },
+  {
+   "kind": "damage",
+   "every": 13,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 30,
+   "max": 50,
+   "element": "physical"
+  },
+  {
+   "kind": "damage",
+   "every": 16,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 25,
+   "max": 45,
+   "element": "fire"
+  },
+  {
+   "kind": "damage",
+   "every": 15,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 15,
+   "max": 45,
+   "element": "energy"
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 6,
+ "summons": [
+  {
+   "name": "Skeleton",
+   "max": 6,
+   "every": 10,
+   "slug": "skeleton"
+  }
+ ],
+ "voices": [
+  {
+   "text": "Eye for eye!",
+   "yell": false
+  },
+  {
+   "text": "Here's looking at you!",
+   "yell": false
+  },
+  {
+   "text": "Let me take a look at you!",
+   "yell": false
+  },
+  {
+   "text": "You've got the look!",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 12,
+   "chance": 90.0
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 16,
+   "chance": 80.0
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 20,
+   "chance": 70.0
+  },
+  {
+   "id": 2397,
+   "name": "longsword",
+   "max": 1,
+   "chance": 9.0,
+   "price": 51,
+   "buyers": [
+    "Hardek (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Uzgod (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2394,
+   "name": "morning star",
+   "max": 1,
+   "chance": 7.0,
+   "price": 100,
+   "buyers": [
+    "Habdel (Darashia)",
+    "Rowenna (Carlin)",
+    "Uzgod (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2175,
+   "name": "spellbook",
+   "max": 1,
+   "chance": 5.0
+  },
+  {
+   "id": 2509,
+   "name": "steel shield",
+   "max": 1,
+   "chance": 4.0,
+   "price": 80,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)",
+    "Yanni (Venore)"
+   ]
+  },
+  {
+   "id": 2377,
+   "name": "two handed sword",
+   "max": 1,
+   "chance": 4.0,
+   "price": 450,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Romella (Venore)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)"
+   ]
+  },
+  {
+   "id": 2512,
+   "name": "wooden shield",
+   "max": 1,
+   "chance": 3.0,
+   "price": 5,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)",
+    "Yanni (Venore)"
+   ]
+  },
+  {
+   "id": 2181,
+   "name": "quagmire rod",
+   "max": 1,
+   "chance": 0.5,
+   "price": 2000,
+   "buyers": [
+    "Yaman (Darashia)"
+   ]
+  },
+  {
+   "id": 2518,
+   "name": "beholder shield",
+   "max": 1,
+   "chance": 0.1,
+   "price": 1200,
+   "buyers": [
+    "Nah'Bob (Darashia)"
+   ]
+  }
+ ],
+ "lootValue": 64.2,
+ "summonedBy": []
+}

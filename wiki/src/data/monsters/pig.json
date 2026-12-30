@@ -1,0 +1,41 @@
+{
+ "name": "Pig",
+ "shownAs": "Pig",
+ "article": "a pig",
+ "health": 25,
+ "experience": 0,
+ "speed": 114,
+ "armor": 2,
+ "defense": 2,
+ "race": "blood",
+ "summonMana": 255,
+ "convinceMana": 255,
+ "hostile": false,
+ "illusionable": true,
+ "pushable": true,
+ "pushesItems": false,
+ "pushesCreatures": false,
+ "keepsDistance": null,
+ "fleesAt": 25,
+ "seesInvisible": false,
+ "immunities": [],
+ "attacks": [],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [],
+ "loot": [
+  {
+   "id": 2666,
+   "name": "meat",
+   "max": 4,
+   "chance": 65.0,
+   "price": 2,
+   "buyers": [
+    "Humgolf (Kazordoon)"
+   ]
+  }
+ ],
+ "lootValue": 3.3,
+ "summonedBy": []
+}

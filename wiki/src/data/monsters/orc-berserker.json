@@ -1,0 +1,140 @@
+{
+ "name": "Orc Berserker",
+ "shownAs": "Orc Berserker",
+ "article": "an orc berserker",
+ "health": 210,
+ "experience": 195,
+ "speed": 250,
+ "armor": 12,
+ "defense": 12,
+ "race": "blood",
+ "summonMana": 590,
+ "convinceMana": 590,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": true,
+ "keepsDistance": null,
+ "fleesAt": null,
+ "seesInvisible": false,
+ "immunities": [
+  "poison"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 193,
+   "skill": 50,
+   "attack": 65
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "haste",
+   "every": 12,
+   "shape": {
+    "type": "single"
+   },
+   "min": 45,
+   "max": 55,
+   "seconds": 6.0
+  }
+ ],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "KRAK ORRRRRRK!",
+   "yell": true
+  }
+ ],
+ "loot": [
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 12,
+   "chance": 55.0
+  },
+  {
+   "id": 2671,
+   "name": "ham",
+   "max": 1,
+   "chance": 17.0,
+   "price": 4,
+   "buyers": [
+    "Humgolf (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2458,
+   "name": "chain helmet",
+   "max": 1,
+   "chance": 11.0,
+   "price": 17,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)",
+    "Yanni (Venore)"
+   ]
+  },
+  {
+   "id": 2464,
+   "name": "chain armor",
+   "max": 1,
+   "chance": 10.0,
+   "price": 70,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)",
+    "Yanni (Venore)"
+   ]
+  },
+  {
+   "id": 2044,
+   "name": "lamp",
+   "max": 1,
+   "chance": 8.0
+  },
+  {
+   "id": 2381,
+   "name": "halberd",
+   "max": 1,
+   "chance": 7.0,
+   "price": 400,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Romella (Venore)",
+    "Sam (Thais)",
+    "Turvy (Thais)",
+    "Willard (Edron)"
+   ]
+  },
+  {
+   "id": 2378,
+   "name": "battle axe",
+   "max": 1,
+   "chance": 6.0,
+   "price": 80,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Romella (Venore)",
+    "Sam (Thais)",
+    "Turvy (Thais)",
+    "Willard (Edron)"
+   ]
+  }
+ ],
+ "lootValue": 45.9,
+ "summonedBy": []
+}

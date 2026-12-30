@@ -1,0 +1,63 @@
+{
+ "name": "Larva",
+ "shownAs": "Larva",
+ "article": "a larva",
+ "health": 70,
+ "experience": 44,
+ "speed": 124,
+ "armor": 5,
+ "defense": 11,
+ "race": "venom",
+ "summonMana": 355,
+ "convinceMana": 355,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": true,
+ "pushesItems": false,
+ "pushesCreatures": false,
+ "keepsDistance": null,
+ "fleesAt": null,
+ "seesInvisible": false,
+ "immunities": [
+  "poison",
+  "paralysis"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 39,
+   "skill": 30,
+   "attack": 20,
+   "poison": [
+    7,
+    15
+   ]
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [],
+ "loot": [
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 10,
+   "chance": 35.0
+  },
+  {
+   "id": 2666,
+   "name": "meat",
+   "max": 1,
+   "chance": 30.0,
+   "price": 2,
+   "buyers": [
+    "Humgolf (Kazordoon)"
+   ]
+  }
+ ],
+ "lootValue": 2.5,
+ "summonedBy": [
+  "Ancient Scarab"
+ ]
+}

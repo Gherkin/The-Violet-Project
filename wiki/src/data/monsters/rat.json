@@ -1,0 +1,56 @@
+{
+ "name": "Rat",
+ "shownAs": "Rat",
+ "article": "a rat",
+ "health": 20,
+ "experience": 5,
+ "speed": 134,
+ "armor": 1,
+ "defense": 3,
+ "race": "blood",
+ "summonMana": 200,
+ "convinceMana": 200,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": true,
+ "pushesItems": false,
+ "pushesCreatures": false,
+ "keepsDistance": null,
+ "fleesAt": 5,
+ "seesInvisible": false,
+ "immunities": [],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 8,
+   "skill": 15,
+   "attack": 7
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [],
+ "loot": [
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 4,
+   "chance": 70.0
+  },
+  {
+   "id": 3976,
+   "name": "worm",
+   "max": 3,
+   "chance": 50.0
+  },
+  {
+   "id": 2696,
+   "name": "cheese",
+   "max": 1,
+   "chance": 40.0
+  }
+ ],
+ "lootValue": 1.8,
+ "summonedBy": []
+}

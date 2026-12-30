@@ -1,0 +1,89 @@
+{
+ "name": "Terror Bird",
+ "shownAs": "Terror Bird",
+ "article": "a terror bird",
+ "health": 300,
+ "experience": 150,
+ "speed": 212,
+ "armor": 13,
+ "defense": 21,
+ "race": "blood",
+ "summonMana": 490,
+ "convinceMana": 490,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": true,
+ "keepsDistance": null,
+ "fleesAt": null,
+ "seesInvisible": false,
+ "immunities": [],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 102,
+   "skill": 46,
+   "attack": 37
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "CRAAAHHH!",
+   "yell": false
+  },
+  {
+   "text": "Gruuuh Gruuuh.",
+   "yell": false
+  },
+  {
+   "text": "Carrah Carrah!",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 10,
+   "chance": 70.0
+  },
+  {
+   "id": 2666,
+   "name": "meat",
+   "max": 2,
+   "chance": 50.0,
+   "price": 2,
+   "buyers": [
+    "Humgolf (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 20,
+   "chance": 40.0
+  },
+  {
+   "id": 3976,
+   "name": "worm",
+   "max": 3,
+   "chance": 20.0
+  },
+  {
+   "id": 3970,
+   "name": "feather headdress",
+   "max": 1,
+   "chance": 0.1,
+   "price": 850,
+   "buyers": [
+    "Brengus (Port Hope)"
+   ]
+  }
+ ],
+ "lootValue": 10.4,
+ "summonedBy": []
+}

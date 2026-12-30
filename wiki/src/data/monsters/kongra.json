@@ -1,0 +1,132 @@
+{
+ "name": "Kongra",
+ "shownAs": "Kongra",
+ "article": "a kongra",
+ "health": 340,
+ "experience": 110,
+ "speed": 184,
+ "armor": 18,
+ "defense": 14,
+ "race": "blood",
+ "summonMana": null,
+ "convinceMana": null,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": false,
+ "keepsDistance": null,
+ "fleesAt": 10,
+ "seesInvisible": false,
+ "immunities": [],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 74,
+   "skill": 40,
+   "attack": 30
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "haste",
+   "every": 15,
+   "shape": {
+    "type": "single"
+   },
+   "min": 45,
+   "max": 55,
+   "seconds": 3.0
+  }
+ ],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "Hugah!",
+   "yell": false
+  },
+  {
+   "text": "Ungh! Ungh!",
+   "yell": false
+  },
+  {
+   "text": "Huaauaauaauaa!",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 25,
+   "chance": 80.0
+  },
+  {
+   "id": 2676,
+   "name": "banana",
+   "max": 2,
+   "chance": 30.0
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 30,
+   "chance": 10.0
+  },
+  {
+   "id": 2676,
+   "name": "banana",
+   "max": 10,
+   "chance": 5.0
+  },
+  {
+   "id": 2463,
+   "name": "plate armor",
+   "max": 1,
+   "chance": 1.0,
+   "price": 400,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)",
+    "Yanni (Venore)"
+   ]
+  },
+  {
+   "id": 2200,
+   "name": "protection amulet",
+   "max": 1,
+   "chance": 1.0,
+   "price": 100,
+   "buyers": [
+    "Yaman (Darashia)"
+   ]
+  },
+  {
+   "id": 2166,
+   "name": "power ring",
+   "max": 1,
+   "chance": 0.5,
+   "price": 50,
+   "buyers": [
+    "Haroun (Darashia)"
+   ]
+  },
+  {
+   "id": 2209,
+   "name": "club ring",
+   "max": 1,
+   "chance": 0.2,
+   "price": 100,
+   "buyers": [
+    "Haroun (Darashia)"
+   ]
+  }
+ ],
+ "lootValue": 17.4,
+ "summonedBy": []
+}

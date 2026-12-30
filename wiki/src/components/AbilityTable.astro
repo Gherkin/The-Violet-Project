@@ -1,0 +1,12 @@
+---
+import { abilityEffect, abilityEvery, abilityName, abilityTarget, type Ability } from '../lib/monsters';
+const { abilities, self = false } = Astro.props as { abilities: Ability[]; self?: boolean };
+---
+<table>
+	<thead><tr><th>{self ? 'Ability' : 'Attack'}</th><th>{self ? 'Effect' : 'Damage or effect'}</th>{!self && <th>Hits</th>}<th>How often</th></tr></thead>
+	<tbody>
+		{abilities.map((a) => (
+			<tr><td>{abilityName(a)}</td><td>{abilityEffect(a)}</td>{!self && <td>{abilityTarget(a)}</td>}<td>{abilityEvery(a)}</td></tr>
+		))}
+	</tbody>
+</table>

@@ -1,0 +1,294 @@
+{
+ "name": "Black Knight",
+ "shownAs": "Black Knight",
+ "article": "a black knight",
+ "health": 1800,
+ "experience": 1600,
+ "speed": 390,
+ "armor": 42,
+ "defense": 60,
+ "race": "blood",
+ "summonMana": null,
+ "convinceMana": null,
+ "hostile": true,
+ "illusionable": false,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": true,
+ "keepsDistance": null,
+ "fleesAt": null,
+ "seesInvisible": true,
+ "immunities": [
+  "fire",
+  "energy",
+  "poison",
+  "paralysis",
+  "outfit change"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 291,
+   "skill": 88,
+   "attack": 60
+  },
+  {
+   "kind": "damage",
+   "every": 7,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 145,
+   "max": 185,
+   "element": "physical"
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "MINE!",
+   "yell": true
+  },
+  {
+   "text": "NO PRISONERS!",
+   "yell": true
+  },
+  {
+   "text": "NO MERCY!",
+   "yell": true
+  },
+  {
+   "text": "By Bolg's Blood!",
+   "yell": false
+  },
+  {
+   "text": "You're no match for me!",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 60,
+   "chance": 33.3
+  },
+  {
+   "id": 2389,
+   "name": "spear",
+   "max": 3,
+   "chance": 30.0,
+   "price": 3,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Romella (Venore)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)"
+   ]
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 90,
+   "chance": 22.2
+  },
+  {
+   "id": 2691,
+   "name": "brown bread",
+   "max": 2,
+   "chance": 20.0
+  },
+  {
+   "id": 2120,
+   "name": "rope",
+   "max": 1,
+   "chance": 15.0,
+   "price": 15,
+   "buyers": [
+    "Beatrice (Edron)"
+   ]
+  },
+  {
+   "id": 2478,
+   "name": "brass legs",
+   "max": 1,
+   "chance": 13.0,
+   "price": 49,
+   "buyers": [
+    "Azil (Darashia)",
+    "Cornelia (Carlin)",
+    "Hardek (Thais)",
+    "Kroox (Kazordoon)",
+    "Shanar (Ab'Dendriel)"
+   ]
+  },
+  {
+   "id": 2381,
+   "name": "halberd",
+   "max": 1,
+   "chance": 13.0,
+   "price": 400,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Romella (Venore)",
+    "Sam (Thais)",
+    "Turvy (Thais)",
+    "Willard (Edron)"
+   ]
+  },
+  {
+   "id": 2463,
+   "name": "plate armor",
+   "max": 1,
+   "chance": 10.0,
+   "price": 400,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)",
+    "Yanni (Venore)"
+   ]
+  },
+  {
+   "id": 2457,
+   "name": "steel helmet",
+   "max": 1,
+   "chance": 10.0,
+   "price": 293,
+   "buyers": [
+    "Azil (Darashia)",
+    "Cornelia (Carlin)",
+    "Kroox (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2377,
+   "name": "two handed sword",
+   "max": 1,
+   "chance": 10.0,
+   "price": 450,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Romella (Venore)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)"
+   ]
+  },
+  {
+   "id": 2417,
+   "name": "battle hammer",
+   "max": 1,
+   "chance": 7.0,
+   "price": 120,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Romella (Venore)",
+    "Sam (Thais)",
+    "Turvy (Thais)",
+    "Willard (Edron)"
+   ]
+  },
+  {
+   "id": 2475,
+   "name": "warrior helmet",
+   "max": 1,
+   "chance": 5.0,
+   "price": 5000,
+   "buyers": [
+    "Alesar (Darashia)"
+   ]
+  },
+  {
+   "id": 2430,
+   "name": "knight axe",
+   "max": 1,
+   "chance": 2.5,
+   "price": 2000,
+   "buyers": [
+    "Alesar (Darashia)"
+   ]
+  },
+  {
+   "id": 2489,
+   "name": "dark armor",
+   "max": 1,
+   "chance": 2.0,
+   "price": 400,
+   "buyers": [
+    "Alesar (Darashia)"
+   ]
+  },
+  {
+   "id": 2490,
+   "name": "dark helmet",
+   "max": 1,
+   "chance": 2.0,
+   "price": 250,
+   "buyers": [
+    "Alesar (Darashia)"
+   ]
+  },
+  {
+   "id": 2476,
+   "name": "knight armor",
+   "max": 1,
+   "chance": 1.0,
+   "price": 5000,
+   "buyers": [
+    "Alesar (Darashia)"
+   ]
+  },
+  {
+   "id": 2477,
+   "name": "knight legs",
+   "max": 1,
+   "chance": 1.0,
+   "price": 5000,
+   "buyers": [
+    "Alesar (Darashia)"
+   ]
+  },
+  {
+   "id": 2133,
+   "name": "ruby necklace",
+   "max": 1,
+   "chance": 0.8
+  },
+  {
+   "id": 2195,
+   "name": "boots of haste",
+   "max": 1,
+   "chance": 0.5,
+   "price": 30000,
+   "buyers": [
+    "Nah'Bob (Darashia)"
+   ]
+  },
+  {
+   "id": 2414,
+   "name": "dragon lance",
+   "max": 1,
+   "chance": 0.3,
+   "price": 9000,
+   "buyers": [
+    "Nah'Bob (Darashia)"
+   ]
+  }
+ ],
+ "lootValue": 796.0,
+ "summonedBy": []
+}

@@ -1,0 +1,63 @@
+{
+ "name": "Lion",
+ "shownAs": "Lion",
+ "article": "a lion",
+ "health": 80,
+ "experience": 30,
+ "speed": 190,
+ "armor": 6,
+ "defense": 13,
+ "race": "blood",
+ "summonMana": 320,
+ "convinceMana": 320,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": false,
+ "pushesItems": false,
+ "pushesCreatures": false,
+ "keepsDistance": null,
+ "fleesAt": 10,
+ "seesInvisible": false,
+ "immunities": [],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 41,
+   "skill": 32,
+   "attack": 20
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "Groarrr!",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2666,
+   "name": "meat",
+   "max": 3,
+   "chance": 45.0,
+   "price": 2,
+   "buyers": [
+    "Humgolf (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2671,
+   "name": "ham",
+   "max": 2,
+   "chance": 20.0,
+   "price": 4,
+   "buyers": [
+    "Humgolf (Kazordoon)"
+   ]
+  }
+ ],
+ "lootValue": 3.0,
+ "summonedBy": []
+}

@@ -1,0 +1,184 @@
+{
+ "name": "Gargoyle",
+ "shownAs": "Gargoyle",
+ "article": "a gargoyle",
+ "health": 250,
+ "experience": 150,
+ "speed": 200,
+ "armor": 26,
+ "defense": 30,
+ "race": "undead",
+ "summonMana": null,
+ "convinceMana": null,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": true,
+ "keepsDistance": null,
+ "fleesAt": 30,
+ "seesInvisible": false,
+ "immunities": [
+  "fire",
+  "poison",
+  "life drain"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 65,
+   "skill": 45,
+   "attack": 24
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "heal",
+   "every": 10,
+   "shape": {
+    "type": "single"
+   },
+   "min": 5,
+   "max": 15
+  }
+ ],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "Harrrr Harrrr!",
+   "yell": false
+  },
+  {
+   "text": "Stone sweet stone.",
+   "yell": false
+  },
+  {
+   "text": "Feel my claws, softskin.",
+   "yell": false
+  },
+  {
+   "text": "Chhhhhrrrrk!",
+   "yell": false
+  },
+  {
+   "text": "There is a stone in your shoe!",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 10,
+   "chance": 70.0
+  },
+  {
+   "id": 2666,
+   "name": "meat",
+   "max": 1,
+   "chance": 50.0,
+   "price": 2,
+   "buyers": [
+    "Humgolf (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 20,
+   "chance": 40.0
+  },
+  {
+   "id": 2671,
+   "name": "ham",
+   "max": 2,
+   "chance": 20.0,
+   "price": 4,
+   "buyers": [
+    "Humgolf (Kazordoon)"
+   ]
+  },
+  {
+   "id": 1294,
+   "name": "small stone",
+   "max": 10,
+   "chance": 10.0
+  },
+  {
+   "id": 2448,
+   "name": "studded club",
+   "max": 1,
+   "chance": 8.0
+  },
+  {
+   "id": 2513,
+   "name": "battle shield",
+   "max": 1,
+   "chance": 1.5,
+   "price": 95,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Hardek (Thais)",
+    "Memech (Ankrahmun)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)",
+    "Yanni (Venore)"
+   ]
+  },
+  {
+   "id": 2394,
+   "name": "morning star",
+   "max": 1,
+   "chance": 1.0,
+   "price": 100,
+   "buyers": [
+    "Habdel (Darashia)",
+    "Rowenna (Carlin)",
+    "Uzgod (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2489,
+   "name": "dark armor",
+   "max": 1,
+   "chance": 0.2,
+   "price": 400,
+   "buyers": [
+    "Alesar (Darashia)"
+   ]
+  },
+  {
+   "id": 2457,
+   "name": "steel helmet",
+   "max": 1,
+   "chance": 0.2,
+   "price": 293,
+   "buyers": [
+    "Azil (Darashia)",
+    "Cornelia (Carlin)",
+    "Kroox (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2129,
+   "name": "wolf tooth chain",
+   "max": 1,
+   "chance": 0.2
+  },
+  {
+   "id": 2209,
+   "name": "club ring",
+   "max": 1,
+   "chance": 0.1,
+   "price": 100,
+   "buyers": [
+    "Haroun (Darashia)"
+   ]
+  }
+ ],
+ "lootValue": 14.2,
+ "summonedBy": []
+}

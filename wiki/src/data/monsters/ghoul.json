@@ -1,0 +1,150 @@
+{
+ "name": "Ghoul",
+ "shownAs": "Ghoul",
+ "article": "a ghoul",
+ "health": 100,
+ "experience": 85,
+ "speed": 144,
+ "armor": 8,
+ "defense": 17,
+ "race": "blood",
+ "summonMana": 450,
+ "convinceMana": 450,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": false,
+ "keepsDistance": null,
+ "fleesAt": null,
+ "seesInvisible": true,
+ "immunities": [
+  "poison",
+  "life drain",
+  "paralysis"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 60,
+   "skill": 37,
+   "attack": 26
+  },
+  {
+   "kind": "damage",
+   "every": 9,
+   "shape": {
+    "type": "single"
+   },
+   "range": 1,
+   "min": 15,
+   "max": 25,
+   "element": "life drain"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "heal",
+   "every": 8,
+   "shape": {
+    "type": "single"
+   },
+   "min": 9,
+   "max": 15
+  }
+ ],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [],
+ "loot": [
+  {
+   "id": 3976,
+   "name": "worm",
+   "max": 6,
+   "chance": 80.0
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 30,
+   "chance": 75.0
+  },
+  {
+   "id": 2050,
+   "name": "torch",
+   "max": 1,
+   "chance": 60.0
+  },
+  {
+   "id": 2460,
+   "name": "brass helmet",
+   "max": 1,
+   "chance": 20.0,
+   "price": 30,
+   "buyers": [
+    "Azil (Darashia)",
+    "Cornelia (Carlin)",
+    "Hardek (Thais)",
+    "Kroox (Kazordoon)",
+    "Shanar (Ab'Dendriel)"
+   ]
+  },
+  {
+   "id": 2403,
+   "name": "knife",
+   "max": 1,
+   "chance": 15.0,
+   "price": 1,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  },
+  {
+   "id": 2473,
+   "name": "viking helmet",
+   "max": 1,
+   "chance": 5.0,
+   "price": 66,
+   "buyers": [
+    "Azil (Darashia)",
+    "Cornelia (Carlin)",
+    "Hardek (Thais)",
+    "Kroox (Kazordoon)",
+    "Shanar (Ab'Dendriel)",
+    "Timur (Thais)"
+   ]
+  },
+  {
+   "id": 2483,
+   "name": "scale armor",
+   "max": 1,
+   "chance": 4.0,
+   "price": 75,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  },
+  {
+   "id": 2229,
+   "name": "skull",
+   "max": 1,
+   "chance": 3.0
+  },
+  {
+   "id": 2168,
+   "name": "life ring",
+   "max": 1,
+   "chance": 0.2,
+   "price": 50,
+   "buyers": [
+    "Yaman (Darashia)"
+   ]
+  }
+ ],
+ "lootValue": 24.2,
+ "summonedBy": [
+  "Necromancer",
+  "Necropharus",
+  "Priestess"
+ ]
+}

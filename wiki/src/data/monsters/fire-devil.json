@@ -1,0 +1,160 @@
+{
+ "name": "Fire Devil",
+ "shownAs": "Fire Devil",
+ "article": "a fire devil",
+ "health": 200,
+ "experience": 110,
+ "speed": 180,
+ "armor": 13,
+ "defense": 15,
+ "race": "blood",
+ "summonMana": 530,
+ "convinceMana": 530,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": false,
+ "keepsDistance": 4,
+ "fleesAt": null,
+ "seesInvisible": false,
+ "immunities": [
+  "fire"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 43,
+   "skill": 30,
+   "attack": 22
+  },
+  {
+   "kind": "damage",
+   "every": 4,
+   "shape": {
+    "type": "ball",
+    "size": 2
+   },
+   "range": 7,
+   "min": 20,
+   "max": 50,
+   "element": "fire"
+  },
+  {
+   "kind": "damage",
+   "every": 9,
+   "shape": {
+    "type": "ball",
+    "size": 4
+   },
+   "range": 7,
+   "min": 60,
+   "max": 90,
+   "element": "fire"
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "Hot, eh?",
+   "yell": false
+  },
+  {
+   "text": "Hell, oh hell!",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2548,
+   "name": "pitchfork",
+   "max": 1,
+   "chance": 50.0
+  },
+  {
+   "id": 2050,
+   "name": "torch",
+   "max": 1,
+   "chance": 15.0
+  },
+  {
+   "id": 2260,
+   "name": "blank rune",
+   "max": 1,
+   "chance": 11.0,
+   "price": 10,
+   "buyers": [
+    "A Prisoner (Thais)"
+   ]
+  },
+  {
+   "id": 2568,
+   "name": "cleaver",
+   "max": 1,
+   "chance": 9.0
+  },
+  {
+   "id": 2419,
+   "name": "scimitar",
+   "max": 1,
+   "chance": 6.0,
+   "price": 150,
+   "buyers": [
+    "Alesar (Darashia)"
+   ]
+  },
+  {
+   "id": 2387,
+   "name": "double axe",
+   "max": 1,
+   "chance": 1.5,
+   "price": 260,
+   "buyers": [
+    "Habdel (Darashia)",
+    "Rowenna (Carlin)",
+    "Uzgod (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2185,
+   "name": "volcanic rod",
+   "max": 1,
+   "chance": 0.5,
+   "price": 1000,
+   "buyers": [
+    "Yaman (Darashia)"
+   ]
+  },
+  {
+   "id": 2150,
+   "name": "small amethyst",
+   "max": 1,
+   "chance": 0.3,
+   "price": 200,
+   "buyers": [
+    "Briasol (Ab'Dendriel)",
+    "Gail (Port Hope)",
+    "Hanna (Thais)",
+    "Ishina (Darashia)",
+    "Iwan (Edron)",
+    "Odemara (Venore)",
+    "Tesha (Ankrahmun)",
+    "Tezila (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2515,
+   "name": "guardian shield",
+   "max": 1,
+   "chance": 0.2,
+   "price": 2000,
+   "buyers": [
+    "Nah'Bob (Darashia)"
+   ]
+  }
+ ],
+ "lootValue": 23.6,
+ "summonedBy": []
+}

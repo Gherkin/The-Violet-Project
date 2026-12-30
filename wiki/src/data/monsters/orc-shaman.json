@@ -1,0 +1,182 @@
+{
+ "name": "Orc Shaman",
+ "shownAs": "Orc Shaman",
+ "article": "an orc shaman",
+ "health": 115,
+ "experience": 110,
+ "speed": 140,
+ "armor": 8,
+ "defense": 10,
+ "race": "blood",
+ "summonMana": null,
+ "convinceMana": null,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": false,
+ "pushesItems": false,
+ "pushesCreatures": false,
+ "keepsDistance": 4,
+ "fleesAt": 15,
+ "seesInvisible": true,
+ "immunities": [
+  "energy",
+  "poison"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 19,
+   "skill": 20,
+   "attack": 13
+  },
+  {
+   "kind": "damage",
+   "every": 13,
+   "shape": {
+    "type": "ball",
+    "size": 1
+   },
+   "range": 7,
+   "min": 5,
+   "max": 45,
+   "element": "fire"
+  },
+  {
+   "kind": "damage",
+   "every": 8,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 20,
+   "max": 30,
+   "element": "energy"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "heal",
+   "every": 4,
+   "shape": {
+    "type": "single"
+   },
+   "min": 27,
+   "max": 43
+  }
+ ],
+ "maxSummons": 4,
+ "summons": [
+  {
+   "name": "Snake",
+   "max": 4,
+   "every": 5,
+   "slug": "snake"
+  }
+ ],
+ "voices": [
+  {
+   "text": "Grak brrretz gulu.",
+   "yell": false
+  },
+  {
+   "text": "Huumans stinkk!",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 5,
+   "chance": 90.0
+  },
+  {
+   "id": 1987,
+   "name": "bag",
+   "max": 1,
+   "chance": 11.0
+  },
+  {
+   "id": 2686,
+   "name": "corncob",
+   "max": 2,
+   "chance": 11.0
+  },
+  {
+   "id": 2389,
+   "name": "spear",
+   "max": 1,
+   "chance": 10.0,
+   "price": 3,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Romella (Venore)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)"
+   ]
+  },
+  {
+   "id": 2464,
+   "name": "chain armor",
+   "max": 1,
+   "chance": 9.0,
+   "price": 70,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)",
+    "Yanni (Venore)"
+   ]
+  },
+  {
+   "id": 2458,
+   "name": "chain helmet",
+   "max": 1,
+   "chance": 9.0,
+   "price": 17,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)",
+    "Yanni (Venore)"
+   ]
+  },
+  {
+   "id": 2401,
+   "name": "staff",
+   "max": 1,
+   "chance": 7.0,
+   "price": 1,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  },
+  {
+   "id": 1973,
+   "name": "book",
+   "max": 1,
+   "chance": 4.5
+  },
+  {
+   "id": 2188,
+   "name": "wand of plague",
+   "max": 1,
+   "chance": 1.0,
+   "price": 1000,
+   "buyers": [
+    "Haroun (Darashia)"
+   ]
+  }
+ ],
+ "lootValue": 20.9,
+ "summonedBy": []
+}

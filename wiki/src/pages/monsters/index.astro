@@ -1,0 +1,63 @@
+---
+import { getCollection } from 'astro:content';
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import { allMonsters, n } from '../../lib/monsters';
+
+// A note for a monster that does not exist would never be shown, so stop the build.
+for (const note of await getCollection('notes')) {
+	const [kind, slug] = note.id.split('/');
+	if (kind !== 'monsters' || !allMonsters.some((m) => m.id === slug)) {
+		throw new Error(`src/content/notes/${note.id} does not match any page`);
+	}
+}
+
+const columns = ['Name', 'Health', 'Experience', 'Exp per health', 'Loot value'];
+---
+<StarlightPage frontmatter={{ title: 'Monsters', description: 'All monsters, with health, experience and loot value.', tableOfContents: false }}>
+	<p><label>Filter by name: <input id="filter" type="search" autocomplete="off" /></label></p>
+	<table id="monsters">
+		<thead>
+			<tr>{columns.map((c, i) => <th aria-sort={i === 0 ? 'ascending' : 'none'}><button type="button">{c}</button></th>)}</tr>
+		</thead>
+		<tbody>
+			{allMonsters.map(({ id, data: m }) => (
+				<tr>
+					<td data-value={m.name}><a href={`/monsters/${id}/`}>{m.name}</a></td>
+					<td data-value={m.health}>{n(m.health)}</td>
+					<td data-value={m.experience}>{n(m.experience)}</td>
+					<td data-value={m.experience / m.health}>{(m.experience / m.health).toFixed(2)}</td>
+					<td data-value={m.lootValue}>{n(m.lootValue)} gp</td>
+				</tr>
+			))}
+		</tbody>
+	</table>
+	<p class="small">Loot value is the average per kill at loot rate 1, sold at the best shop prices outside Rookgaard.</p>
+</StarlightPage>
+
+<script>
+	const table = document.querySelector<HTMLTableElement>('#monsters')!;
+	const body = table.tBodies[0]!;
+	const heads = [...table.querySelectorAll('th')];
+	const value = (row: HTMLTableRowElement, i: number) => row.cells[i]!.dataset.value!;
+
+	heads.forEach((head, i) => {
+		head.querySelector('button')!.addEventListener('click', () => {
+			// Names start with A, numbers start with the highest.
+			const first = i === 0 ? 'ascending' : 'descending';
+			const second = i === 0 ? 'descending' : 'ascending';
+			const order = head.getAttribute('aria-sort') === first ? second : first;
+			heads.forEach((h) => h.setAttribute('aria-sort', h === head ? order : 'none'));
+			const sign = order === 'ascending' ? 1 : -1;
+			body.append(
+				...[...body.rows].sort((a, b) =>
+					sign * (i === 0 ? value(a, 0).localeCompare(value(b, 0)) : Number(value(a, i)) - Number(value(b, i))),
+				),
+			);
+		});
+	});
+
+	document.querySelector<HTMLInputElement>('#filter')!.addEventListener('input', (event) => {
+		const text = (event.target as HTMLInputElement).value.trim().toLowerCase();
+		for (const row of body.rows) row.hidden = !value(row, 0).toLowerCase().includes(text);
+	});
+</script>

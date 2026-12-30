@@ -1,0 +1,128 @@
+{
+ "name": "Orc",
+ "shownAs": "Orc",
+ "article": "an orc",
+ "health": 70,
+ "experience": 25,
+ "speed": 150,
+ "armor": 4,
+ "defense": 8,
+ "race": "blood",
+ "summonMana": 300,
+ "convinceMana": 300,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": true,
+ "pushesItems": false,
+ "pushesCreatures": false,
+ "keepsDistance": null,
+ "fleesAt": 15,
+ "seesInvisible": false,
+ "immunities": [],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 20,
+   "skill": 22,
+   "attack": 13
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "Grak brrretz!",
+   "yell": false
+  },
+  {
+   "text": "Grow truk grrrrr.",
+   "yell": false
+  },
+  {
+   "text": "Prek tars, dekklep zurk.",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 8,
+   "chance": 85.0
+  },
+  {
+   "id": 2666,
+   "name": "meat",
+   "max": 1,
+   "chance": 20.0,
+   "price": 2,
+   "buyers": [
+    "Humgolf (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2484,
+   "name": "studded armor",
+   "max": 1,
+   "chance": 12.0,
+   "price": 18,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  },
+  {
+   "id": 2526,
+   "name": "studded shield",
+   "max": 1,
+   "chance": 10.0,
+   "price": 2,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  },
+  {
+   "id": 2482,
+   "name": "studded helmet",
+   "max": 1,
+   "chance": 9.0,
+   "price": 2,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  },
+  {
+   "id": 2386,
+   "name": "axe",
+   "max": 1,
+   "chance": 8.0,
+   "price": 7,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Romella (Venore)",
+    "Sam (Thais)",
+    "Turvy (Thais)",
+    "Willard (Edron)"
+   ]
+  },
+  {
+   "id": 2385,
+   "name": "sabre",
+   "max": 1,
+   "chance": 6.0,
+   "price": 12,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Romella (Venore)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)"
+   ]
+  }
+ ],
+ "lootValue": 8.0,
+ "summonedBy": []
+}

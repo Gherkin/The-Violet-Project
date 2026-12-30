@@ -1,0 +1,110 @@
+{
+ "name": "Spit Nettle",
+ "shownAs": "Spit Nettle",
+ "article": "a spit nettle",
+ "health": 150,
+ "experience": 20,
+ "speed": 0,
+ "armor": 12,
+ "defense": 33,
+ "race": "venom",
+ "summonMana": null,
+ "convinceMana": null,
+ "hostile": true,
+ "illusionable": false,
+ "pushable": false,
+ "pushesItems": false,
+ "pushesCreatures": false,
+ "keepsDistance": null,
+ "fleesAt": 150,
+ "seesInvisible": true,
+ "immunities": [
+  "energy",
+  "poison",
+  "life drain",
+  "paralysis",
+  "outfit change"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 11,
+   "skill": 15,
+   "attack": 9,
+   "poison": [
+    9,
+    18
+   ]
+  },
+  {
+   "kind": "condition",
+   "every": 4,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "element": "poison",
+   "min": 8,
+   "max": 30
+  },
+  {
+   "kind": "damage",
+   "every": 7,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 17,
+   "max": 37,
+   "element": "poison"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "heal",
+   "every": 8,
+   "shape": {
+    "type": "single"
+   },
+   "min": 8,
+   "max": 16
+  }
+ ],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [],
+ "loot": [
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 5,
+   "chance": 10.0
+  },
+  {
+   "id": 2804,
+   "name": "shadow herb",
+   "max": 1,
+   "chance": 10.0
+  },
+  {
+   "id": 2802,
+   "name": "sling herb",
+   "max": 1,
+   "chance": 5.0
+  },
+  {
+   "id": 2747,
+   "name": "grave flower",
+   "max": 1,
+   "chance": 1.0
+  },
+  {
+   "id": 2802,
+   "name": "sling herb",
+   "max": 1,
+   "chance": 1.0
+  }
+ ],
+ "lootValue": 0.3,
+ "summonedBy": []
+}

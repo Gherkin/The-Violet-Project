@@ -1,0 +1,165 @@
+{
+ "name": "Troll",
+ "shownAs": "Troll",
+ "article": "a troll",
+ "health": 50,
+ "experience": 20,
+ "speed": 126,
+ "armor": 6,
+ "defense": 8,
+ "race": "blood",
+ "summonMana": 290,
+ "convinceMana": 290,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": true,
+ "pushesItems": false,
+ "pushesCreatures": false,
+ "keepsDistance": null,
+ "fleesAt": 15,
+ "seesInvisible": false,
+ "immunities": [],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 12,
+   "skill": 15,
+   "attack": 10
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "Grrrr",
+   "yell": false
+  },
+  {
+   "text": "Groar",
+   "yell": false
+  },
+  {
+   "text": "Gruntz!",
+   "yell": false
+  },
+  {
+   "text": "Hmmm, bugs.",
+   "yell": false
+  },
+  {
+   "text": "Hmmm, dogs.",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 10,
+   "chance": 60.0
+  },
+  {
+   "id": 2389,
+   "name": "spear",
+   "max": 1,
+   "chance": 20.0,
+   "price": 3,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Romella (Venore)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)"
+   ]
+  },
+  {
+   "id": 2380,
+   "name": "hand axe",
+   "max": 1,
+   "chance": 18.0,
+   "price": 5,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  },
+  {
+   "id": 2666,
+   "name": "meat",
+   "max": 1,
+   "chance": 15.0,
+   "price": 2,
+   "buyers": [
+    "Humgolf (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2512,
+   "name": "wooden shield",
+   "max": 1,
+   "chance": 15.0,
+   "price": 5,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)",
+    "Yanni (Venore)"
+   ]
+  },
+  {
+   "id": 2643,
+   "name": "leather boots",
+   "max": 1,
+   "chance": 10.0
+  },
+  {
+   "id": 2461,
+   "name": "leather helmet",
+   "max": 1,
+   "chance": 10.0,
+   "price": 4,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)",
+    "Yanni (Venore)"
+   ]
+  },
+  {
+   "id": 2120,
+   "name": "rope",
+   "max": 1,
+   "chance": 8.0,
+   "price": 15,
+   "buyers": [
+    "Beatrice (Edron)"
+   ]
+  },
+  {
+   "id": 2448,
+   "name": "studded club",
+   "max": 1,
+   "chance": 5.0
+  },
+  {
+   "id": 2170,
+   "name": "silver amulet",
+   "max": 1,
+   "chance": 0.1,
+   "price": 50,
+   "buyers": [
+    "Yaman (Darashia)"
+   ]
+  }
+ ],
+ "lootValue": 7.5,
+ "summonedBy": []
+}

@@ -1,0 +1,291 @@
+{
+ "name": "Dragon",
+ "shownAs": "Dragon",
+ "article": "a dragon",
+ "health": 1000,
+ "experience": 700,
+ "speed": 170,
+ "armor": 25,
+ "defense": 38,
+ "race": "blood",
+ "summonMana": null,
+ "convinceMana": null,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": true,
+ "keepsDistance": null,
+ "fleesAt": 300,
+ "seesInvisible": true,
+ "immunities": [
+  "fire",
+  "poison",
+  "paralysis"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 135,
+   "skill": 55,
+   "attack": 42
+  },
+  {
+   "kind": "damage",
+   "every": 9,
+   "shape": {
+    "type": "wave",
+    "size": 8
+   },
+   "min": 100,
+   "max": 160,
+   "element": "fire"
+  },
+  {
+   "kind": "damage",
+   "every": 7,
+   "shape": {
+    "type": "ball",
+    "size": 4
+   },
+   "range": 7,
+   "min": 55,
+   "max": 105,
+   "element": "fire"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "heal",
+   "every": 8,
+   "shape": {
+    "type": "single"
+   },
+   "min": 34,
+   "max": 56
+  }
+ ],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "GROOAAARRR",
+   "yell": true
+  },
+  {
+   "text": "FCHHHHH",
+   "yell": true
+  }
+ ],
+ "loot": [
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 45,
+   "chance": 80.0
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 60,
+   "chance": 50.0
+  },
+  {
+   "id": 2672,
+   "name": "dragon ham",
+   "max": 3,
+   "chance": 45.0
+  },
+  {
+   "id": 2406,
+   "name": "short sword",
+   "max": 1,
+   "chance": 25.0,
+   "price": 10,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Romella (Venore)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)"
+   ]
+  },
+  {
+   "id": 2398,
+   "name": "mace",
+   "max": 1,
+   "chance": 20.0,
+   "price": 30,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Romella (Venore)",
+    "Sam (Thais)",
+    "Timur (Thais)",
+    "Turvy (Thais)",
+    "Willard (Edron)"
+   ]
+  },
+  {
+   "id": 2509,
+   "name": "steel shield",
+   "max": 1,
+   "chance": 15.0,
+   "price": 80,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)",
+    "Yanni (Venore)"
+   ]
+  },
+  {
+   "id": 2455,
+   "name": "crossbow",
+   "max": 1,
+   "chance": 10.0,
+   "price": 160,
+   "buyers": [
+    "Timur (Thais)"
+   ]
+  },
+  {
+   "id": 2546,
+   "name": "burst arrow",
+   "max": 10,
+   "chance": 8.0
+  },
+  {
+   "id": 2397,
+   "name": "longsword",
+   "max": 1,
+   "chance": 4.0,
+   "price": 51,
+   "buyers": [
+    "Hardek (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Uzgod (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2457,
+   "name": "steel helmet",
+   "max": 1,
+   "chance": 3.0,
+   "price": 293,
+   "buyers": [
+    "Azil (Darashia)",
+    "Cornelia (Carlin)",
+    "Kroox (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2413,
+   "name": "broadsword",
+   "max": 1,
+   "chance": 2.0,
+   "price": 500,
+   "buyers": [
+    "Nah'Bob (Darashia)"
+   ]
+  },
+  {
+   "id": 2647,
+   "name": "plate legs",
+   "max": 1,
+   "chance": 2.0,
+   "price": 115,
+   "buyers": [
+    "Hardek (Thais)",
+    "Kroox (Kazordoon)",
+    "Shanar (Ab'Dendriel)"
+   ]
+  },
+  {
+   "id": 2387,
+   "name": "double axe",
+   "max": 1,
+   "chance": 1.0,
+   "price": 260,
+   "buyers": [
+    "Habdel (Darashia)",
+    "Rowenna (Carlin)",
+    "Uzgod (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2187,
+   "name": "wand of inferno",
+   "max": 1,
+   "chance": 1.0,
+   "price": 3000,
+   "buyers": [
+    "Haroun (Darashia)"
+   ]
+  },
+  {
+   "id": 2434,
+   "name": "dragon hammer",
+   "max": 1,
+   "chance": 0.5,
+   "price": 2000,
+   "buyers": [
+    "Alesar (Darashia)"
+   ]
+  },
+  {
+   "id": 2409,
+   "name": "serpent sword",
+   "max": 1,
+   "chance": 0.5,
+   "price": 900,
+   "buyers": [
+    "Alesar (Darashia)"
+   ]
+  },
+  {
+   "id": 2145,
+   "name": "small diamond",
+   "max": 1,
+   "chance": 0.4,
+   "price": 300,
+   "buyers": [
+    "Briasol (Ab'Dendriel)",
+    "Gail (Port Hope)",
+    "Hanna (Thais)",
+    "Ishina (Darashia)",
+    "Iwan (Edron)",
+    "Odemara (Venore)",
+    "Tesha (Ankrahmun)",
+    "Tezila (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2516,
+   "name": "dragon shield",
+   "max": 1,
+   "chance": 0.3,
+   "price": 4000,
+   "buyers": [
+    "Nah'Bob (Darashia)"
+   ]
+  },
+  {
+   "id": 2177,
+   "name": "life crystal",
+   "max": 1,
+   "chance": 0.1,
+   "price": 85,
+   "buyers": [
+    "Alexander (Edron)"
+   ]
+  }
+ ],
+ "lootValue": 153.8,
+ "summonedBy": []
+}

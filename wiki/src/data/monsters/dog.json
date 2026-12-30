@@ -1,0 +1,35 @@
+{
+ "name": "Dog",
+ "shownAs": "Dog",
+ "article": "a dog",
+ "health": 20,
+ "experience": 0,
+ "speed": 124,
+ "armor": 1,
+ "defense": 2,
+ "race": "blood",
+ "summonMana": 220,
+ "convinceMana": 220,
+ "hostile": false,
+ "illusionable": true,
+ "pushable": true,
+ "pushesItems": false,
+ "pushesCreatures": false,
+ "keepsDistance": null,
+ "fleesAt": 8,
+ "seesInvisible": false,
+ "immunities": [],
+ "attacks": [],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "Wuff wuff",
+   "yell": false
+  }
+ ],
+ "loot": [],
+ "lootValue": 0,
+ "summonedBy": []
+}

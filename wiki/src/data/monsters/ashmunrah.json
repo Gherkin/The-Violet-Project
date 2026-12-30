@@ -1,0 +1,233 @@
+{
+ "name": "Ashmunrah",
+ "shownAs": "Ashmunrah",
+ "article": "a ashmunrah",
+ "health": 5000,
+ "experience": 3100,
+ "speed": 430,
+ "armor": 74,
+ "defense": 74,
+ "race": "undead",
+ "summonMana": null,
+ "convinceMana": null,
+ "hostile": true,
+ "illusionable": false,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": true,
+ "keepsDistance": null,
+ "fleesAt": null,
+ "seesInvisible": true,
+ "immunities": [
+  "poison",
+  "life drain",
+  "paralysis",
+  "outfit change"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 586,
+   "skill": 150,
+   "attack": 74,
+   "poison": [
+    82,
+    165
+   ]
+  },
+  {
+   "kind": "damage",
+   "every": 8,
+   "shape": {
+    "type": "wave",
+    "size": 8
+   },
+   "min": 150,
+   "max": 550,
+   "element": "life drain"
+  },
+  {
+   "kind": "paralyze",
+   "every": 4,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": -100,
+   "max": -90,
+   "seconds": 50.0
+  },
+  {
+   "kind": "damage",
+   "every": 6,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 250,
+   "max": 750,
+   "element": "physical"
+  },
+  {
+   "kind": "damage",
+   "every": 9,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 300,
+   "max": 500,
+   "element": "poison"
+  },
+  {
+   "kind": "damage",
+   "every": 15,
+   "shape": {
+    "type": "single"
+   },
+   "range": 1,
+   "min": 400,
+   "max": 700,
+   "element": "life drain"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "outfit",
+   "every": 35,
+   "shape": {
+    "type": "single"
+   },
+   "into": "Ancient Scarab",
+   "seconds": 6.0
+  },
+  {
+   "kind": "invisible",
+   "every": 15,
+   "shape": {
+    "type": "single"
+   },
+   "seconds": 2.0
+  },
+  {
+   "kind": "heal",
+   "every": 5,
+   "shape": {
+    "type": "single"
+   },
+   "min": 200,
+   "max": 400
+  }
+ ],
+ "maxSummons": 4,
+ "summons": [
+  {
+   "name": "Green Djinn",
+   "max": 4,
+   "every": 10,
+   "slug": "green-djinn"
+  },
+  {
+   "name": "Ancient Scarab",
+   "max": 2,
+   "every": 8,
+   "slug": "ancient-scarab"
+  }
+ ],
+ "voices": [
+  {
+   "text": "I might be trapped but not without power.",
+   "yell": false
+  },
+  {
+   "text": "Ahhhh all those long years.",
+   "yell": false
+  },
+  {
+   "text": "Ages come, ages go. Asmumrah remains.",
+   "yell": false
+  },
+  {
+   "text": "My traitorous son has sent thee.",
+   "yell": false
+  },
+  {
+   "text": "No mortal or undead will steal my secrets.",
+   "yell": false
+  },
+  {
+   "text": "You will be history soon.",
+   "yell": false
+  },
+  {
+   "text": "Come to me, my allys and underlings.",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 80,
+   "chance": 70.0
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 85,
+   "chance": 50.0
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 90,
+   "chance": 40.0
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 95,
+   "chance": 35.0
+  },
+  {
+   "id": 2164,
+   "name": "might ring",
+   "max": 1,
+   "chance": 5.0,
+   "price": 250,
+   "buyers": [
+    "Yaman (Darashia)"
+   ]
+  },
+  {
+   "id": 2134,
+   "name": "silver brooch",
+   "max": 1,
+   "chance": 4.0
+  },
+  {
+   "id": 2487,
+   "name": "crown armor",
+   "max": 1,
+   "chance": 0.5,
+   "price": 12000,
+   "buyers": [
+    "Nah'Bob (Darashia)"
+   ]
+  },
+  {
+   "id": 2444,
+   "name": "hammer of wrath",
+   "max": 1,
+   "chance": 0.1
+  },
+  {
+   "id": 2140,
+   "name": "holy scarab",
+   "max": 1,
+   "chance": 0.1
+  }
+ ],
+ "lootValue": 157.5,
+ "summonedBy": []
+}

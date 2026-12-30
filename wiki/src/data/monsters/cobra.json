@@ -1,0 +1,61 @@
+{
+ "name": "Cobra",
+ "shownAs": "Cobra",
+ "article": "a cobra",
+ "health": 65,
+ "experience": 30,
+ "speed": 120,
+ "armor": 1,
+ "defense": 6,
+ "race": "blood",
+ "summonMana": 275,
+ "convinceMana": 275,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": true,
+ "pushesItems": false,
+ "pushesCreatures": false,
+ "keepsDistance": null,
+ "fleesAt": null,
+ "seesInvisible": false,
+ "immunities": [
+  "poison"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 24,
+   "skill": 23,
+   "attack": 15,
+   "poison": [
+    50,
+    100
+   ]
+  },
+  {
+   "kind": "condition",
+   "every": 4,
+   "shape": {
+    "type": "single"
+   },
+   "range": 5,
+   "element": "poison",
+   "min": 6,
+   "max": 20
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "Zzzzzz",
+   "yell": false
+  }
+ ],
+ "loot": [],
+ "lootValue": 0,
+ "summonedBy": [
+  "Lizard Snakecharmer"
+ ]
+}

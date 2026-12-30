@@ -1,0 +1,142 @@
+{
+ "name": "Frost Troll",
+ "shownAs": "Frost Troll",
+ "article": "a frost troll",
+ "health": 55,
+ "experience": 23,
+ "speed": 140,
+ "armor": 7,
+ "defense": 9,
+ "race": "blood",
+ "summonMana": 300,
+ "convinceMana": 300,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": true,
+ "pushesItems": false,
+ "pushesCreatures": false,
+ "keepsDistance": null,
+ "fleesAt": 10,
+ "seesInvisible": false,
+ "immunities": [],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 15,
+   "skill": 19,
+   "attack": 11
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "Brrrr",
+   "yell": false
+  },
+  {
+   "text": "Broar!",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 12,
+   "chance": 50.0
+  },
+  {
+   "id": 2389,
+   "name": "spear",
+   "max": 1,
+   "chance": 20.0,
+   "price": 3,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Romella (Venore)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)"
+   ]
+  },
+  {
+   "id": 2667,
+   "name": "fish",
+   "max": 1,
+   "chance": 18.0
+  },
+  {
+   "id": 2384,
+   "name": "rapier",
+   "max": 1,
+   "chance": 15.0,
+   "price": 5,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "H.L. (Thais)",
+    "Memech (Ankrahmun)",
+    "Romella (Venore)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)"
+   ]
+  },
+  {
+   "id": 2512,
+   "name": "wooden shield",
+   "max": 1,
+   "chance": 15.0,
+   "price": 5,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)",
+    "Yanni (Venore)"
+   ]
+  },
+  {
+   "id": 2651,
+   "name": "coat",
+   "max": 1,
+   "chance": 12.0,
+   "price": 1,
+   "buyers": [
+    "Hardek (Thais)",
+    "Shanar (Ab'Dendriel)"
+   ]
+  },
+  {
+   "id": 2382,
+   "name": "club",
+   "max": 1,
+   "chance": 9.0,
+   "price": 1,
+   "buyers": [
+    "H.L. (Thais)",
+    "Habdel (Darashia)",
+    "Memech (Ankrahmun)",
+    "Rowenna (Carlin)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Uzgod (Kazordoon)",
+    "Willard (Edron)"
+   ]
+  },
+  {
+   "id": 2245,
+   "name": "twigs",
+   "max": 1,
+   "chance": 8.0
+  }
+ ],
+ "lootValue": 5.6,
+ "summonedBy": []
+}

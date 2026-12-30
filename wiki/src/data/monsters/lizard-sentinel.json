@@ -1,0 +1,156 @@
+{
+ "name": "Lizard Sentinel",
+ "shownAs": "Lizard Sentinel",
+ "article": "a lizard sentinel",
+ "health": 265,
+ "experience": 105,
+ "speed": 180,
+ "armor": 17,
+ "defense": 24,
+ "race": "blood",
+ "summonMana": null,
+ "convinceMana": 560,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": true,
+ "pushesItems": true,
+ "pushesCreatures": false,
+ "keepsDistance": 4,
+ "fleesAt": 10,
+ "seesInvisible": true,
+ "immunities": [
+  "poison"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 57,
+   "skill": 35,
+   "attack": 26
+  },
+  {
+   "kind": "damage",
+   "every": 15,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 40,
+   "max": 70,
+   "element": "physical"
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "Tssss!",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 15,
+   "chance": 80.0
+  },
+  {
+   "id": 2389,
+   "name": "spear",
+   "max": 3,
+   "chance": 10.0,
+   "price": 3,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Romella (Venore)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)"
+   ]
+  },
+  {
+   "id": 2464,
+   "name": "chain armor",
+   "max": 1,
+   "chance": 9.0,
+   "price": 70,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)",
+    "Yanni (Venore)"
+   ]
+  },
+  {
+   "id": 2483,
+   "name": "scale armor",
+   "max": 1,
+   "chance": 8.0,
+   "price": 75,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  },
+  {
+   "id": 2425,
+   "name": "obsidian lance",
+   "max": 1,
+   "chance": 1.2,
+   "price": 500,
+   "buyers": [
+    "Nah'Bob (Darashia)"
+   ]
+  },
+  {
+   "id": 2381,
+   "name": "halberd",
+   "max": 1,
+   "chance": 0.5,
+   "price": 400,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Romella (Venore)",
+    "Sam (Thais)",
+    "Turvy (Thais)",
+    "Willard (Edron)"
+   ]
+  },
+  {
+   "id": 3974,
+   "name": "sentinel shield",
+   "max": 1,
+   "chance": 0.3,
+   "price": 120,
+   "buyers": [
+    "Brengus (Port Hope)"
+   ]
+  },
+  {
+   "id": 2145,
+   "name": "small diamond",
+   "max": 1,
+   "chance": 0.1,
+   "price": 300,
+   "buyers": [
+    "Briasol (Ab'Dendriel)",
+    "Gail (Port Hope)",
+    "Hanna (Thais)",
+    "Ishina (Darashia)",
+    "Iwan (Edron)",
+    "Odemara (Venore)",
+    "Tesha (Ankrahmun)",
+    "Tezila (Kazordoon)"
+   ]
+  }
+ ],
+ "lootValue": 28.0,
+ "summonedBy": []
+}

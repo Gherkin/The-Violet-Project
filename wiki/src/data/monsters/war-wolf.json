@@ -1,0 +1,69 @@
+{
+ "name": "War Wolf",
+ "shownAs": "War Wolf",
+ "article": "a war wolf",
+ "health": 140,
+ "experience": 55,
+ "speed": 264,
+ "armor": 8,
+ "defense": 16,
+ "race": "blood",
+ "summonMana": null,
+ "convinceMana": 420,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": false,
+ "keepsDistance": null,
+ "fleesAt": null,
+ "seesInvisible": false,
+ "immunities": [],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 58,
+   "skill": 39,
+   "attack": 24
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "Grrrrrrr",
+   "yell": false
+  },
+  {
+   "text": "Yoooohhuuuu!",
+   "yell": true
+  }
+ ],
+ "loot": [
+  {
+   "id": 2666,
+   "name": "meat",
+   "max": 4,
+   "chance": 70.0,
+   "price": 2,
+   "buyers": [
+    "Humgolf (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2671,
+   "name": "ham",
+   "max": 2,
+   "chance": 40.0,
+   "price": 4,
+   "buyers": [
+    "Humgolf (Kazordoon)"
+   ]
+  }
+ ],
+ "lootValue": 5.9,
+ "summonedBy": [
+  "Fernfang"
+ ]
+}

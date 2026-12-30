@@ -1,0 +1,48 @@
+{
+ "name": "Winter Wolf",
+ "shownAs": "Winter Wolf",
+ "article": "a winter wolf",
+ "health": 30,
+ "experience": 20,
+ "speed": 170,
+ "armor": 2,
+ "defense": 6,
+ "race": "blood",
+ "summonMana": 260,
+ "convinceMana": 260,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": true,
+ "pushesItems": false,
+ "pushesCreatures": false,
+ "keepsDistance": null,
+ "fleesAt": null,
+ "seesInvisible": false,
+ "immunities": [],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 19,
+   "skill": 21,
+   "attack": 13
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [],
+ "loot": [
+  {
+   "id": 2666,
+   "name": "meat",
+   "max": 2,
+   "chance": 30.0,
+   "price": 2,
+   "buyers": [
+    "Humgolf (Kazordoon)"
+   ]
+  }
+ ],
+ "lootValue": 0.9,
+ "summonedBy": []
+}

@@ -1,0 +1,122 @@
+{
+ "name": "Orc Spearman",
+ "shownAs": "Orc Spearman",
+ "article": "an orc spearman",
+ "health": 105,
+ "experience": 38,
+ "speed": 176,
+ "armor": 6,
+ "defense": 12,
+ "race": "blood",
+ "summonMana": 310,
+ "convinceMana": 310,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": true,
+ "pushesItems": false,
+ "pushesCreatures": false,
+ "keepsDistance": 4,
+ "fleesAt": 10,
+ "seesInvisible": false,
+ "immunities": [],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 24,
+   "skill": 19,
+   "attack": 17
+  },
+  {
+   "kind": "damage",
+   "every": 15,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 16,
+   "max": 40,
+   "element": "physical"
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "Ugaar!",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2666,
+   "name": "meat",
+   "max": 1,
+   "chance": 30.0,
+   "price": 2,
+   "buyers": [
+    "Humgolf (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2389,
+   "name": "spear",
+   "max": 1,
+   "chance": 23.0,
+   "price": 3,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Romella (Venore)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)"
+   ]
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 7,
+   "chance": 22.0
+  },
+  {
+   "id": 2420,
+   "name": "machete",
+   "max": 1,
+   "chance": 10.0,
+   "price": 6,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  },
+  {
+   "id": 2468,
+   "name": "studded legs",
+   "max": 1,
+   "chance": 10.0,
+   "price": 15,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  },
+  {
+   "id": 2482,
+   "name": "studded helmet",
+   "max": 1,
+   "chance": 9.0,
+   "price": 2,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  },
+  {
+   "id": 2220,
+   "name": "dirty fur",
+   "max": 1,
+   "chance": 7.7
+  }
+ ],
+ "lootValue": 4.5,
+ "summonedBy": []
+}

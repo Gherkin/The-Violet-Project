@@ -1,0 +1,248 @@
+{
+ "name": "Rahemos",
+ "shownAs": "Rahemos",
+ "article": "a rahemos",
+ "health": 3700,
+ "experience": 3100,
+ "speed": 280,
+ "armor": 40,
+ "defense": 65,
+ "race": "undead",
+ "summonMana": null,
+ "convinceMana": null,
+ "hostile": true,
+ "illusionable": false,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": true,
+ "keepsDistance": null,
+ "fleesAt": null,
+ "seesInvisible": true,
+ "immunities": [
+  "fire",
+  "energy",
+  "poison",
+  "life drain",
+  "paralysis",
+  "outfit change"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 128,
+   "skill": 55,
+   "attack": 40,
+   "poison": [
+    32,
+    65
+   ]
+  },
+  {
+   "kind": "outfit",
+   "every": 7,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "into": "Pig",
+   "seconds": 12.0
+  },
+  {
+   "kind": "drunk",
+   "every": 13,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "seconds": 50.0
+  },
+  {
+   "kind": "paralyze",
+   "every": 8,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": -100,
+   "max": -90,
+   "seconds": 50.0
+  },
+  {
+   "kind": "damage",
+   "every": 5,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 200,
+   "max": 600,
+   "element": "physical"
+  },
+  {
+   "kind": "damage",
+   "every": 5,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 200,
+   "max": 600,
+   "element": "energy"
+  },
+  {
+   "kind": "damage",
+   "every": 15,
+   "shape": {
+    "type": "single"
+   },
+   "range": 1,
+   "min": 50,
+   "max": 750,
+   "element": "life drain"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "outfit",
+   "every": 20,
+   "shape": {
+    "type": "single"
+   },
+   "into": "Demon",
+   "seconds": 4.0
+  },
+  {
+   "kind": "heal",
+   "every": 5,
+   "shape": {
+    "type": "single"
+   },
+   "min": 200,
+   "max": 500
+  }
+ ],
+ "maxSummons": 1,
+ "summons": [
+  {
+   "name": "Demon",
+   "max": 1,
+   "every": 10,
+   "slug": "demon"
+  }
+ ],
+ "voices": [
+  {
+   "text": "It's a kind of magic.",
+   "yell": false
+  },
+  {
+   "text": "Abrah Kadabrah!",
+   "yell": false
+  },
+  {
+   "text": "Nothing hidden in my warpings.",
+   "yell": false
+  },
+  {
+   "text": "It's not a trick, it's Rahemos.",
+   "yell": false
+  },
+  {
+   "text": "Meet my dear friend from hell.",
+   "yell": false
+  },
+  {
+   "text": "I will make you believe in magic.",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2348,
+   "name": "ancient rune",
+   "max": 1,
+   "chance": 100.0
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 80,
+   "chance": 70.0
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 85,
+   "chance": 50.0
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 95,
+   "chance": 35.0
+  },
+  {
+   "id": 2150,
+   "name": "small amethyst",
+   "max": 3,
+   "chance": 10.0,
+   "price": 200,
+   "buyers": [
+    "Briasol (Ab'Dendriel)",
+    "Gail (Port Hope)",
+    "Hanna (Thais)",
+    "Ishina (Darashia)",
+    "Iwan (Edron)",
+    "Odemara (Venore)",
+    "Tesha (Ankrahmun)",
+    "Tezila (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2214,
+   "name": "ring of healing",
+   "max": 1,
+   "chance": 5.0,
+   "price": 100,
+   "buyers": [
+    "Yaman (Darashia)"
+   ]
+  },
+  {
+   "id": 2662,
+   "name": "magician hat",
+   "max": 1,
+   "chance": 2.0
+  },
+  {
+   "id": 2153,
+   "name": "violet gem",
+   "max": 1,
+   "chance": 1.0
+  },
+  {
+   "id": 2176,
+   "name": "orb",
+   "max": 1,
+   "chance": 0.5,
+   "price": 750,
+   "buyers": [
+    "Haroun (Darashia)"
+   ]
+  },
+  {
+   "id": 2184,
+   "name": "crystal wand",
+   "max": 1,
+   "chance": 0.1
+  },
+  {
+   "id": 2447,
+   "name": "twin axe",
+   "max": 1,
+   "chance": 0.1
+  }
+ ],
+ "lootValue": 115.4,
+ "summonedBy": []
+}

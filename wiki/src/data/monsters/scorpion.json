@@ -1,0 +1,43 @@
+{
+ "name": "Scorpion",
+ "shownAs": "Scorpion",
+ "article": "a scorpion",
+ "health": 45,
+ "experience": 45,
+ "speed": 150,
+ "armor": 14,
+ "defense": 5,
+ "race": "venom",
+ "summonMana": 310,
+ "convinceMana": 310,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": true,
+ "pushesItems": false,
+ "pushesCreatures": false,
+ "keepsDistance": null,
+ "fleesAt": 5,
+ "seesInvisible": false,
+ "immunities": [
+  "poison"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 46,
+   "skill": 35,
+   "attack": 21,
+   "poison": [
+    175,
+    350
+   ]
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [],
+ "loot": [],
+ "lootValue": 0,
+ "summonedBy": []
+}

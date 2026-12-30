@@ -1,0 +1,50 @@
+{
+ "name": "Bug",
+ "shownAs": "Bug",
+ "article": "a bug",
+ "health": 29,
+ "experience": 18,
+ "speed": 160,
+ "armor": 2,
+ "defense": 3,
+ "race": "venom",
+ "summonMana": 250,
+ "convinceMana": 250,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": true,
+ "pushesItems": false,
+ "pushesCreatures": false,
+ "keepsDistance": null,
+ "fleesAt": null,
+ "seesInvisible": false,
+ "immunities": [],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 14,
+   "skill": 23,
+   "attack": 9
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [],
+ "loot": [
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 6,
+   "chance": 35.0
+  },
+  {
+   "id": 2679,
+   "name": "cherry",
+   "max": 3,
+   "chance": 3.0
+  }
+ ],
+ "lootValue": 1.2,
+ "summonedBy": []
+}

@@ -1,0 +1,184 @@
+{
+ "name": "Hunter",
+ "shownAs": "Hunter",
+ "article": "a hunter",
+ "health": 150,
+ "experience": 150,
+ "speed": 210,
+ "armor": 8,
+ "defense": 10,
+ "race": "blood",
+ "summonMana": null,
+ "convinceMana": 530,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": false,
+ "keepsDistance": 4,
+ "fleesAt": 10,
+ "seesInvisible": false,
+ "immunities": [],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 18,
+   "skill": 18,
+   "attack": 13
+  },
+  {
+   "kind": "damage",
+   "every": 2,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 50,
+   "max": 100,
+   "element": "physical"
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "Guess who we are hunting, hahaha!",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2544,
+   "name": "arrow",
+   "max": 10,
+   "chance": 70.0
+  },
+  {
+   "id": 2544,
+   "name": "arrow",
+   "max": 12,
+   "chance": 40.0
+  },
+  {
+   "id": 2456,
+   "name": "bow",
+   "max": 1,
+   "chance": 30.0,
+   "price": 130,
+   "buyers": [
+    "Timur (Thais)"
+   ]
+  },
+  {
+   "id": 2675,
+   "name": "orange",
+   "max": 2,
+   "chance": 20.0
+  },
+  {
+   "id": 2649,
+   "name": "leather legs",
+   "max": 1,
+   "chance": 14.0,
+   "price": 1,
+   "buyers": [
+    "Hardek (Thais)",
+    "Shanar (Ab'Dendriel)"
+   ]
+  },
+  {
+   "id": 2690,
+   "name": "roll",
+   "max": 2,
+   "chance": 11.0
+  },
+  {
+   "id": 2461,
+   "name": "leather helmet",
+   "max": 1,
+   "chance": 10.0,
+   "price": 4,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)",
+    "Yanni (Venore)"
+   ]
+  },
+  {
+   "id": 2465,
+   "name": "brass armor",
+   "max": 1,
+   "chance": 5.0,
+   "price": 150,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)",
+    "Yanni (Venore)"
+   ]
+  },
+  {
+   "id": 2460,
+   "name": "brass helmet",
+   "max": 1,
+   "chance": 5.0,
+   "price": 30,
+   "buyers": [
+    "Azil (Darashia)",
+    "Cornelia (Carlin)",
+    "Hardek (Thais)",
+    "Kroox (Kazordoon)",
+    "Shanar (Ab'Dendriel)"
+   ]
+  },
+  {
+   "id": 2546,
+   "name": "burst arrow",
+   "max": 3,
+   "chance": 5.0
+  },
+  {
+   "id": 2050,
+   "name": "torch",
+   "max": 1,
+   "chance": 5.0
+  },
+  {
+   "id": 2201,
+   "name": "dragon necklace",
+   "max": 1,
+   "chance": 3.0,
+   "price": 100,
+   "buyers": [
+    "Yaman (Darashia)"
+   ]
+  },
+  {
+   "id": 2147,
+   "name": "small ruby",
+   "max": 1,
+   "chance": 0.2,
+   "price": 250,
+   "buyers": [
+    "Briasol (Ab'Dendriel)",
+    "Gail (Port Hope)",
+    "Hanna (Thais)",
+    "Ishina (Darashia)",
+    "Iwan (Edron)",
+    "Odemara (Venore)",
+    "Tesha (Ankrahmun)",
+    "Tezila (Kazordoon)"
+   ]
+  }
+ ],
+ "lootValue": 52.0,
+ "summonedBy": []
+}

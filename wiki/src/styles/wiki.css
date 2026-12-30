@@ -1,0 +1,37 @@
+:root {
+	--sl-color-accent-low: #2c1a45;
+	--sl-color-accent: #8b4fd1;
+	--sl-color-accent-high: #d9c2f5;
+}
+:root[data-theme='light'] {
+	--sl-color-accent-low: #e8dbf8;
+	--sl-color-accent: #7a3cc2;
+	--sl-color-accent-high: #3a1b61;
+}
+
+.small {
+	font-size: var(--sl-text-sm);
+	color: var(--sl-color-gray-3);
+}
+
+table.stats th {
+	width: 10rem;
+}
+
+#monsters th button {
+	padding: 0;
+	border: 0;
+	background: none;
+	color: inherit;
+	font: inherit;
+	cursor: pointer;
+}
+#monsters th[aria-sort='ascending'] button::after {
+	content: ' ▲';
+}
+#monsters th[aria-sort='descending'] button::after {
+	content: ' ▼';
+}
+#monsters tr[hidden] {
+	display: none;
+}

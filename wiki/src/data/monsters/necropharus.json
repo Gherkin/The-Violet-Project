@@ -1,0 +1,224 @@
+{
+ "name": "Necropharus",
+ "shownAs": "Necropharus",
+ "article": "a necropharus",
+ "health": 750,
+ "experience": 700,
+ "speed": 200,
+ "armor": 55,
+ "defense": 45,
+ "race": "blood",
+ "summonMana": null,
+ "convinceMana": null,
+ "hostile": true,
+ "illusionable": false,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": true,
+ "keepsDistance": 4,
+ "fleesAt": null,
+ "seesInvisible": true,
+ "immunities": [
+  "poison",
+  "life drain",
+  "outfit change"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 100,
+   "skill": 35,
+   "attack": 45,
+   "poison": [
+    47,
+    95
+   ]
+  },
+  {
+   "kind": "damage",
+   "every": 6,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 50,
+   "max": 140,
+   "element": "poison"
+  },
+  {
+   "kind": "damage",
+   "every": 5,
+   "shape": {
+    "type": "single"
+   },
+   "range": 1,
+   "min": 80,
+   "max": 120,
+   "element": "life drain"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "heal",
+   "every": 4,
+   "shape": {
+    "type": "single"
+   },
+   "min": 60,
+   "max": 90
+  }
+ ],
+ "maxSummons": 2,
+ "summons": [
+  {
+   "name": "Mummy",
+   "max": 1,
+   "every": 8,
+   "slug": "mummy"
+  },
+  {
+   "name": "Ghost",
+   "max": 1,
+   "every": 7,
+   "slug": "ghost"
+  },
+  {
+   "name": "Ghoul",
+   "max": 2,
+   "every": 6,
+   "slug": "ghoul"
+  }
+ ],
+ "voices": [
+  {
+   "text": "You will rise as my servant!",
+   "yell": false
+  },
+  {
+   "text": "Praise to my master Urgith!",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 99,
+   "chance": 67.3
+  },
+  {
+   "id": 2230,
+   "name": "bone",
+   "max": 1,
+   "chance": 30.0
+  },
+  {
+   "id": 2796,
+   "name": "green mushroom",
+   "max": 1,
+   "chance": 22.5
+  },
+  {
+   "id": 2449,
+   "name": "bone club",
+   "max": 1,
+   "chance": 19.9
+  },
+  {
+   "id": 2229,
+   "name": "skull",
+   "max": 1,
+   "chance": 16.0
+  },
+  {
+   "id": 2406,
+   "name": "short sword",
+   "max": 1,
+   "chance": 8.6,
+   "price": 10,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Romella (Venore)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)"
+   ]
+  },
+  {
+   "id": 2483,
+   "name": "scale armor",
+   "max": 1,
+   "chance": 8.5,
+   "price": 75,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  },
+  {
+   "id": 2541,
+   "name": "bone shield",
+   "max": 1,
+   "chance": 7.5
+  },
+  {
+   "id": 2231,
+   "name": "big bone",
+   "max": 1,
+   "chance": 6.0
+  },
+  {
+   "id": 2423,
+   "name": "clerical mace",
+   "max": 1,
+   "chance": 5.7,
+   "price": 170,
+   "buyers": [
+    "Willard (Edron)"
+   ]
+  },
+  {
+   "id": 2663,
+   "name": "mystic turban",
+   "max": 1,
+   "chance": 1.8,
+   "price": 150,
+   "buyers": [
+    "Alesar (Darashia)"
+   ]
+  },
+  {
+   "id": 2186,
+   "name": "moonlight rod",
+   "max": 1,
+   "chance": 0.5,
+   "price": 200,
+   "buyers": [
+    "Yaman (Darashia)"
+   ]
+  },
+  {
+   "id": 2436,
+   "name": "skull staff",
+   "max": 1,
+   "chance": 0.4,
+   "price": 6000,
+   "buyers": [
+    "Alesar (Darashia)"
+   ]
+  },
+  {
+   "id": 2195,
+   "name": "boots of haste",
+   "max": 1,
+   "chance": 0.2,
+   "price": 30000,
+   "buyers": [
+    "Nah'Bob (Darashia)"
+   ]
+  }
+ ],
+ "lootValue": 138.6,
+ "summonedBy": []
+}

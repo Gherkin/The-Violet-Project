@@ -1,0 +1,168 @@
+{
+ "name": "Minotaur Archer",
+ "shownAs": "Minotaur Archer",
+ "article": "a minotaur archer",
+ "health": 100,
+ "experience": 65,
+ "speed": 160,
+ "armor": 7,
+ "defense": 8,
+ "race": "blood",
+ "summonMana": 390,
+ "convinceMana": 390,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": false,
+ "pushesItems": false,
+ "pushesCreatures": false,
+ "keepsDistance": 4,
+ "fleesAt": 10,
+ "seesInvisible": false,
+ "immunities": [],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 22,
+   "skill": 20,
+   "attack": 15
+  },
+  {
+   "kind": "damage",
+   "every": 3,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 45,
+   "max": 85,
+   "element": "physical"
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "Ruan Wihmpy!",
+   "yell": false
+  },
+  {
+   "text": "Kaplar!",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2543,
+   "name": "bolt",
+   "max": 5,
+   "chance": 80.0
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 10,
+   "chance": 70.0
+  },
+  {
+   "id": 2543,
+   "name": "bolt",
+   "max": 15,
+   "chance": 50.0
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 20,
+   "chance": 15.0
+  },
+  {
+   "id": 2455,
+   "name": "crossbow",
+   "max": 1,
+   "chance": 10.0,
+   "price": 160,
+   "buyers": [
+    "Timur (Thais)"
+   ]
+  },
+  {
+   "id": 2666,
+   "name": "meat",
+   "max": 1,
+   "chance": 10.0,
+   "price": 2,
+   "buyers": [
+    "Humgolf (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2461,
+   "name": "leather helmet",
+   "max": 1,
+   "chance": 5.0,
+   "price": 4,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)",
+    "Yanni (Venore)"
+   ]
+  },
+  {
+   "id": 2649,
+   "name": "leather legs",
+   "max": 1,
+   "chance": 5.0,
+   "price": 1,
+   "buyers": [
+    "Hardek (Thais)",
+    "Shanar (Ab'Dendriel)"
+   ]
+  },
+  {
+   "id": 2465,
+   "name": "brass armor",
+   "max": 1,
+   "chance": 2.0,
+   "price": 150,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)",
+    "Yanni (Venore)"
+   ]
+  },
+  {
+   "id": 2481,
+   "name": "soldier helmet",
+   "max": 1,
+   "chance": 2.0,
+   "price": 16,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  },
+  {
+   "id": 2483,
+   "name": "scale armor",
+   "max": 1,
+   "chance": 1.0,
+   "price": 75,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  }
+ ],
+ "lootValue": 25.9,
+ "summonedBy": [
+  "General Murius",
+  "The Horned Fox"
+ ]
+}

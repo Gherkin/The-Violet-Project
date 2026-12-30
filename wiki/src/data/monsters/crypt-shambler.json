@@ -1,0 +1,167 @@
+{
+ "name": "Crypt Shambler",
+ "shownAs": "Crypt Shambler",
+ "article": "a crypt shambler",
+ "health": 330,
+ "experience": 195,
+ "speed": 140,
+ "armor": 30,
+ "defense": 25,
+ "race": "undead",
+ "summonMana": null,
+ "convinceMana": 580,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": true,
+ "keepsDistance": null,
+ "fleesAt": null,
+ "seesInvisible": false,
+ "immunities": [
+  "poison",
+  "life drain",
+  "paralysis"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 135,
+   "skill": 60,
+   "attack": 39
+  },
+  {
+   "kind": "damage",
+   "every": 8,
+   "shape": {
+    "type": "single"
+   },
+   "range": 1,
+   "min": 25,
+   "max": 55,
+   "element": "life drain"
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "Uhhhhhhh!",
+   "yell": false
+  },
+  {
+   "text": "Aaaaahhhh!",
+   "yell": false
+  },
+  {
+   "text": "Hoooohhh!",
+   "yell": false
+  },
+  {
+   "text": "Chhhhhhh!",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 3976,
+   "name": "worm",
+   "max": 10,
+   "chance": 90.0
+  },
+  {
+   "id": 2230,
+   "name": "bone",
+   "max": 1,
+   "chance": 50.0
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 25,
+   "chance": 40.0
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 30,
+   "chance": 30.0
+  },
+  {
+   "id": 2227,
+   "name": "rotten meat",
+   "max": 1,
+   "chance": 20.0
+  },
+  {
+   "id": 2459,
+   "name": "iron helmet",
+   "max": 1,
+   "chance": 2.0,
+   "price": 150,
+   "buyers": [
+    "Willard (Edron)"
+   ]
+  },
+  {
+   "id": 2377,
+   "name": "two handed sword",
+   "max": 1,
+   "chance": 2.0,
+   "price": 450,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Romella (Venore)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)"
+   ]
+  },
+  {
+   "id": 2541,
+   "name": "bone shield",
+   "max": 1,
+   "chance": 1.0
+  },
+  {
+   "id": 2450,
+   "name": "bone sword",
+   "max": 1,
+   "chance": 1.0
+  },
+  {
+   "id": 2399,
+   "name": "throwing star",
+   "max": 3,
+   "chance": 1.0,
+   "price": 2,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  },
+  {
+   "id": 2145,
+   "name": "small diamond",
+   "max": 1,
+   "chance": 0.5,
+   "price": 300,
+   "buyers": [
+    "Briasol (Ab'Dendriel)",
+    "Gail (Port Hope)",
+    "Hanna (Thais)",
+    "Ishina (Darashia)",
+    "Iwan (Edron)",
+    "Odemara (Venore)",
+    "Tesha (Ankrahmun)",
+    "Tezila (Kazordoon)"
+   ]
+  }
+ ],
+ "lootValue": 23.4,
+ "summonedBy": [
+  "Elder Beholder"
+ ]
+}

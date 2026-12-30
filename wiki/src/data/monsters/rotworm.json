@@ -1,0 +1,140 @@
+{
+ "name": "Rotworm",
+ "shownAs": "Rotworm",
+ "article": "a rotworm",
+ "health": 65,
+ "experience": 40,
+ "speed": 116,
+ "armor": 8,
+ "defense": 11,
+ "race": "blood",
+ "summonMana": null,
+ "convinceMana": 305,
+ "hostile": true,
+ "illusionable": false,
+ "pushable": false,
+ "pushesItems": false,
+ "pushesCreatures": false,
+ "keepsDistance": null,
+ "fleesAt": null,
+ "seesInvisible": false,
+ "immunities": [
+  "outfit change"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 32,
+   "skill": 26,
+   "attack": 18
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [],
+ "loot": [
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 8,
+   "chance": 60.0
+  },
+  {
+   "id": 3976,
+   "name": "worm",
+   "max": 5,
+   "chance": 50.0
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 12,
+   "chance": 30.0
+  },
+  {
+   "id": 2671,
+   "name": "ham",
+   "max": 1,
+   "chance": 20.0,
+   "price": 4,
+   "buyers": [
+    "Humgolf (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2666,
+   "name": "meat",
+   "max": 1,
+   "chance": 20.0,
+   "price": 2,
+   "buyers": [
+    "Humgolf (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2398,
+   "name": "mace",
+   "max": 1,
+   "chance": 4.5,
+   "price": 30,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Romella (Venore)",
+    "Sam (Thais)",
+    "Timur (Thais)",
+    "Turvy (Thais)",
+    "Willard (Edron)"
+   ]
+  },
+  {
+   "id": 2376,
+   "name": "sword",
+   "max": 1,
+   "chance": 3.0,
+   "price": 25,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Romella (Venore)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)"
+   ]
+  },
+  {
+   "id": 2480,
+   "name": "legion helmet",
+   "max": 1,
+   "chance": 1.5,
+   "price": 8,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  },
+  {
+   "id": 2530,
+   "name": "copper shield",
+   "max": 1,
+   "chance": 1.0,
+   "price": 10,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  },
+  {
+   "id": 2412,
+   "name": "katana",
+   "max": 1,
+   "chance": 0.3,
+   "price": 8,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  }
+ ],
+ "lootValue": 8.2,
+ "summonedBy": []
+}

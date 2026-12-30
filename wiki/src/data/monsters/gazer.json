@@ -1,0 +1,123 @@
+{
+ "name": "Gazer",
+ "shownAs": "Gazer",
+ "article": "a gazer",
+ "health": 120,
+ "experience": 90,
+ "speed": 140,
+ "armor": 4,
+ "defense": 15,
+ "race": "blood",
+ "summonMana": null,
+ "convinceMana": null,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": false,
+ "keepsDistance": 4,
+ "fleesAt": null,
+ "seesInvisible": true,
+ "immunities": [
+  "poison",
+  "life drain"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 15,
+   "skill": 25,
+   "attack": 9
+  },
+  {
+   "kind": "damage",
+   "every": 7,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 5,
+   "max": 15,
+   "element": "mana drain"
+  },
+  {
+   "kind": "damage",
+   "every": 9,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 25,
+   "max": 35,
+   "element": "life drain"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "haste",
+   "every": 11,
+   "shape": {
+    "type": "single"
+   },
+   "min": 98,
+   "max": 100,
+   "seconds": 4.0
+  }
+ ],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "Mommy!?",
+   "yell": false
+  },
+  {
+   "text": "Buuuuhaaaahhaaaaa!",
+   "yell": false
+  },
+  {
+   "text": "Me need mana!",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 6,
+   "chance": 90.0
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 8,
+   "chance": 80.0
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 10,
+   "chance": 70.0
+  },
+  {
+   "id": 2512,
+   "name": "wooden shield",
+   "max": 1,
+   "chance": 3.0,
+   "price": 5,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)",
+    "Yanni (Venore)"
+   ]
+  }
+ ],
+ "lootValue": 10.8,
+ "summonedBy": [
+  "Elder Beholder"
+ ]
+}

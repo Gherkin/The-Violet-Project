@@ -1,0 +1,194 @@
+{
+ "name": "Minotaur Mage",
+ "shownAs": "Minotaur Mage",
+ "article": "a minotaur mage",
+ "health": 155,
+ "experience": 150,
+ "speed": 170,
+ "armor": 18,
+ "defense": 40,
+ "race": "blood",
+ "summonMana": null,
+ "convinceMana": null,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": false,
+ "keepsDistance": 4,
+ "fleesAt": null,
+ "seesInvisible": true,
+ "immunities": [
+  "energy"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 20,
+   "skill": 18,
+   "attack": 15
+  },
+  {
+   "kind": "field",
+   "every": 9,
+   "shape": {
+    "type": "ball",
+    "size": 1
+   },
+   "range": 7,
+   "element": "energy"
+  },
+  {
+   "kind": "damage",
+   "every": 11,
+   "shape": {
+    "type": "ball",
+    "size": 1
+   },
+   "range": 7,
+   "min": 35,
+   "max": 95,
+   "element": "fire"
+  },
+  {
+   "kind": "damage",
+   "every": 6,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 15,
+   "max": 45,
+   "element": "energy"
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "Learrn tha secrret uf deathhh!",
+   "yell": true
+  },
+  {
+   "text": "Kaplar!",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 10,
+   "chance": 80.0
+  },
+  {
+   "id": 2817,
+   "name": "dead snake",
+   "max": 1,
+   "chance": 70.0
+  },
+  {
+   "id": 2050,
+   "name": "torch",
+   "max": 1,
+   "chance": 30.0
+  },
+  {
+   "id": 2649,
+   "name": "leather legs",
+   "max": 1,
+   "chance": 15.0,
+   "price": 1,
+   "buyers": [
+    "Hardek (Thais)",
+    "Shanar (Ab'Dendriel)"
+   ]
+  },
+  {
+   "id": 2684,
+   "name": "carrot",
+   "max": 7,
+   "chance": 10.0
+  },
+  {
+   "id": 2403,
+   "name": "knife",
+   "max": 1,
+   "chance": 10.0,
+   "price": 1,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  },
+  {
+   "id": 2461,
+   "name": "leather helmet",
+   "max": 1,
+   "chance": 10.0,
+   "price": 4,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)",
+    "Yanni (Venore)"
+   ]
+  },
+  {
+   "id": 2465,
+   "name": "brass armor",
+   "max": 1,
+   "chance": 4.0,
+   "price": 150,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)",
+    "Yanni (Venore)"
+   ]
+  },
+  {
+   "id": 2404,
+   "name": "combat knife",
+   "max": 1,
+   "chance": 4.0,
+   "price": 1,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  },
+  {
+   "id": 2648,
+   "name": "chain legs",
+   "max": 1,
+   "chance": 2.0,
+   "price": 25,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Sam (Thais)",
+    "Turvy (Thais)",
+    "Willard (Edron)",
+    "Yanni (Venore)"
+   ]
+  },
+  {
+   "id": 2189,
+   "name": "wand of cosmic energy",
+   "max": 1,
+   "chance": 0.5,
+   "price": 2000,
+   "buyers": [
+    "Haroun (Darashia)"
+   ]
+  }
+ ],
+ "lootValue": 21.6,
+ "summonedBy": []
+}

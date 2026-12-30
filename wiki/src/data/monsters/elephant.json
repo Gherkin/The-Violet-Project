@@ -1,0 +1,91 @@
+{
+ "name": "Elephant",
+ "shownAs": "Elephant",
+ "article": "an elephant",
+ "health": 320,
+ "experience": 160,
+ "speed": 190,
+ "armor": 20,
+ "defense": 16,
+ "race": "blood",
+ "summonMana": 500,
+ "convinceMana": 500,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": true,
+ "keepsDistance": null,
+ "fleesAt": null,
+ "seesInvisible": false,
+ "immunities": [],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 111,
+   "skill": 45,
+   "attack": 41
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "Hooooot-Toooooot!",
+   "yell": false
+  },
+  {
+   "text": "Tooooot.",
+   "yell": false
+  },
+  {
+   "text": "Troooooot!",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2666,
+   "name": "meat",
+   "max": 4,
+   "chance": 90.0,
+   "price": 2,
+   "buyers": [
+    "Humgolf (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2671,
+   "name": "ham",
+   "max": 3,
+   "chance": 60.0,
+   "price": 4,
+   "buyers": [
+    "Humgolf (Kazordoon)"
+   ]
+  },
+  {
+   "id": 3956,
+   "name": "elephant tusk",
+   "max": 2,
+   "chance": 1.0,
+   "price": 100,
+   "buyers": [
+    "Zaidal (Port Hope)"
+   ]
+  },
+  {
+   "id": 3973,
+   "name": "tusk shield",
+   "max": 1,
+   "chance": 0.1,
+   "price": 850,
+   "buyers": [
+    "Brengus (Port Hope)"
+   ]
+  }
+ ],
+ "lootValue": 11.7,
+ "summonedBy": []
+}

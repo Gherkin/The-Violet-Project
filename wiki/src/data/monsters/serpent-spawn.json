@@ -1,0 +1,300 @@
+{
+ "name": "Serpent Spawn",
+ "shownAs": "Serpent Spawn",
+ "article": "a serpent spawn",
+ "health": 3000,
+ "experience": 2000,
+ "speed": 234,
+ "armor": 38,
+ "defense": 40,
+ "race": "blood",
+ "summonMana": null,
+ "convinceMana": null,
+ "hostile": true,
+ "illusionable": false,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": true,
+ "keepsDistance": null,
+ "fleesAt": 275,
+ "seesInvisible": true,
+ "immunities": [
+  "poison",
+  "life drain",
+  "paralysis",
+  "outfit change"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 282,
+   "skill": 82,
+   "attack": 62
+  },
+  {
+   "kind": "damage",
+   "every": 6,
+   "shape": {
+    "type": "wave",
+    "size": 8
+   },
+   "min": 50,
+   "max": 500,
+   "element": "poison"
+  },
+  {
+   "kind": "damage",
+   "every": 7,
+   "shape": {
+    "type": "beam",
+    "size": 8
+   },
+   "min": 150,
+   "max": 400,
+   "element": "life drain"
+  },
+  {
+   "kind": "paralyze",
+   "every": 5,
+   "shape": {
+    "type": "ball",
+    "size": 4
+   },
+   "range": 7,
+   "min": -75,
+   "max": -55,
+   "seconds": 120.0
+  },
+  {
+   "kind": "outfit",
+   "every": 120,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "into": "broken stone wall",
+   "seconds": 4.0
+  },
+  {
+   "kind": "damage",
+   "every": 8,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 100,
+   "max": 300,
+   "element": "poison"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "haste",
+   "every": 12,
+   "shape": {
+    "type": "single"
+   },
+   "min": 90,
+   "max": 100,
+   "seconds": 3.0
+  },
+  {
+   "kind": "heal",
+   "every": 6,
+   "shape": {
+    "type": "single"
+   },
+   "min": 300,
+   "max": 400
+  }
+ ],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "Ssssolus for the one",
+   "yell": false
+  },
+  {
+   "text": "HISSSS",
+   "yell": true
+  },
+  {
+   "text": "Tsssse one will risssse again",
+   "yell": false
+  },
+  {
+   "text": "I bring you deathhhh, mortalssss",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 100,
+   "chance": 80.0
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 100,
+   "chance": 60.0
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 50,
+   "chance": 40.0
+  },
+  {
+   "id": 2796,
+   "name": "green mushroom",
+   "max": 1,
+   "chance": 18.0
+  },
+  {
+   "id": 1976,
+   "name": "book",
+   "max": 1,
+   "chance": 9.0
+  },
+  {
+   "id": 2547,
+   "name": "power bolt",
+   "max": 1,
+   "chance": 6.0
+  },
+  {
+   "id": 2146,
+   "name": "small sapphire",
+   "max": 1,
+   "chance": 6.0,
+   "price": 250,
+   "buyers": [
+    "Briasol (Ab'Dendriel)",
+    "Gail (Port Hope)",
+    "Hanna (Thais)",
+    "Ishina (Darashia)",
+    "Iwan (Edron)",
+    "Odemara (Venore)",
+    "Tesha (Ankrahmun)",
+    "Tezila (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2167,
+   "name": "energy ring",
+   "max": 1,
+   "chance": 3.0,
+   "price": 100,
+   "buyers": [
+    "Yaman (Darashia)"
+   ]
+  },
+  {
+   "id": 2033,
+   "name": "golden mug",
+   "max": 1,
+   "chance": 3.0
+  },
+  {
+   "id": 2168,
+   "name": "life ring",
+   "max": 1,
+   "chance": 3.0,
+   "price": 50,
+   "buyers": [
+    "Yaman (Darashia)"
+   ]
+  },
+  {
+   "id": 3971,
+   "name": "charmer's tiara",
+   "max": 1,
+   "chance": 2.0,
+   "price": 900,
+   "buyers": [
+    "Brengus (Port Hope)"
+   ]
+  },
+  {
+   "id": 2182,
+   "name": "snakebite rod",
+   "max": 1,
+   "chance": 1.0,
+   "price": 100,
+   "buyers": [
+    "Yaman (Darashia)"
+   ]
+  },
+  {
+   "id": 2177,
+   "name": "life crystal",
+   "max": 1,
+   "chance": 0.8,
+   "price": 85,
+   "buyers": [
+    "Alexander (Edron)"
+   ]
+  },
+  {
+   "id": 2479,
+   "name": "strange helmet",
+   "max": 1,
+   "chance": 0.6,
+   "price": 500,
+   "buyers": [
+    "Alesar (Darashia)"
+   ]
+  },
+  {
+   "id": 4842,
+   "name": "old parchment",
+   "max": 1,
+   "chance": 0.5
+  },
+  {
+   "id": 2528,
+   "name": "tower shield",
+   "max": 1,
+   "chance": 0.4,
+   "price": 8000,
+   "buyers": [
+    "Alesar (Darashia)"
+   ]
+  },
+  {
+   "id": 2392,
+   "name": "fire sword",
+   "max": 1,
+   "chance": 0.3,
+   "price": 4000,
+   "buyers": [
+    "Nah'Bob (Darashia)"
+   ]
+  },
+  {
+   "id": 2492,
+   "name": "dragon scale mail",
+   "max": 1,
+   "chance": 0.2,
+   "price": 280,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  },
+  {
+   "id": 2498,
+   "name": "royal helmet",
+   "max": 1,
+   "chance": 0.1,
+   "price": 30000,
+   "buyers": [
+    "Nah'Bob (Darashia)"
+   ]
+  }
+ ],
+ "lootValue": 198.1,
+ "summonedBy": []
+}

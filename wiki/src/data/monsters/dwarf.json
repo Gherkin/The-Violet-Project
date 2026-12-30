@@ -1,0 +1,139 @@
+{
+ "name": "Dwarf",
+ "shownAs": "Dwarf",
+ "article": "a dwarf",
+ "health": 90,
+ "experience": 45,
+ "speed": 170,
+ "armor": 8,
+ "defense": 14,
+ "race": "blood",
+ "summonMana": 320,
+ "convinceMana": 320,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": true,
+ "pushesItems": false,
+ "pushesCreatures": false,
+ "keepsDistance": null,
+ "fleesAt": null,
+ "seesInvisible": false,
+ "immunities": [
+  "poison"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 22,
+   "skill": 23,
+   "attack": 14
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "Hail Durin!",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2787,
+   "name": "white mushroom",
+   "max": 1,
+   "chance": 50.0
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 8,
+   "chance": 45.0
+  },
+  {
+   "id": 2388,
+   "name": "hatchet",
+   "max": 1,
+   "chance": 25.0,
+   "price": 25,
+   "buyers": [
+    "Timur (Thais)"
+   ]
+  },
+  {
+   "id": 2386,
+   "name": "axe",
+   "max": 1,
+   "chance": 15.0,
+   "price": 7,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Romella (Venore)",
+    "Sam (Thais)",
+    "Turvy (Thais)",
+    "Willard (Edron)"
+   ]
+  },
+  {
+   "id": 2530,
+   "name": "copper shield",
+   "max": 1,
+   "chance": 10.0,
+   "price": 10,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  },
+  {
+   "id": 2649,
+   "name": "leather legs",
+   "max": 1,
+   "chance": 10.0,
+   "price": 1,
+   "buyers": [
+    "Hardek (Thais)",
+    "Shanar (Ab'Dendriel)"
+   ]
+  },
+  {
+   "id": 2553,
+   "name": "pick",
+   "max": 1,
+   "chance": 10.0,
+   "price": 15,
+   "buyers": [
+    "Beatrice (Edron)"
+   ]
+  },
+  {
+   "id": 2597,
+   "name": "letter",
+   "max": 1,
+   "chance": 8.0
+  },
+  {
+   "id": 2484,
+   "name": "studded armor",
+   "max": 1,
+   "chance": 8.0,
+   "price": 18,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  },
+  {
+   "id": 2213,
+   "name": "dwarven ring",
+   "max": 1,
+   "chance": 0.1,
+   "price": 100,
+   "buyers": [
+    "Yaman (Darashia)"
+   ]
+  }
+ ],
+ "lootValue": 13.5,
+ "summonedBy": []
+}

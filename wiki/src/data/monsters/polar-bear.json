@@ -1,0 +1,67 @@
+{
+ "name": "Polar Bear",
+ "shownAs": "Polar Bear",
+ "article": "a polar bear",
+ "health": 85,
+ "experience": 28,
+ "speed": 156,
+ "armor": 7,
+ "defense": 10,
+ "race": "blood",
+ "summonMana": 315,
+ "convinceMana": 315,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": false,
+ "pushesItems": false,
+ "pushesCreatures": false,
+ "keepsDistance": null,
+ "fleesAt": 5,
+ "seesInvisible": false,
+ "immunities": [],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 25,
+   "skill": 19,
+   "attack": 18
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "Grrrrrr",
+   "yell": false
+  },
+  {
+   "text": "GROARRR!",
+   "yell": true
+  }
+ ],
+ "loot": [
+  {
+   "id": 2666,
+   "name": "meat",
+   "max": 4,
+   "chance": 70.0,
+   "price": 2,
+   "buyers": [
+    "Humgolf (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2671,
+   "name": "ham",
+   "max": 2,
+   "chance": 50.0,
+   "price": 4,
+   "buyers": [
+    "Humgolf (Kazordoon)"
+   ]
+  }
+ ],
+ "lootValue": 6.5,
+ "summonedBy": []
+}

@@ -1,0 +1,69 @@
+{
+ "name": "Panda",
+ "shownAs": "Panda",
+ "article": "a panda",
+ "health": 80,
+ "experience": 23,
+ "speed": 156,
+ "armor": 8,
+ "defense": 8,
+ "race": "blood",
+ "summonMana": 300,
+ "convinceMana": 300,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": false,
+ "pushesItems": false,
+ "pushesCreatures": false,
+ "keepsDistance": null,
+ "fleesAt": 15,
+ "seesInvisible": false,
+ "immunities": [
+  "poison"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 17,
+   "skill": 14,
+   "attack": 15
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "Grrrr",
+   "yell": false
+  },
+  {
+   "text": "Groar",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2666,
+   "name": "meat",
+   "max": 4,
+   "chance": 70.0,
+   "price": 2,
+   "buyers": [
+    "Humgolf (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2671,
+   "name": "ham",
+   "max": 2,
+   "chance": 40.0,
+   "price": 4,
+   "buyers": [
+    "Humgolf (Kazordoon)"
+   ]
+  }
+ ],
+ "lootValue": 5.9,
+ "summonedBy": []
+}

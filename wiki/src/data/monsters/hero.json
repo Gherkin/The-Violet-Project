@@ -1,0 +1,254 @@
+{
+ "name": "Hero",
+ "shownAs": "Hero",
+ "article": "a hero",
+ "health": 1400,
+ "experience": 1200,
+ "speed": 280,
+ "armor": 35,
+ "defense": 50,
+ "race": "blood",
+ "summonMana": null,
+ "convinceMana": null,
+ "hostile": true,
+ "illusionable": false,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": true,
+ "keepsDistance": null,
+ "fleesAt": null,
+ "seesInvisible": true,
+ "immunities": [
+  "fire",
+  "energy",
+  "poison",
+  "paralysis",
+  "outfit change"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 258,
+   "skill": 80,
+   "attack": 58
+  },
+  {
+   "kind": "damage",
+   "every": 4,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 75,
+   "max": 125,
+   "element": "physical"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "heal",
+   "every": 10,
+   "shape": {
+    "type": "single"
+   },
+   "min": 200,
+   "max": 250
+  }
+ ],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "Let's have a fight!",
+   "yell": false
+  },
+  {
+   "text": "Welcome to my battleground.",
+   "yell": false
+  },
+  {
+   "text": "Have you seen princess Lumelia?",
+   "yell": false
+  },
+  {
+   "text": "I will sing a tune at your grave.",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 100,
+   "chance": 60.0
+  },
+  {
+   "id": 1949,
+   "name": "scroll",
+   "max": 1,
+   "chance": 45.0
+  },
+  {
+   "id": 2544,
+   "name": "arrow",
+   "max": 13,
+   "chance": 27.0
+  },
+  {
+   "id": 2681,
+   "name": "grapes",
+   "max": 1,
+   "chance": 20.0
+  },
+  {
+   "id": 2744,
+   "name": "red rose",
+   "max": 1,
+   "chance": 20.0
+  },
+  {
+   "id": 2120,
+   "name": "rope",
+   "max": 1,
+   "chance": 20.0,
+   "price": 15,
+   "buyers": [
+    "Beatrice (Edron)"
+   ]
+  },
+  {
+   "id": 2666,
+   "name": "meat",
+   "max": 2,
+   "chance": 18.0,
+   "price": 2,
+   "buyers": [
+    "Humgolf (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2071,
+   "name": "lyre",
+   "max": 1,
+   "chance": 15.0
+  },
+  {
+   "id": 2456,
+   "name": "bow",
+   "max": 1,
+   "chance": 13.0,
+   "price": 130,
+   "buyers": [
+    "Timur (Thais)"
+   ]
+  },
+  {
+   "id": 2661,
+   "name": "scarf",
+   "max": 1,
+   "chance": 12.0
+  },
+  {
+   "id": 2652,
+   "name": "green tunic",
+   "max": 1,
+   "chance": 8.0
+  },
+  {
+   "id": 2121,
+   "name": "wedding ring",
+   "max": 1,
+   "chance": 5.0
+  },
+  {
+   "id": 2377,
+   "name": "two handed sword",
+   "max": 1,
+   "chance": 1.5,
+   "price": 450,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Romella (Venore)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)"
+   ]
+  },
+  {
+   "id": 2391,
+   "name": "war hammer",
+   "max": 1,
+   "chance": 1.0,
+   "price": 1200,
+   "buyers": [
+    "Nah'Bob (Darashia)"
+   ]
+  },
+  {
+   "id": 2487,
+   "name": "crown armor",
+   "max": 1,
+   "chance": 0.6,
+   "price": 12000,
+   "buyers": [
+    "Nah'Bob (Darashia)"
+   ]
+  },
+  {
+   "id": 2491,
+   "name": "crown helmet",
+   "max": 1,
+   "chance": 0.5,
+   "price": 2500,
+   "buyers": [
+    "Nah'Bob (Darashia)"
+   ]
+  },
+  {
+   "id": 2488,
+   "name": "crown legs",
+   "max": 1,
+   "chance": 0.5,
+   "price": 12000,
+   "buyers": [
+    "Nah'Bob (Darashia)"
+   ]
+  },
+  {
+   "id": 2392,
+   "name": "fire sword",
+   "max": 1,
+   "chance": 0.5,
+   "price": 4000,
+   "buyers": [
+    "Nah'Bob (Darashia)"
+   ]
+  },
+  {
+   "id": 2164,
+   "name": "might ring",
+   "max": 1,
+   "chance": 0.5,
+   "price": 250,
+   "buyers": [
+    "Yaman (Darashia)"
+   ]
+  },
+  {
+   "id": 2519,
+   "name": "crown shield",
+   "max": 1,
+   "chance": 0.4,
+   "price": 8000,
+   "buyers": [
+    "Nah'Bob (Darashia)"
+   ]
+  }
+ ],
+ "lootValue": 267.6,
+ "summonedBy": [
+  "Morguthis"
+ ]
+}

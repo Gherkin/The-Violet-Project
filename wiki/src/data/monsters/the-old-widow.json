@@ -1,0 +1,202 @@
+{
+ "name": "The Old Widow",
+ "shownAs": "The Old Widow",
+ "article": "a the old widow",
+ "health": 3550,
+ "experience": 2800,
+ "speed": 278,
+ "armor": 45,
+ "defense": 60,
+ "race": "venom",
+ "summonMana": null,
+ "convinceMana": null,
+ "hostile": true,
+ "illusionable": false,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": true,
+ "keepsDistance": null,
+ "fleesAt": null,
+ "seesInvisible": true,
+ "immunities": [
+  "fire",
+  "poison",
+  "life drain",
+  "outfit change"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 611,
+   "skill": 120,
+   "attack": 95,
+   "poison": [
+    225,
+    450
+   ]
+  },
+  {
+   "kind": "field",
+   "every": 11,
+   "shape": {
+    "type": "ball",
+    "size": 4
+   },
+   "range": 7,
+   "element": "poison"
+  },
+  {
+   "kind": "paralyze",
+   "every": 5,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": -100,
+   "max": -80,
+   "seconds": 25.0
+  },
+  {
+   "kind": "damage",
+   "every": 7,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 250,
+   "max": 300,
+   "element": "poison"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "haste",
+   "every": 13,
+   "shape": {
+    "type": "single"
+   },
+   "min": 110,
+   "max": 200,
+   "seconds": 6.0
+  },
+  {
+   "kind": "heal",
+   "every": 6,
+   "shape": {
+    "type": "single"
+   },
+   "min": 225,
+   "max": 275
+  }
+ ],
+ "maxSummons": 2,
+ "summons": [
+  {
+   "name": "Giant Spider",
+   "max": 2,
+   "every": 9,
+   "slug": "giant-spider"
+  }
+ ],
+ "voices": [],
+ "loot": [
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 22,
+   "chance": 99.9
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 66,
+   "chance": 99.9
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 77,
+   "chance": 66.6
+  },
+  {
+   "id": 2463,
+   "name": "plate armor",
+   "max": 1,
+   "chance": 20.0,
+   "price": 400,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)",
+    "Yanni (Venore)"
+   ]
+  },
+  {
+   "id": 2478,
+   "name": "brass legs",
+   "max": 1,
+   "chance": 16.0,
+   "price": 49,
+   "buyers": [
+    "Azil (Darashia)",
+    "Cornelia (Carlin)",
+    "Hardek (Thais)",
+    "Kroox (Kazordoon)",
+    "Shanar (Ab'Dendriel)"
+   ]
+  },
+  {
+   "id": 2457,
+   "name": "steel helmet",
+   "max": 1,
+   "chance": 10.0,
+   "price": 293,
+   "buyers": [
+    "Azil (Darashia)",
+    "Cornelia (Carlin)",
+    "Kroox (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2169,
+   "name": "time ring",
+   "max": 1,
+   "chance": 1.4,
+   "price": 100,
+   "buyers": [
+    "Yaman (Darashia)"
+   ]
+  },
+  {
+   "id": 2476,
+   "name": "knight armor",
+   "max": 1,
+   "chance": 0.6,
+   "price": 5000,
+   "buyers": [
+    "Alesar (Darashia)"
+   ]
+  },
+  {
+   "id": 2477,
+   "name": "knight legs",
+   "max": 1,
+   "chance": 0.6,
+   "price": 5000,
+   "buyers": [
+    "Alesar (Darashia)"
+   ]
+  },
+  {
+   "id": 2171,
+   "name": "platinum amulet",
+   "max": 1,
+   "chance": 0.2
+  }
+ ],
+ "lootValue": 249.6,
+ "summonedBy": []
+}

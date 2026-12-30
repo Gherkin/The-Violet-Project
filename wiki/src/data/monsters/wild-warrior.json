@@ -1,0 +1,210 @@
+{
+ "name": "Wild Warrior",
+ "shownAs": "Wild Warrior",
+ "article": "a wild warrior",
+ "health": 135,
+ "experience": 60,
+ "speed": 190,
+ "armor": 9,
+ "defense": 18,
+ "race": "blood",
+ "summonMana": 420,
+ "convinceMana": 420,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": true,
+ "pushesItems": false,
+ "pushesCreatures": false,
+ "keepsDistance": null,
+ "fleesAt": 10,
+ "seesInvisible": false,
+ "immunities": [],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 44,
+   "skill": 46,
+   "attack": 16
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "haste",
+   "every": 17,
+   "shape": {
+    "type": "single"
+   },
+   "min": 20,
+   "max": 60,
+   "seconds": 2.0
+  }
+ ],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "An enemy!",
+   "yell": false
+  },
+  {
+   "text": "Gimme your money!",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 20,
+   "chance": 40.0
+  },
+  {
+   "id": 2666,
+   "name": "meat",
+   "max": 1,
+   "chance": 40.0,
+   "price": 2,
+   "buyers": [
+    "Humgolf (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2386,
+   "name": "axe",
+   "max": 1,
+   "chance": 30.0,
+   "price": 7,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Romella (Venore)",
+    "Sam (Thais)",
+    "Turvy (Thais)",
+    "Willard (Edron)"
+   ]
+  },
+  {
+   "id": 2511,
+   "name": "brass shield",
+   "max": 1,
+   "chance": 17.0,
+   "price": 16,
+   "buyers": [
+    "Azil (Darashia)",
+    "Cornelia (Carlin)",
+    "Hardek (Thais)",
+    "Kroox (Kazordoon)",
+    "Shanar (Ab'Dendriel)"
+   ]
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 10,
+   "chance": 15.0
+  },
+  {
+   "id": 2649,
+   "name": "leather legs",
+   "max": 1,
+   "chance": 15.0,
+   "price": 1,
+   "buyers": [
+    "Hardek (Thais)",
+    "Shanar (Ab'Dendriel)"
+   ]
+  },
+  {
+   "id": 2398,
+   "name": "mace",
+   "max": 1,
+   "chance": 10.0,
+   "price": 30,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Romella (Venore)",
+    "Sam (Thais)",
+    "Timur (Thais)",
+    "Turvy (Thais)",
+    "Willard (Edron)"
+   ]
+  },
+  {
+   "id": 2458,
+   "name": "chain helmet",
+   "max": 1,
+   "chance": 5.0,
+   "price": 17,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)",
+    "Yanni (Venore)"
+   ]
+  },
+  {
+   "id": 2465,
+   "name": "brass armor",
+   "max": 1,
+   "chance": 2.5,
+   "price": 150,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)",
+    "Yanni (Venore)"
+   ]
+  },
+  {
+   "id": 2509,
+   "name": "steel shield",
+   "max": 1,
+   "chance": 1.0,
+   "price": 80,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)",
+    "Yanni (Venore)"
+   ]
+  },
+  {
+   "id": 2110,
+   "name": "doll",
+   "max": 1,
+   "chance": 0.5
+  },
+  {
+   "id": 2459,
+   "name": "iron helmet",
+   "max": 1,
+   "chance": 0.5,
+   "price": 150,
+   "buyers": [
+    "Willard (Edron)"
+   ]
+  },
+  {
+   "id": 2391,
+   "name": "war hammer",
+   "max": 1,
+   "chance": 0.1,
+   "price": 1200,
+   "buyers": [
+    "Nah'Bob (Darashia)"
+   ]
+  }
+ ],
+ "lootValue": 21.2,
+ "summonedBy": []
+}

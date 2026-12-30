@@ -1,0 +1,184 @@
+{
+ "name": "Illusion",
+ "shownAs": "Demon",
+ "article": "a demon",
+ "health": 50,
+ "experience": 25,
+ "speed": 120,
+ "armor": 6,
+ "defense": 8,
+ "race": "blood",
+ "summonMana": null,
+ "convinceMana": null,
+ "hostile": true,
+ "illusionable": false,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": false,
+ "keepsDistance": null,
+ "fleesAt": 15,
+ "seesInvisible": true,
+ "immunities": [
+  "outfit change"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 12,
+   "skill": 15,
+   "attack": 10
+  },
+  {
+   "kind": "damage",
+   "every": 8,
+   "shape": {
+    "type": "beam",
+    "size": 8
+   },
+   "min": 15,
+   "max": 25,
+   "element": "physical"
+  },
+  {
+   "kind": "damage",
+   "every": 8,
+   "shape": {
+    "type": "ball",
+    "size": 2
+   },
+   "range": 7,
+   "min": 15,
+   "max": 25,
+   "element": "physical"
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "MUHAHAHAHA!",
+   "yell": true
+  },
+  {
+   "text": "I SMELL FEEEEEAAAR!",
+   "yell": true
+  },
+  {
+   "text": "CHAMEK ATH UTHUL ARAK!",
+   "yell": true
+  },
+  {
+   "text": "Your resistance is futile!",
+   "yell": false
+  },
+  {
+   "text": "Your soul will be mine!",
+   "yell": true
+  }
+ ],
+ "loot": [
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 9,
+   "chance": 50.0
+  },
+  {
+   "id": 1294,
+   "name": "small stone",
+   "max": 3,
+   "chance": 30.0
+  },
+  {
+   "id": 2379,
+   "name": "dagger",
+   "max": 1,
+   "chance": 18.0,
+   "price": 2,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Romella (Venore)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)"
+   ]
+  },
+  {
+   "id": 2667,
+   "name": "fish",
+   "max": 1,
+   "chance": 13.0
+  },
+  {
+   "id": 2230,
+   "name": "bone",
+   "max": 1,
+   "chance": 12.0
+  },
+  {
+   "id": 2461,
+   "name": "leather helmet",
+   "max": 1,
+   "chance": 10.0,
+   "price": 4,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)",
+    "Yanni (Venore)"
+   ]
+  },
+  {
+   "id": 2559,
+   "name": "small axe",
+   "max": 1,
+   "chance": 10.0
+  },
+  {
+   "id": 2406,
+   "name": "short sword",
+   "max": 1,
+   "chance": 9.0,
+   "price": 10,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Romella (Venore)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)"
+   ]
+  },
+  {
+   "id": 2467,
+   "name": "leather armor",
+   "max": 1,
+   "chance": 7.5,
+   "price": 12,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)",
+    "Yanni (Venore)"
+   ]
+  },
+  {
+   "id": 2235,
+   "name": "moldy cheese",
+   "max": 1,
+   "chance": 7.0
+  }
+ ],
+ "lootValue": 5.1,
+ "summonedBy": []
+}

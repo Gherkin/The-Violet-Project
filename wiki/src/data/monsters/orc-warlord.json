@@ -1,0 +1,254 @@
+{
+ "name": "Orc Warlord",
+ "shownAs": "Orc Warlord",
+ "article": "an orc warlord",
+ "health": 950,
+ "experience": 670,
+ "speed": 234,
+ "armor": 28,
+ "defense": 55,
+ "race": "blood",
+ "summonMana": null,
+ "convinceMana": null,
+ "hostile": true,
+ "illusionable": false,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": true,
+ "keepsDistance": null,
+ "fleesAt": null,
+ "seesInvisible": true,
+ "immunities": [
+  "fire",
+  "outfit change"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 276,
+   "skill": 72,
+   "attack": 68
+  },
+  {
+   "kind": "damage",
+   "every": 4,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 100,
+   "max": 120,
+   "element": "physical"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "invisible",
+   "every": 25,
+   "shape": {
+    "type": "single"
+   },
+   "seconds": 2.0
+  }
+ ],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "Ranat Ulderek!",
+   "yell": false
+  },
+  {
+   "text": "Orc buta bana!",
+   "yell": false
+  },
+  {
+   "text": "Ikem rambo zambo!",
+   "yell": false
+  },
+  {
+   "text": "Futchi maruk buta!",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2399,
+   "name": "throwing star",
+   "max": 40,
+   "chance": 30.0,
+   "price": 2,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  },
+  {
+   "id": 2666,
+   "name": "meat",
+   "max": 2,
+   "chance": 20.0,
+   "price": 2,
+   "buyers": [
+    "Humgolf (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 45,
+   "chance": 19.0
+  },
+  {
+   "id": 2428,
+   "name": "orcish axe",
+   "max": 1,
+   "chance": 15.0,
+   "price": 12,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  },
+  {
+   "id": 2419,
+   "name": "scimitar",
+   "max": 1,
+   "chance": 12.0,
+   "price": 150,
+   "buyers": [
+    "Alesar (Darashia)"
+   ]
+  },
+  {
+   "id": 2478,
+   "name": "brass legs",
+   "max": 1,
+   "chance": 10.0,
+   "price": 49,
+   "buyers": [
+    "Azil (Darashia)",
+    "Cornelia (Carlin)",
+    "Hardek (Thais)",
+    "Kroox (Kazordoon)",
+    "Shanar (Ab'Dendriel)"
+   ]
+  },
+  {
+   "id": 2667,
+   "name": "fish",
+   "max": 2,
+   "chance": 10.0
+  },
+  {
+   "id": 2463,
+   "name": "plate armor",
+   "max": 1,
+   "chance": 6.0,
+   "price": 400,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)",
+    "Yanni (Venore)"
+   ]
+  },
+  {
+   "id": 2647,
+   "name": "plate legs",
+   "max": 1,
+   "chance": 4.0,
+   "price": 115,
+   "buyers": [
+    "Hardek (Thais)",
+    "Kroox (Kazordoon)",
+    "Shanar (Ab'Dendriel)"
+   ]
+  },
+  {
+   "id": 2200,
+   "name": "protection amulet",
+   "max": 1,
+   "chance": 2.0,
+   "price": 100,
+   "buyers": [
+    "Yaman (Darashia)"
+   ]
+  },
+  {
+   "id": 2377,
+   "name": "two handed sword",
+   "max": 1,
+   "chance": 2.0,
+   "price": 450,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Romella (Venore)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)"
+   ]
+  },
+  {
+   "id": 2490,
+   "name": "dark helmet",
+   "max": 1,
+   "chance": 1.5,
+   "price": 250,
+   "buyers": [
+    "Alesar (Darashia)"
+   ]
+  },
+  {
+   "id": 2465,
+   "name": "brass armor",
+   "max": 1,
+   "chance": 1.0,
+   "price": 150,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)",
+    "Yanni (Venore)"
+   ]
+  },
+  {
+   "id": 2497,
+   "name": "crusader helmet",
+   "max": 1,
+   "chance": 0.2,
+   "price": 6000,
+   "buyers": [
+    "Nah'Bob (Darashia)"
+   ]
+  },
+  {
+   "id": 2434,
+   "name": "dragon hammer",
+   "max": 1,
+   "chance": 0.2,
+   "price": 2000,
+   "buyers": [
+    "Alesar (Darashia)"
+   ]
+  },
+  {
+   "id": 2165,
+   "name": "stealth ring",
+   "max": 1,
+   "chance": 0.1,
+   "price": 200,
+   "buyers": [
+    "Haroun (Darashia)"
+   ]
+  }
+ ],
+ "lootValue": 103.1,
+ "summonedBy": []
+}

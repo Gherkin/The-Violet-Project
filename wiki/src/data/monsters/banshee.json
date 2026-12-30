@@ -1,0 +1,286 @@
+{
+ "name": "Banshee",
+ "shownAs": "Banshee",
+ "article": "a banshee",
+ "health": 1000,
+ "experience": 900,
+ "speed": 220,
+ "armor": 25,
+ "defense": 65,
+ "race": "undead",
+ "summonMana": null,
+ "convinceMana": null,
+ "hostile": true,
+ "illusionable": false,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": true,
+ "keepsDistance": null,
+ "fleesAt": 500,
+ "seesInvisible": true,
+ "immunities": [
+  "fire",
+  "poison",
+  "life drain",
+  "paralysis",
+  "outfit change"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 81,
+   "skill": 45,
+   "attack": 30,
+   "poison": [
+    32,
+    65
+   ]
+  },
+  {
+   "kind": "damage",
+   "every": 3,
+   "shape": {
+    "type": "around",
+    "size": 4
+   },
+   "min": 120,
+   "max": 200,
+   "element": "life drain"
+  },
+  {
+   "kind": "paralyze",
+   "every": 10,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": -100,
+   "max": -60,
+   "seconds": 20.0
+  },
+  {
+   "kind": "damage",
+   "every": 30,
+   "shape": {
+    "type": "single"
+   },
+   "range": 1,
+   "min": 50,
+   "max": 350,
+   "element": "life drain"
+  }
+ ],
+ "abilities": [
+  {
+   "kind": "heal",
+   "every": 4,
+   "shape": {
+    "type": "single"
+   },
+   "min": 113,
+   "max": 187
+  }
+ ],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "Are you ready to rock?",
+   "yell": false
+  },
+  {
+   "text": "That's what I call easy listening!",
+   "yell": false
+  },
+  {
+   "text": "Let the music play!",
+   "yell": false
+  },
+  {
+   "text": "I will mourn your death!",
+   "yell": false
+  },
+  {
+   "text": "IIIIEEEeeeeeehhhHHHHH!",
+   "yell": true
+  },
+  {
+   "text": "Dance for me your dance of death!",
+   "yell": false
+  },
+  {
+   "text": "Feel my gentle kiss of death.",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2047,
+   "name": "candlestick",
+   "max": 1,
+   "chance": 70.0
+  },
+  {
+   "id": 2657,
+   "name": "simple dress",
+   "max": 1,
+   "chance": 60.0
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 80,
+   "chance": 30.0
+  },
+  {
+   "id": 2237,
+   "name": "dirty cape",
+   "max": 1,
+   "chance": 19.9
+  },
+  {
+   "id": 2170,
+   "name": "silver amulet",
+   "max": 1,
+   "chance": 9.0,
+   "price": 50,
+   "buyers": [
+    "Yaman (Darashia)"
+   ]
+  },
+  {
+   "id": 2560,
+   "name": "mirror",
+   "max": 1,
+   "chance": 7.0,
+   "price": 10,
+   "buyers": [
+    "Beatrice (Edron)"
+   ]
+  },
+  {
+   "id": 2144,
+   "name": "black pearl",
+   "max": 1,
+   "chance": 2.0,
+   "price": 280,
+   "buyers": [
+    "Briasol (Ab'Dendriel)",
+    "Gail (Port Hope)",
+    "Hanna (Thais)",
+    "Ishina (Darashia)",
+    "Iwan (Edron)",
+    "Odemara (Venore)",
+    "Tesha (Ankrahmun)",
+    "Tezila (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2411,
+   "name": "poison dagger",
+   "max": 1,
+   "chance": 1.5,
+   "price": 50,
+   "buyers": [
+    "Alesar (Darashia)"
+   ]
+  },
+  {
+   "id": 2134,
+   "name": "silver brooch",
+   "max": 1,
+   "chance": 1.5
+  },
+  {
+   "id": 2071,
+   "name": "lyre",
+   "max": 1,
+   "chance": 1.0
+  },
+  {
+   "id": 2143,
+   "name": "white pearl",
+   "max": 1,
+   "chance": 1.0,
+   "price": 160,
+   "buyers": [
+    "Briasol (Ab'Dendriel)",
+    "Gail (Port Hope)",
+    "Hanna (Thais)",
+    "Ishina (Darashia)",
+    "Iwan (Edron)",
+    "Odemara (Venore)",
+    "Tesha (Ankrahmun)",
+    "Tezila (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2214,
+   "name": "ring of healing",
+   "max": 1,
+   "chance": 0.8,
+   "price": 100,
+   "buyers": [
+    "Yaman (Darashia)"
+   ]
+  },
+  {
+   "id": 2197,
+   "name": "stone skin amulet",
+   "max": 1,
+   "chance": 0.8,
+   "price": 500,
+   "buyers": [
+    "Haroun (Darashia)"
+   ]
+  },
+  {
+   "id": 2656,
+   "name": "blue robe",
+   "max": 1,
+   "chance": 0.6,
+   "price": 10000,
+   "buyers": [
+    "Nah'Bob (Darashia)"
+   ]
+  },
+  {
+   "id": 2175,
+   "name": "spellbook",
+   "max": 1,
+   "chance": 0.5
+  },
+  {
+   "id": 2121,
+   "name": "wedding ring",
+   "max": 1,
+   "chance": 0.5
+  },
+  {
+   "id": 2124,
+   "name": "crystal ring",
+   "max": 1,
+   "chance": 0.1
+  },
+  {
+   "id": 2177,
+   "name": "life crystal",
+   "max": 1,
+   "chance": 0.1,
+   "price": 85,
+   "buyers": [
+    "Alexander (Edron)"
+   ]
+  },
+  {
+   "id": 2655,
+   "name": "red robe",
+   "max": 1,
+   "chance": 0.1
+  }
+ ],
+ "lootValue": 90.3,
+ "summonedBy": [
+  "Vashresamun"
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "name": "Bear",
+ "shownAs": "Bear",
+ "article": "a bear",
+ "health": 80,
+ "experience": 23,
+ "speed": 156,
+ "armor": 6,
+ "defense": 6,
+ "race": "blood",
+ "summonMana": 300,
+ "convinceMana": 300,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": false,
+ "pushesItems": false,
+ "pushesCreatures": false,
+ "keepsDistance": null,
+ "fleesAt": 15,
+ "seesInvisible": false,
+ "immunities": [],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 21,
+   "skill": 15,
+   "attack": 17
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "Grrrr",
+   "yell": false
+  },
+  {
+   "text": "Groar",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2666,
+   "name": "meat",
+   "max": 4,
+   "chance": 70.0,
+   "price": 2,
+   "buyers": [
+    "Humgolf (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2671,
+   "name": "ham",
+   "max": 2,
+   "chance": 40.0,
+   "price": 4,
+   "buyers": [
+    "Humgolf (Kazordoon)"
+   ]
+  },
+  {
+   "id": 3976,
+   "name": "worm",
+   "max": 1,
+   "chance": 5.0
+  }
+ ],
+ "lootValue": 5.9,
+ "summonedBy": []
+}

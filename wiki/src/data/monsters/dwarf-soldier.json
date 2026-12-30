@@ -1,0 +1,155 @@
+{
+ "name": "Dwarf Soldier",
+ "shownAs": "Dwarf Soldier",
+ "article": "a dwarf soldier",
+ "health": 135,
+ "experience": 70,
+ "speed": 176,
+ "armor": 9,
+ "defense": 20,
+ "race": "blood",
+ "summonMana": 360,
+ "convinceMana": 360,
+ "hostile": true,
+ "illusionable": true,
+ "pushable": false,
+ "pushesItems": true,
+ "pushesCreatures": false,
+ "keepsDistance": null,
+ "fleesAt": null,
+ "seesInvisible": false,
+ "immunities": [
+  "poison"
+ ],
+ "attacks": [
+  {
+   "kind": "melee",
+   "max": 54,
+   "skill": 42,
+   "attack": 21
+  },
+  {
+   "kind": "damage",
+   "every": 8,
+   "shape": {
+    "type": "single"
+   },
+   "range": 7,
+   "min": 20,
+   "max": 40,
+   "element": "physical"
+  }
+ ],
+ "abilities": [],
+ "maxSummons": 0,
+ "summons": [],
+ "voices": [
+  {
+   "text": "Hail Durin!",
+   "yell": false
+  }
+ ],
+ "loot": [
+  {
+   "id": 2543,
+   "name": "bolt",
+   "max": 4,
+   "chance": 40.0
+  },
+  {
+   "id": 2787,
+   "name": "white mushroom",
+   "max": 2,
+   "chance": 40.0
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "max": 12,
+   "chance": 35.0
+  },
+  {
+   "id": 2481,
+   "name": "soldier helmet",
+   "max": 1,
+   "chance": 12.0,
+   "price": 16,
+   "buyers": [
+    "H.L. (Thais)"
+   ]
+  },
+  {
+   "id": 2554,
+   "name": "shovel",
+   "max": 1,
+   "chance": 10.0,
+   "price": 8,
+   "buyers": [
+    "Beatrice (Edron)"
+   ]
+  },
+  {
+   "id": 2464,
+   "name": "chain armor",
+   "max": 1,
+   "chance": 9.0,
+   "price": 70,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Sam (Thais)",
+    "Shanar (Ab'Dendriel)",
+    "Turvy (Thais)",
+    "Willard (Edron)",
+    "Yanni (Venore)"
+   ]
+  },
+  {
+   "id": 2525,
+   "name": "dwarven shield",
+   "max": 1,
+   "chance": 5.0,
+   "price": 100,
+   "buyers": [
+    "Kroox (Kazordoon)"
+   ]
+  },
+  {
+   "id": 2455,
+   "name": "crossbow",
+   "max": 1,
+   "chance": 4.0,
+   "price": 160,
+   "buyers": [
+    "Timur (Thais)"
+   ]
+  },
+  {
+   "id": 2378,
+   "name": "battle axe",
+   "max": 1,
+   "chance": 2.5,
+   "price": 80,
+   "buyers": [
+    "Brengus (Port Hope)",
+    "Memech (Ankrahmun)",
+    "Romella (Venore)",
+    "Sam (Thais)",
+    "Turvy (Thais)",
+    "Willard (Edron)"
+   ]
+  },
+  {
+   "id": 2208,
+   "name": "axe ring",
+   "max": 1,
+   "chance": 0.1,
+   "price": 100,
+   "buyers": [
+    "Haroun (Darashia)"
+   ]
+  }
+ ],
+ "lootValue": 24.8,
+ "summonedBy": []
+}
