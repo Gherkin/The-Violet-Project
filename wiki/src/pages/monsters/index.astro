@@ -16,7 +16,7 @@ const columns = ['Name', 'Health', 'Experience', 'Exp per health', 'Loot value']
 ---
 <StarlightPage frontmatter={{ title: 'Monsters', description: 'All monsters, with health, experience and loot value.', tableOfContents: false }}>
 	<p><label>Filter by name: <input id="filter" type="search" autocomplete="off" /></label></p>
-	<table id="monsters">
+	<table class="sortable">
 		<thead>
 			<tr><td></td>{columns.map((c, i) => <th aria-sort={i === 0 ? 'ascending' : 'none'}><button type="button">{c}</button></th>)}</tr>
 		</thead>
@@ -37,30 +37,5 @@ const columns = ['Name', 'Health', 'Experience', 'Exp per health', 'Loot value']
 </StarlightPage>
 
 <script>
-	const table = document.querySelector<HTMLTableElement>('#monsters')!;
-	const body = table.tBodies[0]!;
-	const heads = [...table.querySelectorAll('th')];
-	// The first cell is the picture.
-	const value = (row: HTMLTableRowElement, i: number) => row.cells[i + 1]!.dataset.value!;
-
-	heads.forEach((head, i) => {
-		head.querySelector('button')!.addEventListener('click', () => {
-			// Names start with A, numbers start with the highest.
-			const first = i === 0 ? 'ascending' : 'descending';
-			const second = i === 0 ? 'descending' : 'ascending';
-			const order = head.getAttribute('aria-sort') === first ? second : first;
-			heads.forEach((h) => h.setAttribute('aria-sort', h === head ? order : 'none'));
-			const sign = order === 'ascending' ? 1 : -1;
-			body.append(
-				...[...body.rows].sort((a, b) =>
-					sign * (i === 0 ? value(a, 0).localeCompare(value(b, 0)) : Number(value(a, i)) - Number(value(b, i))),
-				),
-			);
-		});
-	});
-
-	document.querySelector<HTMLInputElement>('#filter')!.addEventListener('input', (event) => {
-		const text = (event.target as HTMLInputElement).value.trim().toLowerCase();
-		for (const row of body.rows) row.hidden = !value(row, 0).toLowerCase().includes(text);
-	});
+	import '../../scripts/sortable-table';
 </script>

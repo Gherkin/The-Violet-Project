@@ -1,0 +1,45 @@
+{
+ "id": 2466,
+ "name": "golden armor",
+ "description": "It's an enchanted armor.",
+ "armor": 14,
+ "weight": 80.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "warlock",
+   "chance": 0.3
+  }
+ ],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "Hardek",
+   "town": "Thais",
+   "price": 1500
+  },
+  {
+   "npc": "Shanar",
+   "town": "Ab'Dendriel",
+   "price": 1500
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 580
+  }
+ ],
+ "quests": [
+  {
+   "container": "chest",
+   "place": "81 tiles east and 156 tiles north of Edron, 6 floors underground",
+   "position": [
+    33298,
+    31658,
+    13
+   ],
+   "with": [],
+   "insteadOf": []
+  }
+ ]
+}

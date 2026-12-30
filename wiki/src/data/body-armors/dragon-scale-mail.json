@@ -1,0 +1,30 @@
+{
+ "id": 2492,
+ "name": "dragon scale mail",
+ "armor": 15,
+ "weight": 114.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "demodras",
+   "chance": 0.3
+  },
+  {
+   "monster": "serpent-spawn",
+   "chance": 0.2
+  },
+  {
+   "monster": "dragon-lord",
+   "chance": 0.1
+  }
+ ],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 280
+  }
+ ],
+ "quests": []
+}

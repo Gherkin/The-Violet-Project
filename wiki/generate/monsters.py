@@ -186,24 +186,25 @@ def build():
     return {k + '.json': json.dumps(m, indent=1, ensure_ascii=False) + '\n' for k, m in out.items()}
 
 
-def main():
-    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+def main(doc, out, build, what):
+    """Write the files of build() to the folder out, or only compare them."""
+    ap = argparse.ArgumentParser(description=doc, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('--check', action='store_true', help='write nothing, exit with 1 if a file is out of date')
     a = ap.parse_args()
     new = build()
-    old = {f.name: f.read_text('utf-8') for f in OUT.glob('*.json')}
+    old = {f.name: f.read_text('utf-8') for f in out.glob('*.json')}
     changed = sorted(k for k in new.keys() | old.keys() if new.get(k) != old.get(k))
     if a.check:
         if changed:
             sys.exit('out of date, run "npm run generate": ' + ', '.join(changed))
-        print(f'{len(new)} monsters, up to date')
+        print(f'{len(new)} {what}, up to date')
         return
-    OUT.mkdir(parents=True, exist_ok=True)
+    out.mkdir(parents=True, exist_ok=True)
     for k in changed:
-        if k in new: (OUT / k).write_text(new[k], 'utf-8')
-        else: (OUT / k).unlink()
-    print(f'{len(new)} monsters, {len(changed)} files changed')
+        if k in new: (out / k).write_text(new[k], 'utf-8')
+        else: (out / k).unlink()
+    print(f'{len(new)} {what}, {len(changed)} files changed')
 
 
 if __name__ == '__main__':
-    main()
+    main(__doc__, OUT, build, 'monsters')

@@ -1,0 +1,34 @@
+{
+ "id": 2652,
+ "name": "green tunic",
+ "armor": 1,
+ "weight": 9.3,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "dharalion",
+   "chance": 9.0
+  },
+  {
+   "monster": "fernfang",
+   "chance": 9.0
+  },
+  {
+   "monster": "hero",
+   "chance": 8.0
+  },
+  {
+   "monster": "elf-arcanist",
+   "chance": 7.0
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Rudolph",
+   "town": "Edron",
+   "price": 10
+  }
+ ],
+ "buyers": [],
+ "quests": []
+}

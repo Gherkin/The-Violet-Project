@@ -1,0 +1,51 @@
+{
+ "id": 2656,
+ "name": "blue robe",
+ "description": "It is a magic robe.",
+ "armor": 11,
+ "weight": 22.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "warlock",
+   "chance": 2.0
+  },
+  {
+   "monster": "vashresamun",
+   "chance": 1.0
+  },
+  {
+   "monster": "banshee",
+   "chance": 0.6
+  },
+  {
+   "monster": "lich",
+   "chance": 0.1
+  }
+ ],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "Nah'Bob",
+   "town": "Darashia",
+   "price": 10000,
+   "quest": "Blue Djinn quest"
+  }
+ ],
+ "quests": [
+  {
+   "container": "stone coffin",
+   "place": "164 tiles west and 55 tiles north of Darashia, 3 floors underground",
+   "position": [
+    33049,
+    32399,
+    10
+   ],
+   "with": [
+    "medusa shield",
+    "skull staff"
+   ],
+   "insteadOf": []
+  }
+ ]
+}

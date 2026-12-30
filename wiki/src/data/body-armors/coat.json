@@ -1,0 +1,62 @@
+{
+ "id": 2651,
+ "name": "coat",
+ "armor": 1,
+ "weight": 27.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "witch",
+   "chance": 20.0
+  },
+  {
+   "monster": "frost-troll",
+   "chance": 12.0
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Al Dee",
+   "town": "Rookgaard",
+   "price": 8
+  },
+  {
+   "npc": "Dixi",
+   "town": "Rookgaard",
+   "price": 8
+  },
+  {
+   "npc": "Lee'Delle",
+   "town": "Rookgaard",
+   "price": 8
+  },
+  {
+   "npc": "Norbert",
+   "town": "Venore",
+   "price": 8
+  },
+  {
+   "npc": "Norma",
+   "town": "Rookgaard",
+   "price": 8
+  },
+  {
+   "npc": "Obi",
+   "town": "Rookgaard",
+   "price": 8
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Hardek",
+   "town": "Thais",
+   "price": 1
+  },
+  {
+   "npc": "Shanar",
+   "town": "Ab'Dendriel",
+   "price": 1
+  }
+ ],
+ "quests": []
+}

@@ -1,0 +1,16 @@
+{
+ "id": 2657,
+ "name": "simple dress",
+ "armor": 0,
+ "weight": 24.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "banshee",
+   "chance": 60.0
+  }
+ ],
+ "sellers": [],
+ "buyers": [],
+ "quests": []
+}

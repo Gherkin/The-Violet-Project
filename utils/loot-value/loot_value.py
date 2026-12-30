@@ -68,8 +68,11 @@ def load_items():
     return items
 
 
-def load_shops(excluded, excluded_npcs):
-    """item id -> list of (price, npc, town), for shops of NPCs that are spawned."""
+def load_shops(excluded, excluded_npcs, npc_sells=False):
+    """item id -> list of (price, npc, town), for shops of NPCs that are spawned.
+
+    The prices are what the NPC pays, or with npc_sells what the NPC asks."""
+    money, goods = (r'\bDeleteMoney\b', r'\bCreate\(Type\)') if npc_sells else (r'\bCreateMoney\b', r'\bDelete\(Type\)')
     where = {}
     for s in xml(DATA / 'world/spawns.xml'):
         if s.get('npcname'):
@@ -102,13 +105,13 @@ def load_shops(excluded, excluded_npcs):
         pay = set()
         for src, l in ls:
             if 'explorer' in excluded and src == 'explorer.ndb': continue
-            if not re.search(r'\bCreateMoney\b', l, re.I): continue
+            if not re.search(money, l, re.I): continue
             cond, _, act = l.partition('->')
             t = re.search(r'topic\s*=\s*(\d+)', cond, re.I)
-            if t and re.search(r'Delete\(Type\)', act, re.I): pay.add(t.group(1))
+            if t and re.search(goods, act, re.I): pay.add(t.group(1))
             m = re.search(r'Count\((\d+)\)>0', cond, re.I)
             p = re.search(r'Price=Amount\*(\d+)', act, re.I)
-            if m and p: offers[int(m.group(1))].append((int(p.group(1)), name, town))
+            if m and p and not npc_sells: offers[int(m.group(1))].append((int(p.group(1)), name, town))
         for src, l in ls:
             if 'explorer' in excluded and src == 'explorer.ndb': continue
             act = l.partition('->')[2]

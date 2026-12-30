@@ -8,6 +8,8 @@ on:
       - gameserver/data/items/**
       - gameserver/data/monster/**
       - gameserver/data/npc/**
+      - gameserver/data/raids/**
+      - gameserver/data/scripts/actions/map/quests.lua
       - gameserver/data/world.7z
       - utils/loot-value/loot_value.py
       - .github/workflows/wiki.yml
@@ -37,8 +39,9 @@ jobs:
       # Fails if somebody changed the game data without "npm run generate".
       - name: Check that the generated data is up to date
         run: |
-          7z x ../gameserver/data/world.7z -o../gameserver/data world/spawns.xml
+          7z x ../gameserver/data/world.7z -o../gameserver/data world/spawns.xml world/map.otbm
           python3 generate/monsters.py --check
+          python3 generate/armors.py --check
 
       - run: npm ci
 

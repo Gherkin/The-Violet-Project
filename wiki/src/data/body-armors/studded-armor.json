@@ -1,0 +1,50 @@
+{
+ "id": 2484,
+ "name": "studded armor",
+ "armor": 5,
+ "weight": 71.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "elf-scout",
+   "chance": 12.0
+  },
+  {
+   "monster": "orc",
+   "chance": 12.0
+  },
+  {
+   "monster": "elf",
+   "chance": 11.0
+  },
+  {
+   "monster": "dwarf",
+   "chance": 8.0
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Blind Orc",
+   "town": "Rookgaard",
+   "price": 90
+  },
+  {
+   "npc": "Norbert",
+   "town": "Venore",
+   "price": 90
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Lee'Delle",
+   "town": "Rookgaard",
+   "price": 25
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 18
+  }
+ ],
+ "quests": []
+}

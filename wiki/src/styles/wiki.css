@@ -18,7 +18,7 @@ table.stats th {
 	width: 10rem;
 }
 
-#monsters th button {
+table.sortable th button {
 	padding: 0;
 	border: 0;
 	background: none;
@@ -26,13 +26,13 @@ table.stats th {
 	font: inherit;
 	cursor: pointer;
 }
-#monsters th[aria-sort='ascending'] button::after {
+table.sortable th[aria-sort='ascending'] button::after {
 	content: ' ▲';
 }
-#monsters th[aria-sort='descending'] button::after {
+table.sortable th[aria-sort='descending'] button::after {
 	content: ' ▼';
 }
-#monsters tr[hidden] {
+table.sortable tr[hidden] {
 	display: none;
 }
 
@@ -56,11 +56,11 @@ img.sprite {
 .item img {
 	flex: none;
 }
-#monsters td.picture {
+table.sortable td.picture {
 	width: 3rem;
 	padding-block: 0.25rem;
 }
-#monsters td.picture img {
+table.sortable td.picture img {
 	width: 2.5rem;
 	height: 2.5rem;
 	object-fit: contain;

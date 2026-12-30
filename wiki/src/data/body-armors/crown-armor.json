@@ -1,0 +1,44 @@
+{
+ "id": 2487,
+ "name": "crown armor",
+ "armor": 13,
+ "weight": 99.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "hero",
+   "chance": 0.6
+  },
+  {
+   "monster": "ashmunrah",
+   "chance": 0.5
+  }
+ ],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "Nah'Bob",
+   "town": "Darashia",
+   "price": 12000,
+   "quest": "Blue Djinn quest"
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 210
+  }
+ ],
+ "quests": [
+  {
+   "container": "dead tree",
+   "place": "77 tiles west and 121 tiles north of Venore, 4 floors underground",
+   "position": [
+    32880,
+    31955,
+    11
+   ],
+   "with": [],
+   "insteadOf": []
+  }
+ ]
+}
