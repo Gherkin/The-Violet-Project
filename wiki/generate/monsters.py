@@ -192,15 +192,15 @@ def main(doc, out, build, what):
     ap.add_argument('--check', action='store_true', help='write nothing, exit with 1 if a file is out of date')
     a = ap.parse_args()
     new = build()
-    old = {f.name: f.read_text('utf-8') for f in out.glob('*.json')}
+    old = {f.relative_to(out).as_posix(): f.read_text('utf-8') for f in out.rglob('*.json')}
     changed = sorted(k for k in new.keys() | old.keys() if new.get(k) != old.get(k))
     if a.check:
         if changed:
             sys.exit('out of date, run "npm run generate": ' + ', '.join(changed))
         print(f'{len(new)} {what}, up to date')
         return
-    out.mkdir(parents=True, exist_ok=True)
     for k in changed:
+        (out / k).parent.mkdir(parents=True, exist_ok=True)
         if k in new: (out / k).write_text(new[k], 'utf-8')
         else: (out / k).unlink()
     print(f'{len(new)} {what}, {len(changed)} files changed')

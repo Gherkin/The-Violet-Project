@@ -1,0 +1,135 @@
+{
+ "id": 2648,
+ "name": "chain legs",
+ "armor": 3,
+ "weight": 35.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "general-murius",
+   "chance": 35.0
+  },
+  {
+   "monster": "the-horned-fox",
+   "chance": 15.0
+  },
+  {
+   "monster": "minotaur-mage",
+   "chance": 2.0
+  },
+  {
+   "monster": "minotaur-guard",
+   "chance": 1.0
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Azil",
+   "town": "Darashia",
+   "price": 80
+  },
+  {
+   "npc": "Brengus",
+   "town": "Port Hope",
+   "price": 80
+  },
+  {
+   "npc": "Cornelia",
+   "town": "Carlin",
+   "price": 80
+  },
+  {
+   "npc": "Kroox",
+   "town": "Kazordoon",
+   "price": 80
+  },
+  {
+   "npc": "Memech",
+   "town": "Ankrahmun",
+   "price": 80
+  },
+  {
+   "npc": "Sam",
+   "town": "Thais",
+   "price": 80
+  },
+  {
+   "npc": "Shanar",
+   "town": "Ab'Dendriel",
+   "price": 80
+  },
+  {
+   "npc": "Turvy",
+   "town": "Thais",
+   "price": 80
+  },
+  {
+   "npc": "Willard",
+   "town": "Edron",
+   "price": 80
+  },
+  {
+   "npc": "Yanni",
+   "town": "Venore",
+   "price": 80
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Brengus",
+   "town": "Port Hope",
+   "price": 25
+  },
+  {
+   "npc": "Memech",
+   "town": "Ankrahmun",
+   "price": 25
+  },
+  {
+   "npc": "Sam",
+   "town": "Thais",
+   "price": 25
+  },
+  {
+   "npc": "Turvy",
+   "town": "Thais",
+   "price": 25
+  },
+  {
+   "npc": "Willard",
+   "town": "Edron",
+   "price": 25
+  },
+  {
+   "npc": "Yanni",
+   "town": "Venore",
+   "price": 25
+  },
+  {
+   "npc": "Azil",
+   "town": "Darashia",
+   "price": 20
+  },
+  {
+   "npc": "Cornelia",
+   "town": "Carlin",
+   "price": 20
+  },
+  {
+   "npc": "Hardek",
+   "town": "Thais",
+   "price": 20
+  },
+  {
+   "npc": "Kroox",
+   "town": "Kazordoon",
+   "price": 20
+  },
+  {
+   "npc": "Shanar",
+   "town": "Ab'Dendriel",
+   "price": 20
+  }
+ ],
+ "quests": []
+}

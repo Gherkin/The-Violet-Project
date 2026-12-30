@@ -71,28 +71,21 @@ const monsters = defineCollection({
 const offers = z.array(z.strictObject({ npc: z.string(), town: z.string(), price: z.number(), quest: z.string().optional() }));
 
 // Written by generate/armors.py. Do not edit the files by hand.
-const bodyArmors = defineCollection({
-	loader: glob({ pattern: '*.json', base: './src/data/body-armors' }),
+// The folder is the kind: body-armors, helmets or legs.
+const armors = defineCollection({
+	loader: glob({ pattern: '*/*.json', base: './src/data/armors' }),
 	schema: z.strictObject({
 		id: z.number(),
 		name: z.string(),
 		description: z.string().optional(),
 		armor: z.number(),
 		weight: z.number(), // oz
+		boost: z.strictObject({ item: z.string(), armor: z.number(), minutes: z.number() }).optional(), // use this item on it
 		absorbs: z.record(z.string(), z.number()), // percent
 		drops: z.array(z.strictObject({ monster: z.string(), chance: z.number(), raid: z.string().optional() })),
 		sellers: offers, // NPCs that sell it, cheapest first
 		buyers: offers, // NPCs that buy it, highest price first
-		quests: z.array(
-			z.strictObject({
-				name: z.string().optional(),
-				container: z.string(),
-				place: z.string(),
-				position: z.tuple([z.number(), z.number(), z.number()]),
-				with: z.array(z.string()), // in the same bag
-				insteadOf: z.array(z.string()), // you can take only one of these
-			}),
-		),
+		quests: z.array(z.strictObject({ name: z.string().optional(), text: z.string() })),
 	}),
 });
 
@@ -107,6 +100,6 @@ const notes = defineCollection({
 export const collections = {
 	docs: defineCollection({ loader: docsLoader(), schema: docsSchema() }),
 	monsters,
-	bodyArmors,
+	armors,
 	notes,
 };

@@ -1,0 +1,76 @@
+{
+ "id": 2473,
+ "name": "viking helmet",
+ "armor": 4,
+ "weight": 39.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "skeleton",
+   "chance": 8.0
+  },
+  {
+   "monster": "ghoul",
+   "chance": 5.0
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Azil",
+   "town": "Darashia",
+   "price": 265
+  },
+  {
+   "npc": "Cornelia",
+   "town": "Carlin",
+   "price": 265
+  },
+  {
+   "npc": "Timur",
+   "town": "Thais",
+   "price": 265
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Azil",
+   "town": "Darashia",
+   "price": 66
+  },
+  {
+   "npc": "Cornelia",
+   "town": "Carlin",
+   "price": 66
+  },
+  {
+   "npc": "Hardek",
+   "town": "Thais",
+   "price": 66
+  },
+  {
+   "npc": "Kroox",
+   "town": "Kazordoon",
+   "price": 66
+  },
+  {
+   "npc": "Shanar",
+   "town": "Ab'Dendriel",
+   "price": 66
+  },
+  {
+   "npc": "Timur",
+   "town": "Thais",
+   "price": 66
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 12
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the dead human 78 tiles east and 74 tiles north of Rookgaard, 4 floors underground (32175, 32145, 11)."
+  }
+ ]
+}

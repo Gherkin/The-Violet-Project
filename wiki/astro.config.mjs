@@ -15,6 +15,8 @@ export default defineConfig({
 			sidebar: [
 				{ label: 'Monsters', link: '/monsters/' },
 				{ label: 'Body armors', link: '/body-armors/' },
+				{ label: 'Helmets', link: '/helmets/' },
+				{ label: 'Legs', link: '/legs/' },
 				{ label: 'Guides', items: [{ autogenerate: { directory: 'guides' } }] },
 			],
 		}),

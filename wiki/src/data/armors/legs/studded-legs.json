@@ -1,0 +1,36 @@
+{
+ "id": 2468,
+ "name": "studded legs",
+ "armor": 2,
+ "weight": 26.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "dwarf-geomancer",
+   "chance": 20.0
+  },
+  {
+   "monster": "orc-spearman",
+   "chance": 10.0
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Aldo",
+   "town": "Venore",
+   "price": 60
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 15
+  }
+ ],
+ "quests": [
+  {
+   "text": "Give a honey flower to Lee'Delle, 73 tiles west and 23 tiles north of Rookgaard, on the ground floor."
+  }
+ ]
+}

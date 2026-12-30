@@ -1,0 +1,16 @@
+{
+ "id": 2339,
+ "name": "damaged helmet",
+ "description": "This item seems to have several parts missing.",
+ "armor": 5,
+ "weight": 18.0,
+ "absorbs": {},
+ "drops": [],
+ "sellers": [],
+ "buyers": [],
+ "quests": [
+  {
+   "text": "Use the sarcophagus 87 tiles west and 135 tiles south of Darashia, 8 floors underground (33126, 32589, 15)."
+  }
+ ]
+}

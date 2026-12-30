@@ -1,0 +1,43 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import { armorsOf, armorUrl, kinds, oz, type Kind } from '../../lib/armors';
+import { cap, n } from '../../lib/monsters';
+import { itemPicture } from '../../lib/pictures';
+
+export const getStaticPaths = () => Object.keys(kinds).map((kind) => ({ params: { kind } }));
+
+const kind = Astro.params.kind as Kind;
+const columns = ['Name', 'Defence', 'Weight', 'Buy for', 'Sell for', 'Dropped by', 'Quests'];
+---
+<StarlightPage frontmatter={{ title: kinds[kind], description: `${kinds[kind]}, with defence, weight, prices, drops and quests.`, tableOfContents: false }}>
+	<p><label>Filter by name: <input id="filter" type="search" autocomplete="off" /></label></p>
+	<table class="sortable">
+		<thead>
+			<tr><td></td>{columns.map((c) => <th aria-sort={c === 'Defence' ? 'descending' : 'none'}><button type="button">{c}</button></th>)}</tr>
+		</thead>
+		<tbody>
+			{armorsOf(kind).map(({ id, data: a }) => {
+				const buy = a.sellers[0]?.price;
+				const sell = a.buyers[0]?.price;
+				const monsters = new Set(a.drops.map((d) => d.monster)).size;
+				return (
+					<tr>
+						<td class="picture"><img class="sprite" {...itemPicture(a.id)} alt="" loading="lazy" /></td>
+						<td data-value={a.name}><a href={armorUrl(id)}>{cap(a.name)}</a></td>
+						<td data-value={a.armor}>{a.armor}</td>
+						<td data-value={a.weight}>{oz(a.weight)}</td>
+						<td data-value={buy ?? ''}>{buy !== undefined && `${n(buy)} gp`}</td>
+						<td data-value={sell ?? ''}>{sell !== undefined && `${n(sell)} gp`}</td>
+						<td data-value={monsters || ''}>{monsters > 0 && `${monsters} monster${monsters > 1 ? 's' : ''}`}</td>
+						<td data-value={a.quests.length || ''}>{a.quests.length > 0 && a.quests.length}</td>
+					</tr>
+				);
+			})}
+		</tbody>
+	</table>
+	<p class="small">Defence is the "Arm" value in the game. The prices are the lowest price to buy and the highest price to sell, in all shops.</p>
+</StarlightPage>
+
+<script>
+	import '../../scripts/sortable-table';
+</script>

@@ -1,0 +1,17 @@
+{
+ "id": 2495,
+ "name": "demon legs",
+ "armor": 9,
+ "weight": 70.0,
+ "absorbs": {},
+ "drops": [],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 84
+  }
+ ],
+ "quests": []
+}

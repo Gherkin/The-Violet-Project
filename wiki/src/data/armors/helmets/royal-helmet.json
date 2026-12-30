@@ -1,0 +1,36 @@
+{
+ "id": 2498,
+ "name": "royal helmet",
+ "description": "An excellent masterpiece of a smith.",
+ "armor": 9,
+ "weight": 48.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "demodras",
+   "chance": 0.4
+  },
+  {
+   "monster": "dragon-lord",
+   "chance": 0.2
+  },
+  {
+   "monster": "hydra",
+   "chance": 0.2
+  },
+  {
+   "monster": "serpent-spawn",
+   "chance": 0.1
+  }
+ ],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "Nah'Bob",
+   "town": "Darashia",
+   "price": 30000,
+   "quest": "Blue Djinn quest"
+  }
+ ],
+ "quests": []
+}

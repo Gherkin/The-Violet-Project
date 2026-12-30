@@ -1,0 +1,27 @@
+{
+ "id": 2497,
+ "name": "crusader helmet",
+ "armor": 8,
+ "weight": 52.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "orc-warlord",
+   "chance": 0.2
+  }
+ ],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "Nah'Bob",
+   "town": "Darashia",
+   "price": 6000,
+   "quest": "Blue Djinn quest"
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the pile of bones 67 tiles east and 161 tiles south of Carlin, 7 floors underground (32427, 31943, 14)."
+  }
+ ]
+}

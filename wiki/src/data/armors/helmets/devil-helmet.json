@@ -1,0 +1,65 @@
+{
+ "id": 2462,
+ "name": "devil helmet",
+ "armor": 7,
+ "weight": 50.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "apocalypse",
+   "chance": 11.0
+  },
+  {
+   "monster": "bazir",
+   "chance": 11.0
+  },
+  {
+   "monster": "ferumbras",
+   "chance": 11.0
+  },
+  {
+   "monster": "infernatil",
+   "chance": 11.0
+  },
+  {
+   "monster": "morgaroth",
+   "chance": 11.0
+  },
+  {
+   "monster": "orshabaal",
+   "chance": 11.0
+  },
+  {
+   "monster": "demon",
+   "chance": 1.2
+  }
+ ],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "Hardek",
+   "town": "Thais",
+   "price": 450
+  },
+  {
+   "npc": "Kroox",
+   "town": "Kazordoon",
+   "price": 450
+  },
+  {
+   "npc": "Shanar",
+   "town": "Ab'Dendriel",
+   "price": 450
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 80
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the chest 96 tiles east and 93 tiles north of Thais, 8 floors underground (32465, 32148, 15)."
+  }
+ ]
+}

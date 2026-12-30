@@ -1,0 +1,17 @@
+{
+ "id": 2469,
+ "name": "dragon scale legs",
+ "armor": 10,
+ "weight": 48.0,
+ "absorbs": {},
+ "drops": [],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 180
+  }
+ ],
+ "quests": []
+}

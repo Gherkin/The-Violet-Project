@@ -1,0 +1,200 @@
+{
+ "id": 2467,
+ "name": "leather armor",
+ "armor": 4,
+ "weight": 60.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "amazon",
+   "chance": 50.0
+  },
+  {
+   "monster": "dworc-fleshhunter",
+   "chance": 11.0
+  },
+  {
+   "monster": "dworc-venomsniper",
+   "chance": 10.0
+  },
+  {
+   "monster": "dworc-voodoomaster",
+   "chance": 10.0
+  },
+  {
+   "monster": "goblin",
+   "chance": 7.5
+  },
+  {
+   "monster": "illusion",
+   "chance": 7.5
+  },
+  {
+   "monster": "dark-monk",
+   "chance": 5.5
+  },
+  {
+   "monster": "monk",
+   "chance": 5.5
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Al Dee",
+   "town": "Rookgaard",
+   "price": 25
+  },
+  {
+   "npc": "Blind Orc",
+   "town": "Rookgaard",
+   "price": 25
+  },
+  {
+   "npc": "Dixi",
+   "town": "Rookgaard",
+   "price": 25
+  },
+  {
+   "npc": "Lee'Delle",
+   "town": "Rookgaard",
+   "price": 25
+  },
+  {
+   "npc": "Norbert",
+   "town": "Venore",
+   "price": 25
+  },
+  {
+   "npc": "Norma",
+   "town": "Rookgaard",
+   "price": 25
+  },
+  {
+   "npc": "Obi",
+   "town": "Rookgaard",
+   "price": 25
+  },
+  {
+   "npc": "Azil",
+   "town": "Darashia",
+   "price": 35
+  },
+  {
+   "npc": "Brengus",
+   "town": "Port Hope",
+   "price": 35
+  },
+  {
+   "npc": "Cornelia",
+   "town": "Carlin",
+   "price": 35
+  },
+  {
+   "npc": "Memech",
+   "town": "Ankrahmun",
+   "price": 35
+  },
+  {
+   "npc": "Sam",
+   "town": "Thais",
+   "price": 35
+  },
+  {
+   "npc": "Shanar",
+   "town": "Ab'Dendriel",
+   "price": 35
+  },
+  {
+   "npc": "Turvy",
+   "town": "Thais",
+   "price": 35
+  },
+  {
+   "npc": "Willard",
+   "town": "Edron",
+   "price": 35
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Brengus",
+   "town": "Port Hope",
+   "price": 12
+  },
+  {
+   "npc": "Memech",
+   "town": "Ankrahmun",
+   "price": 12
+  },
+  {
+   "npc": "Sam",
+   "town": "Thais",
+   "price": 12
+  },
+  {
+   "npc": "Shanar",
+   "town": "Ab'Dendriel",
+   "price": 12
+  },
+  {
+   "npc": "Turvy",
+   "town": "Thais",
+   "price": 12
+  },
+  {
+   "npc": "Willard",
+   "town": "Edron",
+   "price": 12
+  },
+  {
+   "npc": "Yanni",
+   "town": "Venore",
+   "price": 12
+  },
+  {
+   "npc": "Al Dee",
+   "town": "Rookgaard",
+   "price": 5
+  },
+  {
+   "npc": "Azil",
+   "town": "Darashia",
+   "price": 5
+  },
+  {
+   "npc": "Cornelia",
+   "town": "Carlin",
+   "price": 5
+  },
+  {
+   "npc": "Dixi",
+   "town": "Rookgaard",
+   "price": 5
+  },
+  {
+   "npc": "Lee'Delle",
+   "town": "Rookgaard",
+   "price": 5
+  },
+  {
+   "npc": "Norma",
+   "town": "Rookgaard",
+   "price": 5
+  },
+  {
+   "npc": "Obi",
+   "town": "Rookgaard",
+   "price": 5
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 2
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the dead human 188 tiles west and 149 tiles south of Venore, on the ground floor (32769, 32225, 7). You also get: stamped letter, longsword, iron helmet, spell rune, worn leather boots."
+  }
+ ]
+}

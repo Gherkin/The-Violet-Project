@@ -1,0 +1,21 @@
+{
+ "id": 2342,
+ "name": "helmet of the ancients",
+ "description": "The gem of the helmet is burned out and should be replaced.",
+ "armor": 8,
+ "weight": 27.6,
+ "boost": {
+  "item": "small ruby",
+  "armor": 11,
+  "minutes": 30
+ },
+ "absorbs": {},
+ "drops": [],
+ "sellers": [],
+ "buyers": [],
+ "quests": [
+  {
+   "text": "Put these 7 pieces on one tile 3 tiles east and 23 tiles south of Ankrahmun, 4 floors underground (33198, 32876, 11): helmet ornament, gem holder, right horn, left horn, damaged helmet, helmet piece, helmet adornement."
+  }
+ ]
+}

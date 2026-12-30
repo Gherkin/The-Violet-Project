@@ -10,6 +10,7 @@ on:
       - gameserver/data/npc/**
       - gameserver/data/raids/**
       - gameserver/data/scripts/actions/map/quests.lua
+      - gameserver/data/scripts/movements/map/ankrahmun/helmet_of_the_ancients_final.lua
       - gameserver/data/world.7z
       - utils/loot-value/loot_value.py
       - .github/workflows/wiki.yml

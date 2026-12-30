@@ -1,0 +1,91 @@
+{
+ "id": 2478,
+ "name": "brass legs",
+ "armor": 5,
+ "weight": 38.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "the-old-widow",
+   "chance": 16.0
+  },
+  {
+   "monster": "black-knight",
+   "chance": 13.0
+  },
+  {
+   "monster": "orc-warlord",
+   "chance": 10.0
+  },
+  {
+   "monster": "giant-spider",
+   "chance": 8.0
+  },
+  {
+   "monster": "stalker",
+   "chance": 3.5
+  },
+  {
+   "monster": "tarantula",
+   "chance": 3.0
+  },
+  {
+   "monster": "orc-leader",
+   "chance": 2.5
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Azil",
+   "town": "Darashia",
+   "price": 195
+  },
+  {
+   "npc": "Cornelia",
+   "town": "Carlin",
+   "price": 195
+  },
+  {
+   "npc": "Kroox",
+   "town": "Kazordoon",
+   "price": 195
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Azil",
+   "town": "Darashia",
+   "price": 49
+  },
+  {
+   "npc": "Cornelia",
+   "town": "Carlin",
+   "price": 49
+  },
+  {
+   "npc": "Hardek",
+   "town": "Thais",
+   "price": 49
+  },
+  {
+   "npc": "Kroox",
+   "town": "Kazordoon",
+   "price": 49
+  },
+  {
+   "npc": "Shanar",
+   "town": "Ab'Dendriel",
+   "price": 49
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 15
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the box 74 tiles west and 93 tiles north of Edron, 3 floors underground (33143, 31721, 10)."
+  }
+ ]
+}

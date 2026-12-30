@@ -1,0 +1,67 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import Monster from '../../components/Monster.astro';
+import ShopTable from '../../components/ShopTable.astro';
+import { allArmors, oz } from '../../lib/armors';
+import { cap, percent } from '../../lib/monsters';
+import { itemPicture } from '../../lib/pictures';
+
+export const getStaticPaths = () => allArmors.map((armor) => {
+	const [kind, slug] = armor.id.split('/');
+	return { params: { kind, slug }, props: { armor } };
+});
+
+const a = Astro.props.armor.data;
+const title = cap(a.name);
+const picture = itemPicture(a.id);
+const absorbs = Object.entries(a.absorbs).map(([type, value]) => `${value}% less ${type} damage`);
+
+const heading = (slug: string, text: string) => ({ depth: 2, slug, text });
+const headings = [heading('stats', 'Stats'), heading('drops', 'Dropped by'), heading('buy', 'Buy from'), heading('sell', 'Sell to'), heading('quests', 'Quests')];
+---
+<StarlightPage
+	frontmatter={{ title, description: `${title}: defence ${a.armor}, ${oz(a.weight)}, drops, shops and quests.` }}
+	headings={headings}
+>
+	<img class="sprite" src={picture.src} width={picture.width * 2} height={picture.height * 2} alt={title} />
+	{a.description && <p>{a.description}</p>}
+
+	<h2 id="stats">Stats</h2>
+	<table class="stats">
+		<tbody>
+			<tr><th scope="row">Defence</th><td>{a.armor}{a.boost && `, or ${a.boost.armor} for ${a.boost.minutes} minutes after you use a ${a.boost.item} on it`}</td></tr>
+			<tr><th scope="row">Weight</th><td>{oz(a.weight)}</td></tr>
+			{absorbs.length > 0 && <tr><th scope="row">Protection</th><td>{absorbs.join(', ')}</td></tr>}
+		</tbody>
+	</table>
+
+	<h2 id="drops">Dropped by</h2>
+	{a.drops.length > 0 ? (<>
+		<table>
+			<thead><tr><th>Monster</th><th>Chance</th></tr></thead>
+			<tbody>
+				{a.drops.map((d) => (
+					<tr><td><Monster name={d.monster} />{d.raid && ` (only in a raid, ${d.raid})`}</td><td>{percent(d.chance)}</td></tr>
+				))}
+			</tbody>
+		</table>
+		<p class="small">Chances are for loot rate 1.</p>
+	</>) : <p>No monster drops it.</p>}
+
+	<h2 id="buy">Buy from</h2>
+	{a.sellers.length > 0 ? <ShopTable offers={a.sellers} /> : <p>No shop sells it.</p>}
+
+	<h2 id="sell">Sell to</h2>
+	{a.buyers.length > 0 ? <ShopTable offers={a.buyers} /> : <p>No shop buys it.</p>}
+
+	<h2 id="quests">Quests</h2>
+	{a.quests.length > 0 ? (
+		<ul>
+			{a.quests.map((q) => (
+				<li>
+					{q.name && <><strong>{q.name}</strong>: </>}{q.text}
+				</li>
+			))}
+		</ul>
+	) : <p>No quest gives it.</p>}
+</StarlightPage>

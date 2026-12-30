@@ -1,0 +1,30 @@
+{
+ "id": 3967,
+ "name": "tribal mask",
+ "armor": 2,
+ "weight": 25.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "dworc-fleshhunter",
+   "chance": 0.5
+  },
+  {
+   "monster": "dworc-venomsniper",
+   "chance": 0.5
+  },
+  {
+   "monster": "dworc-voodoomaster",
+   "chance": 0.5
+  }
+ ],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "Brengus",
+   "town": "Port Hope",
+   "price": 250
+  }
+ ],
+ "quests": []
+}

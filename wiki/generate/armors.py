@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Write one JSON file per body armor to src/data/body-armors, from the server data.
+"""Write one JSON file per body armor, helmet and legs to src/data/armors, from the server data.
 
   armors.py          write the files
   armors.py --check  only report whether the files are up to date
@@ -11,9 +11,18 @@ import json, re, struct, sys
 from monsters import DATA, OUT as MONSTERS, WIKI, load_items, load_shops, main, slug, xml
 from loot_value import NPC_GROUPS, TOWNS
 
-OUT = WIKI / 'src/data/body-armors'
+OUT = WIKI / 'src/data/armors'
+KINDS = {'body': 'body-armors', 'head': 'helmets', 'legs': 'legs'}  # slot -> folder and address
 # Only names that the server files use: quests.lua, and explorer.ndb for the spectral dress.
 QUEST_NAMES = {1203: 'Annihilator', 1319: 'Explorer Society'}
+# What to do for an item that an NPC gives, by behavior file and item number. The build stops if one is missing here.
+NPC_REWARDS = {
+    ('seymour.npc', 2480): ('Seymour', 'Give a present to {npc}, {place}.'),
+    ("lee'delle.npc", 2468): ("Lee'Delle", 'Give a honey flower to {npc}, {place}.'),
+    ('kevin.npc', 2665): ('Kevin', 'Do the first missions for the post guild and advance to postman. {npc} gives you the hat, {place}.'),
+}
+# helmet_of_the_ancients.lua: with a small ruby, item 2342 turns into 2343 for a while.
+HELMET, GLOWING_HELMET = 2342, 2343
 SHOP_QUESTS = {'blue': 'Blue Djinn quest', 'green': 'Green Djinn quest'}
 
 
@@ -80,11 +89,12 @@ def quests(items, wanted):
         storage, content = reward
         for i, _ in content:
             if i not in wanted: continue
-            row = dict(container=items[container]['name'], place=place(*position), position=position,
-                       **{'with': [label(*c) for c in content[1:] if c[0] != i]},
-                       insteadOf=[label(*(c[1] if len(c) > 1 else c[0])) for s, c in rewards if s == storage and c is not content])
-            if action in QUEST_NAMES: row = dict(name=QUEST_NAMES[action], **row)
-            out.setdefault(i, []).append(row)
+            text = f"Use the {items[container]['name']} {place(*position)} {position}."
+            also = [label(*c) for c in content[1:] if c[0] != i]
+            others = [label(*(c[1] if len(c) > 1 else c[0])) for s, c in rewards if s == storage and c is not content]
+            if also: text += f" You also get: {', '.join(also)}."
+            if others: text += f" You can take only one reward. The others are: {', '.join(others)}."
+            out.setdefault(i, []).append(dict(**({'name': QUEST_NAMES[action]} if action in QUEST_NAMES else {}), text=text))
 
     for action, reward in chests.items():
         if any(i in wanted for i, _ in reward[1]):
@@ -95,6 +105,32 @@ def quests(items, wanted):
     for position, reward in fixed.items():
         if any(i in wanted for i, _ in reward[1]): add(1203, position, shared[position], reward)
     return out
+
+
+def npc_rewards(wanted):
+    """item number -> list of rewards that an NPC gives without a price."""
+    where = {s.get('npcname').lower(): tuple(int(s.get('center' + k)) for k in 'xyz')
+             for s in xml(DATA / 'world/spawns.xml') if s.get('npcname')}
+    out = {}
+    for f in sorted((DATA / 'npc/behavior').iterdir()):
+        if not f.is_file(): continue
+        for line in f.read_text('latin-1').splitlines():
+            if line.strip().startswith('#'): continue
+            for i in map(int, re.findall(r'\bCreate\((\d+)', re.sub(r'"[^"]*"', '', line))):
+                if i not in wanted: continue
+                if (f.name, i) not in NPC_REWARDS: sys.exit(f'{f.name} gives item {i}: add it to NPC_REWARDS')
+                npc, text = NPC_REWARDS[f.name, i]
+                out.setdefault(i, []).append(dict(text=text.format(npc=npc, place=place(*where[npc.lower()]))))
+    return out
+
+
+def ancient_helmet(items):
+    """The quest entry of the helmet that is made from pieces."""
+    lua = (DATA / 'scripts/movements/map/ankrahmun/helmet_of_the_ancients_final.lua').read_text('latin-1')
+    m = re.search(rf'createItem\({HELMET}, 1, \{{x = (\d+), y = (\d+), z = (\d+)\}}', lua)
+    position = tuple(map(int, m.groups()))
+    pieces = [items[int(i)]['name'] for i in re.findall(r'removeItemInPosition\(\{.*?\}, (\d+)\)', lua)]
+    return dict(text=f"Put these {len(pieces)} pieces on one tile {place(*position)} {position}: {', '.join(pieces)}.")
 
 
 def raid_drops():
@@ -123,18 +159,23 @@ def build():
     items = load_items()
     texts = {int(e.get('id')): a.get('value') for e in xml(DATA / 'items/items.xml') if e.get('id')
              for a in e if a.get('key') == 'description'}
-    wanted = {i for i, item in items.items() if item.get('slottype') == 'body'}
+    wanted = {i for i, item in items.items() if item.get('slottype') in KINDS} - {GLOWING_HELMET}
     sellers, buyers = load_shops(set(), set(), npc_sells=True), load_shops(set(), set())
     from_quests, from_raids = quests(items, wanted), raid_drops()
+    for i, rows in npc_rewards(wanted).items(): from_quests.setdefault(i, []).extend(rows)
+    from_quests.setdefault(HELMET, []).append(ancient_helmet(items))
     monsters = {f.stem: json.loads(f.read_text('utf-8')) for f in MONSTERS.glob('*.json')}
     out = {}
     for i in sorted(wanted):
-        item, key = items[i], slug(items[i]['name'])
-        if key in out: sys.exit(f'two body armors have the page name {key}')
+        item = items[i]
+        key = f"{KINDS[item['slottype']]}/{slug(item['name'])}"
+        if key in out: sys.exit(f'two items have the page name {key}')
         drops = [dict(monster=k, chance=l['chance']) for k, m in monsters.items() for l in m['loot'] if l['id'] == i]
         out[key] = dict(
             id=i, name=item['name'], **({'description': texts[i]} if i in texts else {}),
             armor=int(item.get('armor', 0)), weight=int(item['weight'])/100,
+            **({'boost': dict(item='small ruby', armor=int(items[GLOWING_HELMET]['armor']),
+                              minutes=int(items[GLOWING_HELMET]['duration'])//60)} if i == HELMET else {}),
             absorbs={k.removeprefix('absorbpercent'): int(v) for k, v in item.items() if k.startswith('absorbpercent')},
             drops=sorted(drops + from_raids.get(i, []), key=lambda d: (-d['chance'], d['monster'])),
             sellers=shop_rows(sellers.get(i, []), True), buyers=shop_rows(buyers.get(i, []), False),
@@ -143,4 +184,4 @@ def build():
 
 
 if __name__ == '__main__':
-    main(__doc__, OUT, build, 'body armors')
+    main(__doc__, OUT, build, 'armors')

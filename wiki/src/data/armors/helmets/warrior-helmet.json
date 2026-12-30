@@ -1,0 +1,55 @@
+{
+ "id": 2475,
+ "name": "warrior helmet",
+ "armor": 8,
+ "weight": 68.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "black-knight",
+   "chance": 5.0
+  },
+  {
+   "monster": "hydra",
+   "chance": 1.0
+  },
+  {
+   "monster": "orc-leader",
+   "chance": 0.1
+  }
+ ],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "Alesar",
+   "town": "Darashia",
+   "price": 5000,
+   "quest": "Green Djinn quest"
+  },
+  {
+   "npc": "Hardek",
+   "town": "Thais",
+   "price": 696
+  },
+  {
+   "npc": "Kroox",
+   "town": "Kazordoon",
+   "price": 696
+  },
+  {
+   "npc": "Shanar",
+   "town": "Ab'Dendriel",
+   "price": 696
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 75
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the pile of bones 130 tiles west and 237 tiles south of Thais, 3 floors underground (32239, 32478, 10)."
+  }
+ ]
+}

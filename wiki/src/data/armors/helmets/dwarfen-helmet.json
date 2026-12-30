@@ -1,0 +1,18 @@
+{
+ "id": 2502,
+ "name": "dwarfen helmet",
+ "armor": 6,
+ "weight": 42.0,
+ "absorbs": {
+  "physical": 2
+ },
+ "drops": [
+  {
+   "monster": "the-horned-fox",
+   "chance": 9.0
+  }
+ ],
+ "sellers": [],
+ "buyers": [],
+ "quests": []
+}

@@ -1,0 +1,180 @@
+{
+ "id": 2464,
+ "name": "chain armor",
+ "armor": 6,
+ "weight": 100.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "minotaur",
+   "chance": 10.0
+  },
+  {
+   "monster": "orc-berserker",
+   "chance": 10.0
+  },
+  {
+   "monster": "valkyrie",
+   "chance": 10.0
+  },
+  {
+   "monster": "dwarf-soldier",
+   "chance": 9.0
+  },
+  {
+   "monster": "lizard-sentinel",
+   "chance": 9.0
+  },
+  {
+   "monster": "orc-shaman",
+   "chance": 9.0
+  },
+  {
+   "monster": "orc-warrior",
+   "chance": 7.5
+  },
+  {
+   "monster": "minotaur-guard",
+   "chance": 3.0
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Azil",
+   "town": "Darashia",
+   "price": 200
+  },
+  {
+   "npc": "Brengus",
+   "town": "Port Hope",
+   "price": 200
+  },
+  {
+   "npc": "Cornelia",
+   "town": "Carlin",
+   "price": 200
+  },
+  {
+   "npc": "Kroox",
+   "town": "Kazordoon",
+   "price": 200
+  },
+  {
+   "npc": "Memech",
+   "town": "Ankrahmun",
+   "price": 200
+  },
+  {
+   "npc": "Sam",
+   "town": "Thais",
+   "price": 200
+  },
+  {
+   "npc": "Shanar",
+   "town": "Ab'Dendriel",
+   "price": 200
+  },
+  {
+   "npc": "Turvy",
+   "town": "Thais",
+   "price": 200
+  },
+  {
+   "npc": "Willard",
+   "town": "Edron",
+   "price": 200
+  },
+  {
+   "npc": "Yanni",
+   "town": "Venore",
+   "price": 200
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Brengus",
+   "town": "Port Hope",
+   "price": 70
+  },
+  {
+   "npc": "Memech",
+   "town": "Ankrahmun",
+   "price": 70
+  },
+  {
+   "npc": "Sam",
+   "town": "Thais",
+   "price": 70
+  },
+  {
+   "npc": "Shanar",
+   "town": "Ab'Dendriel",
+   "price": 70
+  },
+  {
+   "npc": "Turvy",
+   "town": "Thais",
+   "price": 70
+  },
+  {
+   "npc": "Willard",
+   "town": "Edron",
+   "price": 70
+  },
+  {
+   "npc": "Yanni",
+   "town": "Venore",
+   "price": 70
+  },
+  {
+   "npc": "Al Dee",
+   "town": "Rookgaard",
+   "price": 40
+  },
+  {
+   "npc": "Azil",
+   "town": "Darashia",
+   "price": 40
+  },
+  {
+   "npc": "Cornelia",
+   "town": "Carlin",
+   "price": 40
+  },
+  {
+   "npc": "Dixi",
+   "town": "Rookgaard",
+   "price": 40
+  },
+  {
+   "npc": "Kroox",
+   "town": "Kazordoon",
+   "price": 40
+  },
+  {
+   "npc": "Lee'Delle",
+   "town": "Rookgaard",
+   "price": 40
+  },
+  {
+   "npc": "Norma",
+   "town": "Rookgaard",
+   "price": 40
+  },
+  {
+   "npc": "Obi",
+   "town": "Rookgaard",
+   "price": 40
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 30
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the chest 44 tiles east and 122 tiles north of Rookgaard, 4 floors underground (32141, 32097, 11)."
+  }
+ ]
+}

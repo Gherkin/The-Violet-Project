@@ -1,0 +1,16 @@
+{
+ "id": 2323,
+ "name": "hat of the mad",
+ "description": "You have a vague feeling that it looks somewhat silly.",
+ "armor": 3,
+ "weight": 7.0,
+ "absorbs": {},
+ "drops": [],
+ "sellers": [],
+ "buyers": [],
+ "quests": [
+  {
+   "text": "Use the chest 206 tiles east and 46 tiles north of Thais, 7 floors underground (32575, 32195, 14)."
+  }
+ ]
+}

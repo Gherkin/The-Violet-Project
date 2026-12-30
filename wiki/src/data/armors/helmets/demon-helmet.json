@@ -1,0 +1,22 @@
+{
+ "id": 2493,
+ "name": "demon helmet",
+ "description": "You hear an evil whispering from inside.",
+ "armor": 10,
+ "weight": 29.5,
+ "absorbs": {},
+ "drops": [],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 95
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the chest 96 tiles east and 223 tiles north of Edron, 8 floors underground (33313, 31591, 15)."
+  }
+ ]
+}

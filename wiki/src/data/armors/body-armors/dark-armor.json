@@ -1,0 +1,47 @@
+{
+ "id": 2489,
+ "name": "dark armor",
+ "armor": 10,
+ "weight": 120.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "behemoth",
+   "chance": 3.0
+  },
+  {
+   "monster": "black-knight",
+   "chance": 2.0
+  },
+  {
+   "monster": "gargoyle",
+   "chance": 0.2
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Alesar",
+   "town": "Darashia",
+   "price": 1500,
+   "quest": "Green Djinn quest"
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Alesar",
+   "town": "Darashia",
+   "price": 400,
+   "quest": "Green Djinn quest"
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 130
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the dead human 35 tiles west and 55 tiles south of Edron, 5 floors underground (33182, 31869, 12)."
+  }
+ ]
+}

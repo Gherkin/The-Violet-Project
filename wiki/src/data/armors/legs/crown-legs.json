@@ -1,0 +1,28 @@
+{
+ "id": 2488,
+ "name": "crown legs",
+ "armor": 8,
+ "weight": 65.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "hero",
+   "chance": 0.5
+  }
+ ],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "Nah'Bob",
+   "town": "Darashia",
+   "price": 12000,
+   "quest": "Blue Djinn quest"
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 60
+  }
+ ],
+ "quests": []
+}

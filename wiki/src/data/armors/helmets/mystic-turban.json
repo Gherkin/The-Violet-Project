@@ -1,0 +1,44 @@
+{
+ "id": 2663,
+ "name": "mystic turban",
+ "description": "Something is strange about this turban.",
+ "armor": 1,
+ "weight": 8.5,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "necropharus",
+   "chance": 1.8
+  },
+  {
+   "monster": "necromancer",
+   "chance": 0.5
+  },
+  {
+   "monster": "efreet",
+   "chance": 0.2
+  },
+  {
+   "monster": "marid",
+   "chance": 0.2
+  },
+  {
+   "monster": "blue-djinn",
+   "chance": 0.1
+  },
+  {
+   "monster": "green-djinn",
+   "chance": 0.1
+  }
+ ],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "Alesar",
+   "town": "Darashia",
+   "price": 150,
+   "quest": "Green Djinn quest"
+  }
+ ],
+ "quests": []
+}
