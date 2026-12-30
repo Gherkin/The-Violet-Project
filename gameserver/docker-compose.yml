@@ -60,7 +60,9 @@
 
 services:
   db:
-    image: mariadb:11
+    # Set TVP_MARIADB_IMAGE in .env to use an exact version, for example
+    # TVP_MARIADB_IMAGE=mariadb:11.8.10
+    image: ${TVP_MARIADB_IMAGE:-mariadb:11}
     restart: unless-stopped
     environment:
       MARIADB_ROOT_PASSWORD: ${TVP_MYSQL_ROOT_PASS:?Set TVP_MYSQL_ROOT_PASS in .env, see the top of docker-compose.yml}
@@ -107,6 +109,14 @@ services:
       - "7172:7172"
     volumes:
       - ./data/world:/srv/tvp/data/world:ro
+      # Optional: your own item files instead of the ones in the image. Put
+      # items.otb and items.xml in a folder and set it in .env, starting with
+      # ./ or /, for example TVP_ITEMS_DIR=./data/items
+      # Both files must be there. Item changes in newer images are then not
+      # used. If TVP_ITEMS_DIR is not set, this line mounts the world folder
+      # on /srv/tvp/items, which the server does not read, because Compose
+      # cannot leave out a mount.
+      - ${TVP_ITEMS_DIR:-./data/world}:/srv/tvp/${TVP_ITEMS_DIR:+data/}items:ro
       - gamedata:/srv/tvp/gamedata
 
   # HTTP API for accounts and players; use it with tvpctl (backend/README.md).
