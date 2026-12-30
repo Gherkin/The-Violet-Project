@@ -1,7 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
-import { allMonsters, n } from '../../lib/monsters';
+import { allMonsters, monsterUrl, n } from '../../lib/monsters';
 
 // A note for a monster that does not exist would never be shown, so stop the build.
 for (const note of await getCollection('notes')) {
@@ -22,7 +22,7 @@ const columns = ['Name', 'Health', 'Experience', 'Exp per health', 'Loot value']
 		<tbody>
 			{allMonsters.map(({ id, data: m }) => (
 				<tr>
-					<td data-value={m.name}><a href={`/monsters/${id}/`}>{m.name}</a></td>
+					<td data-value={m.name}><a href={monsterUrl(id)}>{m.name}</a></td>
 					<td data-value={m.health}>{n(m.health)}</td>
 					<td data-value={m.experience}>{n(m.experience)}</td>
 					<td data-value={m.experience / m.health}>{(m.experience / m.health).toFixed(2)}</td>

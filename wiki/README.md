@@ -8,6 +8,7 @@ npm install
 npm run dev        # preview while you write
 npm run build      # writes the site to dist/
 npm run check      # type check
+npm run links      # find broken links in dist/, run it after a build
 npm test           # tests for the generator
 ```
 
@@ -41,6 +42,10 @@ an import, add it to the list in `src/pages/monsters/[slug].astro`.
 
 The build stops if a note or a link names a monster that does not exist.
 
+The site is in a subfolder on GitHub Pages, so do not start links with `/`. Use
+`<Monster name="..." />`, or a relative link such as `../reading-monster-pages/`.
+The build on GitHub stops if a link is broken.
+
 ## Generated data
 
 `src/data/monsters/*.json` is written by `generate/monsters.py`. Do not edit it.
@@ -57,9 +62,14 @@ whether the files are up to date.
 Drop chances and loot values are for `rateLoot = 1`, and experience for
 `rateExp = 1`.
 
+## Publishing
+
+Each push to `main` that changes the wiki or its game data publishes it to
+<https://gherkin.github.io/The-Violet-Project/>.
+
 ## Docker
 
-Each push to `main` that changes the wiki or its game data builds
+The same push builds
 `ghcr.io/gherkin/the-violet-project-wiki:latest`. It serves plain HTTP on port 8080:
 
 ```sh

@@ -45,6 +45,52 @@ jobs:
       - name: Type check
         run: npm run check
 
+  pages:
+    needs: check
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: wiki/package-lock.json
+
+      - run: npm ci
+
+      # Pages serves the site from a folder with the name of the repository.
+      - name: Build
+        env:
+          WIKI_SITE: https://${{ github.repository_owner }}.github.io
+          WIKI_BASE: /${{ github.event.repository.name }}
+        run: npm run build
+
+      - name: Check links
+        env:
+          WIKI_BASE: /${{ github.event.repository.name }}
+        run: npm run links
+
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: wiki/dist
+
+  deploy:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: pages
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    concurrency:
+      group: pages
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4
+
   image:
     needs: check
     runs-on: ubuntu-24.04

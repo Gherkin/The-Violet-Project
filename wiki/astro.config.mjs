@@ -2,6 +2,9 @@ import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
 
 export default defineConfig({
+	// GitHub Pages serves the site from a subfolder. The workflow sets both values.
+	site: process.env.WIKI_SITE,
+	base: process.env.WIKI_BASE,
 	integrations: [
 		starlight({
 			title: 'The Violet Project',

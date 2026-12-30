@@ -13,6 +13,9 @@ export function findMonster(name: string) {
 	return found;
 }
 
+/** The address of a monster page, also when the site is in a subfolder. */
+export const monsterUrl = (id: string) => `${import.meta.env.BASE_URL.replace(/\/$/, '')}/monsters/${id}/`;
+
 export const n = (value: number) => value.toLocaleString('en-US');
 export const cap = (text: string) => text.charAt(0).toUpperCase() + text.slice(1);
 const span = (lo = 0, hi = 0) => (lo === hi ? n(hi) : `${n(lo)}–${n(hi)}`);

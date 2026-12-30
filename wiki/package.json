@@ -8,6 +8,7 @@
     "dev": "astro dev",
     "check": "astro check",
     "build": "astro build",
+    "links": "python3 generate/check_links.py",
     "preview": "astro preview"
   },
   "dependencies": {
