@@ -1,0 +1,19 @@
+{
+ "id": 2445,
+ "name": "crystal mace",
+ "attack": 38,
+ "defense": 16,
+ "twoHanded": false,
+ "weight": 80.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "vashresamun",
+   "chance": 0.1
+  }
+ ],
+ "sellers": [],
+ "buyers": [],
+ "quests": [],
+ "spells": []
+}

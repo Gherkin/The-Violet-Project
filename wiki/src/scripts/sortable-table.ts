@@ -15,10 +15,10 @@ heads.forEach((head, i) => {
 		body.append(
 			...[...body.rows].sort((a, b) => {
 				const [x, y] = [value(a, i), value(b, i)];
-				if (i === 0) return sign * x.localeCompare(y);
 				// Rows without a value are always last.
 				if (!x || !y) return Number(!x) - Number(!y);
-				return sign * (Number(x) - Number(y));
+				const difference = Number(x) - Number(y);
+				return sign * (Number.isNaN(difference) ? x.localeCompare(y) : difference);
 			}),
 		);
 	});

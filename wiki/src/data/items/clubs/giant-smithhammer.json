@@ -1,0 +1,30 @@
+{
+ "id": 2321,
+ "name": "giant smithhammer",
+ "description": "This cyclopean hammer seems to be an awesome smithing tool.",
+ "attack": 24,
+ "defense": 14,
+ "twoHanded": false,
+ "weight": 68.0,
+ "absorbs": {},
+ "drops": [],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "Angus",
+   "town": "Port Hope",
+   "price": 250
+  },
+  {
+   "npc": "Mortimer",
+   "town": "Carlin",
+   "price": 250
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the chest 181 tiles west and 177 tiles south of Venore, 1 floor underground (32776, 32253, 8)."
+  }
+ ],
+ "spells": []
+}

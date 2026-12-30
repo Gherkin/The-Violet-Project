@@ -1,0 +1,181 @@
+{
+ "id": 2465,
+ "name": "brass armor",
+ "armor": 8,
+ "weight": 80.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "general-murius",
+   "chance": 28.0
+  },
+  {
+   "monster": "the-horned-fox",
+   "chance": 14.0
+  },
+  {
+   "monster": "hunter",
+   "chance": 5.0
+  },
+  {
+   "monster": "minotaur-guard",
+   "chance": 4.0
+  },
+  {
+   "monster": "minotaur-mage",
+   "chance": 4.0
+  },
+  {
+   "monster": "bandit",
+   "chance": 2.5
+  },
+  {
+   "monster": "wild-warrior",
+   "chance": 2.5
+  },
+  {
+   "monster": "minotaur-archer",
+   "chance": 2.0
+  },
+  {
+   "monster": "orc-warlord",
+   "chance": 1.0
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Azil",
+   "town": "Darashia",
+   "price": 450
+  },
+  {
+   "npc": "Brengus",
+   "town": "Port Hope",
+   "price": 450
+  },
+  {
+   "npc": "Cornelia",
+   "town": "Carlin",
+   "price": 450
+  },
+  {
+   "npc": "Kroox",
+   "town": "Kazordoon",
+   "price": 450
+  },
+  {
+   "npc": "Memech",
+   "town": "Ankrahmun",
+   "price": 450
+  },
+  {
+   "npc": "Sam",
+   "town": "Thais",
+   "price": 450
+  },
+  {
+   "npc": "Shanar",
+   "town": "Ab'Dendriel",
+   "price": 450
+  },
+  {
+   "npc": "Turvy",
+   "town": "Thais",
+   "price": 450
+  },
+  {
+   "npc": "Willard",
+   "town": "Edron",
+   "price": 450
+  },
+  {
+   "npc": "Yanni",
+   "town": "Venore",
+   "price": 450
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Al Dee",
+   "town": "Rookgaard",
+   "price": 150
+  },
+  {
+   "npc": "Brengus",
+   "town": "Port Hope",
+   "price": 150
+  },
+  {
+   "npc": "Dixi",
+   "town": "Rookgaard",
+   "price": 150
+  },
+  {
+   "npc": "Memech",
+   "town": "Ankrahmun",
+   "price": 150
+  },
+  {
+   "npc": "Norma",
+   "town": "Rookgaard",
+   "price": 150
+  },
+  {
+   "npc": "Obi",
+   "town": "Rookgaard",
+   "price": 150
+  },
+  {
+   "npc": "Sam",
+   "town": "Thais",
+   "price": 150
+  },
+  {
+   "npc": "Shanar",
+   "town": "Ab'Dendriel",
+   "price": 150
+  },
+  {
+   "npc": "Turvy",
+   "town": "Thais",
+   "price": 150
+  },
+  {
+   "npc": "Willard",
+   "town": "Edron",
+   "price": 150
+  },
+  {
+   "npc": "Yanni",
+   "town": "Venore",
+   "price": 150
+  },
+  {
+   "npc": "Azil",
+   "town": "Darashia",
+   "price": 112
+  },
+  {
+   "npc": "Cornelia",
+   "town": "Carlin",
+   "price": 112
+  },
+  {
+   "npc": "Hardek",
+   "town": "Thais",
+   "price": 112
+  },
+  {
+   "npc": "Kroox",
+   "town": "Kazordoon",
+   "price": 112
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 50
+  }
+ ],
+ "quests": [],
+ "spells": []
+}

@@ -1,0 +1,37 @@
+{
+ "id": 2412,
+ "name": "katana",
+ "attack": 16,
+ "defense": 12,
+ "twoHanded": false,
+ "weight": 31.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "vampire",
+   "chance": 15.0
+  },
+  {
+   "monster": "stalker",
+   "chance": 6.0
+  },
+  {
+   "monster": "rotworm",
+   "chance": 0.3
+  }
+ ],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 8
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the dead human 77 tiles east and 70 tiles north of Rookgaard, 4 floors underground (32174, 32149, 11)."
+  }
+ ],
+ "spells": []
+}

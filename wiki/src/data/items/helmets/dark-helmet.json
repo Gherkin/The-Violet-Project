@@ -1,0 +1,48 @@
+{
+ "id": 2490,
+ "name": "dark helmet",
+ "armor": 6,
+ "weight": 46.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "black-knight",
+   "chance": 2.0
+  },
+  {
+   "monster": "orc-warlord",
+   "chance": 1.5
+  },
+  {
+   "monster": "cyclops",
+   "chance": 0.2
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Alesar",
+   "town": "Darashia",
+   "price": 1000,
+   "quest": "Green Djinn quest"
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Alesar",
+   "town": "Darashia",
+   "price": 250,
+   "quest": "Green Djinn quest"
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 40
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the chest 159 tiles west and 211 tiles north of Carlin, 3 floors underground (32201, 31571, 10). You also get: copper key, 33× gold coin, blank rune, 4× throwing knife."
+  }
+ ],
+ "spells": []
+}

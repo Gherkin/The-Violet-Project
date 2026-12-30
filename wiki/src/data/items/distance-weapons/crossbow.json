@@ -1,0 +1,84 @@
+{
+ "id": 2455,
+ "name": "crossbow",
+ "twoHanded": true,
+ "range": 5,
+ "shoots": "bolt",
+ "weight": 40.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "dragon",
+   "chance": 10.0
+  },
+  {
+   "monster": "minotaur-archer",
+   "chance": 10.0
+  },
+  {
+   "monster": "dwarf-soldier",
+   "chance": 4.0
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Irea",
+   "town": "Ab'Dendriel",
+   "price": 450
+  },
+  {
+   "npc": "Dario",
+   "town": "Ankrahmun",
+   "price": 500
+  },
+  {
+   "npc": "Edoch",
+   "town": "Darashia",
+   "price": 500
+  },
+  {
+   "npc": "Galuna",
+   "town": "Thais",
+   "price": 500
+  },
+  {
+   "npc": "Perac",
+   "town": "Carlin",
+   "price": 500
+  },
+  {
+   "npc": "Perod",
+   "town": "Port Hope",
+   "price": 500
+  },
+  {
+   "npc": "Willard",
+   "town": "Edron",
+   "price": 500
+  },
+  {
+   "npc": "Xed",
+   "town": "Venore",
+   "price": 500
+  },
+  {
+   "npc": "Talphion",
+   "town": "Kazordoon",
+   "price": 1150
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Timur",
+   "town": "Thais",
+   "price": 160
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 20
+  }
+ ],
+ "quests": [],
+ "spells": []
+}

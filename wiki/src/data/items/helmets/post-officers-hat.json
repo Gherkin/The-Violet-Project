@@ -1,0 +1,17 @@
+{
+ "id": 2665,
+ "name": "post officers hat",
+ "description": "This hat is the insignia of all tibian post officers.",
+ "armor": 1,
+ "weight": 7.0,
+ "absorbs": {},
+ "drops": [],
+ "sellers": [],
+ "buyers": [],
+ "quests": [
+  {
+   "text": "Do the first missions for the post guild and advance to postman. You get the hat from Kevin, 80 tiles west and 93 tiles south of Kazordoon, 1 floor up."
+  }
+ ],
+ "spells": []
+}

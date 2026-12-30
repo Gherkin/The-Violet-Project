@@ -1,0 +1,59 @@
+{
+ "id": 2183,
+ "name": "tempest rod",
+ "description": "It grants you the power of striking your foes with furious thunderstorms.",
+ "twoHanded": false,
+ "range": 1,
+ "magic": {
+  "element": "energy",
+  "min": 55,
+  "max": 75,
+  "mana": 13,
+  "level": 26,
+  "vocation": "Druid"
+ },
+ "weight": 21.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "priestess",
+   "chance": 1.0
+  },
+  {
+   "monster": "marid",
+   "chance": 0.5
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Alexander",
+   "town": "Edron",
+   "price": 15000
+  },
+  {
+   "npc": "Asima",
+   "town": "Darashia",
+   "price": 15000
+  },
+  {
+   "npc": "Fenech",
+   "town": "Ankrahmun",
+   "price": 15000
+  },
+  {
+   "npc": "Tandros",
+   "town": "Port Hope",
+   "price": 15000
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Yaman",
+   "town": "Darashia",
+   "price": 3000,
+   "quest": "Green Djinn quest"
+  }
+ ],
+ "quests": [],
+ "spells": []
+}

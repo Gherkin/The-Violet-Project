@@ -1,0 +1,136 @@
+{
+ "id": 2380,
+ "name": "hand axe",
+ "attack": 10,
+ "defense": 5,
+ "twoHanded": false,
+ "weight": 18.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "troll",
+   "chance": 18.0
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Al Dee",
+   "town": "Rookgaard",
+   "price": 8
+  },
+  {
+   "npc": "Brengus",
+   "town": "Port Hope",
+   "price": 8
+  },
+  {
+   "npc": "Dixi",
+   "town": "Rookgaard",
+   "price": 8
+  },
+  {
+   "npc": "Lee'Delle",
+   "town": "Rookgaard",
+   "price": 8
+  },
+  {
+   "npc": "Memech",
+   "town": "Ankrahmun",
+   "price": 8
+  },
+  {
+   "npc": "Norma",
+   "town": "Rookgaard",
+   "price": 8
+  },
+  {
+   "npc": "Obi",
+   "town": "Rookgaard",
+   "price": 8
+  },
+  {
+   "npc": "Romella",
+   "town": "Venore",
+   "price": 8
+  },
+  {
+   "npc": "Sam",
+   "town": "Thais",
+   "price": 8
+  },
+  {
+   "npc": "Turvy",
+   "town": "Thais",
+   "price": 8
+  },
+  {
+   "npc": "Willard",
+   "town": "Edron",
+   "price": 8
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 5
+  },
+  {
+   "npc": "Al Dee",
+   "town": "Rookgaard",
+   "price": 4
+  },
+  {
+   "npc": "Brengus",
+   "town": "Port Hope",
+   "price": 4
+  },
+  {
+   "npc": "Dixi",
+   "town": "Rookgaard",
+   "price": 4
+  },
+  {
+   "npc": "Lee'Delle",
+   "town": "Rookgaard",
+   "price": 4
+  },
+  {
+   "npc": "Memech",
+   "town": "Ankrahmun",
+   "price": 4
+  },
+  {
+   "npc": "Norma",
+   "town": "Rookgaard",
+   "price": 4
+  },
+  {
+   "npc": "Obi",
+   "town": "Rookgaard",
+   "price": 4
+  },
+  {
+   "npc": "Romella",
+   "town": "Venore",
+   "price": 4
+  },
+  {
+   "npc": "Sam",
+   "town": "Thais",
+   "price": 4
+  },
+  {
+   "npc": "Turvy",
+   "town": "Thais",
+   "price": 4
+  },
+  {
+   "npc": "Willard",
+   "town": "Edron",
+   "price": 4
+  }
+ ],
+ "quests": [],
+ "spells": []
+}

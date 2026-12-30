@@ -1,0 +1,22 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import { itemsOf, itemUrl, kinds, weaponKinds } from '../../lib/items';
+import { itemPicture } from '../../lib/pictures';
+---
+<StarlightPage frontmatter={{ title: 'Weapons', description: 'All kinds of weapons: swords, axes, clubs, wands, rods and distance weapons.', tableOfContents: false }}>
+	<ul class="kinds">
+		{weaponKinds.map(({ kind, about }) => {
+			const items = itemsOf(kind);
+			const picture = itemPicture(items[0]!.data.id);
+			return (
+				<li>
+					<img class="sprite" src={picture.src} width={picture.width * 2} height={picture.height * 2} alt="" />
+					<div>
+						<a href={itemUrl(kind)}>{kinds[kind]}</a> <span class="small">({items.length})</span>
+						<p>{about}</p>
+					</div>
+				</li>
+			);
+		})}
+	</ul>
+</StarlightPage>

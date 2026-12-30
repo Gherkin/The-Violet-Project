@@ -1,0 +1,21 @@
+{
+ "id": 2390,
+ "name": "magic longsword",
+ "description": "It's the magic Cyclopmania Sword.",
+ "attack": 55,
+ "defense": 40,
+ "twoHanded": true,
+ "weight": 43.0,
+ "absorbs": {},
+ "drops": [],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 460
+  }
+ ],
+ "quests": [],
+ "spells": []
+}

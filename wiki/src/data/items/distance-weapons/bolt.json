@@ -1,0 +1,92 @@
+{
+ "id": 2543,
+ "name": "bolt",
+ "attack": 30,
+ "twoHanded": false,
+ "ammoFor": "crossbow",
+ "weight": 0.8,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "minotaur-archer",
+   "chance": 80.0,
+   "max": 5
+  },
+  {
+   "monster": "minotaur-archer",
+   "chance": 50.0,
+   "max": 15
+  },
+  {
+   "monster": "dwarf-soldier",
+   "chance": 40.0,
+   "max": 4
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Dario",
+   "town": "Ankrahmun",
+   "price": 3
+  },
+  {
+   "npc": "Edoch",
+   "town": "Darashia",
+   "price": 3
+  },
+  {
+   "npc": "Galuna",
+   "town": "Thais",
+   "price": 3
+  },
+  {
+   "npc": "Irea",
+   "town": "Ab'Dendriel",
+   "price": 3
+  },
+  {
+   "npc": "Perac",
+   "town": "Carlin",
+   "price": 3
+  },
+  {
+   "npc": "Perod",
+   "town": "Port Hope",
+   "price": 3
+  },
+  {
+   "npc": "Willard",
+   "town": "Edron",
+   "price": 3
+  },
+  {
+   "npc": "Xed",
+   "town": "Venore",
+   "price": 3
+  },
+  {
+   "npc": "Timur",
+   "town": "Thais",
+   "price": 4
+  },
+  {
+   "npc": "Talphion",
+   "town": "Kazordoon",
+   "price": 5
+  }
+ ],
+ "buyers": [],
+ "quests": [],
+ "spells": [
+  {
+   "name": "Conjure Bolt",
+   "words": "exevo con mort",
+   "mana": 140,
+   "vocations": [
+    "Paladin",
+    "Royal Paladin"
+   ],
+   "amount": 5
+  }
+ ]
+}

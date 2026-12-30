@@ -1,0 +1,43 @@
+{
+ "id": 2419,
+ "name": "scimitar",
+ "attack": 19,
+ "defense": 13,
+ "twoHanded": false,
+ "weight": 29.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "orc-leader",
+   "chance": 12.0
+  },
+  {
+   "monster": "orc-warlord",
+   "chance": 12.0
+  },
+  {
+   "monster": "fire-devil",
+   "chance": 6.0
+  }
+ ],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "Alesar",
+   "town": "Darashia",
+   "price": 150,
+   "quest": "Green Djinn quest"
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 10
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the box 32 tiles west and 131 tiles south of Edron, 4 floors underground (33185, 31945, 11)."
+  }
+ ],
+ "spells": []
+}

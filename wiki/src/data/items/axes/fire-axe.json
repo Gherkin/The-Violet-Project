@@ -1,0 +1,64 @@
+{
+ "id": 2432,
+ "name": "fire axe",
+ "description": "The blade is a magic flame.",
+ "attack": 38,
+ "defense": 16,
+ "twoHanded": false,
+ "weight": 40.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "apocalypse",
+   "chance": 17.0
+  },
+  {
+   "monster": "bazir",
+   "chance": 17.0
+  },
+  {
+   "monster": "ferumbras",
+   "chance": 17.0
+  },
+  {
+   "monster": "infernatil",
+   "chance": 17.0
+  },
+  {
+   "monster": "morgaroth",
+   "chance": 17.0
+  },
+  {
+   "monster": "orshabaal",
+   "chance": 17.0
+  },
+  {
+   "monster": "demon",
+   "chance": 4.0
+  },
+  {
+   "monster": "mahrdis",
+   "chance": 0.2
+  }
+ ],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "Nah'Bob",
+   "town": "Darashia",
+   "price": 8000,
+   "quest": "Blue Djinn quest"
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 280
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the pile of bones 133 tiles west and 164 tiles north of Edron, 5 floors underground (33084, 31650, 12)."
+  }
+ ],
+ "spells": []
+}

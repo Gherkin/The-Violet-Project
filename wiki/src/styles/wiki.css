@@ -68,3 +68,27 @@ table.sortable td.picture img {
 table:has(img.sprite) td {
 	vertical-align: middle;
 }
+
+/* The item lists have many columns. */
+:root:has(table.sortable) {
+	--sl-content-width: 60rem;
+}
+
+.kinds {
+	padding: 0;
+	list-style: none;
+}
+
+.kinds li {
+	display: flex;
+	align-items: center;
+	gap: 1rem;
+}
+
+.kinds img {
+	flex: none;
+}
+
+.kinds p {
+	margin: 0;
+}

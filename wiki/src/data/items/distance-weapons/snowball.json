@@ -1,0 +1,24 @@
+{
+ "id": 2111,
+ "name": "snowball",
+ "twoHanded": false,
+ "range": 7,
+ "weight": 0.8,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "yeti",
+   "chance": 50.0,
+   "max": 22
+  }
+ ],
+ "sellers": [],
+ "buyers": [],
+ "quests": [
+  {
+   "text": "Use the chest 120 tiles west and 10 tiles north of Rookgaard, 5 floors underground (31977, 32209, 12). You get 4. You also get: vial, pan."
+  }
+ ],
+ "spells": [],
+ "other": "Use a snow heap."
+}

@@ -1,0 +1,80 @@
+{
+ "id": 2191,
+ "name": "wand of dragonbreath",
+ "description": "Legends say that this wand holds the soul of a young dragon.",
+ "twoHanded": false,
+ "range": 3,
+ "magic": {
+  "element": "fire",
+  "min": 13,
+  "max": 25,
+  "mana": 3,
+  "level": 13,
+  "vocation": "Sorcerer"
+ },
+ "weight": 23.0,
+ "absorbs": {},
+ "drops": [],
+ "sellers": [
+  {
+   "npc": "Alexander",
+   "town": "Edron",
+   "price": 1000
+  },
+  {
+   "npc": "Asima",
+   "town": "Darashia",
+   "price": 1000
+  },
+  {
+   "npc": "Fenech",
+   "town": "Ankrahmun",
+   "price": 1000
+  },
+  {
+   "npc": "Frans",
+   "town": "Venore",
+   "price": 1000
+  },
+  {
+   "npc": "Rachel",
+   "town": "Carlin",
+   "price": 1000
+  },
+  {
+   "npc": "Shiriel",
+   "town": "Ab'Dendriel",
+   "price": 1000
+  },
+  {
+   "npc": "Sigurd",
+   "town": "Kazordoon",
+   "price": 1000
+  },
+  {
+   "npc": "Tandros",
+   "town": "Port Hope",
+   "price": 1000
+  },
+  {
+   "npc": "Topsy",
+   "town": "Thais",
+   "price": 1000
+  },
+  {
+   "npc": "Xodet",
+   "town": "Thais",
+   "price": 1000
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Haroun",
+   "town": "Darashia",
+   "price": 200,
+   "quest": "Blue Djinn quest"
+  }
+ ],
+ "quests": [],
+ "spells": []
+}

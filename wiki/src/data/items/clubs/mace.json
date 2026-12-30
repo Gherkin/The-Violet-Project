@@ -1,0 +1,185 @@
+{
+ "id": 2398,
+ "name": "mace",
+ "attack": 16,
+ "defense": 11,
+ "twoHanded": false,
+ "weight": 38.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "dragon",
+   "chance": 20.0
+  },
+  {
+   "monster": "skeleton",
+   "chance": 20.0
+  },
+  {
+   "monster": "minotaur",
+   "chance": 13.0
+  },
+  {
+   "monster": "bandit",
+   "chance": 10.0
+  },
+  {
+   "monster": "wild-warrior",
+   "chance": 10.0
+  },
+  {
+   "monster": "centipede",
+   "chance": 4.5
+  },
+  {
+   "monster": "rotworm",
+   "chance": 4.5
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Brengus",
+   "town": "Port Hope",
+   "price": 90
+  },
+  {
+   "npc": "Gamel",
+   "town": "Thais",
+   "price": 90
+  },
+  {
+   "npc": "Habdel",
+   "town": "Darashia",
+   "price": 90
+  },
+  {
+   "npc": "Memech",
+   "town": "Ankrahmun",
+   "price": 90
+  },
+  {
+   "npc": "Romella",
+   "town": "Venore",
+   "price": 90
+  },
+  {
+   "npc": "Rowenna",
+   "town": "Carlin",
+   "price": 90
+  },
+  {
+   "npc": "Sam",
+   "town": "Thais",
+   "price": 90
+  },
+  {
+   "npc": "Turvy",
+   "town": "Thais",
+   "price": 90
+  },
+  {
+   "npc": "Uzgod",
+   "town": "Kazordoon",
+   "price": 90
+  },
+  {
+   "npc": "Willard",
+   "town": "Edron",
+   "price": 90
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Al Dee",
+   "town": "Rookgaard",
+   "price": 30
+  },
+  {
+   "npc": "Brengus",
+   "town": "Port Hope",
+   "price": 30
+  },
+  {
+   "npc": "Dixi",
+   "town": "Rookgaard",
+   "price": 30
+  },
+  {
+   "npc": "Lee'Delle",
+   "town": "Rookgaard",
+   "price": 30
+  },
+  {
+   "npc": "Memech",
+   "town": "Ankrahmun",
+   "price": 30
+  },
+  {
+   "npc": "Norma",
+   "town": "Rookgaard",
+   "price": 30
+  },
+  {
+   "npc": "Obi",
+   "town": "Rookgaard",
+   "price": 30
+  },
+  {
+   "npc": "Romella",
+   "town": "Venore",
+   "price": 30
+  },
+  {
+   "npc": "Sam",
+   "town": "Thais",
+   "price": 30
+  },
+  {
+   "npc": "Timur",
+   "town": "Thais",
+   "price": 30
+  },
+  {
+   "npc": "Turvy",
+   "town": "Thais",
+   "price": 30
+  },
+  {
+   "npc": "Willard",
+   "town": "Edron",
+   "price": 30
+  },
+  {
+   "npc": "Habdel",
+   "town": "Darashia",
+   "price": 23
+  },
+  {
+   "npc": "Hardek",
+   "town": "Thais",
+   "price": 23
+  },
+  {
+   "npc": "Rowenna",
+   "town": "Carlin",
+   "price": 23
+  },
+  {
+   "npc": "Shanar",
+   "town": "Ab'Dendriel",
+   "price": 23
+  },
+  {
+   "npc": "Uzgod",
+   "town": "Kazordoon",
+   "price": 23
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 8
+  }
+ ],
+ "quests": [],
+ "spells": []
+}

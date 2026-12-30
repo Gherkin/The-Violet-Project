@@ -1,0 +1,46 @@
+{
+ "id": 2409,
+ "name": "serpent sword",
+ "attack": 26,
+ "defense": 15,
+ "twoHanded": false,
+ "weight": 41.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "thalas",
+   "chance": 2.0
+  },
+  {
+   "monster": "dragon",
+   "chance": 0.5
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Alesar",
+   "town": "Darashia",
+   "price": 6000,
+   "quest": "Green Djinn quest"
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Alesar",
+   "town": "Darashia",
+   "price": 900,
+   "quest": "Green Djinn quest"
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 15
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the chest 71 tiles east and 52 tiles north of Ab'Dendriel, 5 floors up (32803, 31582, 2). You also get: ice rapier."
+  }
+ ],
+ "spells": []
+}

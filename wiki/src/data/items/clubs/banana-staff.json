@@ -1,0 +1,25 @@
+{
+ "id": 3966,
+ "name": "banana staff",
+ "attack": 25,
+ "defense": 15,
+ "twoHanded": false,
+ "weight": 50.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "merlkin",
+   "chance": 0.1
+  }
+ ],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "Brengus",
+   "town": "Port Hope",
+   "price": 1000
+  }
+ ],
+ "quests": [],
+ "spells": []
+}

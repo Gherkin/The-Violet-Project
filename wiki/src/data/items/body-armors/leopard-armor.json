@@ -1,0 +1,23 @@
+{
+ "id": 3968,
+ "name": "leopard armor",
+ "armor": 9,
+ "weight": 95.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "assassin",
+   "chance": 0.5
+  }
+ ],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "Brengus",
+   "town": "Port Hope",
+   "price": 300
+  }
+ ],
+ "quests": [],
+ "spells": []
+}

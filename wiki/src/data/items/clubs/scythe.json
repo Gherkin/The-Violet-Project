@@ -1,0 +1,96 @@
+{
+ "id": 2550,
+ "name": "scythe",
+ "attack": 8,
+ "defense": 3,
+ "twoHanded": true,
+ "weight": 30.0,
+ "absorbs": {},
+ "drops": [],
+ "sellers": [
+  {
+   "npc": "Al Dee",
+   "town": "Rookgaard",
+   "price": 12
+  },
+  {
+   "npc": "Dixi",
+   "town": "Rookgaard",
+   "price": 12
+  },
+  {
+   "npc": "Lee'Delle",
+   "town": "Rookgaard",
+   "price": 12
+  },
+  {
+   "npc": "Norma",
+   "town": "Rookgaard",
+   "price": 12
+  },
+  {
+   "npc": "Obi",
+   "town": "Rookgaard",
+   "price": 12
+  },
+  {
+   "npc": "Nelliem",
+   "town": "Venore",
+   "price": 25
+  },
+  {
+   "npc": "Bezil",
+   "town": "Kazordoon",
+   "price": 40
+  },
+  {
+   "npc": "Nezil",
+   "town": "Kazordoon",
+   "price": 40
+  },
+  {
+   "npc": "Ahmet",
+   "town": "Ankrahmun",
+   "price": 50
+  },
+  {
+   "npc": "Bashira",
+   "town": "Ab'Dendriel",
+   "price": 50
+  },
+  {
+   "npc": "Beatrice",
+   "town": "Edron",
+   "price": 50
+  },
+  {
+   "npc": "Gorn",
+   "town": "Thais",
+   "price": 50
+  },
+  {
+   "npc": "Halif",
+   "town": "Darashia",
+   "price": 50
+  },
+  {
+   "npc": "Perod",
+   "town": "Port Hope",
+   "price": 50
+  },
+  {
+   "npc": "Sarina",
+   "town": "Carlin",
+   "price": 50
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Beatrice",
+   "town": "Edron",
+   "price": 12
+  }
+ ],
+ "quests": [],
+ "spells": []
+}

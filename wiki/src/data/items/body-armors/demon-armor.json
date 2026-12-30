@@ -1,0 +1,23 @@
+{
+ "id": 2494,
+ "name": "demon armor",
+ "armor": 16,
+ "weight": 80.0,
+ "absorbs": {},
+ "drops": [],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 195
+  }
+ ],
+ "quests": [
+  {
+   "name": "Annihilator",
+   "text": "Use the chest 10 tiles east and 158 tiles north of Edron, 6 floors underground (33227, 31656, 13). You can take only one reward. The others are: magic sword, stonecutter axe, annihilation bear."
+  }
+ ],
+ "spells": []
+}

@@ -1,0 +1,133 @@
+{
+ "id": 2417,
+ "name": "battle hammer",
+ "attack": 24,
+ "defense": 14,
+ "twoHanded": false,
+ "weight": 68.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "black-knight",
+   "chance": 7.0
+  },
+  {
+   "monster": "dwarf-guard",
+   "chance": 4.0
+  },
+  {
+   "monster": "demon-skeleton",
+   "chance": 3.0
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Brengus",
+   "town": "Port Hope",
+   "price": 350
+  },
+  {
+   "npc": "Habdel",
+   "town": "Darashia",
+   "price": 350
+  },
+  {
+   "npc": "Memech",
+   "town": "Ankrahmun",
+   "price": 350
+  },
+  {
+   "npc": "Romella",
+   "town": "Venore",
+   "price": 350
+  },
+  {
+   "npc": "Rowenna",
+   "town": "Carlin",
+   "price": 350
+  },
+  {
+   "npc": "Sam",
+   "town": "Thais",
+   "price": 350
+  },
+  {
+   "npc": "Turvy",
+   "town": "Thais",
+   "price": 350
+  },
+  {
+   "npc": "Ulrik",
+   "town": "Thais",
+   "price": 350
+  },
+  {
+   "npc": "Uzgod",
+   "town": "Kazordoon",
+   "price": 350
+  },
+  {
+   "npc": "Willard",
+   "town": "Edron",
+   "price": 350
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Brengus",
+   "town": "Port Hope",
+   "price": 120
+  },
+  {
+   "npc": "Memech",
+   "town": "Ankrahmun",
+   "price": 120
+  },
+  {
+   "npc": "Romella",
+   "town": "Venore",
+   "price": 120
+  },
+  {
+   "npc": "Sam",
+   "town": "Thais",
+   "price": 120
+  },
+  {
+   "npc": "Turvy",
+   "town": "Thais",
+   "price": 120
+  },
+  {
+   "npc": "Willard",
+   "town": "Edron",
+   "price": 120
+  },
+  {
+   "npc": "Habdel",
+   "town": "Darashia",
+   "price": 50
+  },
+  {
+   "npc": "Rowenna",
+   "town": "Carlin",
+   "price": 50
+  },
+  {
+   "npc": "Uzgod",
+   "town": "Kazordoon",
+   "price": 50
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 40
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the chest 128 tiles east and 46 tiles south of Rookgaard, 3 floors underground (32225, 32265, 10)."
+  }
+ ],
+ "spells": []
+}

@@ -1,0 +1,115 @@
+{
+ "id": 2457,
+ "name": "steel helmet",
+ "armor": 6,
+ "weight": 46.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "black-knight",
+   "chance": 10.0
+  },
+  {
+   "monster": "the-old-widow",
+   "chance": 10.0
+  },
+  {
+   "monster": "giant-spider",
+   "chance": 5.0
+  },
+  {
+   "monster": "assassin",
+   "chance": 3.0
+  },
+  {
+   "monster": "dragon",
+   "chance": 3.0
+  },
+  {
+   "monster": "dwarf-guard",
+   "chance": 2.0
+  },
+  {
+   "monster": "lizard-templar",
+   "chance": 2.0
+  },
+  {
+   "monster": "tarantula",
+   "chance": 1.0
+  },
+  {
+   "monster": "gargoyle",
+   "chance": 0.2
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Kroox",
+   "town": "Kazordoon",
+   "price": 580
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Azil",
+   "town": "Darashia",
+   "price": 293
+  },
+  {
+   "npc": "Cornelia",
+   "town": "Carlin",
+   "price": 293
+  },
+  {
+   "npc": "Kroox",
+   "town": "Kazordoon",
+   "price": 293
+  },
+  {
+   "npc": "Brengus",
+   "town": "Port Hope",
+   "price": 190
+  },
+  {
+   "npc": "Memech",
+   "town": "Ankrahmun",
+   "price": 190
+  },
+  {
+   "npc": "Sam",
+   "town": "Thais",
+   "price": 190
+  },
+  {
+   "npc": "Shanar",
+   "town": "Ab'Dendriel",
+   "price": 190
+  },
+  {
+   "npc": "Turvy",
+   "town": "Thais",
+   "price": 190
+  },
+  {
+   "npc": "Willard",
+   "town": "Edron",
+   "price": 190
+  },
+  {
+   "npc": "Yanni",
+   "town": "Venore",
+   "price": 190
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 60
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the box 102 tiles east and 165 tiles south of Carlin, 3 floors up (32462, 31947, 4)."
+  }
+ ],
+ "spells": []
+}

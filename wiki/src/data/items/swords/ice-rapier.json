@@ -1,0 +1,72 @@
+{
+ "id": 2396,
+ "name": "ice rapier",
+ "description": "A deadly but fragile weapon.",
+ "attack": 100,
+ "defense": 1,
+ "twoHanded": false,
+ "charges": 1,
+ "weight": 15.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "apocalypse",
+   "chance": 7.5
+  },
+  {
+   "monster": "bazir",
+   "chance": 7.5
+  },
+  {
+   "monster": "ferumbras",
+   "chance": 7.5
+  },
+  {
+   "monster": "infernatil",
+   "chance": 7.5
+  },
+  {
+   "monster": "morgaroth",
+   "chance": 7.5
+  },
+  {
+   "monster": "orshabaal",
+   "chance": 7.5
+  },
+  {
+   "monster": "demon",
+   "chance": 0.6
+  },
+  {
+   "monster": "vampire",
+   "chance": 0.3
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Alesar",
+   "town": "Darashia",
+   "price": 5000,
+   "quest": "Green Djinn quest"
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Nah'Bob",
+   "town": "Darashia",
+   "price": 1000,
+   "quest": "Blue Djinn quest"
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 250
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the chest 71 tiles east and 52 tiles north of Ab'Dendriel, 5 floors up (32803, 31582, 2). You also get: serpent sword."
+  }
+ ],
+ "spells": []
+}

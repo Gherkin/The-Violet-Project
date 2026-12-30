@@ -1,0 +1,23 @@
+{
+ "id": 3969,
+ "name": "horseman helmet",
+ "armor": 6,
+ "weight": 42.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "assassin",
+   "chance": 0.2
+  }
+ ],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "Brengus",
+   "town": "Port Hope",
+   "price": 280
+  }
+ ],
+ "quests": [],
+ "spells": []
+}

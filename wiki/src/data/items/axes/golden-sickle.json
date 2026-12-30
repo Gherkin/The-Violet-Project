@@ -1,0 +1,49 @@
+{
+ "id": 2418,
+ "name": "golden sickle",
+ "attack": 13,
+ "defense": 6,
+ "twoHanded": false,
+ "weight": 19.5,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "apocalypse",
+   "chance": 4.5
+  },
+  {
+   "monster": "bazir",
+   "chance": 4.5
+  },
+  {
+   "monster": "ferumbras",
+   "chance": 4.5
+  },
+  {
+   "monster": "infernatil",
+   "chance": 4.5
+  },
+  {
+   "monster": "morgaroth",
+   "chance": 4.5
+  },
+  {
+   "monster": "orshabaal",
+   "chance": 4.5
+  },
+  {
+   "monster": "demon",
+   "chance": 1.5
+  }
+ ],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 10
+  }
+ ],
+ "quests": [],
+ "spells": []
+}

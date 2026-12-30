@@ -1,0 +1,26 @@
+{
+ "id": 2431,
+ "name": "stonecutter axe",
+ "description": "You feel the power of this mighty axe.",
+ "attack": 50,
+ "defense": 30,
+ "twoHanded": false,
+ "weight": 99.0,
+ "absorbs": {},
+ "drops": [],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 320
+  }
+ ],
+ "quests": [
+  {
+   "name": "Annihilator",
+   "text": "Use the chest 14 tiles east and 158 tiles north of Edron, 6 floors underground (33231, 31656, 13). You can take only one reward. The others are: demon armor, magic sword, annihilation bear."
+  }
+ ],
+ "spells": []
+}

@@ -1,0 +1,59 @@
+{
+ "id": 2187,
+ "name": "wand of inferno",
+ "description": "It unleashes the very fires of hell.",
+ "twoHanded": false,
+ "range": 2,
+ "magic": {
+  "element": "fire",
+  "min": 55,
+  "max": 75,
+  "mana": 13,
+  "level": 26,
+  "vocation": "Sorcerer"
+ },
+ "weight": 30.5,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "dragon",
+   "chance": 1.0
+  },
+  {
+   "monster": "efreet",
+   "chance": 0.5
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Alexander",
+   "town": "Edron",
+   "price": 15000
+  },
+  {
+   "npc": "Asima",
+   "town": "Darashia",
+   "price": 15000
+  },
+  {
+   "npc": "Fenech",
+   "town": "Ankrahmun",
+   "price": 15000
+  },
+  {
+   "npc": "Tandros",
+   "town": "Port Hope",
+   "price": 15000
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Haroun",
+   "town": "Darashia",
+   "price": 3000,
+   "quest": "Blue Djinn quest"
+  }
+ ],
+ "quests": [],
+ "spells": []
+}

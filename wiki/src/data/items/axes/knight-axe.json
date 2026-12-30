@@ -1,0 +1,42 @@
+{
+ "id": 2430,
+ "name": "knight axe",
+ "attack": 33,
+ "defense": 21,
+ "twoHanded": false,
+ "weight": 59.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "morguthis",
+   "chance": 5.0
+  },
+  {
+   "monster": "black-knight",
+   "chance": 2.5
+  }
+ ],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "Alesar",
+   "town": "Darashia",
+   "price": 2000,
+   "quest": "Green Djinn quest"
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 50
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the dead human 113 tiles west and 259 tiles south of Thais, 3 floors underground (32256, 32500, 10)."
+  },
+  {
+   "text": "Use the box 237 tiles west and 87 tiles north of Edron, 2 floors underground (32980, 31727, 9)."
+  }
+ ],
+ "spells": []
+}

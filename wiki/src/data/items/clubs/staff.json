@@ -1,0 +1,64 @@
+{
+ "id": 2401,
+ "name": "staff",
+ "attack": 10,
+ "defense": 25,
+ "twoHanded": true,
+ "weight": 38.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "lich",
+   "chance": 60.0
+  },
+  {
+   "monster": "dark-monk",
+   "chance": 11.0
+  },
+  {
+   "monster": "dharalion",
+   "chance": 11.0
+  },
+  {
+   "monster": "elf-arcanist",
+   "chance": 11.0
+  },
+  {
+   "monster": "fernfang",
+   "chance": 11.0
+  },
+  {
+   "monster": "fernfang",
+   "chance": 11.0
+  },
+  {
+   "monster": "monk",
+   "chance": 11.0
+  },
+  {
+   "monster": "orc-shaman",
+   "chance": 7.0
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Gamel",
+   "town": "Thais",
+   "price": 40
+  },
+  {
+   "npc": "Shanar",
+   "town": "Ab'Dendriel",
+   "price": 40
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 1
+  }
+ ],
+ "quests": [],
+ "spells": []
+}

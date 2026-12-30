@@ -1,0 +1,19 @@
+{
+ "id": 2444,
+ "name": "hammer of wrath",
+ "attack": 48,
+ "defense": 12,
+ "twoHanded": true,
+ "weight": 70.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "ashmunrah",
+   "chance": 0.1
+  }
+ ],
+ "sellers": [],
+ "buyers": [],
+ "quests": [],
+ "spells": []
+}

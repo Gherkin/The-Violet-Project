@@ -1,0 +1,14 @@
+{
+ "id": 2437,
+ "name": "light mace",
+ "attack": 14,
+ "defense": 9,
+ "twoHanded": false,
+ "weight": 41.0,
+ "absorbs": {},
+ "drops": [],
+ "sellers": [],
+ "buyers": [],
+ "quests": [],
+ "spells": []
+}

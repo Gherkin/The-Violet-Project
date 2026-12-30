@@ -68,15 +68,12 @@ def load_items():
     return items
 
 
-def load_shops(excluded, excluded_npcs, npc_sells=False):
-    """item id -> list of (price, npc, town), for shops of NPCs that are spawned.
-
-    The prices are what the NPC pays, or with npc_sells what the NPC asks."""
-    money, goods = (r'\bDeleteMoney\b', r'\bCreate\(Type\)') if npc_sells else (r'\bCreateMoney\b', r'\bDelete\(Type\)')
+def load_npcs():
+    """(name, file, position, town, [(source file, line)]) of each NPC that is spawned, with the files it includes."""
     where = {}
     for s in xml(DATA / 'world/spawns.xml'):
         if s.get('npcname'):
-            where.setdefault(s.get('npcname').lower(), (int(s.get('centerx')), int(s.get('centery'))))
+            where.setdefault(s.get('npcname').lower(), tuple(int(s.get('center' + k)) for k in 'xyz'))
     bdir = DATA / 'npc/behavior'
     files = {f.name.lower(): f for f in bdir.iterdir() if f.is_file()}
 
@@ -90,18 +87,25 @@ def load_shops(excluded, excluded_npcs, npc_sells=False):
             if m: yield from lines(m.group(1), seen)
             elif l and not l.startswith('#'): yield f.name.lower(), l
 
-    offers = defaultdict(list)
     for f in (DATA / 'npc').glob('*.xml'):
         root = xml(f)
         name = (root.get('name') or f.stem).lower()
         pos = where.get(name) or where.get(f.stem.lower())
         if not pos or not root.get('behavior'): continue
+        town = min(TOWNS, key=lambda t: max(abs(TOWNS[t][0]-pos[0]), abs(TOWNS[t][1]-pos[1])))
+        yield name, f, pos, town, list(lines(root.get('behavior'), set()))
+
+def load_shops(excluded, excluded_npcs, npc_sells=False):
+    """item id -> list of (price, npc, town), for shops of NPCs that are spawned.
+
+    The prices are what the NPC pays, or with npc_sells what the NPC asks."""
+    money, goods = (r'\bDeleteMoney\b', r'\bCreate\(Type\)') if npc_sells else (r'\bCreateMoney\b', r'\bDelete\(Type\)')
+    offers = defaultdict(list)
+    for name, f, pos, town, ls in load_npcs():
         if name in excluded_npcs or f.stem.lower() in excluded_npcs: continue
         groups = {g for g, ns in NPC_GROUPS.items() if name in ns or f.stem.lower() in ns}
-        if in_rook(*pos): groups.add('rook')
+        if in_rook(*pos[:2]): groups.add('rook')
         if groups & excluded: continue
-        town = min(TOWNS, key=lambda t: max(abs(TOWNS[t][0]-pos[0]), abs(TOWNS[t][1]-pos[1])))
-        ls = list(lines(root.get('behavior'), set()))
         pay = set()
         for src, l in ls:
             if 'explorer' in excluded and src == 'explorer.ndb': continue
@@ -118,8 +122,10 @@ def load_shops(excluded, excluded_npcs, npc_sells=False):
             bare = re.sub(r'"[^"]*"', '', act)
             g = lambda k: re.search(r'\b%s\s*=\s*(\d+)(?![\d*%%])' % k, bare, re.I)
             ty, am, pr, to = g('Type'), g('Amount'), g('Price'), g('Topic')
-            if ty and am and pr and to and am.group(1) == '1' and to.group(1) in pay:
-                offers[int(ty.group(1))].append((int(pr.group(1)), name, town))
+            # Some NPCs only sell a fixed amount, such as 10 arrows for 30 gold.
+            if ty and am and pr and to and to.group(1) in pay and (am.group(1) == '1' or npc_sells and int(am.group(1))):
+                price = int(pr.group(1))/int(am.group(1))
+                offers[int(ty.group(1))].append((int(price) if price == int(price) else price, name, town))
     return {k: sorted(set(v), key=lambda o: (-o[0], o[1])) for k, v in offers.items()}
 
 

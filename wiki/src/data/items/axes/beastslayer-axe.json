@@ -1,0 +1,14 @@
+{
+ "id": 3962,
+ "name": "beastslayer axe",
+ "attack": 35,
+ "defense": 12,
+ "twoHanded": false,
+ "weight": 61.5,
+ "absorbs": {},
+ "drops": [],
+ "sellers": [],
+ "buyers": [],
+ "quests": [],
+ "spells": []
+}

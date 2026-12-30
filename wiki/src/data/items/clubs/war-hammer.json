@@ -1,0 +1,65 @@
+{
+ "id": 2391,
+ "name": "war hammer",
+ "attack": 45,
+ "defense": 10,
+ "twoHanded": true,
+ "weight": 85.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "hero",
+   "chance": 1.0
+  },
+  {
+   "monster": "bandit",
+   "chance": 0.1
+  },
+  {
+   "monster": "wild-warrior",
+   "chance": 0.1
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Nah'Bob",
+   "town": "Darashia",
+   "price": 10000,
+   "quest": "Blue Djinn quest"
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Nah'Bob",
+   "town": "Darashia",
+   "price": 1200,
+   "quest": "Blue Djinn quest"
+  },
+  {
+   "npc": "Habdel",
+   "town": "Darashia",
+   "price": 470
+  },
+  {
+   "npc": "Rowenna",
+   "town": "Carlin",
+   "price": 470
+  },
+  {
+   "npc": "Uzgod",
+   "town": "Kazordoon",
+   "price": 470
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 90
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the box 154 tiles west and 67 tiles south of Kazordoon, 7 floors underground (32495, 31992, 14)."
+  }
+ ],
+ "spells": []
+}

@@ -1,0 +1,14 @@
+{
+ "id": 2453,
+ "name": "arcane staff",
+ "attack": 50,
+ "defense": 30,
+ "twoHanded": true,
+ "weight": 40.0,
+ "absorbs": {},
+ "drops": [],
+ "sellers": [],
+ "buyers": [],
+ "quests": [],
+ "spells": []
+}

@@ -1,0 +1,91 @@
+{
+ "id": 2456,
+ "name": "bow",
+ "twoHanded": true,
+ "range": 6,
+ "shoots": "arrow",
+ "weight": 31.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "hunter",
+   "chance": 30.0
+  },
+  {
+   "monster": "hero",
+   "chance": 13.0
+  },
+  {
+   "monster": "elf-scout",
+   "chance": 4.0
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Irea",
+   "town": "Ab'Dendriel",
+   "price": 350
+  },
+  {
+   "npc": "Blind Orc",
+   "town": "Rookgaard",
+   "price": 400
+  },
+  {
+   "npc": "Dario",
+   "town": "Ankrahmun",
+   "price": 400
+  },
+  {
+   "npc": "Edoch",
+   "town": "Darashia",
+   "price": 400
+  },
+  {
+   "npc": "Galuna",
+   "town": "Thais",
+   "price": 400
+  },
+  {
+   "npc": "Perac",
+   "town": "Carlin",
+   "price": 400
+  },
+  {
+   "npc": "Perod",
+   "town": "Port Hope",
+   "price": 400
+  },
+  {
+   "npc": "Willard",
+   "town": "Edron",
+   "price": 400
+  },
+  {
+   "npc": "Xed",
+   "town": "Venore",
+   "price": 400
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Timur",
+   "town": "Thais",
+   "price": 130
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 15
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the dead human 145 tiles east and 62 tiles south of Thais, 3 floors underground (32514, 32303, 10). You also get: 5× poison arrow, vial, vial."
+  },
+  {
+   "text": "Use the box 122 tiles east and 93 tiles south of Venore, 5 floors up (33079, 32169, 2). You also get: 2× small sapphire."
+  }
+ ],
+ "spells": []
+}

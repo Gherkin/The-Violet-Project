@@ -1,0 +1,19 @@
+{
+ "id": 2443,
+ "name": "ravager's axe",
+ "attack": 49,
+ "defense": 14,
+ "twoHanded": true,
+ "weight": 52.5,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "morguthis",
+   "chance": 0.1
+  }
+ ],
+ "sellers": [],
+ "buyers": [],
+ "quests": [],
+ "spells": []
+}

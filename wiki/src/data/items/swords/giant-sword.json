@@ -1,0 +1,64 @@
+{
+ "id": 2393,
+ "name": "giant sword",
+ "description": "This sword has been forged by ancient giants.",
+ "attack": 46,
+ "defense": 22,
+ "twoHanded": true,
+ "weight": 180.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "apocalypse",
+   "chance": 12.5
+  },
+  {
+   "monster": "bazir",
+   "chance": 12.5
+  },
+  {
+   "monster": "ferumbras",
+   "chance": 12.5
+  },
+  {
+   "monster": "infernatil",
+   "chance": 12.5
+  },
+  {
+   "monster": "morgaroth",
+   "chance": 12.5
+  },
+  {
+   "monster": "orshabaal",
+   "chance": 12.5
+  },
+  {
+   "monster": "demon",
+   "chance": 2.0
+  },
+  {
+   "monster": "behemoth",
+   "chance": 1.0
+  }
+ ],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "Alesar",
+   "town": "Darashia",
+   "price": 17000,
+   "quest": "Green Djinn quest"
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 100
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the chest 134 tiles west and 128 tiles south of Carlin, 8 floors underground (32226, 31910, 15)."
+  }
+ ],
+ "spells": []
+}

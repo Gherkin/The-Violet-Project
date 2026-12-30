@@ -1,0 +1,25 @@
+{
+ "id": 2407,
+ "name": "bright sword",
+ "description": "The blade shimmers in light blue.",
+ "attack": 36,
+ "defense": 30,
+ "twoHanded": false,
+ "weight": 29.0,
+ "absorbs": {},
+ "drops": [],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 280
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the chest 251 tiles east and 43 tiles north of Thais, 3 floors underground (32620, 32198, 10). You also get: red gem."
+  }
+ ],
+ "spells": []
+}

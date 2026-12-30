@@ -2,25 +2,51 @@
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 import Monster from '../../components/Monster.astro';
 import ShopTable from '../../components/ShopTable.astro';
-import { allArmors, oz } from '../../lib/armors';
-import { cap, percent } from '../../lib/monsters';
+import { allItems, distanceType, oz, range } from '../../lib/items';
+import { cap, n, percent } from '../../lib/monsters';
 import { itemPicture } from '../../lib/pictures';
 
-export const getStaticPaths = () => allArmors.map((armor) => {
-	const [kind, slug] = armor.id.split('/');
-	return { params: { kind, slug }, props: { armor } };
+export const getStaticPaths = () => allItems.map((item) => {
+	const [kind, slug] = item.id.split('/');
+	return { params: { kind, slug }, props: { item } };
 });
 
-const a = Astro.props.armor.data;
+const a = Astro.props.item.data;
 const title = cap(a.name);
 const picture = itemPicture(a.id);
+const m = a.magic;
 const absorbs = Object.entries(a.absorbs).map(([type, value]) => `${value}% less ${type} damage`);
 
+const stats = (
+	[
+		m && ['Damage', `${m.min}–${m.max} ${m.element}`],
+		m && ['Mana', `${m.mana} per hit`],
+		m && ['Needed', `${m.vocation}, level ${m.level}`],
+		(a.shoots || a.ammoFor || a.breaks || (a.range && !m)) && ['Type', distanceType(a)],
+		a.attack !== undefined && ['Attack', `${a.attack}`],
+		a.defense !== undefined && ['Defence', `${a.defense}`],
+		a.armor !== undefined && [
+			'Defence',
+			`${a.armor}${a.boost ? `, or ${a.boost.armor} for ${a.boost.minutes} minutes after you use a ${a.boost.item} on it` : ''}`,
+		],
+		a.poison && ['Poison', `${a.poison} damage in total, over time`],
+		// burst_arrow.lua
+		a.name === 'burst arrow' && ['Effect', 'Explodes and hits everything up to 1 tile around the target. The damage depends on your level and magic level.'],
+		a.range && ['Range', range(a.range)],
+		a.twoHanded !== undefined && !a.ammoFor && ['Hands', a.twoHanded ? 'Two-handed' : 'One-handed'],
+		a.breaks && ['Breaks', `${a.breaks}% chance each time you throw it`],
+		a.charges && ['Breaks', a.charges === 1 ? 'After one hit' : `After ${a.charges} hits`],
+		a.lasts && ['Lasts', `${a.lasts.seconds} seconds, then it is a ${a.lasts.into} again`],
+		['Weight', oz(a.weight)],
+		absorbs.length > 0 && ['Protection', absorbs.join(', ')],
+	] as (false | 0 | undefined | '' | [string, string])[]
+).filter((row) => !!row);
+
 const heading = (slug: string, text: string) => ({ depth: 2, slug, text });
-const headings = [heading('stats', 'Stats'), heading('drops', 'Dropped by'), heading('buy', 'Buy from'), heading('sell', 'Sell to'), heading('quests', 'Quests')];
+const headings = [heading('stats', 'Stats'), heading('drops', 'Dropped by'), heading('buy', 'Buy from'), heading('sell', 'Sell to'), heading('quests', 'Quests'), ...(a.spells.length || a.other ? [heading('other', 'Other ways to get it')] : [])];
 ---
 <StarlightPage
-	frontmatter={{ title, description: `${title}: defence ${a.armor}, ${oz(a.weight)}, drops, shops and quests.` }}
+	frontmatter={{ title, description: `${title}: ${stats.map(([name, value]) => `${name.toLowerCase()} ${value}`).join(', ')}.` }}
 	headings={headings}
 >
 	<img class="sprite" src={picture.src} width={picture.width * 2} height={picture.height * 2} alt={title} />
@@ -29,19 +55,17 @@ const headings = [heading('stats', 'Stats'), heading('drops', 'Dropped by'), hea
 	<h2 id="stats">Stats</h2>
 	<table class="stats">
 		<tbody>
-			<tr><th scope="row">Defence</th><td>{a.armor}{a.boost && `, or ${a.boost.armor} for ${a.boost.minutes} minutes after you use a ${a.boost.item} on it`}</td></tr>
-			<tr><th scope="row">Weight</th><td>{oz(a.weight)}</td></tr>
-			{absorbs.length > 0 && <tr><th scope="row">Protection</th><td>{absorbs.join(', ')}</td></tr>}
+			{stats.map(([name, value]) => <tr><th scope="row">{name}</th><td>{value}</td></tr>)}
 		</tbody>
 	</table>
 
 	<h2 id="drops">Dropped by</h2>
 	{a.drops.length > 0 ? (<>
 		<table>
-			<thead><tr><th>Monster</th><th>Chance</th></tr></thead>
+			<thead><tr><th>Monster</th>{a.drops.some((d) => d.max) && <th>Amount</th>}<th>Chance</th></tr></thead>
 			<tbody>
 				{a.drops.map((d) => (
-					<tr><td><Monster name={d.monster} />{d.raid && ` (only in a raid, ${d.raid})`}</td><td>{percent(d.chance)}</td></tr>
+					<tr><td><Monster name={d.monster} />{d.raid && ` (only in a raid, ${d.raid})`}</td>{a.drops.some((o) => o.max) && <td>{d.max ? `1–${d.max}` : '1'}</td>}<td>{percent(d.chance)}</td></tr>
 				))}
 			</tbody>
 		</table>
@@ -64,4 +88,16 @@ const headings = [heading('stats', 'Stats'), heading('drops', 'Dropped by'), hea
 			))}
 		</ul>
 	) : <p>No quest gives it.</p>}
+
+	{(a.spells.length > 0 || a.other) && (<>
+		<h2 id="other">Other ways to get it</h2>
+		<ul>
+			{a.spells.map((s) => (
+				<li>
+					The spell <strong>{s.name}</strong> (<em>{s.words}</em>) {s.from ? `turns a ${s.from} into it` : `makes ${s.amount}`}. It costs {n(s.mana)} mana. For: {s.vocations.join(', ')}.
+				</li>
+			))}
+			{a.other && <li>{a.other}</li>}
+		</ul>
+	</>)}
 </StarlightPage>

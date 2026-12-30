@@ -1,0 +1,27 @@
+{
+ "id": 2442,
+ "name": "heavy machete",
+ "attack": 16,
+ "defense": 10,
+ "twoHanded": false,
+ "weight": 18.4,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "efreet",
+   "chance": 20.0
+  },
+  {
+   "monster": "marid",
+   "chance": 20.0
+  },
+  {
+   "monster": "scarab",
+   "chance": 0.5
+  }
+ ],
+ "sellers": [],
+ "buyers": [],
+ "quests": [],
+ "spells": []
+}

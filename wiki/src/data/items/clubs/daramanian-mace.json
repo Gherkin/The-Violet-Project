@@ -1,0 +1,19 @@
+{
+ "id": 2439,
+ "name": "daramanian mace",
+ "attack": 21,
+ "defense": 12,
+ "twoHanded": false,
+ "weight": 68.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "scarab",
+   "chance": 0.3
+  }
+ ],
+ "sellers": [],
+ "buyers": [],
+ "quests": [],
+ "spells": []
+}

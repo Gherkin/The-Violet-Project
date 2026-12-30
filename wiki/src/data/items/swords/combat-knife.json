@@ -1,0 +1,41 @@
+{
+ "id": 2404,
+ "name": "combat knife",
+ "attack": 8,
+ "defense": 6,
+ "twoHanded": false,
+ "weight": 8.7,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "ghost",
+   "chance": 7.0
+  },
+  {
+   "monster": "assassin",
+   "chance": 4.0
+  },
+  {
+   "monster": "minotaur-mage",
+   "chance": 4.0
+  },
+  {
+   "monster": "smuggler",
+   "chance": 4.0
+  }
+ ],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 1
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the box 5 tiles east and 16 tiles south of Rookgaard, 1 floor underground (32102, 32235, 8)."
+  }
+ ],
+ "spells": []
+}

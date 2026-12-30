@@ -1,0 +1,21 @@
+{
+ "id": 2435,
+ "name": "dwarven axe",
+ "attack": 31,
+ "defense": 19,
+ "twoHanded": false,
+ "weight": 82.0,
+ "absorbs": {},
+ "drops": [],
+ "sellers": [],
+ "buyers": [],
+ "quests": [
+  {
+   "text": "Use the box 152 tiles west and 67 tiles south of Kazordoon, 7 floors underground (32497, 31992, 14)."
+  },
+  {
+   "text": "Use the pile of bones 143 tiles east and 58 tiles north of Carlin, 8 floors underground (32503, 31724, 15)."
+  }
+ ],
+ "spells": []
+}

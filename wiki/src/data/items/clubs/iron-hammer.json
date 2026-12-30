@@ -1,0 +1,24 @@
+{
+ "id": 2422,
+ "name": "iron hammer",
+ "attack": 18,
+ "defense": 10,
+ "twoHanded": false,
+ "weight": 66.0,
+ "absorbs": {},
+ "drops": [],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 9
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the box 74 tiles east and 156 tiles south of Carlin, 1 floor underground (32434, 31938, 8)."
+  }
+ ],
+ "spells": []
+}

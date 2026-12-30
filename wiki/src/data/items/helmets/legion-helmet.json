@@ -1,0 +1,30 @@
+{
+ "id": 2480,
+ "name": "legion helmet",
+ "armor": 4,
+ "weight": 31.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "rotworm",
+   "chance": 1.5
+  }
+ ],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 8
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the dead dragon 82 tiles east and 5 tiles south of Rookgaard, 2 floors underground (32179, 32224, 9). You also get: copper shield."
+  },
+  {
+   "text": "Give a present to Seymour, 6 tiles east and 24 tiles north of Rookgaard, on the ground floor."
+  }
+ ],
+ "spells": []
+}

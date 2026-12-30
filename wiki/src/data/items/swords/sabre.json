@@ -1,0 +1,189 @@
+{
+ "id": 2385,
+ "name": "sabre",
+ "attack": 12,
+ "defense": 10,
+ "twoHanded": false,
+ "weight": 25.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "orc-warrior",
+   "chance": 50.0
+  },
+  {
+   "monster": "amazon",
+   "chance": 23.0
+  },
+  {
+   "monster": "orc",
+   "chance": 6.0
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Al Dee",
+   "town": "Rookgaard",
+   "price": 25
+  },
+  {
+   "npc": "Blind Orc",
+   "town": "Rookgaard",
+   "price": 25
+  },
+  {
+   "npc": "Dixi",
+   "town": "Rookgaard",
+   "price": 25
+  },
+  {
+   "npc": "Habdel",
+   "town": "Darashia",
+   "price": 25
+  },
+  {
+   "npc": "Lee'Delle",
+   "town": "Rookgaard",
+   "price": 25
+  },
+  {
+   "npc": "Norma",
+   "town": "Rookgaard",
+   "price": 25
+  },
+  {
+   "npc": "Obi",
+   "town": "Rookgaard",
+   "price": 25
+  },
+  {
+   "npc": "Rowenna",
+   "town": "Carlin",
+   "price": 25
+  },
+  {
+   "npc": "Brengus",
+   "town": "Port Hope",
+   "price": 35
+  },
+  {
+   "npc": "Memech",
+   "town": "Ankrahmun",
+   "price": 35
+  },
+  {
+   "npc": "Romella",
+   "town": "Venore",
+   "price": 35
+  },
+  {
+   "npc": "Sam",
+   "town": "Thais",
+   "price": 35
+  },
+  {
+   "npc": "Shanar",
+   "town": "Ab'Dendriel",
+   "price": 35
+  },
+  {
+   "npc": "Turvy",
+   "town": "Thais",
+   "price": 35
+  },
+  {
+   "npc": "Uzgod",
+   "town": "Kazordoon",
+   "price": 35
+  },
+  {
+   "npc": "Willard",
+   "town": "Edron",
+   "price": 35
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Al Dee",
+   "town": "Rookgaard",
+   "price": 12
+  },
+  {
+   "npc": "Brengus",
+   "town": "Port Hope",
+   "price": 12
+  },
+  {
+   "npc": "Dixi",
+   "town": "Rookgaard",
+   "price": 12
+  },
+  {
+   "npc": "Lee'Delle",
+   "town": "Rookgaard",
+   "price": 12
+  },
+  {
+   "npc": "Memech",
+   "town": "Ankrahmun",
+   "price": 12
+  },
+  {
+   "npc": "Norma",
+   "town": "Rookgaard",
+   "price": 12
+  },
+  {
+   "npc": "Obi",
+   "town": "Rookgaard",
+   "price": 12
+  },
+  {
+   "npc": "Romella",
+   "town": "Venore",
+   "price": 12
+  },
+  {
+   "npc": "Sam",
+   "town": "Thais",
+   "price": 12
+  },
+  {
+   "npc": "Shanar",
+   "town": "Ab'Dendriel",
+   "price": 12
+  },
+  {
+   "npc": "Turvy",
+   "town": "Thais",
+   "price": 12
+  },
+  {
+   "npc": "Willard",
+   "town": "Edron",
+   "price": 12
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 6
+  },
+  {
+   "npc": "Habdel",
+   "town": "Darashia",
+   "price": 5
+  },
+  {
+   "npc": "Rowenna",
+   "town": "Carlin",
+   "price": 5
+  },
+  {
+   "npc": "Uzgod",
+   "town": "Kazordoon",
+   "price": 5
+  }
+ ],
+ "quests": [],
+ "spells": []
+}

@@ -1,0 +1,46 @@
+{
+ "id": 2547,
+ "name": "power bolt",
+ "attack": 40,
+ "twoHanded": false,
+ "ammoFor": "crossbow",
+ "weight": 0.9,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "demodras",
+   "chance": 16.0
+  },
+  {
+   "monster": "omruc",
+   "chance": 10.0,
+   "max": 5
+  },
+  {
+   "monster": "dragon-lord",
+   "chance": 6.0
+  },
+  {
+   "monster": "serpent-spawn",
+   "chance": 6.0
+  }
+ ],
+ "sellers": [],
+ "buyers": [],
+ "quests": [
+  {
+   "text": "Use the dead human 141 tiles west and 203 tiles south of Venore, 1 floor underground (32816, 32279, 8). You get 5. You also get: 12× burst arrow."
+  }
+ ],
+ "spells": [
+  {
+   "name": "Conjure Power Bolt",
+   "words": "exevo con vis",
+   "mana": 800,
+   "vocations": [
+    "Royal Paladin"
+   ],
+   "amount": 1
+  }
+ ]
+}

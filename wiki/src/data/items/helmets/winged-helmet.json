@@ -1,0 +1,19 @@
+{
+ "id": 2474,
+ "name": "winged helmet",
+ "description": "It's the Helmet of Hermes.",
+ "armor": 10,
+ "weight": 12.0,
+ "absorbs": {},
+ "drops": [],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 320
+  }
+ ],
+ "quests": [],
+ "spells": []
+}

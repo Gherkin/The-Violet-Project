@@ -1,0 +1,29 @@
+{
+ "id": 2428,
+ "name": "orcish axe",
+ "attack": 23,
+ "defense": 12,
+ "twoHanded": false,
+ "weight": 45.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "orc-rider",
+   "chance": 15.0
+  },
+  {
+   "monster": "orc-warlord",
+   "chance": 15.0
+  }
+ ],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 12
+  }
+ ],
+ "quests": [],
+ "spells": []
+}

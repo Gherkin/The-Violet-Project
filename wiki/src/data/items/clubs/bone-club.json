@@ -1,0 +1,27 @@
+{
+ "id": 2449,
+ "name": "bone club",
+ "attack": 12,
+ "defense": 8,
+ "twoHanded": false,
+ "weight": 39.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "necropharus",
+   "chance": 19.9
+  },
+  {
+   "monster": "bonebeast",
+   "chance": 5.0
+  },
+  {
+   "monster": "goblin",
+   "chance": 5.0
+  }
+ ],
+ "sellers": [],
+ "buyers": [],
+ "quests": [],
+ "spells": []
+}

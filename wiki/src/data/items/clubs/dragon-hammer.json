@@ -1,0 +1,54 @@
+{
+ "id": 2434,
+ "name": "dragon hammer",
+ "attack": 32,
+ "defense": 20,
+ "twoHanded": false,
+ "weight": 97.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "apocalypse",
+   "chance": 4.5
+  },
+  {
+   "monster": "bazir",
+   "chance": 4.5
+  },
+  {
+   "monster": "ferumbras",
+   "chance": 4.5
+  },
+  {
+   "monster": "infernatil",
+   "chance": 4.5
+  },
+  {
+   "monster": "morgaroth",
+   "chance": 4.5
+  },
+  {
+   "monster": "orshabaal",
+   "chance": 4.5
+  },
+  {
+   "monster": "dragon",
+   "chance": 0.5
+  },
+  {
+   "monster": "orc-warlord",
+   "chance": 0.2
+  }
+ ],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "Alesar",
+   "town": "Darashia",
+   "price": 2000,
+   "quest": "Green Djinn quest"
+  }
+ ],
+ "quests": [],
+ "spells": []
+}

@@ -1,0 +1,49 @@
+{
+ "id": 2402,
+ "name": "silver dagger",
+ "attack": 8,
+ "defense": 7,
+ "twoHanded": false,
+ "weight": 10.2,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "apocalypse",
+   "chance": 15.5
+  },
+  {
+   "monster": "bazir",
+   "chance": 15.5
+  },
+  {
+   "monster": "ferumbras",
+   "chance": 15.5
+  },
+  {
+   "monster": "infernatil",
+   "chance": 15.5
+  },
+  {
+   "monster": "morgaroth",
+   "chance": 15.5
+  },
+  {
+   "monster": "orshabaal",
+   "chance": 15.5
+  },
+  {
+   "monster": "witch",
+   "chance": 0.5
+  }
+ ],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 1
+  }
+ ],
+ "quests": [],
+ "spells": []
+}

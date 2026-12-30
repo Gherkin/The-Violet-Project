@@ -1,0 +1,14 @@
+{
+ "id": 2438,
+ "name": "foil",
+ "attack": 9,
+ "defense": 11,
+ "twoHanded": false,
+ "weight": 14.5,
+ "absorbs": {},
+ "drops": [],
+ "sellers": [],
+ "buyers": [],
+ "quests": [],
+ "spells": []
+}

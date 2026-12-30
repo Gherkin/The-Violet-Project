@@ -1,0 +1,41 @@
+{
+ "id": 2647,
+ "name": "plate legs",
+ "armor": 7,
+ "weight": 50.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "orc-warlord",
+   "chance": 4.0
+  },
+  {
+   "monster": "dragon",
+   "chance": 2.0
+  },
+  {
+   "monster": "orc-leader",
+   "chance": 0.4
+  }
+ ],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "Hardek",
+   "town": "Thais",
+   "price": 115
+  },
+  {
+   "npc": "Kroox",
+   "town": "Kazordoon",
+   "price": 115
+  },
+  {
+   "npc": "Shanar",
+   "town": "Ab'Dendriel",
+   "price": 115
+  }
+ ],
+ "quests": [],
+ "spells": []
+}

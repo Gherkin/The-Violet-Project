@@ -1,0 +1,23 @@
+{
+ "id": 2448,
+ "name": "studded club",
+ "attack": 9,
+ "defense": 8,
+ "twoHanded": false,
+ "weight": 35.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "gargoyle",
+   "chance": 8.0
+  },
+  {
+   "monster": "troll",
+   "chance": 5.0
+  }
+ ],
+ "sellers": [],
+ "buyers": [],
+ "quests": [],
+ "spells": []
+}

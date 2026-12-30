@@ -1,0 +1,77 @@
+{
+ "id": 2382,
+ "name": "club",
+ "attack": 7,
+ "defense": 7,
+ "twoHanded": false,
+ "weight": 25.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "frost-troll",
+   "chance": 9.0
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Habdel",
+   "town": "Darashia",
+   "price": 5
+  },
+  {
+   "npc": "Rowenna",
+   "town": "Carlin",
+   "price": 5
+  },
+  {
+   "npc": "Uzgod",
+   "town": "Kazordoon",
+   "price": 5
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 1
+  },
+  {
+   "npc": "Habdel",
+   "town": "Darashia",
+   "price": 1
+  },
+  {
+   "npc": "Memech",
+   "town": "Ankrahmun",
+   "price": 1
+  },
+  {
+   "npc": "Rowenna",
+   "town": "Carlin",
+   "price": 1
+  },
+  {
+   "npc": "Shanar",
+   "town": "Ab'Dendriel",
+   "price": 1
+  },
+  {
+   "npc": "Turvy",
+   "town": "Thais",
+   "price": 1
+  },
+  {
+   "npc": "Uzgod",
+   "town": "Kazordoon",
+   "price": 1
+  },
+  {
+   "npc": "Willard",
+   "town": "Edron",
+   "price": 1
+  }
+ ],
+ "quests": [],
+ "spells": [],
+ "other": "New characters start with one."
+}

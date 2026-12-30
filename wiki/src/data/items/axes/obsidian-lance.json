@@ -1,0 +1,50 @@
+{
+ "id": 2425,
+ "name": "obsidian lance",
+ "attack": 34,
+ "defense": 10,
+ "twoHanded": true,
+ "weight": 80.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "lizard-sentinel",
+   "chance": 1.2
+  },
+  {
+   "monster": "stalker",
+   "chance": 1.2
+  },
+  {
+   "monster": "orc-rider",
+   "chance": 1.0
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Nah'Bob",
+   "town": "Darashia",
+   "price": 3000,
+   "quest": "Blue Djinn quest"
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Nah'Bob",
+   "town": "Darashia",
+   "price": 500,
+   "quest": "Blue Djinn quest"
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 50
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the dead human 138 tiles east and 61 tiles north of Carlin, 8 floors underground (32498, 31721, 15)."
+  }
+ ],
+ "spells": []
+}

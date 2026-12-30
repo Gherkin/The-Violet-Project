@@ -1,0 +1,21 @@
+{
+ "id": 2415,
+ "name": "great axe",
+ "description": "A masterpiece of a dwarven smith.",
+ "attack": 52,
+ "defense": 22,
+ "twoHanded": true,
+ "weight": 90.0,
+ "absorbs": {},
+ "drops": [],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 300
+  }
+ ],
+ "quests": [],
+ "spells": []
+}

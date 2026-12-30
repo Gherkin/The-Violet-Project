@@ -1,0 +1,36 @@
+{
+ "id": 2414,
+ "name": "dragon lance",
+ "description": "The extraordinary sharp blade penetrates every armor.",
+ "attack": 47,
+ "defense": 16,
+ "twoHanded": true,
+ "weight": 67.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "black-knight",
+   "chance": 0.3
+  }
+ ],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "Nah'Bob",
+   "town": "Darashia",
+   "price": 9000,
+   "quest": "Blue Djinn quest"
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 90
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the box 28 tiles west and 126 tiles north of Edron, 7 floors underground (33189, 31688, 14)."
+  }
+ ],
+ "spells": []
+}

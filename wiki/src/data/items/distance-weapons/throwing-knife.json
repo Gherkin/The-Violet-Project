@@ -1,0 +1,77 @@
+{
+ "id": 2410,
+ "name": "throwing knife",
+ "attack": 25,
+ "twoHanded": false,
+ "range": 7,
+ "breaks": 7,
+ "weight": 5.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "stalker",
+   "chance": 11.0,
+   "max": 2
+  },
+  {
+   "monster": "orc-leader",
+   "chance": 10.0,
+   "max": 4
+  },
+  {
+   "monster": "dworc-venomsniper",
+   "chance": 8.0,
+   "max": 2
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Gamel",
+   "town": "Thais",
+   "price": 25
+  },
+  {
+   "npc": "Romella",
+   "town": "Venore",
+   "price": 25
+  },
+  {
+   "npc": "Rowenna",
+   "town": "Carlin",
+   "price": 25
+  },
+  {
+   "npc": "Sam",
+   "town": "Thais",
+   "price": 25
+  },
+  {
+   "npc": "Shanar",
+   "town": "Ab'Dendriel",
+   "price": 25
+  },
+  {
+   "npc": "Turvy",
+   "town": "Thais",
+   "price": 25
+  },
+  {
+   "npc": "Uzgod",
+   "town": "Kazordoon",
+   "price": 25
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 2
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the chest 159 tiles west and 211 tiles north of Carlin, 3 floors underground (32201, 31571, 10). You get 4. You also get: copper key, 33× gold coin, blank rune, dark helmet."
+  }
+ ],
+ "spells": []
+}

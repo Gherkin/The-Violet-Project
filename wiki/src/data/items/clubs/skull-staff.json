@@ -1,0 +1,67 @@
+{
+ "id": 2436,
+ "name": "skull staff",
+ "description": "The staff longs for death.",
+ "attack": 36,
+ "defense": 12,
+ "twoHanded": false,
+ "weight": 17.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "warlock",
+   "chance": 7.0
+  },
+  {
+   "monster": "apocalypse",
+   "chance": 5.0
+  },
+  {
+   "monster": "bazir",
+   "chance": 5.0
+  },
+  {
+   "monster": "ferumbras",
+   "chance": 5.0
+  },
+  {
+   "monster": "infernatil",
+   "chance": 5.0
+  },
+  {
+   "monster": "morgaroth",
+   "chance": 5.0
+  },
+  {
+   "monster": "orshabaal",
+   "chance": 5.0
+  },
+  {
+   "monster": "dipthrah",
+   "chance": 0.5
+  },
+  {
+   "monster": "necropharus",
+   "chance": 0.4
+  },
+  {
+   "monster": "necromancer",
+   "chance": 0.1
+  }
+ ],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "Alesar",
+   "town": "Darashia",
+   "price": 6000,
+   "quest": "Green Djinn quest"
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the stone coffin 164 tiles west and 55 tiles north of Darashia, 3 floors underground (33049, 32399, 10). You also get: medusa shield, blue robe."
+  }
+ ],
+ "spells": []
+}

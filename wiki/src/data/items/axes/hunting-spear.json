@@ -1,0 +1,25 @@
+{
+ "id": 3965,
+ "name": "hunting spear",
+ "attack": 18,
+ "defense": 8,
+ "twoHanded": true,
+ "weight": 80.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "dworc-fleshhunter",
+   "chance": 0.5
+  }
+ ],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "Brengus",
+   "town": "Port Hope",
+   "price": 250
+  }
+ ],
+ "quests": [],
+ "spells": []
+}

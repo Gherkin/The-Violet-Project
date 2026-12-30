@@ -1,0 +1,50 @@
+{
+ "id": 2395,
+ "name": "carlin sword",
+ "attack": 15,
+ "defense": 13,
+ "twoHanded": false,
+ "weight": 40.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "stone-golem",
+   "chance": 1.5
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Rowenna",
+   "town": "Carlin",
+   "price": 473
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Habdel",
+   "town": "Darashia",
+   "price": 118
+  },
+  {
+   "npc": "Rowenna",
+   "town": "Carlin",
+   "price": 118
+  },
+  {
+   "npc": "Uzgod",
+   "town": "Kazordoon",
+   "price": 118
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 5
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the box 27 tiles east and 155 tiles north of Rookgaard, 5 floors underground (32124, 32064, 12)."
+  }
+ ],
+ "spells": []
+}

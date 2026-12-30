@@ -1,0 +1,26 @@
+{
+ "id": 2400,
+ "name": "magic sword",
+ "description": "It's the Sword of Valor.",
+ "attack": 48,
+ "defense": 35,
+ "twoHanded": false,
+ "weight": 42.0,
+ "absorbs": {},
+ "drops": [],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 350
+  }
+ ],
+ "quests": [
+  {
+   "name": "Annihilator",
+   "text": "Use the chest 12 tiles east and 158 tiles north of Edron, 6 floors underground (33229, 31656, 13). You can take only one reward. The others are: demon armor, stonecutter axe, annihilation bear."
+  }
+ ],
+ "spells": []
+}

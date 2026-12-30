@@ -1,0 +1,157 @@
+{
+ "id": 2386,
+ "name": "axe",
+ "attack": 12,
+ "defense": 6,
+ "twoHanded": false,
+ "weight": 40.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "bandit",
+   "chance": 30.0
+  },
+  {
+   "monster": "wild-warrior",
+   "chance": 30.0
+  },
+  {
+   "monster": "dwarf",
+   "chance": 15.0
+  },
+  {
+   "monster": "orc",
+   "chance": 8.0
+  },
+  {
+   "monster": "minotaur",
+   "chance": 4.0
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Al Dee",
+   "town": "Rookgaard",
+   "price": 20
+  },
+  {
+   "npc": "Brengus",
+   "town": "Port Hope",
+   "price": 20
+  },
+  {
+   "npc": "Dixi",
+   "town": "Rookgaard",
+   "price": 20
+  },
+  {
+   "npc": "Lee'Delle",
+   "town": "Rookgaard",
+   "price": 20
+  },
+  {
+   "npc": "Memech",
+   "town": "Ankrahmun",
+   "price": 20
+  },
+  {
+   "npc": "Norma",
+   "town": "Rookgaard",
+   "price": 20
+  },
+  {
+   "npc": "Obi",
+   "town": "Rookgaard",
+   "price": 20
+  },
+  {
+   "npc": "Romella",
+   "town": "Venore",
+   "price": 20
+  },
+  {
+   "npc": "Sam",
+   "town": "Thais",
+   "price": 20
+  },
+  {
+   "npc": "Turvy",
+   "town": "Thais",
+   "price": 20
+  },
+  {
+   "npc": "Uzgod",
+   "town": "Kazordoon",
+   "price": 20
+  },
+  {
+   "npc": "Willard",
+   "town": "Edron",
+   "price": 20
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Al Dee",
+   "town": "Rookgaard",
+   "price": 7
+  },
+  {
+   "npc": "Brengus",
+   "town": "Port Hope",
+   "price": 7
+  },
+  {
+   "npc": "Dixi",
+   "town": "Rookgaard",
+   "price": 7
+  },
+  {
+   "npc": "Lee'Delle",
+   "town": "Rookgaard",
+   "price": 7
+  },
+  {
+   "npc": "Memech",
+   "town": "Ankrahmun",
+   "price": 7
+  },
+  {
+   "npc": "Norma",
+   "town": "Rookgaard",
+   "price": 7
+  },
+  {
+   "npc": "Obi",
+   "town": "Rookgaard",
+   "price": 7
+  },
+  {
+   "npc": "Romella",
+   "town": "Venore",
+   "price": 7
+  },
+  {
+   "npc": "Sam",
+   "town": "Thais",
+   "price": 7
+  },
+  {
+   "npc": "Turvy",
+   "town": "Thais",
+   "price": 7
+  },
+  {
+   "npc": "Willard",
+   "town": "Edron",
+   "price": 7
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 6
+  }
+ ],
+ "quests": [],
+ "spells": []
+}

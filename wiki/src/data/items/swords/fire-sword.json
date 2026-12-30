@@ -1,0 +1,63 @@
+{
+ "id": 2392,
+ "name": "fire sword",
+ "description": "The blade is a magic flame.",
+ "attack": 35,
+ "defense": 20,
+ "twoHanded": false,
+ "weight": 23.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "demodras",
+   "chance": 0.6
+  },
+  {
+   "monster": "hero",
+   "chance": 0.5
+  },
+  {
+   "monster": "dragon-lord",
+   "chance": 0.3
+  },
+  {
+   "monster": "serpent-spawn",
+   "chance": 0.3
+  }
+ ],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "Nah'Bob",
+   "town": "Darashia",
+   "price": 4000,
+   "quest": "Blue Djinn quest"
+  },
+  {
+   "npc": "Hardek",
+   "town": "Thais",
+   "price": 1000
+  },
+  {
+   "npc": "Shanar",
+   "town": "Ab'Dendriel",
+   "price": 1000
+  },
+  {
+   "npc": "Uzgod",
+   "town": "Kazordoon",
+   "price": 1000
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 335
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the box 232 tiles west and 87 tiles north of Edron, 2 floors underground (32985, 31727, 9)."
+  }
+ ],
+ "spells": []
+}

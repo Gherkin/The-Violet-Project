@@ -1,0 +1,84 @@
+{
+ "id": 2190,
+ "name": "wand of vortex",
+ "description": "Surges of energy rush through the tip of this wand.",
+ "twoHanded": false,
+ "range": 3,
+ "magic": {
+  "element": "energy",
+  "min": 8,
+  "max": 18,
+  "mana": 2,
+  "level": 7,
+  "vocation": "Sorcerer"
+ },
+ "weight": 23.0,
+ "absorbs": {},
+ "drops": [],
+ "sellers": [
+  {
+   "npc": "Alexander",
+   "town": "Edron",
+   "price": 500
+  },
+  {
+   "npc": "Asima",
+   "town": "Darashia",
+   "price": 500
+  },
+  {
+   "npc": "Fenech",
+   "town": "Ankrahmun",
+   "price": 500
+  },
+  {
+   "npc": "Frans",
+   "town": "Venore",
+   "price": 500
+  },
+  {
+   "npc": "Rachel",
+   "town": "Carlin",
+   "price": 500
+  },
+  {
+   "npc": "Shiriel",
+   "town": "Ab'Dendriel",
+   "price": 500
+  },
+  {
+   "npc": "Sigurd",
+   "town": "Kazordoon",
+   "price": 500
+  },
+  {
+   "npc": "Tandros",
+   "town": "Port Hope",
+   "price": 500
+  },
+  {
+   "npc": "Topsy",
+   "town": "Thais",
+   "price": 500
+  },
+  {
+   "npc": "Xodet",
+   "town": "Thais",
+   "price": 500
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Haroun",
+   "town": "Darashia",
+   "price": 100,
+   "quest": "Blue Djinn quest"
+  }
+ ],
+ "quests": [
+  {
+   "text": "Every sorcerer gets one for free, only once. Ask one of these: Alexander (Edron), Asima (Darashia), Chatterbone (Venore), Etzel (Kazordoon), Fenech (Ankrahmun), Frans (Venore), Lea (Carlin), Muriel (Thais), Myra (Port Hope), Rachel (Carlin), Shalmar (Darashia), Shiriel (Ab'Dendriel), Sigurd (Kazordoon), Tandros (Port Hope), Topsy (Thais), Tothdral (Ankrahmun), Xodet (Thais)."
+  }
+ ],
+ "spells": []
+}

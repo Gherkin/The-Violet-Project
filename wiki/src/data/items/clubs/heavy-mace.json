@@ -1,0 +1,14 @@
+{
+ "id": 2452,
+ "name": "heavy mace",
+ "attack": 50,
+ "defense": 15,
+ "twoHanded": true,
+ "weight": 110.0,
+ "absorbs": {},
+ "drops": [],
+ "sellers": [],
+ "buyers": [],
+ "quests": [],
+ "spells": []
+}

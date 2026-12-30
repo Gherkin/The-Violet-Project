@@ -1,0 +1,30 @@
+{
+ "id": 2433,
+ "name": "enchanted staff",
+ "description": "Temporal magic powers enchant this staff.",
+ "attack": 39,
+ "defense": 45,
+ "twoHanded": true,
+ "lasts": {
+  "seconds": 60,
+  "into": "staff"
+ },
+ "weight": 38.0,
+ "absorbs": {},
+ "drops": [],
+ "sellers": [],
+ "buyers": [],
+ "quests": [],
+ "spells": [
+  {
+   "name": "Enchant Staff",
+   "words": "exeta vis",
+   "mana": 80,
+   "vocations": [
+    "Master Sorcerer"
+   ],
+   "amount": 1,
+   "from": "staff"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "id": 2446,
+ "name": "pharaoh sword",
+ "attack": 41,
+ "defense": 23,
+ "twoHanded": false,
+ "weight": 150.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "dipthrah",
+   "chance": 0.1
+  }
+ ],
+ "sellers": [],
+ "buyers": [],
+ "quests": [],
+ "spells": []
+}

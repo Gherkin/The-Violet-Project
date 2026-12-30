@@ -1,0 +1,35 @@
+{
+ "id": 2429,
+ "name": "barbarian axe",
+ "attack": 28,
+ "defense": 18,
+ "twoHanded": false,
+ "weight": 51.0,
+ "absorbs": {},
+ "drops": [],
+ "sellers": [
+  {
+   "npc": "Willard",
+   "town": "Edron",
+   "price": 590
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Willard",
+   "town": "Edron",
+   "price": 185
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 30
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the box 33 tiles west and 131 tiles south of Edron, 4 floors underground (33184, 31945, 11)."
+  }
+ ],
+ "spells": []
+}

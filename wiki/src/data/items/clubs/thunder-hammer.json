@@ -1,0 +1,46 @@
+{
+ "id": 2421,
+ "name": "thunder hammer",
+ "description": "It is blessed by the gods of Tibia.",
+ "attack": 49,
+ "defense": 35,
+ "twoHanded": false,
+ "weight": 125.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "apocalypse",
+   "chance": 13.5
+  },
+  {
+   "monster": "bazir",
+   "chance": 13.5
+  },
+  {
+   "monster": "ferumbras",
+   "chance": 13.5
+  },
+  {
+   "monster": "infernatil",
+   "chance": 13.5
+  },
+  {
+   "monster": "morgaroth",
+   "chance": 13.5
+  },
+  {
+   "monster": "orshabaal",
+   "chance": 13.5
+  }
+ ],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 450
+  }
+ ],
+ "quests": [],
+ "spells": []
+}

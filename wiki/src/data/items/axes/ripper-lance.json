@@ -1,0 +1,25 @@
+{
+ "id": 3964,
+ "name": "ripper lance",
+ "attack": 28,
+ "defense": 7,
+ "twoHanded": true,
+ "weight": 80.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "dworc-fleshhunter",
+   "chance": 0.1
+  }
+ ],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "Brengus",
+   "town": "Port Hope",
+   "price": 500
+  }
+ ],
+ "quests": [],
+ "spells": []
+}

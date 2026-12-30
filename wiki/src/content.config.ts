@@ -70,22 +70,47 @@ const monsters = defineCollection({
 
 const offers = z.array(z.strictObject({ npc: z.string(), town: z.string(), price: z.number(), quest: z.string().optional() }));
 
-// Written by generate/armors.py. Do not edit the files by hand.
-// The folder is the kind: body-armors, helmets or legs.
-const armors = defineCollection({
-	loader: glob({ pattern: '*/*.json', base: './src/data/armors' }),
+// Written by generate/items.py. Do not edit the files by hand.
+// The folder is the kind, such as helmets or swords.
+const items = defineCollection({
+	loader: glob({ pattern: '*/*.json', base: './src/data/items' }),
 	schema: z.strictObject({
 		id: z.number(),
 		name: z.string(),
 		description: z.string().optional(),
-		armor: z.number(),
+		armor: z.number().optional(),
+		// Weapons only.
+		attack: z.number().optional(),
+		defense: z.number().optional(),
+		twoHanded: z.boolean().optional(),
+		range: z.number().optional(), // tiles
+		shoots: z.string().optional(),
+		ammoFor: z.string().optional(),
+		breaks: z.number().optional(), // percent, each time you throw it
+		charges: z.number().optional(), // hits before it breaks
+		lasts: z.strictObject({ seconds: z.number(), into: z.string() }).optional(),
+		poison: z.number().optional(), // total damage
+		magic: z
+			.strictObject({ element: z.string(), min: z.number(), max: z.number(), mana: z.number(), level: z.number(), vocation: z.string() })
+			.optional(),
 		weight: z.number(), // oz
 		boost: z.strictObject({ item: z.string(), armor: z.number(), minutes: z.number() }).optional(), // use this item on it
 		absorbs: z.record(z.string(), z.number()), // percent
-		drops: z.array(z.strictObject({ monster: z.string(), chance: z.number(), raid: z.string().optional() })),
+		drops: z.array(z.strictObject({ monster: z.string(), chance: z.number(), max: z.number().optional(), raid: z.string().optional() })),
 		sellers: offers, // NPCs that sell it, cheapest first
 		buyers: offers, // NPCs that buy it, highest price first
 		quests: z.array(z.strictObject({ name: z.string().optional(), text: z.string() })),
+		spells: z.array(
+			z.strictObject({
+				name: z.string(),
+				words: z.string(),
+				mana: z.number(),
+				vocations: z.array(z.string()),
+				amount: z.number(),
+				from: z.string().optional(), // made from this item
+			}),
+		),
+		other: z.string().optional(), // another way to get it
 	}),
 });
 
@@ -100,6 +125,6 @@ const notes = defineCollection({
 export const collections = {
 	docs: defineCollection({ loader: docsLoader(), schema: docsSchema() }),
 	monsters,
-	armors,
+	items,
 	notes,
 };

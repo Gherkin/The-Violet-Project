@@ -1,0 +1,66 @@
+{
+ "id": 2416,
+ "name": "crowbar",
+ "attack": 6,
+ "defense": 6,
+ "twoHanded": false,
+ "weight": 21.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "behemoth",
+   "chance": 15.0
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Ahmet",
+   "town": "Ankrahmun",
+   "price": 260
+  },
+  {
+   "npc": "Beatrice",
+   "town": "Edron",
+   "price": 260
+  },
+  {
+   "npc": "Bezil",
+   "town": "Kazordoon",
+   "price": 260
+  },
+  {
+   "npc": "Halif",
+   "town": "Darashia",
+   "price": 260
+  },
+  {
+   "npc": "Lubo",
+   "town": "Thais",
+   "price": 260
+  },
+  {
+   "npc": "Nelliem",
+   "town": "Venore",
+   "price": 260
+  },
+  {
+   "npc": "Nezil",
+   "town": "Kazordoon",
+   "price": 260
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Beatrice",
+   "town": "Edron",
+   "price": 50
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 1
+  }
+ ],
+ "quests": [],
+ "spells": []
+}

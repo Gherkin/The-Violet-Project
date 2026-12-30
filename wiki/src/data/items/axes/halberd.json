@@ -1,0 +1,86 @@
+{
+ "id": 2381,
+ "name": "halberd",
+ "attack": 35,
+ "defense": 14,
+ "twoHanded": true,
+ "weight": 90.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "black-knight",
+   "chance": 13.0
+  },
+  {
+   "monster": "orc-berserker",
+   "chance": 7.0
+  },
+  {
+   "monster": "cyclops",
+   "chance": 0.7
+  },
+  {
+   "monster": "lizard-sentinel",
+   "chance": 0.5
+  }
+ ],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "Brengus",
+   "town": "Port Hope",
+   "price": 400
+  },
+  {
+   "npc": "Memech",
+   "town": "Ankrahmun",
+   "price": 400
+  },
+  {
+   "npc": "Romella",
+   "town": "Venore",
+   "price": 400
+  },
+  {
+   "npc": "Sam",
+   "town": "Thais",
+   "price": 400
+  },
+  {
+   "npc": "Turvy",
+   "town": "Thais",
+   "price": 400
+  },
+  {
+   "npc": "Willard",
+   "town": "Edron",
+   "price": 400
+  },
+  {
+   "npc": "Habdel",
+   "town": "Darashia",
+   "price": 310
+  },
+  {
+   "npc": "Rowenna",
+   "town": "Carlin",
+   "price": 310
+  },
+  {
+   "npc": "Uzgod",
+   "town": "Kazordoon",
+   "price": 310
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 50
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the chest 97 tiles east and 93 tiles north of Thais, 8 floors underground (32466, 32148, 15)."
+  }
+ ],
+ "spells": []
+}

@@ -1,0 +1,204 @@
+{
+ "id": 2389,
+ "name": "spear",
+ "attack": 25,
+ "twoHanded": false,
+ "range": 7,
+ "breaks": 3,
+ "weight": 20.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "valkyrie",
+   "chance": 60.0,
+   "max": 3
+  },
+  {
+   "monster": "black-knight",
+   "chance": 30.0,
+   "max": 3
+  },
+  {
+   "monster": "orc-spearman",
+   "chance": 23.0
+  },
+  {
+   "monster": "frost-troll",
+   "chance": 20.0
+  },
+  {
+   "monster": "troll",
+   "chance": 20.0
+  },
+  {
+   "monster": "lizard-sentinel",
+   "chance": 10.0,
+   "max": 3
+  },
+  {
+   "monster": "orc-shaman",
+   "chance": 10.0
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Al Dee",
+   "town": "Rookgaard",
+   "price": 10
+  },
+  {
+   "npc": "Brengus",
+   "town": "Port Hope",
+   "price": 10
+  },
+  {
+   "npc": "Dixi",
+   "town": "Rookgaard",
+   "price": 10
+  },
+  {
+   "npc": "Habdel",
+   "town": "Darashia",
+   "price": 10
+  },
+  {
+   "npc": "Lee'Delle",
+   "town": "Rookgaard",
+   "price": 10
+  },
+  {
+   "npc": "Memech",
+   "town": "Ankrahmun",
+   "price": 10
+  },
+  {
+   "npc": "Norma",
+   "town": "Rookgaard",
+   "price": 10
+  },
+  {
+   "npc": "Obi",
+   "town": "Rookgaard",
+   "price": 10
+  },
+  {
+   "npc": "Romella",
+   "town": "Venore",
+   "price": 10
+  },
+  {
+   "npc": "Rowenna",
+   "town": "Carlin",
+   "price": 10
+  },
+  {
+   "npc": "Sam",
+   "town": "Thais",
+   "price": 10
+  },
+  {
+   "npc": "Shanar",
+   "town": "Ab'Dendriel",
+   "price": 10
+  },
+  {
+   "npc": "Turvy",
+   "town": "Thais",
+   "price": 10
+  },
+  {
+   "npc": "Uzgod",
+   "town": "Kazordoon",
+   "price": 10
+  },
+  {
+   "npc": "Willard",
+   "town": "Edron",
+   "price": 10
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Al Dee",
+   "town": "Rookgaard",
+   "price": 3
+  },
+  {
+   "npc": "Brengus",
+   "town": "Port Hope",
+   "price": 3
+  },
+  {
+   "npc": "Dixi",
+   "town": "Rookgaard",
+   "price": 3
+  },
+  {
+   "npc": "Lee'Delle",
+   "town": "Rookgaard",
+   "price": 3
+  },
+  {
+   "npc": "Memech",
+   "town": "Ankrahmun",
+   "price": 3
+  },
+  {
+   "npc": "Norma",
+   "town": "Rookgaard",
+   "price": 3
+  },
+  {
+   "npc": "Obi",
+   "town": "Rookgaard",
+   "price": 3
+  },
+  {
+   "npc": "Romella",
+   "town": "Venore",
+   "price": 3
+  },
+  {
+   "npc": "Sam",
+   "town": "Thais",
+   "price": 3
+  },
+  {
+   "npc": "Shanar",
+   "town": "Ab'Dendriel",
+   "price": 3
+  },
+  {
+   "npc": "Turvy",
+   "town": "Thais",
+   "price": 3
+  },
+  {
+   "npc": "Willard",
+   "town": "Edron",
+   "price": 3
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 2
+  },
+  {
+   "npc": "Habdel",
+   "town": "Darashia",
+   "price": 1
+  },
+  {
+   "npc": "Rowenna",
+   "town": "Carlin",
+   "price": 1
+  },
+  {
+   "npc": "Uzgod",
+   "town": "Kazordoon",
+   "price": 1
+  }
+ ],
+ "quests": [],
+ "spells": []
+}

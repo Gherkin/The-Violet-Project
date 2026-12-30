@@ -1,0 +1,31 @@
+{
+ "id": 2654,
+ "name": "cape",
+ "armor": 1,
+ "weight": 32.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "witch",
+   "chance": 50.0
+  },
+  {
+   "monster": "ghost",
+   "chance": 9.0
+  },
+  {
+   "monster": "lizard-snakecharmer",
+   "chance": 9.0
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Rudolph",
+   "town": "Edron",
+   "price": 9
+  }
+ ],
+ "buyers": [],
+ "quests": [],
+ "spells": []
+}

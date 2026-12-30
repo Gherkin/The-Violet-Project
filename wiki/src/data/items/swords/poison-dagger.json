@@ -1,0 +1,63 @@
+{
+ "id": 2411,
+ "name": "poison dagger",
+ "attack": 18,
+ "defense": 8,
+ "twoHanded": false,
+ "weight": 8.8,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "thalas",
+   "chance": 20.0
+  },
+  {
+   "monster": "warlock",
+   "chance": 10.0
+  },
+  {
+   "monster": "mummy",
+   "chance": 2.5
+  },
+  {
+   "monster": "dworc-fleshhunter",
+   "chance": 2.0
+  },
+  {
+   "monster": "banshee",
+   "chance": 1.5
+  },
+  {
+   "monster": "dworc-venomsniper",
+   "chance": 1.5
+  },
+  {
+   "monster": "dworc-voodoomaster",
+   "chance": 1.0
+  },
+  {
+   "monster": "orc-warrior",
+   "chance": 0.1
+  }
+ ],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "Alesar",
+   "town": "Darashia",
+   "price": 50,
+   "quest": "Green Djinn quest"
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 5
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the box 62 tiles west and 66 tiles south of Edron, 4 floors underground (33155, 31880, 11). You get 2. You also get: 30× poison arrow."
+  }
+ ],
+ "spells": []
+}

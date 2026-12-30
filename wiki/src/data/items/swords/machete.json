@@ -1,0 +1,51 @@
+{
+ "id": 2420,
+ "name": "machete",
+ "attack": 12,
+ "defense": 9,
+ "twoHanded": false,
+ "weight": 16.5,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "orc-spearman",
+   "chance": 10.0
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Nelliem",
+   "town": "Venore",
+   "price": 35
+  },
+  {
+   "npc": "Romella",
+   "town": "Venore",
+   "price": 35
+  },
+  {
+   "npc": "Shanar",
+   "town": "Ab'Dendriel",
+   "price": 35
+  },
+  {
+   "npc": "Gorn",
+   "town": "Thais",
+   "price": 40
+  },
+  {
+   "npc": "Perod",
+   "town": "Port Hope",
+   "price": 40
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 6
+  }
+ ],
+ "quests": [],
+ "spells": []
+}

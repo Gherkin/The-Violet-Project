@@ -1,0 +1,27 @@
+{
+ "id": 3971,
+ "name": "charmer's tiara",
+ "armor": 2,
+ "weight": 22.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "serpent-spawn",
+   "chance": 2.0
+  },
+  {
+   "monster": "lizard-snakecharmer",
+   "chance": 0.1
+  }
+ ],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "Brengus",
+   "town": "Port Hope",
+   "price": 900
+  }
+ ],
+ "quests": [],
+ "spells": []
+}

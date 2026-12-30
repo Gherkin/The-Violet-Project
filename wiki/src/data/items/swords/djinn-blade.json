@@ -1,0 +1,19 @@
+{
+ "id": 2451,
+ "name": "djinn blade",
+ "attack": 38,
+ "defense": 22,
+ "twoHanded": false,
+ "weight": 24.5,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "thalas",
+   "chance": 1.5
+  }
+ ],
+ "sellers": [],
+ "buyers": [],
+ "quests": [],
+ "spells": []
+}

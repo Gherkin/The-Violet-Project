@@ -1,0 +1,110 @@
+{
+ "id": 2394,
+ "name": "morning star",
+ "attack": 25,
+ "defense": 11,
+ "twoHanded": false,
+ "weight": 54.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "ghost",
+   "chance": 11.0
+  },
+  {
+   "monster": "elder-beholder",
+   "chance": 10.0
+  },
+  {
+   "monster": "beholder",
+   "chance": 7.0
+  },
+  {
+   "monster": "the-evil-eye",
+   "chance": 7.0
+  },
+  {
+   "monster": "gargoyle",
+   "chance": 1.0
+  },
+  {
+   "monster": "lizard-templar",
+   "chance": 0.7
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Habdel",
+   "town": "Darashia",
+   "price": 430
+  },
+  {
+   "npc": "Rowenna",
+   "town": "Carlin",
+   "price": 430
+  },
+  {
+   "npc": "Uzgod",
+   "town": "Kazordoon",
+   "price": 430
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Habdel",
+   "town": "Darashia",
+   "price": 100
+  },
+  {
+   "npc": "Rowenna",
+   "town": "Carlin",
+   "price": 100
+  },
+  {
+   "npc": "Uzgod",
+   "town": "Kazordoon",
+   "price": 100
+  },
+  {
+   "npc": "Brengus",
+   "town": "Port Hope",
+   "price": 90
+  },
+  {
+   "npc": "Memech",
+   "town": "Ankrahmun",
+   "price": 90
+  },
+  {
+   "npc": "Romella",
+   "town": "Venore",
+   "price": 90
+  },
+  {
+   "npc": "Sam",
+   "town": "Thais",
+   "price": 90
+  },
+  {
+   "npc": "Turvy",
+   "town": "Thais",
+   "price": 90
+  },
+  {
+   "npc": "Willard",
+   "town": "Edron",
+   "price": 90
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 50
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the chest 142 tiles west and 13 tiles south of Ab'Dendriel, 4 floors up (32590, 31647, 3)."
+  }
+ ],
+ "spells": []
+}

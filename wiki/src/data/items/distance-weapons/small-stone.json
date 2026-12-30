@@ -1,0 +1,50 @@
+{
+ "id": 1294,
+ "name": "small stone",
+ "attack": 10,
+ "twoHanded": false,
+ "range": 7,
+ "breaks": 7,
+ "weight": 3.6,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "goblin",
+   "chance": 30.0,
+   "max": 3
+  },
+  {
+   "monster": "illusion",
+   "chance": 30.0,
+   "max": 3
+  },
+  {
+   "monster": "sibang",
+   "chance": 30.0,
+   "max": 3
+  },
+  {
+   "monster": "grorlam",
+   "chance": 13.0,
+   "max": 4
+  },
+  {
+   "monster": "stone-golem",
+   "chance": 13.0,
+   "max": 4
+  },
+  {
+   "monster": "gargoyle",
+   "chance": 10.0,
+   "max": 10
+  }
+ ],
+ "sellers": [],
+ "buyers": [],
+ "quests": [
+  {
+   "text": "Use the chest 124 tiles west and 10 tiles north of Rookgaard, 5 floors underground (31973, 32209, 12). You get 5. You also get: 50× gold coin, sandals."
+  }
+ ],
+ "spells": []
+}

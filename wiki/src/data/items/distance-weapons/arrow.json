@@ -1,0 +1,124 @@
+{
+ "id": 2544,
+ "name": "arrow",
+ "attack": 25,
+ "twoHanded": false,
+ "ammoFor": "bow",
+ "weight": 0.7,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "hunter",
+   "chance": 70.0,
+   "max": 10
+  },
+  {
+   "monster": "hunter",
+   "chance": 40.0,
+   "max": 12
+  },
+  {
+   "monster": "elf-scout",
+   "chance": 30.0,
+   "max": 12
+  },
+  {
+   "monster": "hero",
+   "chance": 27.0,
+   "max": 13
+  },
+  {
+   "monster": "omruc",
+   "chance": 20.0,
+   "max": 25
+  },
+  {
+   "monster": "elf",
+   "chance": 7.0,
+   "max": 3
+  },
+  {
+   "monster": "elf-arcanist",
+   "chance": 6.0,
+   "max": 3
+  },
+  {
+   "monster": "scarab",
+   "chance": 5.0,
+   "max": 3
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Dario",
+   "town": "Ankrahmun",
+   "price": 2
+  },
+  {
+   "npc": "Edoch",
+   "town": "Darashia",
+   "price": 2
+  },
+  {
+   "npc": "Galuna",
+   "town": "Thais",
+   "price": 2
+  },
+  {
+   "npc": "Irea",
+   "town": "Ab'Dendriel",
+   "price": 2
+  },
+  {
+   "npc": "Perac",
+   "town": "Carlin",
+   "price": 2
+  },
+  {
+   "npc": "Perod",
+   "town": "Port Hope",
+   "price": 2
+  },
+  {
+   "npc": "Willard",
+   "town": "Edron",
+   "price": 2
+  },
+  {
+   "npc": "Xed",
+   "town": "Venore",
+   "price": 2
+  },
+  {
+   "npc": "Blind Orc",
+   "town": "Rookgaard",
+   "price": 3
+  },
+  {
+   "npc": "Timur",
+   "town": "Thais",
+   "price": 3
+  }
+ ],
+ "buyers": [],
+ "quests": [
+  {
+   "text": "Use the chest 49 tiles east and 122 tiles north of Rookgaard, 4 floors underground (32146, 32097, 11). You get 12. You also get: 40× gold coin."
+  },
+  {
+   "text": "Use the box 30 tiles east and 154 tiles north of Rookgaard, 5 floors underground (32127, 32065, 12). You get 10. You also get: 4× poison arrow."
+  }
+ ],
+ "spells": [
+  {
+   "name": "Conjure Arrow",
+   "words": "exevo con",
+   "mana": 100,
+   "vocations": [
+    "Paladin",
+    "Royal Paladin"
+   ],
+   "amount": 10
+  }
+ ]
+}

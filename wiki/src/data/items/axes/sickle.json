@@ -1,0 +1,56 @@
+{
+ "id": 2405,
+ "name": "sickle",
+ "attack": 7,
+ "defense": 4,
+ "twoHanded": false,
+ "weight": 10.5,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "witch",
+   "chance": 40.0
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Al Dee",
+   "town": "Rookgaard",
+   "price": 8
+  },
+  {
+   "npc": "Dixi",
+   "town": "Rookgaard",
+   "price": 8
+  },
+  {
+   "npc": "Lee'Delle",
+   "town": "Rookgaard",
+   "price": 8
+  },
+  {
+   "npc": "Norma",
+   "town": "Rookgaard",
+   "price": 8
+  },
+  {
+   "npc": "Obi",
+   "town": "Rookgaard",
+   "price": 8
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Beatrice",
+   "town": "Edron",
+   "price": 3
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 1
+  }
+ ],
+ "quests": [],
+ "spells": []
+}

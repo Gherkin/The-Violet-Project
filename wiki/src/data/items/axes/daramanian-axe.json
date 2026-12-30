@@ -1,0 +1,14 @@
+{
+ "id": 2441,
+ "name": "daramanian axe",
+ "attack": 16,
+ "defense": 8,
+ "twoHanded": false,
+ "weight": 41.0,
+ "absorbs": {},
+ "drops": [],
+ "sellers": [],
+ "buyers": [],
+ "quests": [],
+ "spells": []
+}

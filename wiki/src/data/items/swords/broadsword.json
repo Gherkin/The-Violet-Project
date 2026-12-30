@@ -1,0 +1,39 @@
+{
+ "id": 2413,
+ "name": "broadsword",
+ "attack": 26,
+ "defense": 23,
+ "twoHanded": true,
+ "weight": 52.5,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "dragon",
+   "chance": 2.0
+  },
+  {
+   "monster": "orc-leader",
+   "chance": 0.8
+  }
+ ],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "Nah'Bob",
+   "town": "Darashia",
+   "price": 500,
+   "quest": "Blue Djinn quest"
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 10
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the chest 251 tiles west and 215 tiles north of Carlin, 2 floors underground (32109, 31567, 9)."
+  }
+ ],
+ "spells": []
+}

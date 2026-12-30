@@ -1,0 +1,14 @@
+{
+ "id": 3961,
+ "name": "lich staff",
+ "attack": 40,
+ "defense": 30,
+ "twoHanded": false,
+ "weight": 41.0,
+ "absorbs": {},
+ "drops": [],
+ "sellers": [],
+ "buyers": [],
+ "quests": [],
+ "spells": []
+}

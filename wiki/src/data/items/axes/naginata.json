@@ -1,0 +1,24 @@
+{
+ "id": 2426,
+ "name": "naginata",
+ "attack": 39,
+ "defense": 25,
+ "twoHanded": true,
+ "weight": 78.0,
+ "absorbs": {},
+ "drops": [],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 80
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the chest 23 tiles west and 178 tiles north of Thais, 5 floors underground (32346, 32063, 12)."
+  }
+ ],
+ "spells": []
+}

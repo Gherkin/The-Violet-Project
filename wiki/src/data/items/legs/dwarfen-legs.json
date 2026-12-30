@@ -1,0 +1,14 @@
+{
+ "id": 2504,
+ "name": "dwarfen legs",
+ "armor": 6,
+ "weight": 49.0,
+ "absorbs": {
+  "physical": 3
+ },
+ "drops": [],
+ "sellers": [],
+ "buyers": [],
+ "quests": [],
+ "spells": []
+}

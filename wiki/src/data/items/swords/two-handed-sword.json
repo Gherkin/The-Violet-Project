@@ -1,0 +1,147 @@
+{
+ "id": 2377,
+ "name": "two handed sword",
+ "attack": 30,
+ "defense": 25,
+ "twoHanded": true,
+ "weight": 70.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "apocalypse",
+   "chance": 20.0
+  },
+  {
+   "monster": "bazir",
+   "chance": 20.0
+  },
+  {
+   "monster": "ferumbras",
+   "chance": 20.0
+  },
+  {
+   "monster": "infernatil",
+   "chance": 20.0
+  },
+  {
+   "monster": "morgaroth",
+   "chance": 20.0
+  },
+  {
+   "monster": "orshabaal",
+   "chance": 20.0
+  },
+  {
+   "monster": "black-knight",
+   "chance": 10.0
+  },
+  {
+   "monster": "elder-beholder",
+   "chance": 6.0
+  },
+  {
+   "monster": "behemoth",
+   "chance": 4.0
+  },
+  {
+   "monster": "beholder",
+   "chance": 4.0
+  },
+  {
+   "monster": "the-evil-eye",
+   "chance": 4.0
+  },
+  {
+   "monster": "crypt-shambler",
+   "chance": 2.0
+  },
+  {
+   "monster": "orc-warlord",
+   "chance": 2.0
+  },
+  {
+   "monster": "hero",
+   "chance": 1.5
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Habdel",
+   "town": "Darashia",
+   "price": 950
+  },
+  {
+   "npc": "Rowenna",
+   "town": "Carlin",
+   "price": 950
+  },
+  {
+   "npc": "Uzgod",
+   "town": "Kazordoon",
+   "price": 950
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Brengus",
+   "town": "Port Hope",
+   "price": 450
+  },
+  {
+   "npc": "Memech",
+   "town": "Ankrahmun",
+   "price": 450
+  },
+  {
+   "npc": "Romella",
+   "town": "Venore",
+   "price": 450
+  },
+  {
+   "npc": "Sam",
+   "town": "Thais",
+   "price": 450
+  },
+  {
+   "npc": "Shanar",
+   "town": "Ab'Dendriel",
+   "price": 450
+  },
+  {
+   "npc": "Turvy",
+   "town": "Thais",
+   "price": 450
+  },
+  {
+   "npc": "Willard",
+   "town": "Edron",
+   "price": 450
+  },
+  {
+   "npc": "Habdel",
+   "town": "Darashia",
+   "price": 190
+  },
+  {
+   "npc": "Rowenna",
+   "town": "Carlin",
+   "price": 190
+  },
+  {
+   "npc": "Uzgod",
+   "town": "Kazordoon",
+   "price": 190
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 60
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the pile of bones 140 tiles west and 207 tiles south of Venore, 1 floor underground (32817, 32283, 8)."
+  }
+ ],
+ "spells": []
+}

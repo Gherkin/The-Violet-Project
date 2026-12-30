@@ -1,0 +1,113 @@
+{
+ "id": 2188,
+ "name": "wand of plague",
+ "description": "Infectious goo covers its tip.",
+ "twoHanded": false,
+ "range": 2,
+ "magic": {
+  "element": "poison",
+  "min": 27,
+  "max": 33,
+  "mana": 5,
+  "level": 19,
+  "vocation": "Sorcerer"
+ },
+ "weight": 23.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "apocalypse",
+   "chance": 2.5
+  },
+  {
+   "monster": "bazir",
+   "chance": 2.5
+  },
+  {
+   "monster": "ferumbras",
+   "chance": 2.5
+  },
+  {
+   "monster": "infernatil",
+   "chance": 2.5
+  },
+  {
+   "monster": "morgaroth",
+   "chance": 2.5
+  },
+  {
+   "monster": "orshabaal",
+   "chance": 2.5
+  },
+  {
+   "monster": "merlkin",
+   "chance": 1.0
+  },
+  {
+   "monster": "orc-shaman",
+   "chance": 1.0
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Alexander",
+   "town": "Edron",
+   "price": 5000
+  },
+  {
+   "npc": "Asima",
+   "town": "Darashia",
+   "price": 5000
+  },
+  {
+   "npc": "Fenech",
+   "town": "Ankrahmun",
+   "price": 5000
+  },
+  {
+   "npc": "Frans",
+   "town": "Venore",
+   "price": 5000
+  },
+  {
+   "npc": "Rachel",
+   "town": "Carlin",
+   "price": 5000
+  },
+  {
+   "npc": "Shiriel",
+   "town": "Ab'Dendriel",
+   "price": 5000
+  },
+  {
+   "npc": "Sigurd",
+   "town": "Kazordoon",
+   "price": 5000
+  },
+  {
+   "npc": "Tandros",
+   "town": "Port Hope",
+   "price": 5000
+  },
+  {
+   "npc": "Topsy",
+   "town": "Thais",
+   "price": 5000
+  },
+  {
+   "npc": "Xodet",
+   "town": "Thais",
+   "price": 5000
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Haroun",
+   "town": "Darashia",
+   "price": 1000,
+   "quest": "Blue Djinn quest"
+  }
+ ],
+ "quests": [],
+ "spells": []
+}

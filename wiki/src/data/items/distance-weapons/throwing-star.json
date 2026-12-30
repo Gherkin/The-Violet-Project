@@ -1,0 +1,62 @@
+{
+ "id": 2399,
+ "name": "throwing star",
+ "attack": 35,
+ "twoHanded": false,
+ "range": 7,
+ "breaks": 10,
+ "weight": 2.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "orc-warlord",
+   "chance": 30.0,
+   "max": 40
+  },
+  {
+   "monster": "demon-skeleton",
+   "chance": 10.0,
+   "max": 3
+  },
+  {
+   "monster": "crypt-shambler",
+   "chance": 1.0,
+   "max": 3
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Brengus",
+   "town": "Port Hope",
+   "price": 50
+  },
+  {
+   "npc": "Habdel",
+   "town": "Darashia",
+   "price": 50
+  },
+  {
+   "npc": "Memech",
+   "town": "Ankrahmun",
+   "price": 50
+  },
+  {
+   "npc": "Willard",
+   "town": "Edron",
+   "price": 50
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 2
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the box 153 tiles east and 130 tiles north of Thais, 8 floors underground (32522, 32111, 15). You get 10."
+  }
+ ],
+ "spells": []
+}

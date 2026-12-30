@@ -1,0 +1,33 @@
+{
+ "id": 2491,
+ "name": "crown helmet",
+ "armor": 7,
+ "weight": 29.5,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "hero",
+   "chance": 0.5
+  }
+ ],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "Nah'Bob",
+   "town": "Darashia",
+   "price": 2500,
+   "quest": "Blue Djinn quest"
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 70
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the chest 86 tiles east and 193 tiles north of Thais, 1 floor underground (32455, 32048, 8)."
+  }
+ ],
+ "spells": []
+}

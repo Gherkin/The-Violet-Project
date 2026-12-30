@@ -1,0 +1,25 @@
+{
+ "id": 3963,
+ "name": "templar scytheblade",
+ "attack": 23,
+ "defense": 15,
+ "twoHanded": true,
+ "weight": 29.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "lizard-templar",
+   "chance": 0.5
+  }
+ ],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "Brengus",
+   "town": "Port Hope",
+   "price": 200
+  }
+ ],
+ "quests": [],
+ "spells": []
+}

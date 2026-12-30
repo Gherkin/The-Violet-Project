@@ -1,0 +1,19 @@
+{
+ "id": 2450,
+ "name": "bone sword",
+ "attack": 14,
+ "defense": 10,
+ "twoHanded": false,
+ "weight": 19.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "crypt-shambler",
+   "chance": 1.0
+  }
+ ],
+ "sellers": [],
+ "buyers": [],
+ "quests": [],
+ "spells": []
+}

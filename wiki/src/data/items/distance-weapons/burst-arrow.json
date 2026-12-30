@@ -1,0 +1,47 @@
+{
+ "id": 2546,
+ "name": "burst arrow",
+ "twoHanded": false,
+ "ammoFor": "bow",
+ "weight": 0.9,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "omruc",
+   "chance": 40.0,
+   "max": 15
+  },
+  {
+   "monster": "dragon",
+   "chance": 8.0,
+   "max": 10
+  },
+  {
+   "monster": "hunter",
+   "chance": 5.0,
+   "max": 3
+  }
+ ],
+ "sellers": [],
+ "buyers": [],
+ "quests": [
+  {
+   "text": "Use the box 115 tiles east and 93 tiles south of Venore, 5 floors up (33072, 32169, 2). You get 30. You also get: vial, vial, 60× poison arrow."
+  },
+  {
+   "text": "Use the dead human 141 tiles west and 203 tiles south of Venore, 1 floor underground (32816, 32279, 8). You get 12. You also get: 5× power bolt."
+  }
+ ],
+ "spells": [
+  {
+   "name": "Explosive Arrow",
+   "words": "exevo con flam",
+   "mana": 290,
+   "vocations": [
+    "Paladin",
+    "Royal Paladin"
+   ],
+   "amount": 3
+  }
+ ]
+}

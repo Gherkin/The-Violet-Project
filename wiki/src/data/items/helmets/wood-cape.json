@@ -1,0 +1,14 @@
+{
+ "id": 2664,
+ "name": "wood cape",
+ "armor": 2,
+ "weight": 11.0,
+ "absorbs": {
+  "poison": 4
+ },
+ "drops": [],
+ "sellers": [],
+ "buyers": [],
+ "quests": [],
+ "spells": []
+}

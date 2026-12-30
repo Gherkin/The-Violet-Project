@@ -1,0 +1,37 @@
+{
+ "id": 2403,
+ "name": "knife",
+ "attack": 7,
+ "defense": 5,
+ "twoHanded": false,
+ "weight": 4.2,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "ghoul",
+   "chance": 15.0
+  },
+  {
+   "monster": "assassin",
+   "chance": 10.0
+  },
+  {
+   "monster": "minotaur-mage",
+   "chance": 10.0
+  },
+  {
+   "monster": "smuggler",
+   "chance": 10.0
+  }
+ ],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 1
+  }
+ ],
+ "quests": [],
+ "spells": []
+}

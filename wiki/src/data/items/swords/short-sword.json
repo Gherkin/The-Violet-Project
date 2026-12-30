@@ -1,0 +1,157 @@
+{
+ "id": 2406,
+ "name": "short sword",
+ "attack": 11,
+ "defense": 11,
+ "twoHanded": false,
+ "weight": 35.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "dragon",
+   "chance": 25.0
+  },
+  {
+   "monster": "necromancer",
+   "chance": 15.0
+  },
+  {
+   "monster": "lizard-templar",
+   "chance": 10.0
+  },
+  {
+   "monster": "smuggler",
+   "chance": 10.0
+  },
+  {
+   "monster": "goblin",
+   "chance": 9.0
+  },
+  {
+   "monster": "illusion",
+   "chance": 9.0
+  },
+  {
+   "monster": "necropharus",
+   "chance": 8.6
+  },
+  {
+   "monster": "cyclops",
+   "chance": 8.0
+  },
+  {
+   "monster": "mummy",
+   "chance": 8.0
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Al Dee",
+   "town": "Rookgaard",
+   "price": 30
+  },
+  {
+   "npc": "Blind Orc",
+   "town": "Rookgaard",
+   "price": 30
+  },
+  {
+   "npc": "Dixi",
+   "town": "Rookgaard",
+   "price": 30
+  },
+  {
+   "npc": "Lee'Delle",
+   "town": "Rookgaard",
+   "price": 30
+  },
+  {
+   "npc": "Norma",
+   "town": "Rookgaard",
+   "price": 30
+  },
+  {
+   "npc": "Obi",
+   "town": "Rookgaard",
+   "price": 30
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Al Dee",
+   "town": "Rookgaard",
+   "price": 10
+  },
+  {
+   "npc": "Brengus",
+   "town": "Port Hope",
+   "price": 10
+  },
+  {
+   "npc": "Dixi",
+   "town": "Rookgaard",
+   "price": 10
+  },
+  {
+   "npc": "Lee'Delle",
+   "town": "Rookgaard",
+   "price": 10
+  },
+  {
+   "npc": "Memech",
+   "town": "Ankrahmun",
+   "price": 10
+  },
+  {
+   "npc": "Norma",
+   "town": "Rookgaard",
+   "price": 10
+  },
+  {
+   "npc": "Obi",
+   "town": "Rookgaard",
+   "price": 10
+  },
+  {
+   "npc": "Romella",
+   "town": "Venore",
+   "price": 10
+  },
+  {
+   "npc": "Sam",
+   "town": "Thais",
+   "price": 10
+  },
+  {
+   "npc": "Shanar",
+   "town": "Ab'Dendriel",
+   "price": 10
+  },
+  {
+   "npc": "Turvy",
+   "town": "Thais",
+   "price": 10
+  },
+  {
+   "npc": "Willard",
+   "town": "Edron",
+   "price": 10
+  },
+  {
+   "npc": "Rowenna",
+   "town": "Carlin",
+   "price": 8
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 3
+  }
+ ],
+ "quests": [
+  {
+   "text": "Bring the lost notebook to Amber, 6 tiles east and 37 tiles north of Rookgaard, 1 floor underground."
+  }
+ ],
+ "spells": []
+}

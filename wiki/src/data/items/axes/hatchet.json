@@ -1,0 +1,73 @@
+{
+ "id": 2388,
+ "name": "hatchet",
+ "attack": 15,
+ "defense": 8,
+ "twoHanded": false,
+ "weight": 35.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "dwarf",
+   "chance": 25.0
+  },
+  {
+   "monster": "skeleton",
+   "chance": 25.0
+  },
+  {
+   "monster": "minotaur-guard",
+   "chance": 10.0
+  },
+  {
+   "monster": "the-horned-fox",
+   "chance": 9.0
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Blind Orc",
+   "town": "Rookgaard",
+   "price": 85
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Al Dee",
+   "town": "Rookgaard",
+   "price": 25
+  },
+  {
+   "npc": "Dixi",
+   "town": "Rookgaard",
+   "price": 25
+  },
+  {
+   "npc": "Lee'Delle",
+   "town": "Rookgaard",
+   "price": 25
+  },
+  {
+   "npc": "Norma",
+   "town": "Rookgaard",
+   "price": 25
+  },
+  {
+   "npc": "Obi",
+   "town": "Rookgaard",
+   "price": 25
+  },
+  {
+   "npc": "Timur",
+   "town": "Thais",
+   "price": 25
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 7
+  }
+ ],
+ "quests": [],
+ "spells": []
+}

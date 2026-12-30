@@ -1,0 +1,21 @@
+{
+ "id": 2424,
+ "name": "silver mace",
+ "description": "You feel an aura of protection.",
+ "attack": 40,
+ "defense": 30,
+ "twoHanded": false,
+ "weight": 67.0,
+ "absorbs": {},
+ "drops": [],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 270
+  }
+ ],
+ "quests": [],
+ "spells": []
+}

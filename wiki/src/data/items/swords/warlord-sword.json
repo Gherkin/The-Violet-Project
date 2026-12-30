@@ -1,0 +1,21 @@
+{
+ "id": 2408,
+ "name": "warlord sword",
+ "description": "Strong powers flow in this magic sword.",
+ "attack": 53,
+ "defense": 38,
+ "twoHanded": true,
+ "weight": 64.0,
+ "absorbs": {},
+ "drops": [],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 360
+  }
+ ],
+ "quests": [],
+ "spells": []
+}

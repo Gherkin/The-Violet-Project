@@ -1,0 +1,24 @@
+{
+ "id": 2427,
+ "name": "guardian halberd",
+ "attack": 46,
+ "defense": 15,
+ "twoHanded": true,
+ "weight": 110.0,
+ "absorbs": {},
+ "drops": [],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 120
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the chest 78 tiles east and 156 tiles north of Edron, 6 floors underground (33295, 31658, 13)."
+  }
+ ],
+ "spells": []
+}

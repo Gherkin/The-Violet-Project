@@ -1,0 +1,65 @@
+{
+ "id": 2483,
+ "name": "scale armor",
+ "armor": 9,
+ "weight": 105.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "dwarf-guard",
+   "chance": 10.0
+  },
+  {
+   "monster": "necromancer",
+   "chance": 10.0
+  },
+  {
+   "monster": "necropharus",
+   "chance": 8.5
+  },
+  {
+   "monster": "lizard-sentinel",
+   "chance": 8.0
+  },
+  {
+   "monster": "grorlam",
+   "chance": 5.0
+  },
+  {
+   "monster": "stone-golem",
+   "chance": 5.0
+  },
+  {
+   "monster": "ghoul",
+   "chance": 4.0
+  },
+  {
+   "monster": "minotaur-archer",
+   "chance": 1.0
+  },
+  {
+   "monster": "orc-rider",
+   "chance": 0.6
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Ulrik",
+   "town": "Thais",
+   "price": 260
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 75
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the chest 12 tiles west and 111 tiles north of Thais, 2 floors underground (32357, 32130, 9)."
+  }
+ ],
+ "spells": []
+}

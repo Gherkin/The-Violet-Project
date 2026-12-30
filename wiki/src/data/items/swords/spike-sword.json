@@ -1,0 +1,65 @@
+{
+ "id": 2383,
+ "name": "spike sword",
+ "attack": 24,
+ "defense": 21,
+ "twoHanded": false,
+ "weight": 50.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "vampire",
+   "chance": 1.0
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Nah'Bob",
+   "town": "Darashia",
+   "price": 8000,
+   "quest": "Blue Djinn quest"
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Nah'Bob",
+   "town": "Darashia",
+   "price": 1000,
+   "quest": "Blue Djinn quest"
+  },
+  {
+   "npc": "Willard",
+   "town": "Edron",
+   "price": 240
+  },
+  {
+   "npc": "Hardek",
+   "town": "Thais",
+   "price": 225
+  },
+  {
+   "npc": "Shanar",
+   "town": "Ab'Dendriel",
+   "price": 225
+  },
+  {
+   "npc": "Uzgod",
+   "town": "Kazordoon",
+   "price": 225
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 25
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the dead human 179 tiles west and 206 tiles south of Venore, 4 floors underground (32778, 32282, 11). You also get: book, dragon necklace, might ring, crystal key."
+  },
+  {
+   "text": "Use the pile of bones 81 tiles west and 160 tiles south of Kazordoon, 5 floors underground (32568, 32085, 12)."
+  }
+ ],
+ "spells": []
+}

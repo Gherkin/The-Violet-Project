@@ -1,0 +1,23 @@
+{
+ "id": 3970,
+ "name": "feather headdress",
+ "armor": 2,
+ "weight": 21.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "terror-bird",
+   "chance": 0.1
+  }
+ ],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "Brengus",
+   "town": "Port Hope",
+   "price": 850
+  }
+ ],
+ "quests": [],
+ "spells": []
+}

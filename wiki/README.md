@@ -49,7 +49,7 @@ The build on GitHub stops if a link is broken.
 ## Generated data
 
 `src/data/monsters/*.json` is written by `generate/monsters.py`, and
-`src/data/armors` (body armors, helmets and legs) by `generate/armors.py`. Do not edit them.
+`src/data/items` (armors and weapons) by `generate/items.py`. Do not edit them.
 After a change to monsters, items, NPC shops, raids or quest chests, run:
 
 ```sh
@@ -61,12 +61,12 @@ and commit the result. It needs Python 3, and `spawns.xml` and `map.otbm` in
 which tells whether the files are up to date.
 
 The server has no names for most quests. A name in `QUEST_NAMES` in
-`generate/armors.py` must come from the server files, not from another wiki.
+`generate/items.py` must come from the server files, not from another wiki.
 
 ## Pictures
 
 `public/img` holds a walking animation for each monster and an icon for each
-dropped item, body armor, helmet and legs. They are made from the files of a Tibia 8.00 client, which are not
+dropped item, armor and weapon. They are made from the files of a Tibia 8.00 client, which are not
 in this repository. After adding a monster, a drop or a new look, run
 `npm run generate` first, and then (needs Pillow):
 

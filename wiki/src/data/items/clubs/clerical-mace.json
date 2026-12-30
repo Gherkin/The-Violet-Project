@@ -1,0 +1,48 @@
+{
+ "id": 2423,
+ "name": "clerical mace",
+ "attack": 28,
+ "defense": 15,
+ "twoHanded": false,
+ "weight": 58.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "necropharus",
+   "chance": 5.7
+  },
+  {
+   "monster": "priestess",
+   "chance": 1.5
+  },
+  {
+   "monster": "dwarf-geomancer",
+   "chance": 1.0
+  },
+  {
+   "monster": "necromancer",
+   "chance": 1.0
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Willard",
+   "town": "Edron",
+   "price": 540
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Willard",
+   "town": "Edron",
+   "price": 170
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 30
+  }
+ ],
+ "quests": [],
+ "spells": []
+}

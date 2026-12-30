@@ -17,6 +17,18 @@ export default defineConfig({
 				{ label: 'Body armors', link: '/body-armors/' },
 				{ label: 'Helmets', link: '/helmets/' },
 				{ label: 'Legs', link: '/legs/' },
+				{
+					label: 'Weapons',
+					items: [
+						{ label: 'All weapons', link: '/weapons/' },
+						{ label: 'Swords', link: '/swords/' },
+						{ label: 'Axes', link: '/axes/' },
+						{ label: 'Clubs', link: '/clubs/' },
+						{ label: 'Wands', link: '/wands/' },
+						{ label: 'Rods', link: '/rods/' },
+						{ label: 'Distance weapons', link: '/distance-weapons/' },
+					],
+				},
 				{ label: 'Guides', items: [{ autogenerate: { directory: 'guides' } }] },
 			],
 		}),

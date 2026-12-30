@@ -1,0 +1,19 @@
+{
+ "id": 2447,
+ "name": "twin axe",
+ "attack": 45,
+ "defense": 24,
+ "twoHanded": true,
+ "weight": 64.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "rahemos",
+   "chance": 0.1
+  }
+ ],
+ "sellers": [],
+ "buyers": [],
+ "quests": [],
+ "spells": []
+}

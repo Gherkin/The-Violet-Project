@@ -1,41 +1,39 @@
 ---
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
-import { armorsOf, armorUrl, kinds, oz, type Kind } from '../../lib/armors';
-import { cap, n } from '../../lib/monsters';
+import { columnsOf, explanation, itemsOf, itemUrl, kinds, type Kind } from '../../lib/items';
+import { cap } from '../../lib/monsters';
 import { itemPicture } from '../../lib/pictures';
 
 export const getStaticPaths = () => Object.keys(kinds).map((kind) => ({ params: { kind } }));
 
 const kind = Astro.params.kind as Kind;
-const columns = ['Name', 'Defence', 'Weight', 'Buy for', 'Sell for', 'Dropped by', 'Quests'];
+const columns = columnsOf(kind);
+const labels = columns.map((c) => c.label.toLowerCase());
 ---
-<StarlightPage frontmatter={{ title: kinds[kind], description: `${kinds[kind]}, with defence, weight, prices, drops and quests.`, tableOfContents: false }}>
+<StarlightPage frontmatter={{ title: kinds[kind], description: `${kinds[kind]}: ${labels.join(', ')}.`, tableOfContents: false }}>
 	<p><label>Filter by name: <input id="filter" type="search" autocomplete="off" /></label></p>
 	<table class="sortable">
 		<thead>
-			<tr><td></td>{columns.map((c) => <th aria-sort={c === 'Defence' ? 'descending' : 'none'}><button type="button">{c}</button></th>)}</tr>
+			<tr>
+				<td></td>
+				<th aria-sort="none"><button type="button">Name</button></th>
+				{columns.map((c, i) => <th aria-sort={i === 0 ? 'descending' : 'none'}><button type="button">{c.label}</button></th>)}
+			</tr>
 		</thead>
 		<tbody>
-			{armorsOf(kind).map(({ id, data: a }) => {
-				const buy = a.sellers[0]?.price;
-				const sell = a.buyers[0]?.price;
-				const monsters = new Set(a.drops.map((d) => d.monster)).size;
-				return (
-					<tr>
-						<td class="picture"><img class="sprite" {...itemPicture(a.id)} alt="" loading="lazy" /></td>
-						<td data-value={a.name}><a href={armorUrl(id)}>{cap(a.name)}</a></td>
-						<td data-value={a.armor}>{a.armor}</td>
-						<td data-value={a.weight}>{oz(a.weight)}</td>
-						<td data-value={buy ?? ''}>{buy !== undefined && `${n(buy)} gp`}</td>
-						<td data-value={sell ?? ''}>{sell !== undefined && `${n(sell)} gp`}</td>
-						<td data-value={monsters || ''}>{monsters > 0 && `${monsters} monster${monsters > 1 ? 's' : ''}`}</td>
-						<td data-value={a.quests.length || ''}>{a.quests.length > 0 && a.quests.length}</td>
-					</tr>
-				);
-			})}
+			{itemsOf(kind).map(({ id, data }) => (
+				<tr>
+					<td class="picture"><img class="sprite" {...itemPicture(data.id)} alt="" loading="lazy" /></td>
+					<td data-value={data.name}><a href={itemUrl(id)}>{cap(data.name)}</a></td>
+					{columns.map((c) => {
+						const value = c.value(data);
+						return <td data-value={value ?? ''}>{value === undefined ? '' : c.text ? c.text(data) : value}</td>;
+					})}
+				</tr>
+			))}
 		</tbody>
 	</table>
-	<p class="small">Defence is the "Arm" value in the game. The prices are the lowest price to buy and the highest price to sell, in all shops.</p>
+	<p class="small">{explanation(kind)} The prices are the lowest price to buy and the highest price to sell, in all shops.</p>
 </StarlightPage>
 
 <script>

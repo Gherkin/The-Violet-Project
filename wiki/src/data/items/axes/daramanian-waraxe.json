@@ -1,0 +1,19 @@
+{
+ "id": 2440,
+ "name": "daramanian waraxe",
+ "attack": 39,
+ "defense": 15,
+ "twoHanded": true,
+ "weight": 52.5,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "ancient-scarab",
+   "chance": 0.3
+  }
+ ],
+ "sellers": [],
+ "buyers": [],
+ "quests": [],
+ "spells": []
+}

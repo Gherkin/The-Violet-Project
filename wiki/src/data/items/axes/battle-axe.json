@@ -1,0 +1,99 @@
+{
+ "id": 2378,
+ "name": "battle axe",
+ "attack": 25,
+ "defense": 10,
+ "twoHanded": true,
+ "weight": 50.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "orc-berserker",
+   "chance": 6.0
+  },
+  {
+   "monster": "dwarf-soldier",
+   "chance": 2.5
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Habdel",
+   "town": "Darashia",
+   "price": 235
+  },
+  {
+   "npc": "Rowenna",
+   "town": "Carlin",
+   "price": 235
+  },
+  {
+   "npc": "Ulrik",
+   "town": "Thais",
+   "price": 235
+  },
+  {
+   "npc": "Uzgod",
+   "town": "Kazordoon",
+   "price": 235
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Brengus",
+   "town": "Port Hope",
+   "price": 80
+  },
+  {
+   "npc": "Memech",
+   "town": "Ankrahmun",
+   "price": 80
+  },
+  {
+   "npc": "Romella",
+   "town": "Venore",
+   "price": 80
+  },
+  {
+   "npc": "Sam",
+   "town": "Thais",
+   "price": 80
+  },
+  {
+   "npc": "Turvy",
+   "town": "Thais",
+   "price": 80
+  },
+  {
+   "npc": "Willard",
+   "town": "Edron",
+   "price": 80
+  },
+  {
+   "npc": "Habdel",
+   "town": "Darashia",
+   "price": 75
+  },
+  {
+   "npc": "Rowenna",
+   "town": "Carlin",
+   "price": 75
+  },
+  {
+   "npc": "Uzgod",
+   "town": "Kazordoon",
+   "price": 75
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 40
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the pile of bones 64 tiles west and 13 tiles south of Thais, 2 floors underground (32305, 32254, 9)."
+  }
+ ],
+ "spells": []
+}

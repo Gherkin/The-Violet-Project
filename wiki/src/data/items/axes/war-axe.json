@@ -1,0 +1,14 @@
+{
+ "id": 2454,
+ "name": "war axe",
+ "attack": 20,
+ "defense": 10,
+ "twoHanded": true,
+ "weight": 61.5,
+ "absorbs": {},
+ "drops": [],
+ "sellers": [],
+ "buyers": [],
+ "quests": [],
+ "spells": []
+}

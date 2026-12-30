@@ -1,0 +1,180 @@
+{
+ "id": 2384,
+ "name": "rapier",
+ "attack": 10,
+ "defense": 8,
+ "twoHanded": false,
+ "weight": 15.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "frost-troll",
+   "chance": 15.0
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Al Dee",
+   "town": "Rookgaard",
+   "price": 15
+  },
+  {
+   "npc": "Brengus",
+   "town": "Port Hope",
+   "price": 15
+  },
+  {
+   "npc": "Dixi",
+   "town": "Rookgaard",
+   "price": 15
+  },
+  {
+   "npc": "Habdel",
+   "town": "Darashia",
+   "price": 15
+  },
+  {
+   "npc": "Lee'Delle",
+   "town": "Rookgaard",
+   "price": 15
+  },
+  {
+   "npc": "Memech",
+   "town": "Ankrahmun",
+   "price": 15
+  },
+  {
+   "npc": "Norma",
+   "town": "Rookgaard",
+   "price": 15
+  },
+  {
+   "npc": "Obi",
+   "town": "Rookgaard",
+   "price": 15
+  },
+  {
+   "npc": "Romella",
+   "town": "Venore",
+   "price": 15
+  },
+  {
+   "npc": "Rowenna",
+   "town": "Carlin",
+   "price": 15
+  },
+  {
+   "npc": "Sam",
+   "town": "Thais",
+   "price": 15
+  },
+  {
+   "npc": "Shanar",
+   "town": "Ab'Dendriel",
+   "price": 15
+  },
+  {
+   "npc": "Turvy",
+   "town": "Thais",
+   "price": 15
+  },
+  {
+   "npc": "Uzgod",
+   "town": "Kazordoon",
+   "price": 15
+  },
+  {
+   "npc": "Willard",
+   "town": "Edron",
+   "price": 15
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Al Dee",
+   "town": "Rookgaard",
+   "price": 5
+  },
+  {
+   "npc": "Brengus",
+   "town": "Port Hope",
+   "price": 5
+  },
+  {
+   "npc": "Dixi",
+   "town": "Rookgaard",
+   "price": 5
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 5
+  },
+  {
+   "npc": "Lee'Delle",
+   "town": "Rookgaard",
+   "price": 5
+  },
+  {
+   "npc": "Memech",
+   "town": "Ankrahmun",
+   "price": 5
+  },
+  {
+   "npc": "Norma",
+   "town": "Rookgaard",
+   "price": 5
+  },
+  {
+   "npc": "Obi",
+   "town": "Rookgaard",
+   "price": 5
+  },
+  {
+   "npc": "Romella",
+   "town": "Venore",
+   "price": 5
+  },
+  {
+   "npc": "Sam",
+   "town": "Thais",
+   "price": 5
+  },
+  {
+   "npc": "Shanar",
+   "town": "Ab'Dendriel",
+   "price": 5
+  },
+  {
+   "npc": "Turvy",
+   "town": "Thais",
+   "price": 5
+  },
+  {
+   "npc": "Willard",
+   "town": "Edron",
+   "price": 5
+  },
+  {
+   "npc": "Habdel",
+   "town": "Darashia",
+   "price": 3
+  },
+  {
+   "npc": "Rowenna",
+   "town": "Carlin",
+   "price": 3
+  },
+  {
+   "npc": "Uzgod",
+   "town": "Kazordoon",
+   "price": 3
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the box 2 tiles east and 21 tiles north of Rookgaard, 2 floors underground (32099, 32198, 9)."
+  }
+ ],
+ "spells": []
+}
