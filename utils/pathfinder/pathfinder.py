@@ -33,6 +33,8 @@ MACHETE, FALSE_WALL = {2782, 3985, 1499}, {464, 466}
 AID_SANDHOLE, AID_PICKHOLE, AID_STONE, AID_BLOCK = 4002, 4003, 4004, 4005
 # Extra cost in seconds of a lever, a tile that only works sometimes, or a trip with an NPC: only if there is no other way.
 LAST_RESORT = 1200
+# Extra cost in seconds of stairs, holes, ladders and teleports, so that a route goes around a hill and not over it.
+FLOOR_CHANGE = 5
 DOWN, NORTH, SOUTH, EAST, WEST = 1, 2, 4, 8, 16
 FLOOR = {'down': DOWN, 'north': NORTH, 'south': SOUTH, 'east': EAST, 'west': WEST}
 
@@ -154,7 +156,7 @@ def load_extras(world):
                         for m in go: ways.append((k, at(m), 0, f'step on the magic tile ({name})'))
     sys.path.insert(0, str(HERE.parent / 'loot-value'))
     from loot_value import load_npcs
-    for name, _, (x, y, z), _, lines in load_npcs():
+    for name, _, (x, y, z), _, lines in sorted(load_npcs(), key=lambda npc: npc[0]):
         for m in {m for _, line in lines for m in re.findall(r'\bTeleport\((\d+),(\d+),(\d+)\)', line) if 'WRONG' not in line and 'HEHE' not in line}:
             ways.append((key(x, y, z), at(m), 0, f'travel with the NPC {name.title()}'))
     return dict(opens=opens, ways=ways)
@@ -324,7 +326,7 @@ class Router:
                 ok = (keys[j] == want) & self.walk[j]
                 rows.append(src[ok]); cols.append(j[ok]); cost.append((diagonal if dx and dy else straight)[j[ok]])
         e = np.array(list(self.special), np.int64).reshape(-1, 2)
-        rows.append(e[:, 0]); cols.append(e[:, 1]); cost.append(np.array([c for c, _ in self.special.values()]))
+        rows.append(e[:, 0]); cols.append(e[:, 1]); cost.append(np.array([c + FLOOR_CHANGE for c, _ in self.special.values()]))
         cost = np.maximum(np.concatenate(cost), .01)
         self.graph = csr_matrix((cost, (np.concatenate(rows), np.concatenate(cols))), shape=(n, n))
 
@@ -458,6 +460,7 @@ def main():
     penalty = sum(3600 for i in path[1:] if world['kind'][i] in (KEY, QDOOR) or
                   world['kind'][i] == LDOOR and world['notes'].get(int(r.keys[i]), 0) > a.level)
     penalty += LAST_RESORT * (sum(i in r.opened for i in path[1:]) + sum(r.special.get(e, (0,))[0] == LAST_RESORT for e in zip(path, path[1:])))
+    penalty += FLOOR_CHANGE * sum(e in r.special for e in zip(path, path[1:]))
     seconds = dist[goal] - penalty
     title = f"{index[path[0]]} to {a.to}: {len(path) - 1} steps, about {int(seconds // 60)}:{int(seconds % 60):02} min at level {a.level}"
     print(title)

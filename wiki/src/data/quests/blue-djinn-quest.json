@@ -1,18 +1,18 @@
 {
  "name": "Blue Djinn Quest",
- "town": "Darashia",
+ "town": "Ankrahmun",
  "npc": "Gabel",
  "text": "Learn the djinn greeting from Melchior and choose the side of the Marid at Umar. Do the missions of Bo'ques, Fa'hradin and Gabel, in this order. After this choice you cannot do the Green Djinn Quest.",
  "rewards": [],
  "other": "You can trade with Nah'bob and Haroun.",
  "dangers": [
   {
-   "monster": "hyaena",
-   "amount": 2,
+   "monster": "deer",
+   "amount": 5,
    "position": [
-    33176,
-    32535,
-    6
+    33140,
+    32657,
+    7
    ],
    "dangerous": false
   }
@@ -26,72 +26,30 @@
     1
    ],
    "text": "111 tiles west and 66 tiles south of Darashia, 6 floors up",
-   "from": "Darashia",
+   "from": "Ankrahmun",
    "steps": [
     {
-     "floor": 1,
-     "line": "33213,32454 33216,32454 33216,32451",
-     "walk": "3 tiles northeast",
-     "how": "Go down the stairs, ramp or hole"
-    },
-    {
-     "floor": 2,
-     "line": "33216,32452 33212,32452",
-     "walk": "4 tiles west",
-     "how": "Go down the stairs, ramp or hole"
-    },
-    {
-     "floor": 3,
-     "line": "33212,32453 33215,32453",
-     "walk": "3 tiles east",
-     "how": "Go down the stairs, ramp or hole"
-    },
-    {
-     "floor": 4,
-     "line": "33215,32454 33212,32454 33212,32453",
-     "walk": "3 tiles west",
-     "how": "Go down the stairs, ramp or hole"
-    },
-    {
-     "floor": 5,
-     "line": "33212,32454 33215,32454 33215,32453",
-     "walk": "3 tiles east",
-     "how": "Go down the stairs, ramp or hole"
-    },
-    {
-     "floor": 6,
-     "line": "33215,32454 33212,32454 33212,32453",
-     "walk": "3 tiles west",
-     "how": "Go down the stairs, ramp or hole"
+     "floor": 8,
+     "line": "33195,32853 33195,32850",
+     "walk": "3 tiles north",
+     "how": "Go up the stairs, ramp or hole"
     },
     {
      "floor": 7,
-     "line": "33212,32454 33213,32454 33213,32450 33212,32450 33212,32449 33210,32449 33210,32477 33201,32477 33201,32478 33196,32478 33196,32487 33195,32487 33195,32521 33194,32521 33194,32522 33192,32522 33192,32523 33185,32523 33185,32525 33183,32525 33183,32526 33178,32526 33178,32527 33177,32527 33177,32528 33176,32528 33176,32529",
-     "walk": "67 tiles south, then 19 tiles southwest",
+     "line": "33195,32849 33196,32849 33196,32858 33185,32858 33185,32848 33182,32848 33182,32829 33175,32829 33175,32806 33174,32806 33174,32805 33160,32805 33160,32785 33159,32785 33159,32782 33152,32782 33152,32766",
+     "walk": "10 tiles southwest, then 92 tiles north",
      "how": "Go up the stairs, ramp or hole"
     },
     {
      "floor": 6,
-     "line": "33176,32530 33176,32545 33174,32545 33174,32548 33173,32548 33173,32549 33172,32549 33172,32551 33171,32551 33171,32552",
-     "walk": "22 tiles south",
-     "how": "Go up the stairs, ramp or hole"
-    },
-    {
-     "floor": 5,
-     "line": "33171,32553 33171,32558 33174,32558",
-     "walk": "5 tiles southeast",
-     "how": "Go down the stairs, ramp or hole"
-    },
-    {
-     "floor": 6,
-     "line": "33175,32558 33176,32558 33177,32557",
-     "walk": "2 tiles northeast",
+     "line": "33152,32765 33152,32762",
+     "walk": "3 tiles north",
      "how": "Go down the stairs, ramp or hole"
     },
     {
      "floor": 7,
-     "line": "33178,32557 33179,32557 33179,32570 33135,32570 33135,32572 33132,32572 33132,32577 33120,32577",
-     "walk": "13 tiles south, then 59 tiles west",
+     "line": "33152,32761 33152,32760 33141,32760 33141,32659 33140,32659 33140,32655 33139,32655 33139,32654 33136,32654 33136,32652 33135,32652 33135,32651 33133,32651 33133,32650 33132,32650 33132,32648 33130,32648 33130,32647 33126,32647 33126,32629 33125,32629 33125,32607 33123,32607 33123,32597 33122,32597 33122,32595 33121,32595 33121,32589 33120,32589 33120,32577",
+     "walk": "184 tiles north",
      "how": "Go up the stairs, ramp or hole"
     },
     {

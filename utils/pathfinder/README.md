@@ -1,6 +1,6 @@
 # Pathfinder
 
-Finds the fastest walking route to a place, and draws it on minimaps. It reads
+Finds a fast walking route to a place, with a small detour if that saves stairs (`FLOOR_CHANGE`), and draws it on minimaps. It reads
 the map, item and script files in `gameserver/data`. It needs Python 3.11 or
 newer, with NumPy and SciPy, and Pillow for the images.
 

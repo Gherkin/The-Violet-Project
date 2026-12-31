@@ -50,219 +50,20 @@
    "steps": [
     {
      "floor": 8,
-     "line": "33195,32853 33195,32855 33190,32855 33190,32847 33191,32847 33191,32846 33192,32846 33192,32845",
-     "walk": "8 tiles north",
-     "how": "Teleport",
-     "far": true
-    },
-    {
-     "floor": 4,
-     "line": "33195,32852 33194,32852 33194,32849",
-     "walk": "3 tiles north",
-     "how": "Go down the stairs, ramp or hole"
-    },
-    {
-     "floor": 5,
-     "line": "33194,32848 33194,32847",
-     "walk": "1 tile north",
-     "how": "Go down the stairs, ramp or hole"
-    },
-    {
-     "floor": 6,
-     "line": "33194,32846 33194,32845",
-     "walk": "1 tile north",
-     "how": "Go down the stairs, ramp or hole"
-    },
-    {
-     "floor": 7,
-     "line": "33194,32844 33194,32839",
-     "walk": "5 tiles north",
-     "how": "Go up the stairs, ramp or hole"
-    },
-    {
-     "floor": 6,
-     "line": "33194,32838 33193,32838 33193,32837",
-     "walk": "1 tile northwest",
-     "how": "Go up the stairs, ramp or hole"
-    },
-    {
-     "floor": 5,
-     "line": "33193,32836 33193,32835",
-     "walk": "1 tile north",
-     "how": "Go up the stairs, ramp or hole"
-    },
-    {
-     "floor": 4,
-     "line": "33193,32834 33193,32833",
-     "walk": "1 tile north",
-     "how": "Go up the stairs, ramp or hole"
-    },
-    {
-     "floor": 3,
-     "line": "33194,32832 33194,32829",
-     "walk": "3 tiles north",
-     "how": "Go down the stairs, ramp or hole"
-    },
-    {
-     "floor": 4,
-     "line": "33194,32828 33194,32827",
-     "walk": "1 tile north",
-     "how": "Go down the stairs, ramp or hole"
-    },
-    {
-     "floor": 5,
-     "line": "33194,32826 33194,32825",
-     "walk": "1 tile north",
-     "how": "Go down the stairs, ramp or hole"
-    },
-    {
-     "floor": 6,
-     "line": "33194,32824 33194,32823",
-     "walk": "1 tile north",
-     "how": "Go down the stairs, ramp or hole"
-    },
-    {
-     "floor": 7,
-     "line": "33194,32822 33194,32817",
-     "walk": "5 tiles north",
-     "how": "Go up the stairs, ramp or hole"
-    },
-    {
-     "floor": 6,
-     "line": "33194,32816 33194,32815",
-     "walk": "1 tile north",
-     "how": "Go up the stairs, ramp or hole"
-    },
-    {
-     "floor": 5,
-     "line": "33193,32814 33192,32814 33192,32813",
-     "walk": "1 tile northwest",
-     "how": "Go up the stairs, ramp or hole"
-    },
-    {
-     "floor": 4,
-     "line": "33191,32812 33190,32812 33190,32811",
-     "walk": "1 tile northwest",
-     "how": "Go up the stairs, ramp or hole"
-    },
-    {
-     "floor": 3,
-     "line": "33189,32810 33188,32810 33188,32809 33187,32808",
-     "walk": "2 tiles northwest",
-     "how": "Go down the stairs, ramp or hole"
-    },
-    {
-     "floor": 4,
-     "line": "33186,32807 33185,32806",
-     "walk": "1 tile northwest",
-     "how": "Go down the stairs, ramp or hole"
-    },
-    {
-     "floor": 5,
-     "line": "33184,32805 33183,32804",
-     "walk": "1 tile northwest",
-     "how": "Go down the stairs, ramp or hole"
-    },
-    {
-     "floor": 6,
-     "line": "33182,32803 33181,32802",
-     "walk": "1 tile northwest",
-     "how": "Go down the stairs, ramp or hole"
-    },
-    {
-     "floor": 7,
-     "line": "33180,32801 33177,32801 33177,32800",
-     "walk": "3 tiles west",
-     "how": "Go up the stairs, ramp or hole"
-    },
-    {
-     "floor": 6,
-     "line": "33176,32799 33175,32799 33175,32798",
-     "walk": "1 tile northwest",
-     "how": "Go up the stairs, ramp or hole"
-    },
-    {
-     "floor": 5,
-     "line": "33174,32797 33173,32797 33173,32796",
-     "walk": "1 tile northwest",
-     "how": "Go up the stairs, ramp or hole"
-    },
-    {
-     "floor": 4,
-     "line": "33172,32795 33172,32791",
-     "walk": "4 tiles north",
-     "how": "Go down the stairs, ramp or hole"
-    },
-    {
-     "floor": 5,
-     "line": "33172,32790 33172,32789",
-     "walk": "1 tile north",
-     "how": "Go down the stairs, ramp or hole"
-    },
-    {
-     "floor": 6,
-     "line": "33172,32788 33172,32787",
-     "walk": "1 tile north",
-     "how": "Go down the stairs, ramp or hole"
-    },
-    {
-     "floor": 7,
-     "line": "33172,32786 33172,32783",
+     "line": "33195,32853 33195,32850",
      "walk": "3 tiles north",
      "how": "Go up the stairs, ramp or hole"
     },
     {
-     "floor": 6,
-     "line": "33172,32782 33172,32781",
-     "walk": "1 tile north",
-     "how": "Go up the stairs, ramp or hole"
-    },
-    {
-     "floor": 5,
-     "line": "33172,32780 33170,32780",
-     "walk": "2 tiles west",
-     "how": "Go down the stairs, ramp or hole"
-    },
-    {
-     "floor": 6,
-     "line": "33169,32780 33168,32780",
-     "walk": "1 tile west",
-     "how": "Go down the stairs, ramp or hole"
-    },
-    {
      "floor": 7,
-     "line": "33167,32780 33164,32780 33164,32779",
-     "walk": "3 tiles west",
+     "line": "33195,32849 33196,32849 33196,32858 33185,32858 33185,32848 33182,32848 33182,32829 33175,32829 33175,32806 33174,32806 33174,32805 33160,32805 33160,32785 33159,32785 33159,32782 33152,32782 33152,32766",
+     "walk": "10 tiles southwest, then 92 tiles north",
      "how": "Go up the stairs, ramp or hole"
     },
     {
      "floor": 6,
-     "line": "33163,32778 33162,32778 33162,32777",
-     "walk": "1 tile northwest",
-     "how": "Go up the stairs, ramp or hole"
-    },
-    {
-     "floor": 5,
-     "line": "33161,32776 33158,32776 33158,32773 33157,32772",
-     "walk": "4 tiles northwest",
-     "how": "Go down the stairs, ramp or hole"
-    },
-    {
-     "floor": 6,
-     "line": "33156,32771 33155,32770",
-     "walk": "1 tile northwest",
-     "how": "Go down the stairs, ramp or hole"
-    },
-    {
-     "floor": 7,
-     "line": "33154,32769 33154,32766",
+     "line": "33152,32765 33152,32762",
      "walk": "3 tiles north",
-     "how": "Go up the stairs, ramp or hole"
-    },
-    {
-     "floor": 6,
-     "line": "33154,32765 33152,32765 33152,32762",
-     "walk": "3 tiles northwest",
      "how": "Go down the stairs, ramp or hole"
     },
     {
@@ -279,13 +80,13 @@
     },
     {
      "floor": 5,
-     "line": "33091,32648 33083,32648 33083,32647 33079,32647 33079,32640",
-     "walk": "12 tiles northwest",
+     "line": "33091,32648 33083,32648 33083,32647 33078,32647 33078,32646 33077,32646 33077,32640",
+     "walk": "14 tiles northwest",
      "how": "Go down the stairs, ramp or hole"
     },
     {
      "floor": 6,
-     "line": "33079,32639 33075,32639 33075,32638 33074,32638 33074,32637 33073,32637 33073,32636 33072,32636 33072,32634 33071,32634 33071,32630 33069,32630 33069,32628 33068,32628 33068,32626 33064,32626 33064,32625 33063,32625 33063,32624 33062,32624 33062,32622 33061,32622 33061,32620 33060,32620 33060,32619 33056,32619 33056,32620 33055,32620 33055,32621 33054,32621 33054,32623 33049,32623 33049,32624 33048,32624 33048,32625 33047,32625 33047,32632 33049,32632",
+     "line": "33077,32639 33075,32639 33075,32638 33074,32638 33074,32637 33073,32637 33073,32636 33072,32636 33072,32634 33071,32634 33071,32630 33069,32630 33069,32628 33068,32628 33068,32626 33064,32626 33064,32625 33063,32625 33063,32624 33062,32624 33062,32622 33061,32622 33061,32620 33060,32620 33060,32619 33056,32619 33056,32620 33055,32620 33055,32621 33054,32621 33054,32623 33049,32623 33049,32624 33048,32624 33048,32625 33047,32625 33047,32632 33049,32632",
      "walk": "20 tiles northwest, then 13 tiles southwest",
      "how": "Go up the stairs, ramp or hole",
      "needs": [

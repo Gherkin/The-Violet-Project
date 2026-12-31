@@ -26,11 +26,11 @@
   },
   {
    "monster": "minotaur-mage",
-   "amount": 5,
+   "amount": 2,
    "position": [
-    33308,
-    32279,
-    11
+    33311,
+    32284,
+    10
    ],
    "dangerous": true
   },
@@ -213,15 +213,6 @@
      "line": "33308,32279 33314,32279 33314,32277",
      "walk": "6 tiles east",
      "dangers": [
-      {
-       "monster": "minotaur-mage",
-       "amount": 5,
-       "position": [
-        33308,
-        32279,
-        11
-       ]
-      },
       {
        "monster": "mummy",
        "amount": 1,

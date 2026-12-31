@@ -307,9 +307,10 @@ def npc_quests(items, npcs):
 
 def key_sources(chests, npcs):
     """key number -> a text"""
-    out = {}
-    for name, (_, lines) in npcs.items():
-        for number in re.findall(r'\bData=(\d{4})\b', lines): out.setdefault(int(number), f'the NPC {name.title()}')
+    sellers = {}
+    for name, (_, lines) in sorted(npcs.items()):
+        for number in set(re.findall(r'\bData=(\d{4})\b', lines)): sellers.setdefault(int(number), []).append(name.title())
+    out = {number: f"the NPC {' or '.join(names)}" for number, names in sellers.items()}
     for q in chests.values():
         for r in q['chests']:
             if 'key' in r: out[r['key']] = f"a chest of the {q['name']}" if q['name'] else 'a chest'

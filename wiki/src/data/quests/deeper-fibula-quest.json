@@ -176,7 +176,7 @@
      "how": "Go down the stairs, ramp or hole",
      "needs": [
       {
-       "text": "Locked door: you need key 3940, from the NPC Dermot",
+       "text": "Locked door: you need key 3940, from the NPC Dermot or Simon The Beggar",
        "position": [
         32190,
         32432,
@@ -347,7 +347,7 @@
      "how": "Go down the stairs, ramp or hole",
      "needs": [
       {
-       "text": "Locked door: you need key 3940, from the NPC Dermot",
+       "text": "Locked door: you need key 3940, from the NPC Dermot or Simon The Beggar",
        "position": [
         32190,
         32432,

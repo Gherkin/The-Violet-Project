@@ -104,16 +104,6 @@
    "dangerous": true
   },
   {
-   "monster": "wolf",
-   "amount": 3,
-   "position": [
-    32002,
-    32212,
-    8
-   ],
-   "dangerous": false
-  },
-  {
    "monster": "spider",
    "amount": 4,
    "position": [
