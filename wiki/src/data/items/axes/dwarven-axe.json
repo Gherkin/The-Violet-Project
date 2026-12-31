@@ -11,9 +11,11 @@
  "buyers": [],
  "quests": [
   {
+   "name": "Circle Room Quest",
    "text": "Use the box 152 tiles west and 67 tiles south of Kazordoon, 7 floors underground (32497, 31992, 14)."
   },
   {
+   "name": "Griffin Shield Quest",
    "text": "Use the pile of bones 143 tiles east and 58 tiles north of Carlin, 8 floors underground (32503, 31724, 15)."
   }
  ],

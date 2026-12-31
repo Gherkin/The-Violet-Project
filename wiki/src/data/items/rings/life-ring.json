@@ -36,7 +36,7 @@
    "npc": "Yaman",
    "town": "Darashia",
    "price": 900,
-   "quest": "Green Djinn quest"
+   "quest": "Green Djinn Quest"
   }
  ],
  "buyers": [
@@ -44,14 +44,16 @@
    "npc": "Yaman",
    "town": "Darashia",
    "price": 50,
-   "quest": "Green Djinn quest"
+   "quest": "Green Djinn Quest"
   }
  ],
  "quests": [
   {
+   "name": "Life Ring Quest",
    "text": "Use the box 74 tiles east and 3 tiles north of Thais, 4 floors underground (32443, 32238, 11). You also get: dragon necklace."
   },
   {
+   "name": "Behemoth Quest",
    "text": "Use the chest 77 tiles east and 156 tiles north of Edron, 6 floors underground (33294, 31658, 13). You also get: platinum amulet, crystal ring, 3× small diamond, 4× small sapphire."
   },
   {

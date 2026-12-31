@@ -1,0 +1,258 @@
+{
+ "name": "Emperor's Cookies Quest",
+ "town": "Kazordoon",
+ "chests": [
+  {
+   "id": 2687,
+   "name": "cookie",
+   "amount": 27
+  },
+  {
+   "id": 2089,
+   "name": "copper key",
+   "amount": 1,
+   "key": 3801
+  },
+  {
+   "id": 2089,
+   "name": "copper key",
+   "amount": 1,
+   "key": 3800
+  },
+  {
+   "id": 2089,
+   "name": "copper key",
+   "amount": 1,
+   "key": 3802
+  }
+ ],
+ "dangers": [],
+ "places": [
+  {
+   "title": "Cookie, copper key 3801",
+   "position": [
+    32648,
+    31905,
+    3
+   ],
+   "text": "1 tile west and 20 tiles north of Kazordoon, 4 floors up",
+   "from": "Kazordoon",
+   "steps": [
+    {
+     "floor": 11,
+     "line": "32649,31925 32613,31925",
+     "walk": "36 tiles west",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 10,
+     "line": "32613,31924 32605,31924 32605,31920",
+     "walk": "8 tiles northwest",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 9,
+     "line": "32605,31919 32606,31919 32606,31921 32613,31921",
+     "walk": "8 tiles east",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 8,
+     "line": "32613,31920 32612,31920 32612,31923 32605,31923 32605,31925 32603,31925",
+     "walk": "10 tiles southwest",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "32603,31924 32602,31924 32602,31923",
+     "walk": "1 tile northwest",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "32602,31922 32603,31922 32603,31925 32607,31925",
+     "walk": "5 tiles southeast",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 5,
+     "line": "32607,31924 32608,31924 32608,31926 32610,31926 32610,31929 32618,31929 32618,31927",
+     "walk": "11 tiles east",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 4,
+     "line": "32618,31926 32617,31926 32617,31931 32591,31931 32591,31950 32589,31950",
+     "walk": "27 tiles west, then 19 tiles south",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 3,
+     "line": "32589,31949 32599,31949 32599,31923 32625,31923 32625,31912 32635,31912 32635,31911 32645,31911 32645,31905 32648,31905",
+     "walk": "10 tiles east, then 26 tiles north, then 26 tiles east, then 23 tiles northeast",
+     "needs": [
+      {
+       "text": "Locked door: you need key 3800, from a chest of the Emperor's Cookies Quest",
+       "position": [
+        32645,
+        31906,
+        3
+       ]
+      },
+      {
+       "text": "Push an object away",
+       "position": [
+        32648,
+        31905,
+        3
+       ]
+      }
+     ]
+    }
+   ],
+   "tools": []
+  },
+  {
+   "title": "Copper key 3800",
+   "position": [
+    32605,
+    31908,
+    3
+   ],
+   "text": "44 tiles west and 17 tiles north of Kazordoon, 4 floors up",
+   "from": "Kazordoon",
+   "steps": [
+    {
+     "floor": 11,
+     "line": "32649,31925 32613,31925",
+     "walk": "36 tiles west",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 10,
+     "line": "32613,31924 32605,31924 32605,31920",
+     "walk": "8 tiles northwest",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 9,
+     "line": "32605,31919 32606,31919 32606,31921 32613,31921",
+     "walk": "8 tiles east",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 8,
+     "line": "32613,31920 32612,31920 32612,31923 32605,31923 32605,31925 32603,31925",
+     "walk": "10 tiles southwest",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "32603,31924 32602,31924 32602,31923",
+     "walk": "1 tile northwest",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "32602,31922 32603,31922 32603,31925 32607,31925",
+     "walk": "5 tiles southeast",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 5,
+     "line": "32607,31924 32608,31924 32608,31926 32610,31926 32610,31929 32618,31929 32618,31927",
+     "walk": "11 tiles east",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 4,
+     "line": "32618,31926 32617,31926 32617,31931 32591,31931 32591,31950 32589,31950",
+     "walk": "27 tiles west, then 19 tiles south",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 3,
+     "line": "32589,31949 32599,31949 32599,31923 32625,31923 32625,31912 32635,31912 32635,31911 32638,31911 32638,31908 32637,31907 32605,31907 32605,31908",
+     "walk": "26 tiles north, then 39 tiles east, then 33 tiles west",
+     "needs": [
+      {
+       "text": "Push an object away",
+       "position": [
+        32637,
+        31907,
+        3
+       ]
+      }
+     ]
+    }
+   ],
+   "tools": []
+  },
+  {
+   "title": "Copper key 3802",
+   "position": [
+    32599,
+    31923,
+    6
+   ],
+   "text": "50 tiles west and 2 tiles north of Kazordoon, 1 floor up",
+   "from": "Kazordoon",
+   "steps": [
+    {
+     "floor": 11,
+     "line": "32649,31925 32613,31925",
+     "walk": "36 tiles west",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 10,
+     "line": "32613,31924 32605,31924 32605,31920",
+     "walk": "8 tiles northwest",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 9,
+     "line": "32605,31919 32606,31919 32606,31921 32613,31921",
+     "walk": "8 tiles east",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 8,
+     "line": "32613,31920 32612,31920 32612,31923 32605,31923 32605,31925 32603,31925",
+     "walk": "10 tiles southwest",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "32603,31924 32602,31924 32602,31923",
+     "walk": "1 tile northwest",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "32602,31922 32601,31922 32601,31926 32599,31926 32599,31923",
+     "walk": "3 tiles west",
+     "needs": [
+      {
+       "text": "Locked door: you need key 3801, from a chest of the Emperor's Cookies Quest",
+       "position": [
+        32600,
+        31926,
+        6
+       ]
+      },
+      {
+       "text": "Push an object away",
+       "position": [
+        32599,
+        31923,
+        6
+       ]
+      }
+     ]
+    }
+   ],
+   "tools": []
+  }
+ ]
+}

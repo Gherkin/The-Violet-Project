@@ -1,0 +1,15 @@
+---
+// The rewards of a quest, with links to the items that have a page.
+import { itemUrl, pageOfItem } from '../lib/items';
+import { n } from '../lib/monsters';
+import { allRunes, runeUrl } from '../lib/spells';
+
+type Reward = { id: number; name: string; amount: number; key?: number };
+const runes = new Map(allRunes.map((s) => [s.data.rune!.id, runeUrl(s.id)]));
+const { rewards, note } = Astro.props as { rewards: Reward[]; note?: string };
+---
+{rewards.map((r, i) => {
+	const page = pageOfItem.get(r.id);
+	const url = page ? itemUrl(page) : runes.get(r.id);
+	return <>{i > 0 && ', '}{r.amount > 1 && `${n(r.amount)}× `}{url ? <a href={url}>{r.name}</a> : r.name}{r.key && ` (key ${r.key})`}</>;
+})}{rewards.length > 0 && note && '. '}{note}

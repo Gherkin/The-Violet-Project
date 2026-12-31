@@ -22,7 +22,7 @@
    "npc": "Haroun",
    "town": "Darashia",
    "price": 500,
-   "quest": "Blue Djinn quest"
+   "quest": "Blue Djinn Quest"
   }
  ],
  "buyers": [
@@ -30,11 +30,12 @@
    "npc": "Haroun",
    "town": "Darashia",
    "price": 100,
-   "quest": "Blue Djinn quest"
+   "quest": "Blue Djinn Quest"
   }
  ],
  "quests": [
   {
+   "name": "Orc Shaman Quest",
    "text": "Use the box 132 tiles east and 46 tiles north of Venore, 2 floors underground (33089, 32030, 9). You also get: magic light wand, blank rune."
   }
  ],

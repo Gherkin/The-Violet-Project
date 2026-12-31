@@ -16,11 +16,12 @@
    "npc": "Nah'Bob",
    "town": "Darashia",
    "price": 6000,
-   "quest": "Blue Djinn quest"
+   "quest": "Blue Djinn Quest"
   }
  ],
  "quests": [
   {
+   "name": "Crusader Helmet Quest",
    "text": "Use the pile of bones 67 tiles east and 161 tiles south of Carlin, 7 floors underground (32427, 31943, 14)."
   }
  ],

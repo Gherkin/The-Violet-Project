@@ -31,7 +31,7 @@
    "npc": "Nah'Bob",
    "town": "Darashia",
    "price": 4000,
-   "quest": "Blue Djinn quest"
+   "quest": "Blue Djinn Quest"
   },
   {
    "npc": "Hardek",
@@ -56,6 +56,7 @@
  ],
  "quests": [
   {
+   "name": "Orc Fortress Quest",
    "text": "Use the box 232 tiles west and 87 tiles north of Edron, 2 floors underground (32985, 31727, 9)."
   }
  ],

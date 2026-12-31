@@ -55,6 +55,7 @@
  ],
  "quests": [
   {
+   "name": "Throwing Star Quest",
    "text": "Use the box 153 tiles east and 130 tiles north of Thais, 8 floors underground (32522, 32111, 15). You get 10."
   }
  ],

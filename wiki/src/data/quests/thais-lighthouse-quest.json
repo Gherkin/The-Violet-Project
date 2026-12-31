@@ -1,0 +1,91 @@
+{
+ "name": "Thais Lighthouse Quest",
+ "town": "Thais",
+ "chests": [
+  {
+   "id": 2521,
+   "name": "dark shield",
+   "amount": 1
+  },
+  {
+   "id": 2417,
+   "name": "battle hammer",
+   "amount": 1
+  }
+ ],
+ "dangers": [
+  {
+   "monster": "cyclops",
+   "amount": 2,
+   "position": [
+    32226,
+    32274,
+    10
+   ],
+   "dangerous": true
+  }
+ ],
+ "places": [
+  {
+   "title": "Dark shield, battle hammer",
+   "position": [
+    32226,
+    32265,
+    10
+   ],
+   "text": "143 tiles west and 24 tiles south of Thais, 3 floors underground",
+   "from": "Thais",
+   "steps": [
+    {
+     "floor": 7,
+     "line": "32369,32241 32367,32241 32367,32229 32362,32229 32362,32237 32356,32237 32356,32246 32355,32246 32355,32250 32336,32250 32336,32249 32315,32249 32315,32251 32303,32251 32303,32258 32289,32258 32289,32264 32285,32264 32285,32266 32283,32266 32283,32267 32271,32267 32271,32268 32263,32268 32263,32273 32261,32273 32261,32275 32260,32275 32260,32276 32259,32276 32259,32277 32258,32277 32258,32286 32243,32286 32243,32284 32242,32284 32242,32283 32235,32283 32235,32282 32227,32282 32227,32278 32224,32278 32224,32275",
+     "walk": "145 tiles west",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 8,
+     "line": "32224,32275 32224,32276 32225,32276",
+     "walk": "1 tile southeast",
+     "how": "Use a lever or switch, then go down the stairs, ramp or hole (lighthouse entrance lever)"
+    },
+    {
+     "floor": 9,
+     "line": "32225,32276 32233,32276",
+     "walk": "8 tiles east",
+     "how": "Step on the magic tile (lighthouse portal)",
+     "far": true
+    },
+    {
+     "floor": 10,
+     "line": "32225,32275 32226,32275 32226,32265",
+     "walk": "10 tiles north",
+     "needs": [
+      {
+       "text": "Push an object away",
+       "position": [
+        32226,
+        32265,
+        10
+       ]
+      }
+     ],
+     "dangers": [
+      {
+       "monster": "cyclops",
+       "amount": 2,
+       "position": [
+        32226,
+        32274,
+        10
+       ]
+      }
+     ],
+     "dangerous": [
+      "32226,32274 32226,32265"
+     ]
+    }
+   ],
+   "tools": []
+  }
+ ]
+}

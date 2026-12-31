@@ -26,7 +26,7 @@
    "npc": "Haroun",
    "town": "Darashia",
    "price": 100,
-   "quest": "Blue Djinn quest"
+   "quest": "Blue Djinn Quest"
   }
  ],
  "buyers": [
@@ -34,11 +34,12 @@
    "npc": "Haroun",
    "town": "Darashia",
    "price": 50,
-   "quest": "Blue Djinn quest"
+   "quest": "Blue Djinn Quest"
   }
  ],
  "quests": [
   {
+   "name": "Power Ring Quest",
    "text": "Use the box 131 tiles west and 142 tiles south of Ab'Dendriel, 2 floors underground (32601, 31776, 9)."
   }
  ],

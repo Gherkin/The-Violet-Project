@@ -24,7 +24,7 @@
    "npc": "Alesar",
    "town": "Darashia",
    "price": 5000,
-   "quest": "Green Djinn quest"
+   "quest": "Green Djinn Quest"
   },
   {
    "npc": "Hardek",
@@ -49,6 +49,7 @@
  ],
  "quests": [
   {
+   "name": "Deeper Fibula Quest",
    "text": "Use the pile of bones 130 tiles west and 237 tiles south of Thais, 3 floors underground (32239, 32478, 10)."
   }
  ],

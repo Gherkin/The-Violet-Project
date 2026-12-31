@@ -23,7 +23,7 @@
    "npc": "Alesar",
    "town": "Darashia",
    "price": 1000,
-   "quest": "Green Djinn quest"
+   "quest": "Green Djinn Quest"
   }
  ],
  "buyers": [
@@ -31,7 +31,7 @@
    "npc": "Alesar",
    "town": "Darashia",
    "price": 250,
-   "quest": "Green Djinn quest"
+   "quest": "Green Djinn Quest"
   },
   {
    "npc": "H.L.",
@@ -41,6 +41,7 @@
  ],
  "quests": [
   {
+   "name": "Alawar's Vault Quest",
    "text": "Use the chest 159 tiles west and 211 tiles north of Carlin, 3 floors underground (32201, 31571, 10). You also get: copper key, 33× gold coin, blank rune, 4× throwing knife."
   }
  ],

@@ -29,11 +29,12 @@
    "npc": "Nah'Bob",
    "town": "Darashia",
    "price": 10000,
-   "quest": "Blue Djinn quest"
+   "quest": "Blue Djinn Quest"
   }
  ],
  "quests": [
   {
+   "name": "Medusa Shield Quest",
    "text": "Use the stone coffin 164 tiles west and 55 tiles north of Darashia, 3 floors underground (33049, 32399, 10). You also get: medusa shield, skull staff."
   }
  ],

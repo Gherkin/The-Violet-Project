@@ -34,6 +34,7 @@
  ],
  "quests": [
   {
+   "name": "Combat Knife Quest",
    "text": "Use the box 5 tiles east and 16 tiles south of Rookgaard, 1 floor underground (32102, 32235, 8)."
   }
  ],

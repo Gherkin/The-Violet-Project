@@ -1,0 +1,295 @@
+{
+ "name": "Katana Quest",
+ "town": "Rookgaard",
+ "chests": [
+  {
+   "id": 2473,
+   "name": "viking helmet",
+   "amount": 1
+  },
+  {
+   "id": 2412,
+   "name": "katana",
+   "amount": 1
+  },
+  {
+   "id": 2088,
+   "name": "silver key",
+   "amount": 1,
+   "key": 4603
+  }
+ ],
+ "dangers": [
+  {
+   "monster": "rotworm",
+   "amount": 2,
+   "position": [
+    32173,
+    32139,
+    9
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "skeleton",
+   "amount": 2,
+   "position": [
+    32182,
+    32149,
+    11
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "poison-spider",
+   "amount": 1,
+   "position": [
+    32151,
+    32150,
+    8
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "bug",
+   "amount": 3,
+   "position": [
+    32110,
+    32158,
+    7
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "spider",
+   "amount": 4,
+   "position": [
+    32146,
+    32145,
+    7
+   ],
+   "dangerous": false
+  }
+ ],
+ "places": [
+  {
+   "title": "Viking helmet, katana",
+   "position": [
+    32175,
+    32145,
+    11
+   ],
+   "text": "78 tiles east and 74 tiles north of Rookgaard, 4 floors underground",
+   "from": "Rookgaard",
+   "steps": [
+    {
+     "floor": 7,
+     "line": "32097,32219 32096,32219 32096,32214 32095,32214 32095,32205 32091,32205 32091,32178",
+     "walk": "41 tiles north",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "32091,32177 32091,32168",
+     "walk": "9 tiles north",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "32091,32169 32094,32169 32094,32162 32103,32162 32103,32161 32107,32161 32107,32160 32109,32160 32109,32158 32111,32158 32111,32157 32113,32157 32113,32156 32122,32156 32122,32154 32129,32154 32129,32150 32138,32150 32139,32149 32140,32149 32140,32148 32141,32148 32141,32145 32146,32145 32146,32146 32150,32146 32150,32149",
+     "walk": "59 tiles east",
+     "how": "Open the hole with a shovel"
+    },
+    {
+     "floor": 8,
+     "line": "32151,32150 32149,32150 32149,32151 32143,32151 32143,32152 32141,32152 32141,32159 32142,32159 32142,32160 32146,32160 32146,32158",
+     "walk": "8 tiles southwest",
+     "how": "Go down the stairs, ramp or hole",
+     "dangers": [
+      {
+       "monster": "poison-spider",
+       "amount": 1,
+       "position": [
+        32151,
+        32150,
+        8
+       ]
+      }
+     ],
+     "dangerous": [
+      "32151,32150 32149,32150 32149,32151 32144,32151"
+     ]
+    },
+    {
+     "floor": 9,
+     "line": "32146,32158 32153,32158 32153,32157 32156,32157 32156,32154 32157,32154 32157,32153 32158,32153 32158,32152 32159,32152 32159,32151 32169,32151 32169,32149 32170,32149 32170,32147 32175,32147",
+     "walk": "29 tiles east",
+     "how": "Go down the stairs, ramp or hole",
+     "needs": [
+      {
+       "text": "Magic field",
+       "position": [
+        32161,
+        32151,
+        9
+       ]
+      }
+     ]
+    },
+    {
+     "floor": 10,
+     "line": "32175,32147 32175,32149 32181,32149 32181,32148 32182,32148",
+     "walk": "7 tiles east",
+     "how": "Go down the stairs, ramp or hole",
+     "needs": [
+      {
+       "text": "Locked door: you need key 4603, from a chest of the Katana Quest",
+       "position": [
+        32179,
+        32149,
+        10
+       ]
+      }
+     ],
+     "dangers": [
+      {
+       "monster": "skeleton",
+       "amount": 1,
+       "position": [
+        32175,
+        32147,
+        10
+       ]
+      }
+     ],
+     "dangerous": [
+      "32175,32147 32175,32149 32181,32149 32181,32148"
+     ]
+    },
+    {
+     "floor": 11,
+     "line": "32182,32149 32181,32149 32181,32148 32176,32148 32176,32146 32175,32146 32175,32145",
+     "walk": "7 tiles northwest",
+     "needs": [
+      {
+       "text": "Locked door",
+       "position": [
+        32177,
+        32148,
+        11
+       ]
+      }
+     ],
+     "dangers": [
+      {
+       "monster": "rotworm",
+       "amount": 1,
+       "position": [
+        32182,
+        32149,
+        11
+       ]
+      },
+      {
+       "monster": "skeleton",
+       "amount": 2,
+       "position": [
+        32182,
+        32149,
+        11
+       ]
+      }
+     ],
+     "dangerous": [
+      "32182,32149 32181,32149 32181,32148 32176,32148 32176,32146 32175,32146 32175,32145"
+     ]
+    }
+   ],
+   "tools": [
+    "shovel"
+   ]
+  },
+  {
+   "title": "Silver key 4603",
+   "position": [
+    32176,
+    32132,
+    9
+   ],
+   "text": "79 tiles east and 87 tiles north of Rookgaard, 2 floors underground",
+   "from": "Rookgaard",
+   "steps": [
+    {
+     "floor": 7,
+     "line": "32097,32219 32096,32219 32096,32214 32095,32214 32095,32205 32091,32205 32091,32178",
+     "walk": "41 tiles north",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "32091,32177 32091,32168",
+     "walk": "9 tiles north",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "32091,32169 32094,32169 32094,32162 32103,32162 32103,32161 32107,32161 32107,32160 32109,32160 32109,32158 32111,32158 32111,32157 32113,32157 32113,32156 32122,32156 32122,32154 32129,32154 32129,32150 32138,32150 32139,32149 32140,32149 32140,32148 32141,32148 32141,32145 32146,32145 32146,32146 32150,32146 32150,32149",
+     "walk": "59 tiles east",
+     "how": "Open the hole with a shovel"
+    },
+    {
+     "floor": 8,
+     "line": "32151,32150 32149,32150 32149,32151 32143,32151 32143,32152 32141,32152 32141,32159 32142,32159 32142,32160 32146,32160 32146,32158",
+     "walk": "8 tiles southwest",
+     "how": "Go down the stairs, ramp or hole",
+     "dangers": [
+      {
+       "monster": "poison-spider",
+       "amount": 1,
+       "position": [
+        32151,
+        32150,
+        8
+       ]
+      }
+     ],
+     "dangerous": [
+      "32151,32150 32149,32150 32149,32151 32144,32151"
+     ]
+    },
+    {
+     "floor": 9,
+     "line": "32146,32158 32153,32158 32153,32157 32156,32157 32156,32154 32157,32154 32157,32153 32158,32153 32158,32152 32159,32152 32159,32151 32169,32151 32169,32149 32170,32149 32170,32145 32171,32145 32171,32141 32172,32141 32172,32140 32173,32140 32173,32135 32174,32135 32174,32134 32176,32134 32176,32132",
+     "walk": "23 tiles east, then 19 tiles north",
+     "needs": [
+      {
+       "text": "Magic field",
+       "position": [
+        32161,
+        32151,
+        9
+       ]
+      }
+     ],
+     "dangers": [
+      {
+       "monster": "rotworm",
+       "amount": 2,
+       "position": [
+        32173,
+        32139,
+        9
+       ]
+      }
+     ],
+     "dangerous": [
+      "32173,32139 32173,32135 32174,32135 32174,32134 32176,32134 32176,32132"
+     ]
+    }
+   ],
+   "tools": [
+    "shovel"
+   ]
+  }
+ ]
+}

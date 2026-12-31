@@ -31,6 +31,7 @@
  ],
  "quests": [
   {
+   "name": "Behemoth Quest",
    "text": "Use the chest 81 tiles east and 156 tiles north of Edron, 6 floors underground (33298, 31658, 13)."
   }
  ],

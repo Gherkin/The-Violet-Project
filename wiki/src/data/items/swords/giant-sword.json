@@ -47,7 +47,7 @@
    "npc": "Alesar",
    "town": "Darashia",
    "price": 17000,
-   "quest": "Green Djinn quest"
+   "quest": "Green Djinn Quest"
   },
   {
    "npc": "H.L.",
@@ -57,6 +57,7 @@
  ],
  "quests": [
   {
+   "name": "Banshee Quest",
    "text": "Use the chest 134 tiles west and 128 tiles south of Carlin, 8 floors underground (32226, 31910, 15)."
   }
  ],

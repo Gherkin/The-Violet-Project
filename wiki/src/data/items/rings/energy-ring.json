@@ -58,7 +58,7 @@
    "npc": "Yaman",
    "town": "Darashia",
    "price": 2000,
-   "quest": "Green Djinn quest"
+   "quest": "Green Djinn Quest"
   }
  ],
  "buyers": [
@@ -66,14 +66,16 @@
    "npc": "Yaman",
    "town": "Darashia",
    "price": 100,
-   "quest": "Green Djinn quest"
+   "quest": "Green Djinn Quest"
   }
  ],
  "quests": [
   {
+   "name": "Draconia Quest",
    "text": "Use the chest 72 tiles east and 52 tiles north of Ab'Dendriel, 5 floors up (32804, 31582, 2). You also get: stone skin amulet."
   },
   {
+   "name": "Demona Ring Quest",
    "text": "Use the chest 155 tiles east and 186 tiles north of Carlin, 7 floors underground (32515, 31596, 14)."
   }
  ],

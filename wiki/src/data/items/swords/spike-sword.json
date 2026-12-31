@@ -17,7 +17,7 @@
    "npc": "Nah'Bob",
    "town": "Darashia",
    "price": 8000,
-   "quest": "Blue Djinn quest"
+   "quest": "Blue Djinn Quest"
   }
  ],
  "buyers": [
@@ -25,7 +25,7 @@
    "npc": "Nah'Bob",
    "town": "Darashia",
    "price": 1000,
-   "quest": "Blue Djinn quest"
+   "quest": "Blue Djinn Quest"
   },
   {
    "npc": "Willard",
@@ -55,9 +55,11 @@
  ],
  "quests": [
   {
+   "name": "Ornamented Shield Quest",
    "text": "Use the dead human 179 tiles west and 206 tiles south of Venore, 4 floors underground (32778, 32282, 11). You also get: book, dragon necklace, might ring, crystal key."
   },
   {
+   "name": "Spike Sword Quest",
    "text": "Use the pile of bones 81 tiles west and 160 tiles south of Kazordoon, 5 floors underground (32568, 32085, 12)."
   }
  ],

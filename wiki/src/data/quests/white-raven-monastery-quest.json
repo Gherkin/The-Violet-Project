@@ -1,0 +1,414 @@
+{
+ "name": "White Raven Monastery Quest",
+ "town": "Carlin",
+ "npc": "Costello",
+ "text": "Bring the monks diary to Costello.",
+ "rewards": [
+  {
+   "id": 2327,
+   "name": "blessed ankh",
+   "amount": 1
+  }
+ ],
+ "chests": [
+  {
+   "id": 2237,
+   "name": "dirty cape",
+   "amount": 1
+  },
+  {
+   "id": 2238,
+   "name": "worn leather boots",
+   "amount": 1
+  },
+  {
+   "id": 2325,
+   "name": "monks diary",
+   "amount": 1
+  },
+  {
+   "id": 2236,
+   "name": "torn book",
+   "amount": 1
+  },
+  {
+   "id": 2088,
+   "name": "silver key",
+   "amount": 1,
+   "key": 3350
+  },
+  {
+   "id": 1949,
+   "name": "scroll",
+   "amount": 1
+  },
+  {
+   "id": 2318,
+   "name": "family brooch",
+   "amount": 1
+  }
+ ],
+ "dangers": [
+  {
+   "monster": "demon-skeleton",
+   "amount": 4,
+   "position": [
+    32262,
+    31872,
+    11
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "slime",
+   "amount": 1,
+   "position": [
+    32215,
+    31855,
+    7
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "mummy",
+   "amount": 1,
+   "position": [
+    32262,
+    31868,
+    11
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "ghost",
+   "amount": 3,
+   "position": [
+    32262,
+    31870,
+    11
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "stalker",
+   "amount": 3,
+   "position": [
+    32262,
+    31870,
+    11
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "ghoul",
+   "amount": 6,
+   "position": [
+    32262,
+    31874,
+    11
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "skeleton",
+   "amount": 4,
+   "position": [
+    32221,
+    31862,
+    8
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "poison-spider",
+   "amount": 6,
+   "position": [
+    32223,
+    31860,
+    8
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "cave-rat",
+   "amount": 3,
+   "position": [
+    32215,
+    31797,
+    7
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "rat",
+   "amount": 2,
+   "position": [
+    32215,
+    31798,
+    7
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "dog",
+   "amount": 1,
+   "position": [
+    32185,
+    31952,
+    7
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "rabbit",
+   "amount": 4,
+   "position": [
+    32219,
+    31768,
+    8
+   ],
+   "dangerous": false
+  }
+ ],
+ "places": [
+  {
+   "title": "Costello",
+   "position": [
+    32180,
+    31936,
+    7
+   ],
+   "text": "180 tiles west and 154 tiles south of Carlin, on the ground floor",
+   "from": "Carlin",
+   "steps": [
+    {
+     "floor": 7,
+     "line": "32360,31782 32360,31789 32274,31789 32274,31788 32273,31788 32273,31787 32270,31787 32270,31786 32268,31786 32268,31782 32256,31782 32256,31777 32254,31777 32254,31776 32250,31776 32250,31774 32243,31774 32243,31770 32242,31770 32242,31769 32237,31769 32237,31766 32233,31766 32233,31764 32220,31764 32220,31761 32216,31761 32216,31760 32213,31760 32213,31759",
+     "walk": "86 tiles west, then 61 tiles northwest",
+     "how": "Travel with the NPC Dalbrect",
+     "far": true
+    },
+    {
+     "floor": 6,
+     "line": "32190,31957 32190,31955 32189,31955 32189,31952 32185,31952",
+     "walk": "5 tiles northwest",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "32185,31952 32181,31952 32181,31943 32177,31943 32177,31941 32175,31941 32175,31936 32178,31936 32178,31935 32180,31935 32180,31936",
+     "walk": "16 tiles north"
+    }
+   ],
+   "tools": []
+  },
+  {
+   "title": "Dirty cape, worn leather boots, monks diary, torn book",
+   "position": [
+    32262,
+    31861,
+    11
+   ],
+   "text": "98 tiles west and 79 tiles south of Carlin, 4 floors underground",
+   "from": "Carlin",
+   "steps": [
+    {
+     "floor": 7,
+     "line": "32360,31782 32360,31789 32274,31789 32274,31788 32273,31788 32273,31787 32270,31787 32270,31786 32268,31786 32268,31782 32256,31782 32256,31777 32254,31777 32254,31776 32250,31776 32250,31775 32237,31775 32237,31774 32228,31774 32228,31769 32227,31769 32227,31767 32219,31767",
+     "walk": "86 tiles west, then 55 tiles northwest",
+     "how": "Open the hole with a shovel"
+    },
+    {
+     "floor": 8,
+     "line": "32218,31767 32219,31767 32219,31770 32220,31770 32220,31777 32221,31777 32221,31778",
+     "walk": "11 tiles south",
+     "how": "Use a rope"
+    },
+    {
+     "floor": 7,
+     "line": "32221,31780 32221,31788 32220,31788 32220,31789 32219,31789 32219,31791 32215,31791 32215,31798 32216,31798 32216,31808 32217,31808 32217,31812 32216,31812 32216,31818 32215,31818 32215,31820 32214,31820 32214,31821 32213,31821 32213,31831 32214,31831 32214,31832 32216,31832 32216,31838 32215,31838 32215,31846 32214,31846 32214,31847 32215,31848 32215,31859 32220,31859 32220,31860 32223,31860",
+     "walk": "80 tiles south",
+     "how": "Go down the stairs, ramp or hole",
+     "dangers": [
+      {
+       "monster": "slime",
+       "amount": 1,
+       "position": [
+        32215,
+        31855,
+        7
+       ]
+      }
+     ],
+     "dangerous": [
+      "32215,31855 32215,31859 32220,31859 32220,31860 32222,31860"
+     ]
+    },
+    {
+     "floor": 8,
+     "line": "32223,31860 32223,31861 32221,31861 32221,31862 32218,31862 32218,31866 32217,31866 32217,31867 32216,31867 32216,31873",
+     "walk": "13 tiles southwest",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 9,
+     "line": "32216,31873 32216,31875 32217,31875 32217,31879 32219,31879 32219,31882 32220,31882 32220,31889 32235,31889",
+     "walk": "16 tiles south, then 15 tiles east",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 10,
+     "line": "32235,31889 32235,31890 32237,31890 32237,31891 32238,31891 32238,31893 32259,31893 32259,31889 32257,31889 32257,31887 32262,31887",
+     "walk": "27 tiles east",
+     "how": "Go down the stairs, ramp or hole",
+     "needs": [
+      {
+       "text": "Use a lever or switch (ghostlands lever)",
+       "position": [
+        32259,
+        31891,
+        10
+       ]
+      },
+      {
+       "text": "Use a lever or switch (ghostlands beholder lever)",
+       "position": [
+        32259,
+        31890,
+        10
+       ]
+      }
+     ]
+    },
+    {
+     "floor": 11,
+     "line": "32262,31887 32262,31861",
+     "walk": "26 tiles north",
+     "dangers": [
+      {
+       "monster": "demon-skeleton",
+       "amount": 4,
+       "position": [
+        32262,
+        31872,
+        11
+       ]
+      },
+      {
+       "monster": "mummy",
+       "amount": 1,
+       "position": [
+        32262,
+        31868,
+        11
+       ]
+      }
+     ],
+     "dangerous": [
+      "32262,31872 32262,31861"
+     ]
+    }
+   ],
+   "tools": [
+    "shovel",
+    "rope"
+   ]
+  },
+  {
+   "title": "Silver key 3350, scroll",
+   "position": [
+    32180,
+    31934,
+    7
+   ],
+   "text": "180 tiles west and 152 tiles south of Carlin, on the ground floor",
+   "from": "Carlin",
+   "steps": [
+    {
+     "floor": 7,
+     "line": "32360,31782 32360,31789 32274,31789 32274,31788 32273,31788 32273,31787 32270,31787 32270,31786 32268,31786 32268,31782 32256,31782 32256,31777 32254,31777 32254,31776 32250,31776 32250,31774 32243,31774 32243,31770 32242,31770 32242,31769 32237,31769 32237,31766 32233,31766 32233,31764 32220,31764 32220,31761 32216,31761 32216,31760 32213,31760 32213,31759",
+     "walk": "86 tiles west, then 61 tiles northwest",
+     "how": "Travel with the NPC Dalbrect",
+     "far": true
+    },
+    {
+     "floor": 6,
+     "line": "32190,31957 32190,31955 32189,31955 32189,31952 32185,31952",
+     "walk": "5 tiles northwest",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "32185,31952 32181,31952 32181,31943 32177,31943 32177,31941 32175,31941 32175,31932 32179,31932 32179,31933",
+     "walk": "19 tiles north"
+    }
+   ],
+   "tools": []
+  },
+  {
+   "title": "Family brooch",
+   "position": [
+    32248,
+    31866,
+    8
+   ],
+   "text": "112 tiles west and 84 tiles south of Carlin, 1 floor underground",
+   "from": "Carlin",
+   "steps": [
+    {
+     "floor": 7,
+     "line": "32360,31782 32360,31789 32274,31789 32274,31788 32273,31788 32273,31787 32270,31787 32270,31786 32268,31786 32268,31782 32256,31782 32256,31777 32254,31777 32254,31776 32250,31776 32250,31775 32237,31775 32237,31774 32228,31774 32228,31769 32227,31769 32227,31767 32219,31767",
+     "walk": "86 tiles west, then 55 tiles northwest",
+     "how": "Open the hole with a shovel"
+    },
+    {
+     "floor": 8,
+     "line": "32218,31767 32219,31767 32219,31770 32220,31770 32220,31777 32221,31777 32221,31778",
+     "walk": "11 tiles south",
+     "how": "Use a rope"
+    },
+    {
+     "floor": 7,
+     "line": "32221,31780 32221,31788 32220,31788 32220,31789 32219,31789 32219,31791 32215,31791 32215,31798 32216,31798 32216,31808 32217,31808 32217,31812 32216,31812 32216,31815 32220,31815 32220,31816 32225,31816 32225,31817 32229,31817 32229,31818 32230,31818 32230,31819 32234,31819 32234,31830 32235,31830 32235,31834 32246,31834 32246,31837",
+     "walk": "35 tiles south, then 30 tiles southeast",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 8,
+     "line": "32246,31838 32242,31838 32242,31850",
+     "walk": "12 tiles south",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 9,
+     "line": "32242,31851 32254,31851 32254,31866 32251,31866",
+     "walk": "12 tiles east, then 15 tiles south",
+     "how": "Go up the stairs, ramp or hole",
+     "dangers": [
+      {
+       "monster": "demon-skeleton",
+       "amount": 2,
+       "position": [
+        32254,
+        31859,
+        9
+       ]
+      }
+     ],
+     "dangerous": [
+      "32254,31859 32254,31866 32251,31866"
+     ]
+    },
+    {
+     "floor": 8,
+     "line": "32250,31866 32250,31865 32249,31865",
+     "walk": "1 tile northwest"
+    }
+   ],
+   "tools": [
+    "shovel",
+    "rope"
+   ]
+  }
+ ]
+}

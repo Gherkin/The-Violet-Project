@@ -24,7 +24,7 @@
    "npc": "Alesar",
    "town": "Darashia",
    "price": 8000,
-   "quest": "Green Djinn quest"
+   "quest": "Green Djinn Quest"
   },
   {
    "npc": "H.L.",
@@ -34,9 +34,11 @@
  ],
  "quests": [
   {
+   "name": "Deeper Fibula Quest",
    "text": "Use the pile of bones 130 tiles west and 230 tiles south of Thais, 3 floors underground (32239, 32471, 10)."
   },
   {
+   "name": "Banshee Quest",
    "text": "Use the chest 148 tiles west and 128 tiles south of Carlin, 8 floors underground (32212, 31910, 15)."
   }
  ],

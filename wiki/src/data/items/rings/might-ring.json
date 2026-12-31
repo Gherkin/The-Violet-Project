@@ -53,7 +53,7 @@
    "npc": "Yaman",
    "town": "Darashia",
    "price": 5000,
-   "quest": "Green Djinn quest"
+   "quest": "Green Djinn Quest"
   }
  ],
  "buyers": [
@@ -61,11 +61,12 @@
    "npc": "Yaman",
    "town": "Darashia",
    "price": 250,
-   "quest": "Green Djinn quest"
+   "quest": "Green Djinn Quest"
   }
  ],
  "quests": [
   {
+   "name": "Ornamented Shield Quest",
    "text": "Use the dead human 179 tiles west and 206 tiles south of Venore, 4 floors underground (32778, 32282, 11). You also get: book, spike sword, dragon necklace, crystal key."
   }
  ],

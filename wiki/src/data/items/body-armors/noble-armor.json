@@ -10,7 +10,7 @@
    "npc": "Nah'Bob",
    "town": "Darashia",
    "price": 8000,
-   "quest": "Blue Djinn quest"
+   "quest": "Blue Djinn Quest"
   }
  ],
  "buyers": [
@@ -18,7 +18,7 @@
    "npc": "Nah'Bob",
    "town": "Darashia",
    "price": 900,
-   "quest": "Blue Djinn quest"
+   "quest": "Blue Djinn Quest"
   },
   {
    "npc": "H.L.",
@@ -28,6 +28,7 @@
  ],
  "quests": [
   {
+   "name": "Noble Armor Quest",
    "text": "Use the chest 82 tiles east and 193 tiles north of Thais, 1 floor underground (32451, 32048, 8)."
   }
  ],

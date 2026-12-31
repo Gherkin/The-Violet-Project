@@ -38,7 +38,7 @@
    "npc": "Haroun",
    "town": "Darashia",
    "price": 100,
-   "quest": "Blue Djinn quest"
+   "quest": "Blue Djinn Quest"
   }
  ],
  "buyers": [
@@ -46,14 +46,16 @@
    "npc": "Haroun",
    "town": "Darashia",
    "price": 50,
-   "quest": "Blue Djinn quest"
+   "quest": "Blue Djinn Quest"
   }
  ],
  "quests": [
   {
+   "name": "Power Ring Quest",
    "text": "Use the box 133 tiles west and 142 tiles south of Ab'Dendriel, 2 floors underground (32599, 31776, 9)."
   },
   {
+   "name": "Panpipe Quest",
    "text": "Use the chest 5 tiles west and 206 tiles south of Kazordoon, 1 floor underground (32644, 32131, 8). You also get: 2× small amethyst, panpipes."
   }
  ],

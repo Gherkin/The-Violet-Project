@@ -15,7 +15,7 @@
    "npc": "Alesar",
    "town": "Darashia",
    "price": 5000,
-   "quest": "Green Djinn quest"
+   "quest": "Green Djinn Quest"
   }
  ],
  "buyers": [
@@ -23,7 +23,7 @@
    "npc": "Alesar",
    "town": "Darashia",
    "price": 900,
-   "quest": "Green Djinn quest"
+   "quest": "Green Djinn Quest"
   },
   {
    "npc": "H.L.",

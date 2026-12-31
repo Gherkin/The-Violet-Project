@@ -29,6 +29,7 @@
  "buyers": [],
  "quests": [
   {
+   "name": "Power Bolts Quest",
    "text": "Use the dead human 141 tiles west and 203 tiles south of Venore, 1 floor underground (32816, 32279, 8). You get 5. You also get: 12× burst arrow."
   }
  ],

@@ -55,7 +55,7 @@
    "npc": "Yaman",
    "town": "Darashia",
    "price": 700,
-   "quest": "Green Djinn quest"
+   "quest": "Green Djinn Quest"
   }
  ],
  "buyers": [
@@ -63,14 +63,16 @@
    "npc": "Yaman",
    "town": "Darashia",
    "price": 100,
-   "quest": "Green Djinn quest"
+   "quest": "Green Djinn Quest"
   }
  ],
  "quests": [
   {
+   "name": "Stealth Ring Quest",
    "text": "Use the stone coffin 102 tiles east and 177 tiles north of Darashia, 4 floors underground (33315, 32277, 11)."
   },
   {
+   "name": "Desert Dungeon Quest",
    "text": "Use the chest 26 tiles east and 144 tiles south of Kazordoon, 1 floor underground (32675, 32069, 8). You also get: ring of healing, ankh, magic light wand."
   }
  ],

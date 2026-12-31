@@ -17,6 +17,7 @@
  ],
  "quests": [
   {
+   "name": "Iron Hammer Quest",
    "text": "Use the box 74 tiles east and 156 tiles south of Carlin, 1 floor underground (32434, 31938, 8)."
   }
  ],

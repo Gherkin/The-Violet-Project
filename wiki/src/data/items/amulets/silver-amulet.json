@@ -50,7 +50,7 @@
    "npc": "Yaman",
    "town": "Darashia",
    "price": 100,
-   "quest": "Green Djinn quest"
+   "quest": "Green Djinn Quest"
   }
  ],
  "buyers": [
@@ -58,11 +58,12 @@
    "npc": "Yaman",
    "town": "Darashia",
    "price": 50,
-   "quest": "Green Djinn quest"
+   "quest": "Green Djinn Quest"
   }
  ],
  "quests": [
   {
+   "name": "Edron Goblin Quest",
    "text": "Use the box 122 tiles west and 14 tiles north of Edron, 3 floors underground (33095, 31800, 10)."
   }
  ],

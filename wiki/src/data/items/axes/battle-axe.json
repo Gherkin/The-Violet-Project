@@ -92,6 +92,7 @@
  ],
  "quests": [
   {
+   "name": "Battle Axe Quest",
    "text": "Use the pile of bones 64 tiles west and 13 tiles south of Thais, 2 floors underground (32305, 32254, 9)."
   }
  ],

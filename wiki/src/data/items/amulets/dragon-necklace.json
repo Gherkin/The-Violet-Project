@@ -18,7 +18,7 @@
    "npc": "Yaman",
    "town": "Darashia",
    "price": 1000,
-   "quest": "Green Djinn quest"
+   "quest": "Green Djinn Quest"
   }
  ],
  "buyers": [
@@ -26,20 +26,24 @@
    "npc": "Yaman",
    "town": "Darashia",
    "price": 100,
-   "quest": "Green Djinn quest"
+   "quest": "Green Djinn Quest"
   }
  ],
  "quests": [
   {
+   "name": "Life Ring Quest",
    "text": "Use the box 74 tiles east and 3 tiles north of Thais, 4 floors underground (32443, 32238, 11). You also get: life ring."
   },
   {
+   "name": "Fire Axe Quest",
    "text": "Use the chest 139 tiles west and 158 tiles north of Edron, 4 floors underground (33078, 31656, 11). You also get: ring of healing, 7× small diamond."
   },
   {
+   "name": "Ornamented Shield Quest",
    "text": "Use the dead human 179 tiles west and 206 tiles south of Venore, 4 floors underground (32778, 32282, 11). You also get: book, spike sword, might ring, crystal key."
   },
   {
+   "name": "Wedding Ring Quest",
    "text": "Use the box 59 tiles west and 192 tiles north of Edron, 8 floors underground (33158, 31622, 15)."
   }
  ],

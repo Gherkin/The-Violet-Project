@@ -1,0 +1,59 @@
+{
+ "name": "Doublet Quest",
+ "town": "Rookgaard",
+ "chests": [
+  {
+   "id": 2485,
+   "name": "doublet",
+   "amount": 1
+  }
+ ],
+ "dangers": [
+  {
+   "monster": "rat",
+   "amount": 1,
+   "position": [
+    32080,
+    32181,
+    8
+   ],
+   "dangerous": false
+  }
+ ],
+ "places": [
+  {
+   "title": "Doublet",
+   "position": [
+    32084,
+    32181,
+    8
+   ],
+   "text": "13 tiles west and 38 tiles north of Rookgaard, 1 floor underground",
+   "from": "Rookgaard",
+   "steps": [
+    {
+     "floor": 7,
+     "line": "32097,32219 32096,32219 32096,32214 32095,32214 32095,32205 32082,32205 32082,32183 32080,32183 32080,32181",
+     "walk": "38 tiles northwest",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 8,
+     "line": "32080,32181 32084,32181",
+     "walk": "4 tiles east",
+     "needs": [
+      {
+       "text": "Push an object away",
+       "position": [
+        32084,
+        32181,
+        8
+       ]
+      }
+     ]
+    }
+   ],
+   "tools": []
+  }
+ ]
+}

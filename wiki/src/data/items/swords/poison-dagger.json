@@ -46,7 +46,7 @@
    "npc": "Alesar",
    "town": "Darashia",
    "price": 50,
-   "quest": "Green Djinn quest"
+   "quest": "Green Djinn Quest"
   },
   {
    "npc": "H.L.",
@@ -56,6 +56,7 @@
  ],
  "quests": [
   {
+   "name": "Poison Daggers Quest",
    "text": "Use the box 62 tiles west and 66 tiles south of Edron, 4 floors underground (33155, 31880, 11). You get 2. You also get: 30× poison arrow."
   }
  ],

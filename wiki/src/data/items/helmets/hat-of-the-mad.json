@@ -10,6 +10,7 @@
  "buyers": [],
  "quests": [
   {
+   "name": "Mad Mage Room Quest",
    "text": "Use the chest 206 tiles east and 46 tiles north of Thais, 7 floors underground (32575, 32195, 14)."
   }
  ],

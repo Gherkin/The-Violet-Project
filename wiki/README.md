@@ -50,19 +50,29 @@ The build on GitHub stops if a link is broken.
 
 `src/data/monsters/*.json` is written by `generate/monsters.py`, and
 `src/data/items` (armors, weapons, shields, rings and amulets) by `generate/items.py`, and
-`src/data/spells` (spells, and the runes that they make) by `generate/spells.py`. Do not edit them.
-After a change to monsters, items, spells, NPC shops, raids or quest chests, run:
+`src/data/spells` (spells, and the runes that they make) by `generate/spells.py`, and
+`src/data/quests` by `generate/quests.py`. Do not edit them.
+After a change to monsters, items, spells, NPC shops, raids, quests, spawns or the map, run:
 
 ```sh
 npm run generate
 ```
 
-and commit the result. It needs Python 3, and `spawns.xml` and `map.otbm` in
+and commit the result. It needs Python 3 with `generate/requirements.txt`, and `spawns.xml` and `map.otbm` in
 `gameserver/data/world`, from `gameserver/data/world.7z`. The scripts take `--check`,
 which tells whether the files are up to date.
 
-The server has no names for most quests. A name in `QUEST_NAMES` in
-`generate/items.py` must come from the server files, not from another wiki.
+The server has no names for most quests. `QUEST_NAMES` in `generate/items.py` has the names
+that players use, from TibiaWiki. Only names come from there: the rewards and places are
+from the server files, because other versions of the game differ. Quests that
+start at an NPC are in `NPC_QUESTS` in `generate/quests.py`, with texts written by hand.
+If such a quest has the same name as a quest with chests, they share one page.
+
+Each quest has a page with dangers, location and reward. To add your own text to
+`/quests/annihilator-quest/`, write `src/content/notes/quests/annihilator-quest.mdx`.
+The routes come from `utils/pathfinder` and start at the closest town. The dangers are the monsters
+that spawn near those routes. A monster is listed as dangerous from 150 experience, or 20 on
+Rookgaard (`DANGEROUS` in `generate/quests.py`). The amount is how many spawn within one screen.
 
 ## Map
 
@@ -74,7 +84,7 @@ The dragons are <MapLink x={32820} y={32150} z={8}>in this cave</MapLink>.
 
 To get the numbers, click on the map: they are shown below it, and in the address. Floor 7 is the ground and
 8 is the first floor underground. `monster="dragon"` also marks the spawns of a monster, and `zoom={4}` sets the
-size of a tile in pixels.
+size of a tile in pixels. `quest="annihilator-quest"` shows the routes of a quest, and `place={0}` only the first of them.
 
 `generate/worldmap.py` (part of `npm run generate`) makes the floors in `public/img/map` from `map.otbm`, and
 `src/data/spawns` from `spawns.xml`. A tile gets the colour of its topmost item, as in the map editor.

@@ -1,0 +1,231 @@
+{
+ "name": "Throwing Star Quest",
+ "town": "Thais",
+ "chests": [
+  {
+   "id": 2399,
+   "name": "throwing star",
+   "amount": 10
+  }
+ ],
+ "dangers": [
+  {
+   "monster": "dragon",
+   "amount": 1,
+   "position": [
+    32531,
+    32216,
+    12
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "minotaur-guard",
+   "amount": 2,
+   "position": [
+    32545,
+    32165,
+    14
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "cyclops",
+   "amount": 2,
+   "position": [
+    32577,
+    32179,
+    14
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "minotaur-archer",
+   "amount": 2,
+   "position": [
+    32542,
+    32165,
+    14
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "minotaur",
+   "amount": 5,
+   "position": [
+    32544,
+    32165,
+    14
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "orc-warrior",
+   "amount": 2,
+   "position": [
+    32398,
+    32210,
+    11
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "rotworm",
+   "amount": 10,
+   "position": [
+    32357,
+    32152,
+    11
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "orc-spearman",
+   "amount": 6,
+   "position": [
+    32397,
+    32207,
+    11
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "orc",
+   "amount": 3,
+   "position": [
+    32397,
+    32207,
+    11
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "poison-spider",
+   "amount": 9,
+   "position": [
+    32389,
+    32180,
+    11
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "dog",
+   "amount": 1,
+   "position": [
+    32369,
+    32220,
+    7
+   ],
+   "dangerous": false
+  }
+ ],
+ "places": [
+  {
+   "title": "Throwing star",
+   "position": [
+    32522,
+    32111,
+    15
+   ],
+   "text": "153 tiles east and 130 tiles north of Thais, 8 floors underground",
+   "from": "Thais",
+   "steps": [
+    {
+     "floor": 7,
+     "line": "32369,32241 32369,32180 32367,32180 32367,32175 32366,32175 32366,32173 32365,32173 32365,32172 32356,32172 32356,32170",
+     "walk": "61 tiles north, then 13 tiles northwest",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 8,
+     "line": "32356,32171 32356,32173",
+     "walk": "2 tiles south",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 9,
+     "line": "32356,32174 32357,32174 32357,32162 32363,32162 32363,32146 32355,32146 32355,32141 32354,32141 32354,32138",
+     "walk": "28 tiles north, then 9 tiles northwest",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 10,
+     "line": "32354,32138 32355,32138",
+     "walk": "1 tile east",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 11,
+     "line": "32355,32138 32355,32151 32357,32151 32357,32154 32368,32154 32368,32153 32374,32153 32374,32154 32389,32154 32389,32164 32390,32164 32390,32179 32389,32179 32389,32202 32397,32202 32397,32207 32398,32207 32398,32210 32399,32210 32399,32212 32401,32212 32401,32216 32442,32216 32442,32214 32445,32214 32445,32215 32480,32215 32480,32213 32481,32213 32481,32211 32484,32211 32484,32213 32493,32213 32493,32212 32496,32212 32496,32213 32499,32213 32499,32214 32504,32214 32504,32215 32508,32215 32508,32214 32509,32214 32509,32213 32510,32213 32510,32199 32529,32199 32529,32197 32532,32197 32532,32198 32536,32198 32536,32215 32534,32215",
+     "walk": "78 tiles southeast, then 133 tiles east",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 12,
+     "line": "32534,32216 32521,32216 32521,32212 32520,32212 32520,32211",
+     "walk": "14 tiles west",
+     "how": "Go down the stairs, ramp or hole",
+     "dangers": [
+      {
+       "monster": "dragon",
+       "amount": 1,
+       "position": [
+        32531,
+        32216,
+        12
+       ]
+      }
+     ],
+     "dangerous": [
+      "32531,32216 32521,32216 32521,32212 32520,32212 32520,32211"
+     ]
+    },
+    {
+     "floor": 13,
+     "line": "32520,32211 32520,32217 32516,32217 32516,32210 32504,32210 32504,32201 32508,32201 32508,32200 32512,32200 32512,32201 32534,32201 32534,32200 32544,32200 32544,32199 32551,32199 32551,32198 32553,32198 32553,32197 32554,32197 32554,32195 32555,32195 32555,32191 32556,32191 32556,32187 32559,32187 32559,32184 32561,32184 32561,32183 32565,32183 32565,32182 32575,32182 32575,32181 32576,32181 32576,32180 32577,32180 32577,32179",
+     "walk": "16 tiles northwest, then 47 tiles east, then 26 tiles northeast",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 14,
+     "line": "32577,32179 32582,32179 32582,32170 32581,32170 32581,32166 32575,32166 32575,32165 32539,32165 32539,32159 32537,32159 32537,32137 32520,32137 32520,32136 32508,32136 32508,32135 32507,32135 32507,32134 32506,32134 32506,32133 32505,32133 32505,32132 32504,32132 32504,32131 32503,32131 32503,32109 32504,32109 32504,32108 32505,32108 32505,32106 32512,32106 32512,32104 32513,32104 32513,32100 32517,32100 32517,32106",
+     "walk": "74 tiles northwest, then 25 tiles northeast",
+     "how": "Open the ground with a pick",
+     "dangers": [
+      {
+       "monster": "minotaur-guard",
+       "amount": 2,
+       "position": [
+        32545,
+        32165,
+        14
+       ]
+      },
+      {
+       "monster": "cyclops",
+       "amount": 2,
+       "position": [
+        32577,
+        32179,
+        14
+       ]
+      }
+     ],
+     "dangerous": [
+      "32577,32179 32582,32179 32582,32174",
+      "32545,32165 32539,32165 32539,32159 32537,32159"
+     ]
+    },
+    {
+     "floor": 15,
+     "line": "32517,32107 32517,32109 32518,32109 32518,32110 32520,32110 32520,32111 32522,32111",
+     "walk": "5 tiles southeast"
+    }
+   ],
+   "tools": [
+    "pick"
+   ]
+  }
+ ]
+}

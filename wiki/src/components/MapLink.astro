@@ -8,8 +8,10 @@ interface Props {
 	z: number;
 	zoom?: number;
 	monster?: string;
+	quest?: string; // also shows the routes of a quest, by its page name
+	place?: number; // only the route to this place of the quest, from 0
 	title?: string;
 }
-const { x, y, z, zoom, monster, title } = Astro.props;
+const { x, y, z, zoom, monster, quest, place, title } = Astro.props;
 ---
-<a href={mapUrl({ x, y, z, zoom, monster: monster && findMonster(monster).id })} title={title}><slot>{x}, {y}, {z}</slot></a>
+<a href={mapUrl({ x, y, z, zoom, monster: monster && findMonster(monster).id, quest, place })} title={title}><slot>{x}, {y}, {z}</slot></a>

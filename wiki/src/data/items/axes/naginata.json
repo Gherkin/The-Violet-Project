@@ -17,6 +17,7 @@
  ],
  "quests": [
   {
+   "name": "Naginata Quest",
    "text": "Use the chest 23 tiles west and 178 tiles north of Thais, 5 floors underground (32346, 32063, 12)."
   }
  ],

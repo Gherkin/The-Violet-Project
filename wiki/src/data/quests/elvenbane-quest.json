@@ -1,0 +1,355 @@
+{
+ "name": "Elvenbane Quest",
+ "town": "Ab'Dendriel",
+ "chests": [
+  {
+   "id": 2525,
+   "name": "dwarven shield",
+   "amount": 1
+  },
+  {
+   "id": 2394,
+   "name": "morning star",
+   "amount": 1
+  },
+  {
+   "id": 2006,
+   "name": "vial",
+   "amount": 1
+  },
+  {
+   "id": 2260,
+   "name": "blank rune",
+   "amount": 1
+  },
+  {
+   "id": 2175,
+   "name": "spellbook",
+   "amount": 1
+  },
+  {
+   "id": 2145,
+   "name": "small diamond",
+   "amount": 2
+  },
+  {
+   "id": 2148,
+   "name": "gold coin",
+   "amount": 100
+  }
+ ],
+ "dangers": [
+  {
+   "monster": "dragon",
+   "amount": 1,
+   "position": [
+    32588,
+    31642,
+    5
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "demon-skeleton",
+   "amount": 2,
+   "position": [
+    32588,
+    31642,
+    3
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "orc-berserker",
+   "amount": 1,
+   "position": [
+    32598,
+    31640,
+    7
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "elf-arcanist",
+   "amount": 1,
+   "position": [
+    32588,
+    31642,
+    3
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "minotaur-guard",
+   "amount": 1,
+   "position": [
+    32599,
+    31650,
+    7
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "minotaur-mage",
+   "amount": 1,
+   "position": [
+    32593,
+    31644,
+    4
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "orc-shaman",
+   "amount": 1,
+   "position": [
+    32593,
+    31644,
+    4
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "minotaur",
+   "amount": 7,
+   "position": [
+    32591,
+    31639,
+    7
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "orc-warrior",
+   "amount": 5,
+   "position": [
+    32586,
+    31648,
+    8
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "elf",
+   "amount": 1,
+   "position": [
+    32579,
+    31685,
+    7
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "orc-spearman",
+   "amount": 3,
+   "position": [
+    32579,
+    31685,
+    7
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "orc",
+   "amount": 5,
+   "position": [
+    32580,
+    31688,
+    7
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "wasp",
+   "amount": 2,
+   "position": [
+    32599,
+    31705,
+    7
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "wolf",
+   "amount": 4,
+   "position": [
+    32665,
+    31705,
+    7
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "blue-butterfly",
+   "amount": 1,
+   "position": [
+    32722,
+    31635,
+    7
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "deer",
+   "amount": 4,
+   "position": [
+    32627,
+    31716,
+    7
+   ],
+   "dangerous": false
+  }
+ ],
+ "places": [
+  {
+   "title": "Dwarven shield, morning star, vial, blank rune, spellbook, small diamond, gold coin",
+   "position": [
+    32591,
+    31647,
+    3
+   ],
+   "text": "141 tiles west and 13 tiles south of Ab'Dendriel, 4 floors up",
+   "from": "Ab'Dendriel",
+   "steps": [
+    {
+     "floor": 7,
+     "line": "32732,31634 32732,31635 32730,31635 32730,31636 32725,31636 32725,31635 32722,31635 32722,31634 32715,31634 32715,31643 32707,31643 32707,31646 32702,31646 32702,31650 32699,31650 32699,31652 32696,31652 32696,31663 32688,31663 32688,31680 32675,31680 32675,31681 32669,31681 32669,31695 32665,31695 32665,31705 32652,31705 32652,31706 32642,31706 32642,31713 32631,31713 32631,31714 32630,31714 32630,31716 32618,31716 32618,31717 32611,31717 32611,31713 32606,31713 32606,31712 32605,31712 32605,31711 32604,31711 32604,31708 32600,31708 32600,31707 32599,31707 32599,31705 32596,31705 32596,31704 32593,31704 32593,31698 32592,31698 32592,31697 32589,31697 32589,31695 32585,31695 32585,31693 32584,31693 32583,31692 32583,31690 32580,31690 32580,31687 32579,31687 32579,31680",
+     "walk": "90 tiles southwest, then 63 tiles northwest",
+     "how": "Open the hole with a shovel"
+    },
+    {
+     "floor": 8,
+     "line": "32579,31679 32580,31679 32580,31677 32581,31677 32581,31675 32583,31675 32583,31652 32584,31652 32584,31648 32586,31648 32586,31652 32598,31652",
+     "walk": "31 tiles north, then 14 tiles east",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "32598,31651 32599,31651 32599,31640 32597,31640 32597,31638 32591,31638 32591,31640 32595,31640 32595,31649 32590,31649 32590,31646 32593,31646 32593,31643",
+     "walk": "8 tiles northwest",
+     "how": "Go up the stairs, ramp or hole",
+     "dangers": [
+      {
+       "monster": "orc-berserker",
+       "amount": 1,
+       "position": [
+        32598,
+        31640,
+        7
+       ]
+      },
+      {
+       "monster": "minotaur-guard",
+       "amount": 1,
+       "position": [
+        32599,
+        31650,
+        7
+       ]
+      }
+     ],
+     "dangerous": [
+      "32599,31650 32599,31640 32597,31640 32597,31638 32591,31638 32591,31640 32595,31640 32595,31649 32590,31649 32590,31646 32593,31646 32593,31643"
+     ]
+    },
+    {
+     "floor": 6,
+     "line": "32593,31642 32589,31642 32588,31643",
+     "walk": "5 tiles west",
+     "how": "Go up the stairs, ramp or hole",
+     "needs": [
+      {
+       "text": "Magic field",
+       "position": [
+        32593,
+        31642,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "floor": 5,
+     "line": "32588,31642 32592,31642",
+     "walk": "4 tiles east",
+     "how": "Use the ladder",
+     "dangers": [
+      {
+       "monster": "dragon",
+       "amount": 1,
+       "position": [
+        32588,
+        31642,
+        5
+       ]
+      }
+     ],
+     "dangerous": [
+      "32588,31642 32592,31642"
+     ]
+    },
+    {
+     "floor": 4,
+     "line": "32593,31644 32588,31644 32588,31643",
+     "walk": "5 tiles west",
+     "how": "Go up the stairs, ramp or hole",
+     "dangers": [
+      {
+       "monster": "minotaur-mage",
+       "amount": 1,
+       "position": [
+        32593,
+        31644,
+        4
+       ]
+      }
+     ],
+     "dangerous": [
+      "32593,31644 32588,31644 32588,31643"
+     ]
+    },
+    {
+     "floor": 3,
+     "line": "32588,31642 32589,31642 32589,31646 32591,31646 32591,31647",
+     "walk": "5 tiles southeast",
+     "needs": [
+      {
+       "text": "Push an object away",
+       "position": [
+        32591,
+        31647,
+        3
+       ]
+      }
+     ],
+     "dangers": [
+      {
+       "monster": "demon-skeleton",
+       "amount": 2,
+       "position": [
+        32588,
+        31642,
+        3
+       ]
+      },
+      {
+       "monster": "elf-arcanist",
+       "amount": 1,
+       "position": [
+        32588,
+        31642,
+        3
+       ]
+      }
+     ],
+     "dangerous": [
+      "32588,31642 32589,31642 32589,31646 32591,31646 32591,31647"
+     ]
+    }
+   ],
+   "tools": [
+    "shovel"
+   ]
+  }
+ ]
+}

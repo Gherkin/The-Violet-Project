@@ -16,6 +16,7 @@
  "buyers": [],
  "quests": [
   {
+   "name": "Goblin Temple Quest",
    "text": "Use the chest 120 tiles west and 10 tiles north of Rookgaard, 5 floors underground (31977, 32209, 12). You get 4. You also get: vial, pan."
   }
  ],

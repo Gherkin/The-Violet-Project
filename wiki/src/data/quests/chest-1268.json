@@ -1,0 +1,435 @@
+{
+ "name": "Book near Ankrahmun",
+ "town": "Ankrahmun",
+ "chests": [
+  {
+   "id": 1950,
+   "name": "book",
+   "amount": 1
+  }
+ ],
+ "dangers": [
+  {
+   "monster": "lich",
+   "amount": 1,
+   "position": [
+    33153,
+    32833,
+    11
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "ancient-scarab",
+   "amount": 4,
+   "position": [
+    33152,
+    32845,
+    11
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "necromancer",
+   "amount": 3,
+   "position": [
+    33152,
+    32847,
+    11
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "vampire",
+   "amount": 6,
+   "position": [
+    33150,
+    32850,
+    11
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "demon-skeleton",
+   "amount": 7,
+   "position": [
+    33151,
+    32845,
+    11
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "crypt-shambler",
+   "amount": 2,
+   "position": [
+    33158,
+    32832,
+    10
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "mummy",
+   "amount": 8,
+   "position": [
+    33152,
+    32851,
+    10
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "ghost",
+   "amount": 6,
+   "position": [
+    33152,
+    32850,
+    10
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "scarab",
+   "amount": 10,
+   "position": [
+    33152,
+    32848,
+    10
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "scorpion",
+   "amount": 1,
+   "position": [
+    33152,
+    32835,
+    8
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "larva",
+   "amount": 4,
+   "position": [
+    33150,
+    32852,
+    8
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "skeleton",
+   "amount": 4,
+   "position": [
+    33142,
+    32846,
+    8
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "cobra",
+   "amount": 1,
+   "position": [
+    33160,
+    32846,
+    8
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "poison-spider",
+   "amount": 3,
+   "position": [
+    33156,
+    32839,
+    8
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "hyaena",
+   "amount": 2,
+   "position": [
+    33159,
+    32836,
+    8
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "flamethrower",
+   "amount": 4,
+   "position": [
+    33150,
+    32876,
+    11
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "magicthrower",
+   "amount": 18,
+   "position": [
+    33160,
+    32906,
+    11
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "plaguethrower",
+   "amount": 4,
+   "position": [
+    33147,
+    32885,
+    11
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "shredderthrower",
+   "amount": 4,
+   "position": [
+    33149,
+    32879,
+    11
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "cave-rat",
+   "amount": 3,
+   "position": [
+    33153,
+    32841,
+    8
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "snake",
+   "amount": 2,
+   "position": [
+    33159,
+    32836,
+    8
+   ],
+   "dangerous": false
+  }
+ ],
+ "places": [
+  {
+   "title": "Book",
+   "position": [
+    33186,
+    32903,
+    11
+   ],
+   "text": "9 tiles west and 50 tiles south of Ankrahmun, 4 floors underground",
+   "from": "Ankrahmun",
+   "steps": [
+    {
+     "floor": 8,
+     "line": "33195,32853 33195,32850",
+     "walk": "3 tiles north",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "33195,32849 33196,32849 33196,32858 33184,32858",
+     "walk": "11 tiles southwest",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33183,32858 33182,32858",
+     "walk": "1 tile west",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 5,
+     "line": "33181,32858 33180,32858",
+     "walk": "1 tile west",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 4,
+     "line": "33179,32858 33178,32858",
+     "walk": "1 tile west",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 3,
+     "line": "33177,32858 33177,32859 33173,32859",
+     "walk": "4 tiles west",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 4,
+     "line": "33172,32859 33171,32859",
+     "walk": "1 tile west",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 5,
+     "line": "33170,32859 33169,32859",
+     "walk": "1 tile west",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33168,32859 33168,32858 33167,32858",
+     "walk": "1 tile northwest",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "33166,32858 33163,32858 33163,32856 33151,32856 33151,32851 33152,32851 33152,32848 33155,32848 33155,32846 33158,32846 33158,32836 33159,32836 33159,32835",
+     "walk": "15 tiles west, then 21 tiles north",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 8,
+     "line": "33159,32836 33161,32836 33161,32833 33152,32833 33152,32836 33156,32836 33156,32839 33153,32839 33153,32842 33159,32842 33159,32843 33160,32843 33160,32852 33143,32852 33143,32848 33142,32848 33142,32845 33141,32845 33141,32841 33148,32841 33148,32835",
+     "walk": "16 tiles south, then 17 tiles west, then 17 tiles north",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 9,
+     "line": "33148,32834 33149,32834 33149,32833 33152,32833 33152,32836 33157,32836",
+     "walk": "9 tiles east",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 10,
+     "line": "33158,32836 33160,32836 33160,32832 33162,32832 33162,32831",
+     "walk": "5 tiles northeast",
+     "how": "A script opens the way: it moves you (temple scarab coin)",
+     "far": true
+    },
+    {
+     "floor": 10,
+     "line": "33158,32832 33158,32833 33156,32833 33156,32832 33142,32832 33142,32836 33141,32836 33141,32853 33152,32853 33152,32843 33153,32843 33153,32834",
+     "walk": "16 tiles west, then 21 tiles south, then 11 tiles east, then 19 tiles north",
+     "how": "Go down the stairs, ramp or hole",
+     "dangers": [
+      {
+       "monster": "vampire",
+       "amount": 3,
+       "position": [
+        33152,
+        32848,
+        10
+       ]
+      },
+      {
+       "monster": "crypt-shambler",
+       "amount": 2,
+       "position": [
+        33158,
+        32832,
+        10
+       ]
+      },
+      {
+       "monster": "mummy",
+       "amount": 8,
+       "position": [
+        33152,
+        32851,
+        10
+       ]
+      }
+     ],
+     "dangerous": [
+      "33158,32832 33158,32833 33156,32833 33156,32832 33142,32832 33142,32836 33141,32836 33141,32853 33152,32853 33152,32843 33153,32843 33153,32834"
+     ]
+    },
+    {
+     "floor": 11,
+     "line": "33153,32833 33140,32833 33140,32852 33150,32852 33150,32845 33152,32845 33152,32850 33161,32850 33161,32851 33163,32851",
+     "walk": "13 tiles west, then 19 tiles south, then 23 tiles east",
+     "how": "Teleport",
+     "far": true,
+     "dangers": [
+      {
+       "monster": "lich",
+       "amount": 1,
+       "position": [
+        33153,
+        32833,
+        11
+       ]
+      },
+      {
+       "monster": "ancient-scarab",
+       "amount": 4,
+       "position": [
+        33152,
+        32845,
+        11
+       ]
+      },
+      {
+       "monster": "necromancer",
+       "amount": 3,
+       "position": [
+        33152,
+        32847,
+        11
+       ]
+      },
+      {
+       "monster": "vampire",
+       "amount": 6,
+       "position": [
+        33150,
+        32850,
+        11
+       ]
+      },
+      {
+       "monster": "demon-skeleton",
+       "amount": 7,
+       "position": [
+        33151,
+        32845,
+        11
+       ]
+      }
+     ],
+     "dangerous": [
+      "33153,32833 33140,32833 33140,32852 33150,32852 33150,32845 33152,32845 33152,32850 33161,32850 33161,32851 33163,32851"
+     ]
+    },
+    {
+     "floor": 11,
+     "line": "33149,32870 33149,32872 33148,32873 33148,32875 33149,32875 33150,32876 33150,32878 33149,32879 33149,32884 33148,32884 33147,32885 33147,32887 33150,32887 33151,32888 33151,32890 33149,32890 33148,32891 33148,32907 33159,32907 33159,32906 33161,32906 33161,32910 33167,32910 33167,32906 33169,32906 33169,32907 33185,32907 33185,32904",
+     "walk": "37 tiles south, then 37 tiles east",
+     "needs": [
+      {
+       "text": "Level door: you need level 75",
+       "position": [
+        33149,
+        32871,
+        11
+       ]
+      },
+      {
+       "text": "Magic field",
+       "position": [
+        33148,
+        32895,
+        11
+       ]
+      }
+     ]
+    }
+   ],
+   "tools": []
+  }
+ ]
+}

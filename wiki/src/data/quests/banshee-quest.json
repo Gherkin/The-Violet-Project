@@ -1,0 +1,422 @@
+{
+ "name": "Banshee Quest",
+ "town": "Carlin",
+ "chests": [
+  {
+   "id": 2197,
+   "name": "stone skin amulet",
+   "amount": 1
+  },
+  {
+   "id": 2165,
+   "name": "stealth ring",
+   "amount": 1
+  },
+  {
+   "id": 2528,
+   "name": "tower shield",
+   "amount": 1
+  },
+  {
+   "id": 2393,
+   "name": "giant sword",
+   "amount": 1
+  },
+  {
+   "id": 2195,
+   "name": "boots of haste",
+   "amount": 1
+  },
+  {
+   "id": 2152,
+   "name": "platinum coin",
+   "amount": 100
+  }
+ ],
+ "dangers": [
+  {
+   "monster": "banshee",
+   "amount": 4,
+   "position": [
+    32254,
+    31863,
+    14
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "giant-spider",
+   "amount": 2,
+   "position": [
+    32207,
+    31892,
+    14
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "demon-skeleton",
+   "amount": 6,
+   "position": [
+    32162,
+    31923,
+    13
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "monk",
+   "amount": 2,
+   "position": [
+    32166,
+    31921,
+    14
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "mummy",
+   "amount": 2,
+   "position": [
+    32254,
+    31863,
+    14
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "ghost",
+   "amount": 3,
+   "position": [
+    32230,
+    31891,
+    13
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "stalker",
+   "amount": 4,
+   "position": [
+    32171,
+    31930,
+    13
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "ghoul",
+   "amount": 6,
+   "position": [
+    32172,
+    31933,
+    12
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "scorpion",
+   "amount": 2,
+   "position": [
+    32173,
+    31917,
+    14
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "skeleton",
+   "amount": 5,
+   "position": [
+    32172,
+    31936,
+    9
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "dog",
+   "amount": 1,
+   "position": [
+    32185,
+    31952,
+    7
+   ],
+   "dangerous": false
+  }
+ ],
+ "places": [
+  {
+   "title": "Stone skin amulet, stealth ring, tower shield, giant sword, boots of haste, platinum coin",
+   "position": [
+    32212,
+    31896,
+    15
+   ],
+   "text": "148 tiles west and 114 tiles south of Carlin, 8 floors underground",
+   "from": "Carlin",
+   "steps": [
+    {
+     "floor": 7,
+     "line": "32360,31782 32360,31789 32274,31789 32274,31788 32273,31788 32273,31787 32270,31787 32270,31786 32268,31786 32268,31782 32256,31782 32256,31777 32254,31777 32254,31776 32250,31776 32250,31774 32243,31774 32243,31770 32242,31770 32242,31769 32237,31769 32237,31766 32233,31766 32233,31764 32220,31764 32220,31761 32216,31761 32216,31760 32213,31760 32213,31759",
+     "walk": "86 tiles west, then 61 tiles northwest",
+     "how": "Travel with the NPC Dalbrect",
+     "far": true
+    },
+    {
+     "floor": 6,
+     "line": "32190,31957 32190,31955 32189,31955 32189,31952 32185,31952",
+     "walk": "5 tiles northwest",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "32185,31952 32181,31952 32181,31943 32177,31943 32177,31941 32172,31941 32172,31936 32167,31936 32167,31935",
+     "walk": "18 tiles northwest",
+     "how": "Go down the stairs, ramp or hole",
+     "needs": [
+      {
+       "text": "Quest door: it only opens for players who have done what it asks for",
+       "position": [
+        32171,
+        31936,
+        7
+       ]
+      }
+     ]
+    },
+    {
+     "floor": 8,
+     "line": "32167,31936 32167,31937 32171,31937 32171,31939 32173,31939",
+     "walk": "6 tiles southeast",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 9,
+     "line": "32173,31940 32172,31940 32172,31928 32171,31928 32171,31926",
+     "walk": "14 tiles north",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 10,
+     "line": "32171,31927 32171,31940 32172,31940",
+     "walk": "13 tiles south",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 11,
+     "line": "32172,31941 32173,31941 32173,31938 32172,31938 32172,31926",
+     "walk": "15 tiles north",
+     "how": "Go down the stairs, ramp or hole",
+     "dangers": [
+      {
+       "monster": "demon-skeleton",
+       "amount": 1,
+       "position": [
+        32172,
+        31941,
+        11
+       ]
+      }
+     ],
+     "dangerous": [
+      "32172,31941 32173,31941 32173,31938 32172,31938 32172,31933"
+     ]
+    },
+    {
+     "floor": 12,
+     "line": "32172,31927 32172,31934 32173,31934",
+     "walk": "7 tiles south",
+     "how": "Go down the stairs, ramp or hole",
+     "dangers": [
+      {
+       "monster": "demon-skeleton",
+       "amount": 3,
+       "position": [
+        32172,
+        31931,
+        12
+       ]
+      }
+     ],
+     "dangerous": [
+      "32172,31927 32172,31934 32173,31934"
+     ]
+    },
+    {
+     "floor": 13,
+     "line": "32173,31935 32171,31935 32171,31926 32166,31926 32166,31925 32162,31925 32162,31922",
+     "walk": "13 tiles northwest",
+     "how": "Open the ground with a pick",
+     "dangers": [
+      {
+       "monster": "demon-skeleton",
+       "amount": 6,
+       "position": [
+        32162,
+        31923,
+        13
+       ]
+      },
+      {
+       "monster": "monk",
+       "amount": 1,
+       "position": [
+        32171,
+        31934,
+        13
+       ]
+      }
+     ],
+     "dangerous": [
+      "32173,31935 32171,31935 32171,31926 32166,31926 32166,31925 32165,31925",
+      "32163,31925 32162,31925 32162,31922"
+     ]
+    },
+    {
+     "floor": 14,
+     "line": "32162,31921 32168,31921 32168,31920 32170,31920 32170,31919 32171,31919 32171,31917 32174,31917 32174,31915 32176,31915 32176,31912 32177,31912 32177,31909 32178,31909 32178,31908 32180,31908 32180,31902 32181,31902 32181,31901",
+     "walk": "20 tiles northeast",
+     "how": "Go down the stairs, ramp or hole",
+     "dangers": [
+      {
+       "monster": "demon-skeleton",
+       "amount": 4,
+       "position": [
+        32180,
+        31902,
+        14
+       ]
+      },
+      {
+       "monster": "monk",
+       "amount": 2,
+       "position": [
+        32166,
+        31921,
+        14
+       ]
+      }
+     ],
+     "dangerous": [
+      "32166,31921 32168,31921 32168,31920 32170,31920 32170,31919 32171,31919 32171,31917 32174,31917",
+      "32176,31915 32176,31912 32177,31912 32177,31909 32178,31909",
+      "32180,31902 32181,31902 32181,31901"
+     ]
+    },
+    {
+     "floor": 15,
+     "line": "32181,31901 32181,31902 32184,31902 32184,31903 32199,31903 32199,31890 32201,31890 32201,31888 32203,31888",
+     "walk": "18 tiles east, then 15 tiles north",
+     "how": "Use a rope"
+    },
+    {
+     "floor": 14,
+     "line": "32204,31888 32204,31889 32206,31889 32206,31890 32207,31890 32207,31908 32217,31908 32217,31909 32218,31909 32218,31910 32219,31910 32219,31911 32222,31911",
+     "walk": "20 tiles south, then 15 tiles east",
+     "how": "Go up the stairs, ramp or hole",
+     "dangers": [
+      {
+       "monster": "giant-spider",
+       "amount": 2,
+       "position": [
+        32207,
+        31892,
+        14
+       ]
+      }
+     ],
+     "dangerous": [
+      "32204,31888 32204,31889 32206,31889 32206,31890 32207,31890 32207,31904"
+     ]
+    },
+    {
+     "floor": 13,
+     "line": "32222,31910 32223,31910 32223,31909 32229,31909 32229,31908 32230,31908 32230,31889 32234,31889 32234,31886 32246,31886 32246,31885 32248,31885 32248,31886 32262,31886 32262,31885 32263,31885 32263,31878 32267,31878 32267,31867 32266,31867 32266,31864 32262,31864 32262,31863 32254,31863 32254,31862",
+     "walk": "24 tiles northeast, then 29 tiles east, then 21 tiles north, then 12 tiles west",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 14,
+     "line": "32254,31863 32249,31863 32249,31862 32245,31862 32245,31863 32233,31863 32233,31864 32232,31864 32232,31865 32231,31865 32231,31866 32230,31866 32230,31867 32229,31867 32229,31868 32224,31868 32223,31869 32223,31892 32221,31892 32221,31893 32220,31894",
+     "walk": "30 tiles west, then 26 tiles south",
+     "how": "Go down the stairs, ramp or hole",
+     "needs": [
+      {
+       "text": "Quest door: it only opens for players who have done what it asks for",
+       "position": [
+        32246,
+        31862,
+        14
+       ]
+      },
+      {
+       "text": "Level door: you need level 60",
+       "position": [
+        32223,
+        31869,
+        14
+       ]
+      }
+     ],
+     "dangers": [
+      {
+       "monster": "banshee",
+       "amount": 4,
+       "position": [
+        32254,
+        31863,
+        14
+       ]
+      },
+      {
+       "monster": "mummy",
+       "amount": 2,
+       "position": [
+        32254,
+        31863,
+        14
+       ]
+      }
+     ],
+     "dangerous": [
+      "32254,31863 32249,31863 32249,31862 32246,31862"
+     ]
+    },
+    {
+     "floor": 15,
+     "line": "32220,31895 32220,31896 32212,31896",
+     "walk": "8 tiles west",
+     "needs": [
+      {
+       "text": "Push an object away",
+       "position": [
+        32212,
+        31896,
+        15
+       ]
+      }
+     ],
+     "dangers": [
+      {
+       "monster": "banshee",
+       "amount": 2,
+       "position": [
+        32220,
+        31895,
+        15
+       ]
+      }
+     ],
+     "dangerous": [
+      "32220,31895 32220,31896 32212,31896"
+     ]
+    }
+   ],
+   "tools": [
+    "pick",
+    "rope"
+   ]
+  }
+ ]
+}

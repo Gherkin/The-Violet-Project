@@ -46,6 +46,7 @@ export default defineConfig({
 				{ label: 'Runes', link: '/runes/' },
 				{ label: 'Rings', link: '/rings/' },
 				{ label: 'Amulets and necklaces', link: '/amulets/' },
+				{ label: 'Quests', link: '/quests/' },
 				{ label: 'Guides', items: [{ autogenerate: { directory: 'guides' } }] },
 			],
 		}),

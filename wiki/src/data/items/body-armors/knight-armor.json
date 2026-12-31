@@ -28,7 +28,7 @@
    "npc": "Alesar",
    "town": "Darashia",
    "price": 5000,
-   "quest": "Green Djinn quest"
+   "quest": "Green Djinn Quest"
   },
   {
    "npc": "Hardek",
@@ -48,6 +48,7 @@
  ],
  "quests": [
   {
+   "name": "Orc Fortress Quest",
    "text": "Use the box 236 tiles west and 87 tiles north of Edron, 2 floors underground (32981, 31727, 9)."
   }
  ],

@@ -16,7 +16,7 @@
    "npc": "Nah'Bob",
    "town": "Darashia",
    "price": 8000,
-   "quest": "Blue Djinn quest"
+   "quest": "Blue Djinn Quest"
   },
   {
    "npc": "H.L.",
@@ -26,6 +26,7 @@
  ],
  "quests": [
   {
+   "name": "Black Knight Quest",
    "text": "Use the dead tree 89 tiles west and 121 tiles north of Venore, 4 floors underground (32868, 31955, 11)."
   }
  ],

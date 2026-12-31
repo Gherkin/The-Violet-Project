@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "generate": "python3 generate/monsters.py && python3 generate/items.py && python3 generate/spells.py && python3 generate/worldmap.py",
+    "generate": "python3 generate/monsters.py && python3 generate/items.py && python3 generate/spells.py && python3 generate/worldmap.py && python3 generate/quests.py",
     "test": "python3 -m unittest discover -s generate",
     "dev": "astro dev",
     "check": "astro check",

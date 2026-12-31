@@ -1,0 +1,154 @@
+{
+ "name": "Blue Djinn Quest",
+ "town": "Darashia",
+ "npc": "Gabel",
+ "text": "Learn the djinn greeting from Melchior and choose the side of the Marid at Umar. Do the missions of Bo'ques, Fa'hradin and Gabel, in this order. After this choice you cannot do the Green Djinn Quest.",
+ "rewards": [],
+ "other": "You can trade with Nah'bob and Haroun.",
+ "dangers": [
+  {
+   "monster": "hyaena",
+   "amount": 2,
+   "position": [
+    33176,
+    32535,
+    6
+   ],
+   "dangerous": false
+  }
+ ],
+ "places": [
+  {
+   "title": "Gabel",
+   "position": [
+    33102,
+    32520,
+    1
+   ],
+   "text": "111 tiles west and 66 tiles south of Darashia, 6 floors up",
+   "from": "Darashia",
+   "steps": [
+    {
+     "floor": 1,
+     "line": "33213,32454 33216,32454 33216,32451",
+     "walk": "3 tiles northeast",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 2,
+     "line": "33216,32452 33212,32452",
+     "walk": "4 tiles west",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 3,
+     "line": "33212,32453 33215,32453",
+     "walk": "3 tiles east",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 4,
+     "line": "33215,32454 33212,32454 33212,32453",
+     "walk": "3 tiles west",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 5,
+     "line": "33212,32454 33215,32454 33215,32453",
+     "walk": "3 tiles east",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33215,32454 33212,32454 33212,32453",
+     "walk": "3 tiles west",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "33212,32454 33213,32454 33213,32450 33212,32450 33212,32449 33210,32449 33210,32477 33201,32477 33201,32478 33196,32478 33196,32487 33195,32487 33195,32521 33194,32521 33194,32522 33192,32522 33192,32523 33185,32523 33185,32525 33183,32525 33183,32526 33178,32526 33178,32527 33177,32527 33177,32528 33176,32528 33176,32529",
+     "walk": "67 tiles south, then 19 tiles southwest",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33176,32530 33176,32545 33174,32545 33174,32548 33173,32548 33173,32549 33172,32549 33172,32551 33171,32551 33171,32552",
+     "walk": "22 tiles south",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 5,
+     "line": "33171,32553 33171,32558 33174,32558",
+     "walk": "5 tiles southeast",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33175,32558 33176,32558 33177,32557",
+     "walk": "2 tiles northeast",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "33178,32557 33179,32557 33179,32570 33135,32570 33135,32572 33132,32572 33132,32577 33120,32577",
+     "walk": "13 tiles south, then 59 tiles west",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33120,32576 33120,32572 33121,32572 33121,32571 33122,32571 33122,32567 33120,32567 33120,32565 33118,32565 33118,32564 33117,32564 33117,32563 33116,32563 33116,32562 33115,32562 33115,32560 33114,32560 33114,32559 33113,32559 33113,32557 33112,32557 33112,32556 33111,32556 33111,32554 33110,32554 33110,32552 33108,32552 33108,32551 33107,32551 33107,32550 33106,32550 33106,32548 33104,32548 33104,32546 33103,32546 33103,32533 33105,32533 33105,32532 33108,32532 33108,32531 33109,32531 33109,32528 33110,32528 33110,32526",
+     "walk": "30 tiles northwest, then 20 tiles north",
+     "how": "Go up the stairs, ramp or hole",
+     "needs": [
+      {
+       "text": "Level door: you need level 30",
+       "position": [
+        33103,
+        32537,
+        6
+       ]
+      },
+      {
+       "text": "Quest door: it only opens for players who have done what it asks for",
+       "position": [
+        33106,
+        32532,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "floor": 5,
+     "line": "33110,32525 33109,32525 33109,32529 33110,32529",
+     "walk": "4 tiles south",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 4,
+     "line": "33110,32528 33107,32528 33107,32527",
+     "walk": "3 tiles west",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 3,
+     "line": "33107,32526 33109,32526 33109,32525",
+     "walk": "2 tiles northeast",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 2,
+     "line": "33109,32524 33107,32524 33107,32528 33110,32528 33110,32527",
+     "walk": "3 tiles south",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 1,
+     "line": "33110,32526 33108,32526 33108,32527 33103,32527 33103,32523 33102,32523 33102,32520",
+     "walk": "8 tiles northwest"
+    }
+   ],
+   "tools": []
+  }
+ ]
+}

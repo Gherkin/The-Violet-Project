@@ -1,0 +1,147 @@
+{
+ "name": "Shaman Treasure Quest",
+ "town": "Edron",
+ "chests": [
+  {
+   "id": 2260,
+   "name": "blank rune",
+   "amount": 3
+  }
+ ],
+ "dangers": [
+  {
+   "monster": "orc-shaman",
+   "amount": 2,
+   "position": [
+    33127,
+    31891,
+    9
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "orc-warrior",
+   "amount": 7,
+   "position": [
+    33128,
+    31894,
+    9
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "orc-spearman",
+   "amount": 7,
+   "position": [
+    33163,
+    31894,
+    8
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "orc",
+   "amount": 7,
+   "position": [
+    33161,
+    31898,
+    8
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "poison-spider",
+   "amount": 7,
+   "position": [
+    33155,
+    31921,
+    8
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "deer",
+   "amount": 5,
+   "position": [
+    33152,
+    31864,
+    7
+   ],
+   "dangerous": false
+  }
+ ],
+ "places": [
+  {
+   "title": "Blank rune",
+   "position": [
+    33127,
+    31885,
+    9
+   ],
+   "text": "90 tiles west and 71 tiles south of Edron, 2 floors underground",
+   "from": "Edron",
+   "steps": [
+    {
+     "floor": 8,
+     "line": "33217,31814 33217,31815 33211,31815 33211,31814",
+     "walk": "6 tiles west",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "33211,31813 33209,31813 33209,31815 33205,31815 33205,31820 33193,31820 33193,31821 33192,31821 33192,31839 33193,31839 33193,31845 33186,31845 33186,31841 33185,31841 33185,31840",
+     "walk": "19 tiles southwest, then 24 tiles south, then 8 tiles northwest",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 8,
+     "line": "33185,31840 33185,31841 33177,31841 33177,31843 33174,31843",
+     "walk": "11 tiles west",
+     "how": "Use the sewer grate"
+    },
+    {
+     "floor": 9,
+     "line": "33173,31843 33171,31843 33171,31842 33166,31842 33166,31843 33165,31843 33165,31852 33162,31852 33162,31853 33160,31853",
+     "walk": "13 tiles southwest",
+     "how": "Use a rope"
+    },
+    {
+     "floor": 8,
+     "line": "33159,31855 33155,31855 33155,31854 33154,31854 33154,31853 33152,31853 33152,31850",
+     "walk": "7 tiles northwest",
+     "how": "Use a rope"
+    },
+    {
+     "floor": 7,
+     "line": "33151,31850 33151,31864 33157,31864 33157,31865 33158,31865 33158,31866 33159,31866 33159,31885 33158,31885 33158,31887 33159,31888 33159,31896 33161,31896 33161,31900 33168,31900 33168,31902 33173,31902 33173,31900",
+     "walk": "46 tiles south, then 14 tiles east",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 8,
+     "line": "33174,31900 33174,31898 33171,31898 33171,31896 33167,31896 33167,31895 33166,31895 33166,31894 33162,31894 33162,31896 33161,31896 33161,31901 33160,31901 33160,31914 33155,31914 33155,31924 33157,31924 33157,31926 33159,31926 33159,31932 33164,31932",
+     "walk": "12 tiles northwest, then 20 tiles south, then 18 tiles southeast",
+     "how": "Go down the stairs, ramp or hole",
+     "needs": [
+      {
+       "text": "Use a lever or switch (goblin cave)",
+       "position": [
+        33171,
+        31897,
+        8
+       ]
+      }
+     ]
+    },
+    {
+     "floor": 9,
+     "line": "33164,31932 33160,31932 33160,31931 33154,31931 33154,31929 33152,31929 33152,31914 33151,31914 33151,31902 33144,31902 33144,31900 33130,31900 33130,31898 33129,31898 33129,31896 33128,31896 33128,31894 33127,31894 33127,31885",
+     "walk": "12 tiles west, then 27 tiles north, then 21 tiles west, then 15 tiles north"
+    }
+   ],
+   "tools": [
+    "rope"
+   ]
+  }
+ ]
+}

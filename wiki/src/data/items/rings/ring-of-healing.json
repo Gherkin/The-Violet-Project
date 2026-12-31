@@ -59,7 +59,7 @@
    "npc": "Yaman",
    "town": "Darashia",
    "price": 2000,
-   "quest": "Green Djinn quest"
+   "quest": "Green Djinn Quest"
   }
  ],
  "buyers": [
@@ -67,14 +67,16 @@
    "npc": "Yaman",
    "town": "Darashia",
    "price": 100,
-   "quest": "Green Djinn quest"
+   "quest": "Green Djinn Quest"
   }
  ],
  "quests": [
   {
+   "name": "Fire Axe Quest",
    "text": "Use the chest 139 tiles west and 158 tiles north of Edron, 4 floors underground (33078, 31656, 11). You also get: dragon necklace, 7× small diamond."
   },
   {
+   "name": "Desert Dungeon Quest",
    "text": "Use the chest 26 tiles east and 144 tiles south of Kazordoon, 1 floor underground (32675, 32069, 8). You also get: protection amulet, ankh, magic light wand."
   }
  ],

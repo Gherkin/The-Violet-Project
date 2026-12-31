@@ -54,7 +54,7 @@
    "npc": "Haroun",
    "town": "Darashia",
    "price": 5000,
-   "quest": "Blue Djinn quest"
+   "quest": "Blue Djinn Quest"
   }
  ],
  "buyers": [
@@ -62,20 +62,24 @@
    "npc": "Haroun",
    "town": "Darashia",
    "price": 200,
-   "quest": "Blue Djinn quest"
+   "quest": "Blue Djinn Quest"
   }
  ],
  "quests": [
   {
+   "name": "Parchment Room Quest",
    "text": "Use the wooden coffin 154 tiles west and 190 tiles north of Edron, 8 floors underground (33063, 31624, 15). You also get: skull, 2× talon, bone, golden key."
   },
   {
+   "name": "Stealth Ring Quest",
    "text": "Use the stone coffin 102 tiles east and 172 tiles north of Darashia, 4 floors underground (33315, 32282, 11)."
   },
   {
+   "name": "Demona Ring Quest",
    "text": "Use the chest 144 tiles east and 186 tiles north of Carlin, 7 floors underground (32504, 31596, 14)."
   },
   {
+   "name": "Banshee Quest",
    "text": "Use the chest 134 tiles west and 114 tiles south of Carlin, 8 floors underground (32226, 31896, 15)."
   }
  ],

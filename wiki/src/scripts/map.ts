@@ -1,7 +1,11 @@
-// The map page. The address can have x, y and z (the marked tile), zoom (pixels per tile) and monster.
+// The map page. The address can have x, y and z (the marked tile), zoom (pixels per tile), monster, quest and place (of the quest, from 0).
 export {}; // makes this file a module, so that its names are its own
 
 type World = { x: number; y: number; width: number; height: number; towns: { name: string; x: number; y: number }[] };
+type Line = [x: number, y: number][];
+/** dangerous: the parts of the line near dangerous monsters. */
+type Step = { z: number; how?: string; points: Line; dangers?: string; dangerous?: Line[] };
+type Goal = { title: string; position: [x: number, y: number, z: number]; steps: Step[] };
 type Spawn = [x: number, y: number, z: number, amount: number, seconds: number];
 
 const root = document.querySelector<HTMLElement>('#map')!;
@@ -11,6 +15,7 @@ const canvas = root.querySelector('canvas')!;
 const pen = canvas.getContext('2d')!;
 const get = <T extends HTMLElement>(name: string) => root.querySelector<T>(`#map-${name}`)!;
 const monsterBox = get<HTMLSelectElement>('monster');
+const questBox = get<HTMLSelectElement>('quest');
 const floorBox = get<HTMLSelectElement>('floor');
 const othersBox = get<HTMLInputElement>('others');
 const status = get('status');
@@ -38,6 +43,9 @@ let mark = start.x !== undefined && start.y !== undefined ? { x: Math.floor(star
 // The middle of the screen.
 const view = { x: (mark ?? thais).x + 0.5, y: (mark ?? thais).y + 0.5, z: mark?.z ?? Math.floor(start.z ?? GROUND), zoom: given('zoom', ...ZOOMS) ?? (mark ? 4 : 2) };
 let spawns: Spawn[] = [];
+let goals: Goal[] = []; // the places of the quest
+let onlyPlace = given('place', 0, 99);
+const shownGoals = () => (onlyPlace === undefined ? goals : goals.slice(onlyPlace, onlyPlace + 1));
 
 const pictures = new Map<number, HTMLImageElement>();
 function picture(z: number) {
@@ -72,7 +80,60 @@ function drawFloor(z: number, strength: number) {
 	pen.globalAlpha = 1;
 }
 
+const STEP = 10; // the radius of a step number
 const radius = () => clamp(view.zoom, 3, 8);
+
+/** The number at the end of each step, one for each tile. */
+function* stepEnds() {
+	const used = new Set<string>();
+	for (const { title, position, steps } of shownGoals()) {
+		for (const [i, { z, how, points, dangers }] of steps.entries()) {
+			const [x, y] = how ? points.at(-1)! : position;
+			const key = `${x},${y},${z}`;
+			if (used.has(key)) continue;
+			used.add(key);
+			yield { x, y, z, label: how ? String(i + 1) : '★', text: `${how ? `Step ${i + 1}: ${how}` : title}${dangers ? ` · Danger on this step: up to ${dangers}` : ''}`, next: steps[i + 1] };
+		}
+		if (!steps.length) yield { x: position[0], y: position[1], z: position[2], label: '★', text: title, next: undefined };
+	}
+}
+
+function drawRoutes(here: boolean) {
+	pen.lineJoin = pen.lineCap = 'round';
+	for (const [width, colour, danger] of [[6, '#000', false], [3, '#fd0', false], [9, '#000', true], [6, '#f00', true]] as const) {
+		pen.lineWidth = width;
+		pen.strokeStyle = colour;
+		pen.beginPath();
+		for (const { steps } of shownGoals()) {
+			for (const { z, points, dangerous = [] } of steps) {
+				if ((z === view.z) !== here) continue;
+				for (const line of danger ? dangerous : [points]) {
+					pen.moveTo(screenX(line[0]![0] + 0.5), screenY(line[0]![1] + 0.5));
+					for (const [x, y] of line) pen.lineTo(screenX(x + 0.5), screenY(y + 0.5));
+				}
+			}
+		}
+		pen.stroke();
+	}
+	if (!here) return;
+	pen.font = '700 12px sans-serif';
+	pen.textAlign = 'center';
+	pen.textBaseline = 'middle';
+	for (const { x, y, z, label } of stepEnds()) {
+		if (z !== view.z) continue;
+		const [px, py] = [screenX(x + 0.5), screenY(y + 0.5)];
+		pen.beginPath();
+		pen.arc(px, py, STEP, 0, 2 * Math.PI);
+		pen.fillStyle = '#fd0';
+		pen.fill();
+		pen.lineWidth = 1.5;
+		pen.strokeStyle = '#000';
+		pen.stroke();
+		pen.fillStyle = '#000';
+		pen.fillText(label, px, py + 1);
+	}
+	pen.textBaseline = 'alphabetic';
+}
 
 function draw() {
 	const [width, height, sharp] = [canvas.clientWidth, canvas.clientHeight, devicePixelRatio || 1];
@@ -90,6 +151,7 @@ function draw() {
 	const seen = (x: number, y: number) => x > -20 && y > -20 && x < width + 20 && y < height + 20;
 	for (const here of othersBox.checked ? [false, true] : [true]) {
 		pen.globalAlpha = here ? 1 : 0.3;
+		drawRoutes(here);
 		for (const [x, y, z] of spawns) {
 			const [px, py] = [screenX(x + 0.5), screenY(y + 0.5)];
 			if ((z === view.z) !== here || !seen(px, py)) continue;
@@ -161,7 +223,17 @@ function spawnAt(px: number, py: number) {
 	return near.sort((a, b) => distance(a) - distance(b))[0];
 }
 
+function stepAt(px: number, py: number) {
+	const distance = ({ x, y }: { x: number; y: number }) => Math.hypot(screenX(x + 0.5) - px, screenY(y + 0.5) - py);
+	return [...stepEnds()].filter((s) => s.z === view.z && distance(s) <= STEP).sort((a, b) => distance(a) - distance(b))[0];
+}
+
 function describe(px: number, py: number) {
+	const step = stepAt(px, py);
+	if (step) {
+		status.textContent = `${step.x}, ${step.y}, ${step.z} · ${step.text}`;
+		return;
+	}
 	const spawn = spawnAt(px, py);
 	const { x, y, z } = tileAt(px, py);
 	const parts = [spawn ? `${spawn[0]}, ${spawn[1]}, ${z}` : `${x}, ${y}, ${z}`];
@@ -176,6 +248,8 @@ function saveAddress() {
 		values.set('zoom', String(Math.round(view.zoom * 100) / 100));
 	}
 	if (monsterBox.value) values.set('monster', monsterBox.value);
+	if (questBox.value) values.set('quest', questBox.value);
+	if (questBox.value && onlyPlace !== undefined) values.set('place', String(onlyPlace));
 	history.replaceState(null, '', `${location.pathname}${values.size ? `?${values}` : ''}`);
 }
 
@@ -194,6 +268,25 @@ async function showMonster(move: boolean) {
 		changed();
 	} catch {
 		if (monsterBox.value === wanted) status.textContent = 'Could not load the spawns.';
+	}
+}
+
+async function showQuest(move: boolean) {
+	const wanted = questBox.value;
+	goals = [];
+	redraw();
+	if (!wanted) return;
+	try {
+		const answer = await fetch(`${base}/map/quests/${wanted}.json`);
+		if (!answer.ok) throw new Error(answer.statusText);
+		const data: Goal[] = await answer.json();
+		if (questBox.value !== wanted) return; // another one was chosen while this one loaded
+		goals = data;
+		const [x, y, z] = (shownGoals()[0] ?? goals[0]!).position;
+		if (move) Object.assign(view, { x: x + 0.5, y: y + 0.5, z });
+		changed();
+	} catch {
+		if (questBox.value === wanted) status.textContent = 'Could not load the routes.';
 	}
 }
 
@@ -227,6 +320,15 @@ canvas.addEventListener('pointermove', (event) => {
 });
 canvas.addEventListener('pointerup', (event) => {
 	if (!fingers.delete(event.pointerId) || fingers.size > 0 || moved > 5) return;
+	const step = stepAt(event.offsetX, event.offsetY);
+	if (step?.next) {
+		const [x, y] = step.next.points[0]!;
+		mark = { x, y, z: step.next.z };
+		Object.assign(view, { x: x + 0.5, y: y + 0.5, z: mark.z });
+		status.textContent = step.text;
+		saveAddress();
+		return changed();
+	}
 	const spawn = spawnAt(event.offsetX, event.offsetY);
 	mark = spawn ? { x: spawn[0], y: spawn[1], z: spawn[2] } : tileAt(event.offsetX, event.offsetY);
 	describe(event.offsetX, event.offsetY);
@@ -276,10 +378,19 @@ monsterBox.addEventListener('change', () => {
 	saveAddress();
 	void showMonster(true);
 });
+questBox.addEventListener('change', () => {
+	mark = onlyPlace = undefined;
+	status.textContent = '';
+	saveAddress();
+	void showQuest(true);
+});
 new ResizeObserver(redraw).observe(canvas);
 
 monsterBox.value = address.get('monster') ?? '';
 if (monsterBox.selectedIndex < 0) monsterBox.value = '';
+questBox.value = address.get('quest') ?? '';
+if (questBox.selectedIndex < 0) questBox.value = '';
 if (mark) status.textContent = `${mark.x}, ${mark.y}, ${mark.z}`;
 changed();
-void showMonster(!mark);
+void showMonster(!mark && !questBox.value);
+void showQuest(!mark);

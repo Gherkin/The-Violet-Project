@@ -25,7 +25,7 @@
    "npc": "Nah'Bob",
    "town": "Darashia",
    "price": 3000,
-   "quest": "Blue Djinn quest"
+   "quest": "Blue Djinn Quest"
   }
  ],
  "buyers": [
@@ -33,7 +33,7 @@
    "npc": "Nah'Bob",
    "town": "Darashia",
    "price": 500,
-   "quest": "Blue Djinn quest"
+   "quest": "Blue Djinn Quest"
   },
   {
    "npc": "H.L.",
@@ -43,6 +43,7 @@
  ],
  "quests": [
   {
+   "name": "Griffin Shield Quest",
    "text": "Use the dead human 138 tiles east and 61 tiles north of Carlin, 8 floors underground (32498, 31721, 15)."
   }
  ],

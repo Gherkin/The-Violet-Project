@@ -85,6 +85,7 @@
  ],
  "quests": [
   {
+   "name": "Troll Cave Quest",
    "text": "Use the box 74 tiles west and 93 tiles north of Edron, 3 floors underground (33143, 31721, 10)."
   }
  ],

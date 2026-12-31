@@ -22,7 +22,7 @@
    "npc": "Nah'Bob",
    "town": "Darashia",
    "price": 500,
-   "quest": "Blue Djinn quest"
+   "quest": "Blue Djinn Quest"
   },
   {
    "npc": "H.L.",
@@ -32,6 +32,7 @@
  ],
  "quests": [
   {
+   "name": "Alawar's Vault Quest",
    "text": "Use the chest 251 tiles west and 215 tiles north of Carlin, 2 floors underground (32109, 31567, 9)."
   }
  ],

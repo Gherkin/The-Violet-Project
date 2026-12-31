@@ -74,6 +74,7 @@
  ],
  "quests": [
   {
+   "name": "Bear Room Quest",
    "text": "Use the chest 47 tiles east and 123 tiles north of Rookgaard, 4 floors underground (32144, 32096, 11)."
   }
  ],

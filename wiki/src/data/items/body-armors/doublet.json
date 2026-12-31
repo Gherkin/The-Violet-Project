@@ -71,6 +71,7 @@
  ],
  "quests": [
   {
+   "name": "Doublet Quest",
    "text": "Use the wooden floor 13 tiles west and 38 tiles north of Rookgaard, 1 floor underground (32084, 32181, 8)."
   }
  ],

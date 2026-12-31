@@ -28,15 +28,19 @@
  "buyers": [],
  "quests": [
   {
+   "name": "Minotaur Hell Quest",
    "text": "Use the box 30 tiles east and 154 tiles north of Rookgaard, 5 floors underground (32127, 32065, 12). You get 4. You also get: 10× arrow."
   },
   {
+   "name": "Dead Archer Quest",
    "text": "Use the dead human 145 tiles east and 62 tiles south of Thais, 3 floors underground (32514, 32303, 10). You get 5. You also get: bow, vial, vial."
   },
   {
+   "name": "Poison Daggers Quest",
    "text": "Use the box 62 tiles west and 66 tiles south of Edron, 4 floors underground (33155, 31880, 11). You get 30. You also get: poison dagger, poison dagger."
   },
   {
+   "name": "Dragon Tower Quest",
    "text": "Use the box 115 tiles east and 93 tiles south of Venore, 5 floors up (33072, 32169, 2). You get 60. You also get: vial, vial, 30× burst arrow."
   }
  ],

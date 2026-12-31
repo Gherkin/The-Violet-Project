@@ -10,6 +10,7 @@
  "buyers": [],
  "quests": [
   {
+   "name": "Helmet of the Ancients Quest",
    "text": "Use the sarcophagus 87 tiles west and 135 tiles south of Darashia, 8 floors underground (33126, 32589, 15)."
   }
  ],

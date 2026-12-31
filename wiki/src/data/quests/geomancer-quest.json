@@ -1,0 +1,190 @@
+{
+ "name": "Geomancer Quest",
+ "town": "Thais",
+ "chests": [
+  {
+   "id": 2213,
+   "name": "dwarven ring",
+   "amount": 1
+  },
+  {
+   "id": 2145,
+   "name": "small diamond",
+   "amount": 1
+  },
+  {
+   "id": 2146,
+   "name": "small sapphire",
+   "amount": 1
+  }
+ ],
+ "dangers": [
+  {
+   "monster": "dwarf-geomancer",
+   "amount": 1,
+   "position": [
+    32446,
+    32008,
+    13
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "dwarf-guard",
+   "amount": 2,
+   "position": [
+    32443,
+    32008,
+    13
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "poison-spider",
+   "amount": 3,
+   "position": [
+    32377,
+    32057,
+    11
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "spider",
+   "amount": 18,
+   "position": [
+    32380,
+    32082,
+    10
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "cave-rat",
+   "amount": 2,
+   "position": [
+    32380,
+    32078,
+    11
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "dog",
+   "amount": 1,
+   "position": [
+    32369,
+    32220,
+    7
+   ],
+   "dangerous": false
+  }
+ ],
+ "places": [
+  {
+   "title": "Dwarven ring, small diamond, small sapphire",
+   "position": [
+    32456,
+    32008,
+    13
+   ],
+   "text": "193 tiles west and 83 tiles south of Kazordoon, 6 floors underground",
+   "from": "Thais",
+   "steps": [
+    {
+     "floor": 7,
+     "line": "32369,32241 32369,32180 32367,32180 32367,32175 32366,32175 32366,32173 32365,32173 32365,32162 32364,32162 32364,32161 32363,32161 32363,32160 32362,32160 32362,32159 32360,32159 32360,32158 32359,32158 32359,32157 32358,32157 32358,32155 32357,32155 32357,32154 32356,32154 32356,32153 32355,32153 32355,32136 32354,32136 32354,32135 32352,32135 32352,32134 32350,32134 32350,32126 32348,32126 32348,32125 32347,32125 32347,32124",
+     "walk": "117 tiles north",
+     "how": "Open the hole with a shovel"
+    },
+    {
+     "floor": 8,
+     "line": "32347,32123 32347,32106 32355,32106 32355,32104 32364,32104 32364,32105 32371,32105 32371,32102 32374,32102 32374,32100",
+     "walk": "17 tiles north, then 27 tiles east",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 9,
+     "line": "32374,32100 32376,32100 32376,32101",
+     "walk": "2 tiles southeast",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 10,
+     "line": "32376,32101 32379,32101 32379,32090 32380,32090 32380,32079",
+     "walk": "22 tiles north",
+     "how": "Open the ground with a pick"
+    },
+    {
+     "floor": 11,
+     "line": "32380,32078 32379,32078 32379,32077 32378,32077 32378,32076 32376,32076 32376,32075 32375,32075 32375,32070 32374,32070",
+     "walk": "8 tiles northwest",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 12,
+     "line": "32374,32070 32377,32070 32377,32069 32378,32069 32378,32068 32379,32068 32379,32067 32380,32067 32380,32060 32379,32060 32379,32058 32378,32058 32378,32057",
+     "walk": "13 tiles north",
+     "how": "Use a rope"
+    },
+    {
+     "floor": 11,
+     "line": "32377,32057 32376,32057 32376,32055 32374,32055 32374,32053 32371,32053 32371,32046 32370,32046 32370,32041 32371,32041 32371,32040 32373,32040",
+     "walk": "17 tiles north",
+     "how": "Use a rope"
+    },
+    {
+     "floor": 10,
+     "line": "32374,32040 32387,32040 32387,32042 32395,32042 32395,32043 32399,32043 32399,32045 32402,32045 32402,32047 32404,32047 32404,32048 32406,32048 32406,32049 32409,32049",
+     "walk": "35 tiles east",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 11,
+     "line": "32409,32049 32412,32049 32412,32042 32413,32042 32413,32039 32416,32039 32416,32038 32417,32037 32417,32035 32418,32035 32418,32034 32419,32034 32419,32033 32420,32033 32420,32032 32422,32032 32422,32030 32425,32030 32425,32025 32426,32025 32426,32023 32427,32023 32427,32021 32430,32021 32430,32019 32432,32019 32432,32016 32438,32016 32438,32017 32439,32017 32439,32018 32443,32018",
+     "walk": "33 tiles northeast, then 11 tiles east",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 12,
+     "line": "32443,32018 32443,32009 32441,32009 32441,32008",
+     "walk": "10 tiles north",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 13,
+     "line": "32441,32008 32456,32008",
+     "walk": "15 tiles east",
+     "dangers": [
+      {
+       "monster": "dwarf-geomancer",
+       "amount": 1,
+       "position": [
+        32446,
+        32008,
+        13
+       ]
+      },
+      {
+       "monster": "dwarf-guard",
+       "amount": 2,
+       "position": [
+        32443,
+        32008,
+        13
+       ]
+      }
+     ],
+     "dangerous": [
+      "32443,32008 32456,32008"
+     ]
+    }
+   ],
+   "tools": [
+    "shovel",
+    "pick",
+    "rope"
+   ]
+  }
+ ]
+}

@@ -59,9 +59,11 @@
  "buyers": [],
  "quests": [
   {
+   "name": "Longsword Quest",
    "text": "Use the chest 44 tiles south of Kazordoon, 2 floors underground (32649, 31969, 9). You also get: wooden doll, mirror."
   },
   {
+   "name": "Wedding Ring Quest",
    "text": "Use the box 59 tiles west and 193 tiles north of Edron, 8 floors underground (33158, 31621, 15)."
   }
  ],

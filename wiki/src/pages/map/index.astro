@@ -7,15 +7,22 @@ import { allMonsters } from '../../lib/monsters';
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const placed = new Set((await getCollection('spawns')).filter((e) => e.data.spawns.length > 0).map((e) => e.id));
+const quests = (await getCollection('quests')).sort((a, b) => a.data.name.localeCompare(b.data.name));
 const floors = Array.from({ length: 16 }, (_, z) => z);
 ---
-<StarlightPage frontmatter={{ title: 'Map', description: 'Every floor of the world, and where each monster lives.', tableOfContents: false }}>
+<StarlightPage frontmatter={{ title: 'Map', description: 'Every floor of the world, and where each monster lives and how to get to each quest.', tableOfContents: false }}>
 	<div id="map" class="not-content" data-base={base} data-world={JSON.stringify(world)}>
 		<div class="bar">
 			<label>Monster
 				<select id="map-monster">
 					<option value="">None</option>
 					{allMonsters.filter((m) => placed.has(m.id)).map((m) => <option value={m.id}>{m.data.name}</option>)}
+				</select>
+			</label>
+			<label>Quest
+				<select id="map-quest">
+					<option value="">None</option>
+					{quests.map((q) => <option value={q.id}>{q.data.name}</option>)}
 				</select>
 			</label>
 			<label>Floor
@@ -27,13 +34,13 @@ const floors = Array.from({ length: 16 }, (_, z) => z);
 				<button type="button" id="map-in" aria-label="Zoom in">+</button>
 				<button type="button" id="map-out" aria-label="Zoom out">−</button>
 			</span>
-			<label><input type="checkbox" id="map-others" checked /> Show the ground floor and spawns on other floors faintly</label>
+			<label><input type="checkbox" id="map-others" checked /> Show the ground floor, and spawns and routes on other floors, faintly</label>
 		</div>
 		<canvas tabindex="0" aria-label="Map. Arrow keys move it, plus and minus zoom, page up and page down change the floor."></canvas>
 		<p id="map-status" class="small" aria-live="polite"></p>
 	</div>
 	<noscript><p>The map needs JavaScript.</p></noscript>
-	<p class="small">Drag to move and scroll to zoom. Click a tile to mark it. The address of the page then leads to that tile. A circle is a spawn of the chosen monster.</p>
+	<p class="small">Drag to move and scroll to zoom. Click a tile to mark it. The address of the page then leads to that tile. A circle is a spawn of the chosen monster. A yellow line is the way to the chosen quest. It is red where dangerous monsters spawn nearby. It has the number of each step where it ends. Click a number to go on to the next step.</p>
 </StarlightPage>
 
 <script>

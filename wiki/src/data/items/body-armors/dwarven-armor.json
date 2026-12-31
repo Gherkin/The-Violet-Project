@@ -11,6 +11,7 @@
  "buyers": [],
  "quests": [
   {
+   "name": "Sam's Old Backpack Quest",
    "text": "Use the chest 95 tiles east and 186 tiles south of Carlin, 7 floors underground (32455, 31968, 14)."
   }
  ],

@@ -81,9 +81,11 @@
  ],
  "quests": [
   {
+   "name": "Dead Archer Quest",
    "text": "Use the dead human 145 tiles east and 62 tiles south of Thais, 3 floors underground (32514, 32303, 10). You also get: 5× poison arrow, vial, vial."
   },
   {
+   "name": "Dragon Tower Quest",
    "text": "Use the box 122 tiles east and 93 tiles south of Venore, 5 floors up (33079, 32169, 2). You also get: 2× small sapphire."
   }
  ],

@@ -1,0 +1,28 @@
+{
+ "name": "Dragon Corpse Quest",
+ "town": "Rookgaard",
+ "chests": [
+  {
+   "id": 2480,
+   "name": "legion helmet",
+   "amount": 1
+  },
+  {
+   "id": 2530,
+   "name": "copper shield",
+   "amount": 1
+  }
+ ],
+ "dangers": [],
+ "places": [
+  {
+   "title": "Legion helmet, copper shield",
+   "position": [
+    32179,
+    32224,
+    9
+   ],
+   "text": "82 tiles east and 5 tiles south of Rookgaard, 2 floors underground"
+  }
+ ]
+}

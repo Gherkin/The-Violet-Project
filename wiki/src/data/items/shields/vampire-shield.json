@@ -17,7 +17,7 @@
    "npc": "Alesar",
    "town": "Darashia",
    "price": 15000,
-   "quest": "Green Djinn quest"
+   "quest": "Green Djinn Quest"
   },
   {
    "npc": "H.L.",
@@ -27,6 +27,7 @@
  ],
  "quests": [
   {
+   "name": "Vampire Shield Quest",
    "text": "Use the box 22 tiles west and 126 tiles north of Edron, 7 floors underground (33195, 31688, 14)."
   }
  ],

@@ -25,7 +25,7 @@
    "npc": "Haroun",
    "town": "Darashia",
    "price": 500,
-   "quest": "Blue Djinn quest"
+   "quest": "Blue Djinn Quest"
   }
  ],
  "buyers": [
@@ -33,14 +33,16 @@
    "npc": "Haroun",
    "town": "Darashia",
    "price": 100,
-   "quest": "Blue Djinn quest"
+   "quest": "Blue Djinn Quest"
   }
  ],
  "quests": [
   {
+   "name": "Time Ring Quest",
    "text": "Use the chest 83 tiles east and 95 tiles south of Venore, 2 floors underground (33040, 32171, 9)."
   },
   {
+   "name": "Deeper Fibula Quest",
    "text": "Use the dead dragon 124 tiles west and 251 tiles south of Thais, 3 floors underground (32245, 32492, 10)."
   }
  ],

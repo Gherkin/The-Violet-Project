@@ -59,6 +59,7 @@
  ],
  "quests": [
   {
+   "name": "Devil Helmet Quest",
    "text": "Use the chest 96 tiles east and 93 tiles north of Thais, 8 floors underground (32465, 32148, 15)."
   }
  ],

@@ -1,0 +1,59 @@
+{
+ "name": "Torch Quest",
+ "town": "Rookgaard",
+ "chests": [
+  {
+   "id": 2050,
+   "name": "torch",
+   "amount": 1
+  }
+ ],
+ "dangers": [
+  {
+   "monster": "rat",
+   "amount": 1,
+   "position": [
+    32101,
+    32165,
+    8
+   ],
+   "dangerous": false
+  }
+ ],
+ "places": [
+  {
+   "title": "Torch",
+   "position": [
+    32092,
+    32162,
+    8
+   ],
+   "text": "5 tiles west and 57 tiles north of Rookgaard, 1 floor underground",
+   "from": "Rookgaard",
+   "steps": [
+    {
+     "floor": 7,
+     "line": "32097,32219 32097,32192 32096,32192 32096,32190",
+     "walk": "29 tiles north",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 8,
+     "line": "32096,32191 32095,32191 32095,32179 32097,32179 32097,32178 32111,32178 32111,32165 32095,32165 32095,32163 32092,32163 32092,32162",
+     "walk": "26 tiles northeast, then 19 tiles west",
+     "needs": [
+      {
+       "text": "Push an object away",
+       "position": [
+        32092,
+        32162,
+        8
+       ]
+      }
+     ]
+    }
+   ],
+   "tools": []
+  }
+ ]
+}

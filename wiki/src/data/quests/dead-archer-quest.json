@@ -1,0 +1,129 @@
+{
+ "name": "Dead Archer Quest",
+ "town": "Thais",
+ "chests": [
+  {
+   "id": 2456,
+   "name": "bow",
+   "amount": 1
+  },
+  {
+   "id": 2545,
+   "name": "poison arrow",
+   "amount": 5
+  },
+  {
+   "id": 2006,
+   "name": "vial",
+   "amount": 2
+  }
+ ],
+ "dangers": [
+  {
+   "monster": "slime",
+   "amount": 1,
+   "position": [
+    32506,
+    32307,
+    10
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "troll",
+   "amount": 8,
+   "position": [
+    32475,
+    32255,
+    7
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "dog",
+   "amount": 1,
+   "position": [
+    32370,
+    32220,
+    7
+   ],
+   "dangerous": false
+  }
+ ],
+ "places": [
+  {
+   "title": "Bow, poison arrow, vial",
+   "position": [
+    32514,
+    32303,
+    10
+   ],
+   "text": "145 tiles east and 62 tiles south of Thais, 3 floors underground",
+   "from": "Thais",
+   "steps": [
+    {
+     "floor": 7,
+     "line": "32369,32241 32370,32241 32370,32218 32374,32218 32374,32217 32382,32217 32382,32216 32387,32216 32387,32215 32404,32215 32404,32216 32419,32216 32419,32224 32429,32224 32429,32226 32430,32226 32430,32227 32435,32227 32435,32228 32436,32228 32436,32240 32446,32240 32446,32254 32458,32254 32458,32255 32475,32255 32475,32257 32477,32257 32477,32258 32490,32258 32490,32259 32492,32259",
+     "walk": "23 tiles north, then 49 tiles east, then 38 tiles southeast, then 46 tiles east",
+     "how": "Open the hole with a shovel"
+    },
+    {
+     "floor": 8,
+     "line": "32493,32259 32493,32260 32492,32260 32492,32262 32490,32262 32490,32264 32487,32264 32487,32265 32484,32265",
+     "walk": "9 tiles southwest",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 9,
+     "line": "32484,32265 32484,32266 32483,32266 32483,32267 32482,32267 32482,32269 32479,32269",
+     "walk": "5 tiles southwest",
+     "how": "Use the ladder"
+    },
+    {
+     "floor": 8,
+     "line": "32478,32270 32478,32278 32479,32278 32479,32279 32481,32279 32481,32293 32487,32293 32487,32294 32492,32294 32492,32295 32495,32298 32495,32299 32496,32299 32496,32300 32497,32301 32498,32301 32498,32302 32499,32302 32499,32303 32500,32303",
+     "walk": "23 tiles south, then 19 tiles southeast",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 9,
+     "line": "32500,32303 32501,32303 32501,32305 32502,32305 32502,32306 32503,32306 32503,32307 32504,32307",
+     "walk": "4 tiles southeast",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 10,
+     "line": "32504,32307 32510,32307 32511,32308 32514,32308 32514,32303",
+     "walk": "10 tiles northeast",
+     "needs": [
+      {
+       "text": "Magic field",
+       "position": [
+        32506,
+        32307,
+        10
+       ]
+      }
+     ],
+     "dangers": [
+      {
+       "monster": "slime",
+       "amount": 1,
+       "position": [
+        32506,
+        32307,
+        10
+       ]
+      }
+     ],
+     "dangerous": [
+      "32506,32307 32510,32307 32511,32308 32514,32308 32514,32303"
+     ]
+    }
+   ],
+   "tools": [
+    "shovel"
+   ]
+  }
+ ]
+}

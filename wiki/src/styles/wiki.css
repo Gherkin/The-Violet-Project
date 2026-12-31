@@ -170,3 +170,12 @@ svg.area circle {
 #map-status {
 	min-height: 1.75em;
 }
+
+/* The dangerous monsters of a step on a quest page. */
+.sl-markdown-content .danger {
+	margin: 0.25rem 0 0.5rem;
+	padding: 0.15rem 0.75rem;
+	border-inline-start: 4px solid var(--sl-color-red);
+	background: var(--sl-color-red-low);
+	color: var(--sl-color-white);
+}

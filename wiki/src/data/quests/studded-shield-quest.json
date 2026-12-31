@@ -1,0 +1,121 @@
+{
+ "name": "Studded Shield Quest",
+ "town": "Rookgaard",
+ "npc": "Willie",
+ "text": "Bring a banana to Willie.",
+ "rewards": [
+  {
+   "id": 2526,
+   "name": "studded shield",
+   "amount": 1
+  }
+ ],
+ "chests": [
+  {
+   "id": 2676,
+   "name": "banana",
+   "amount": 1
+  }
+ ],
+ "dangers": [
+  {
+   "monster": "bug",
+   "amount": 3,
+   "position": [
+    32110,
+    32158,
+    7
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "wolf",
+   "amount": 2,
+   "position": [
+    32131,
+    32160,
+    7
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "deer",
+   "amount": 4,
+   "position": [
+    32115,
+    32159,
+    7
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "sheep",
+   "amount": 5,
+   "position": [
+    32077,
+    32216,
+    7
+   ],
+   "dangerous": false
+  }
+ ],
+ "places": [
+  {
+   "title": "Willie",
+   "position": [
+    32047,
+    32204,
+    7
+   ],
+   "text": "50 tiles west and 15 tiles north of Rookgaard, on the ground floor",
+   "from": "Rookgaard",
+   "steps": [
+    {
+     "floor": 7,
+     "line": "32097,32219 32096,32219 32096,32214 32095,32214 32095,32213 32093,32213 32093,32214 32090,32214 32090,32216 32067,32216 32067,32205 32055,32205 32055,32204 32047,32204",
+     "walk": "50 tiles west"
+    }
+   ],
+   "tools": []
+  },
+  {
+   "title": "Banana",
+   "position": [
+    31983,
+    32193,
+    5
+   ],
+   "text": "114 tiles west and 26 tiles north of Rookgaard, 2 floors up"
+  },
+  {
+   "title": "Banana",
+   "position": [
+    32172,
+    32169,
+    7
+   ],
+   "text": "75 tiles east and 50 tiles north of Rookgaard, on the ground floor",
+   "from": "Rookgaard",
+   "steps": [
+    {
+     "floor": 7,
+     "line": "32097,32219 32096,32219 32096,32214 32095,32214 32095,32205 32091,32205 32091,32178",
+     "walk": "41 tiles north",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "32091,32177 32091,32168",
+     "walk": "9 tiles north",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "32091,32169 32094,32169 32094,32162 32103,32162 32103,32161 32107,32161 32107,32160 32109,32160 32109,32158 32111,32158 32111,32157 32113,32157 32113,32158 32115,32158 32115,32159 32121,32159 32121,32158 32123,32158 32123,32159 32125,32159 32125,32160 32132,32160 32132,32161 32133,32161 32133,32165 32140,32165 32140,32166 32141,32166 32141,32167 32142,32167 32142,32168 32143,32168 32143,32171 32156,32171 32156,32169 32159,32169 32159,32170 32162,32170 32162,32169 32165,32169 32165,32168 32171,32168",
+     "walk": "20 tiles northeast, then 60 tiles east"
+    }
+   ],
+   "tools": []
+  }
+ ]
+}

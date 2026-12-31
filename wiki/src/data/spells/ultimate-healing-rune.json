@@ -83,6 +83,7 @@
   "buyers": [],
   "quests": [
    {
+    "name": "Adorned UH Rune Quest",
     "text": "Use the box 81 tiles west and 213 tiles north of Edron, 8 floors underground (33136, 31601, 15)."
    }
   ]

@@ -1,0 +1,117 @@
+{
+ "name": "Small ruby near Thais",
+ "town": "Thais",
+ "chests": [
+  {
+   "id": 2147,
+   "name": "small ruby",
+   "amount": 2
+  }
+ ],
+ "dangers": [
+  {
+   "monster": "dragon",
+   "amount": 2,
+   "position": [
+    32362,
+    32265,
+    12
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "dog",
+   "amount": 1,
+   "position": [
+    32369,
+    32220,
+    7
+   ],
+   "dangerous": false
+  }
+ ],
+ "places": [
+  {
+   "title": "Small ruby",
+   "position": [
+    32370,
+    32265,
+    12
+   ],
+   "text": "1 tile east and 24 tiles south of Thais, 5 floors underground",
+   "from": "Thais",
+   "steps": [
+    {
+     "floor": 7,
+     "line": "32369,32241 32369,32180 32367,32180 32367,32175 32366,32175 32366,32173 32365,32173 32365,32172 32356,32172 32356,32170",
+     "walk": "61 tiles north, then 13 tiles northwest",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 8,
+     "line": "32356,32171 32356,32173",
+     "walk": "2 tiles south",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 9,
+     "line": "32356,32174 32356,32190 32346,32190 32346,32214 32348,32214 32348,32217 32346,32217 32346,32222 32350,32222 32350,32223 32352,32223 32352,32228 32355,32228 32355,32229 32362,32229 32362,32230 32368,32230 32368,32233 32369,32233 32369,32241 32370,32241 32370,32242 32371,32242",
+     "walk": "48 tiles south, then 25 tiles southeast",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 10,
+     "line": "32371,32242 32371,32243 32379,32243 32379,32249 32378,32249 32378,32252 32368,32252 32368,32251 32367,32251 32367,32250 32366,32250 32366,32249 32356,32249 32356,32248",
+     "walk": "10 tiles southeast, then 22 tiles west",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 11,
+     "line": "32356,32249 32356,32250 32357,32250 32357,32251 32359,32251 32359,32252 32362,32252 32362,32265 32361,32265",
+     "walk": "16 tiles south",
+     "how": "Go down the stairs, ramp or hole",
+     "needs": [
+      {
+       "text": "Magic field",
+       "position": [
+        32362,
+        32255,
+        11
+       ]
+      }
+     ]
+    },
+    {
+     "floor": 12,
+     "line": "32361,32265 32363,32265 32363,32267 32370,32267 32370,32265",
+     "walk": "9 tiles east",
+     "needs": [
+      {
+       "text": "Magic field",
+       "position": [
+        32370,
+        32265,
+        12
+       ]
+      }
+     ],
+     "dangers": [
+      {
+       "monster": "dragon",
+       "amount": 2,
+       "position": [
+        32362,
+        32265,
+        12
+       ]
+      }
+     ],
+     "dangerous": [
+      "32362,32265 32363,32265 32363,32267 32370,32267 32370,32265"
+     ]
+    }
+   ],
+   "tools": []
+  }
+ ]
+}

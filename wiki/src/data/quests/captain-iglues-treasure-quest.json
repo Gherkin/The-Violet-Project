@@ -1,0 +1,230 @@
+{
+ "name": "Captain Iglues Treasure Quest",
+ "town": "Rookgaard",
+ "chests": [
+  {
+   "id": 2668,
+   "name": "salmon",
+   "amount": 2
+  }
+ ],
+ "dangers": [
+  {
+   "monster": "skeleton",
+   "amount": 2,
+   "position": [
+    32034,
+    32121,
+    13
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "poison-spider",
+   "amount": 3,
+   "position": [
+    32067,
+    32093,
+    9
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "wolf",
+   "amount": 3,
+   "position": [
+    32059,
+    32103,
+    7
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "spider",
+   "amount": 3,
+   "position": [
+    32088,
+    32147,
+    6
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "snake",
+   "amount": 2,
+   "position": [
+    32086,
+    32156,
+    7
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "deer",
+   "amount": 5,
+   "position": [
+    32060,
+    32113,
+    7
+   ],
+   "dangerous": false
+  }
+ ],
+ "places": [
+  {
+   "title": "Salmon",
+   "position": [
+    32039,
+    32121,
+    13
+   ],
+   "text": "58 tiles west and 98 tiles north of Rookgaard, 6 floors underground",
+   "from": "Rookgaard",
+   "steps": [
+    {
+     "floor": 7,
+     "line": "32097,32219 32096,32219 32096,32214 32095,32214 32095,32205 32091,32205 32091,32178",
+     "walk": "41 tiles north",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "32091,32177 32091,32168",
+     "walk": "9 tiles north",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "32091,32169 32089,32169 32089,32167 32086,32167 32086,32156 32089,32156 32089,32147",
+     "walk": "22 tiles north",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "32088,32147 32068,32147 32068,32142 32067,32142 32067,32138",
+     "walk": "21 tiles northwest",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "32067,32137 32064,32137 32064,32129 32063,32129 32063,32126 32062,32126 32062,32125 32061,32125 32061,32115 32060,32115 32060,32113 32059,32113 32059,32096 32058,32096 32058,32090",
+     "walk": "47 tiles north",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 8,
+     "line": "32058,32090 32060,32090 32060,32093 32067,32093",
+     "walk": "9 tiles east",
+     "how": "Go down the stairs, ramp or hole",
+     "dangers": [
+      {
+       "monster": "poison-spider",
+       "amount": 1,
+       "position": [
+        32058,
+        32090,
+        8
+       ]
+      }
+     ],
+     "dangerous": [
+      "32058,32090 32060,32090 32060,32093 32067,32093"
+     ]
+    },
+    {
+     "floor": 9,
+     "line": "32067,32093 32065,32093 32065,32089 32066,32089 32066,32083 32065,32083 32065,32073 32061,32073 32061,32071 32060,32071 32060,32067 32058,32067 32058,32066 32057,32066 32057,32061 32058,32061 32058,32056 32056,32056 32056,32050",
+     "walk": "43 tiles north",
+     "how": "Go down the stairs, ramp or hole",
+     "needs": [
+      {
+       "text": "Magic field",
+       "position": [
+        32060,
+        32069,
+        9
+       ]
+      }
+     ],
+     "dangers": [
+      {
+       "monster": "poison-spider",
+       "amount": 3,
+       "position": [
+        32067,
+        32093,
+        9
+       ]
+      }
+     ],
+     "dangerous": [
+      "32067,32093 32065,32093 32065,32089 32066,32089 32066,32086",
+      "32061,32072 32061,32071"
+     ]
+    },
+    {
+     "floor": 10,
+     "line": "32056,32050 32056,32048 32061,32048 32061,32045",
+     "walk": "5 tiles northeast",
+     "how": "Go down the stairs, ramp or hole",
+     "dangers": [
+      {
+       "monster": "poison-spider",
+       "amount": 3,
+       "position": [
+        32056,
+        32050,
+        10
+       ]
+      }
+     ],
+     "dangerous": [
+      "32056,32050 32056,32048 32061,32048 32061,32045"
+     ]
+    },
+    {
+     "floor": 11,
+     "line": "32061,32045 32059,32045 32059,32044 32056,32044 32056,32045 32051,32045 32051,32046 32046,32046 32046,32047 32045,32047 32045,32048 32044,32048 32044,32050 32043,32050 32043,32051 32042,32051 32042,32052 32041,32052 32041,32053 32040,32053 32040,32055 32038,32055 32038,32056 32036,32056 32036,32057 32035,32057 32035,32065 32034,32065 32034,32087 32036,32087 32036,32090 32039,32090 32039,32092 32040,32092 32040,32093 32041,32093 32041,32094 32044,32094 32044,32102 32045,32102",
+     "walk": "26 tiles southwest, then 45 tiles south",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 12,
+     "line": "32045,32102 32045,32113 32037,32113 32037,32119 32036,32119 32036,32120 32034,32120",
+     "walk": "18 tiles southwest",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 13,
+     "line": "32034,32121 32034,32122 32039,32122 32039,32121",
+     "walk": "5 tiles east",
+     "needs": [
+      {
+       "text": "Push an object away",
+       "position": [
+        32039,
+        32121,
+        13
+       ]
+      }
+     ],
+     "dangers": [
+      {
+       "monster": "skeleton",
+       "amount": 2,
+       "position": [
+        32034,
+        32121,
+        13
+       ]
+      }
+     ],
+     "dangerous": [
+      "32034,32121 32034,32122 32039,32122 32039,32121"
+     ]
+    }
+   ],
+   "tools": []
+  }
+ ]
+}

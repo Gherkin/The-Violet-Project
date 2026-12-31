@@ -30,7 +30,7 @@
    "npc": "Yaman",
    "town": "Darashia",
    "price": 2000,
-   "quest": "Green Djinn quest"
+   "quest": "Green Djinn Quest"
   }
  ],
  "buyers": [
@@ -38,17 +38,20 @@
    "npc": "Yaman",
    "town": "Darashia",
    "price": 100,
-   "quest": "Green Djinn quest"
+   "quest": "Green Djinn Quest"
   }
  ],
  "quests": [
   {
+   "name": "Time Ring Quest",
    "text": "Use the chest 82 tiles east and 95 tiles south of Venore, 2 floors underground (33039, 32171, 9)."
   },
   {
+   "name": "Ring Quest",
    "text": "Use the box 86 tiles west and 190 tiles north of Edron, 8 floors underground (33131, 31624, 15)."
   },
   {
+   "name": "Ornamented Shield Quest",
    "text": "Use the chest 188 tiles west and 226 tiles south of Venore, 3 floors underground (32769, 32302, 10). You also get: lyre, spellbook, garlic necklace, 5× platinum coin."
   }
  ],

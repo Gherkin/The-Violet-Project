@@ -12,6 +12,7 @@ newer, with NumPy and SciPy, and Pillow for the images.
 ./pathfinder.py 33308,32284,7 --from Darashia      # from a town, or from x,y,z
 ./pathfinder.py 33308,32284,7 --image route.png    # also draw the route
 ./pathfinder.py 33308,32284,7 --level 60           # default is level 30
+./pathfinder.py 33308,32284,7 --last-resort        # also use levers, scripted tiles and NPC travel
 ./pathfinder.py --towns                            # list the towns
 ```
 
@@ -32,9 +33,11 @@ the copy, until the map, the items or the scripts change.
 
 ## Limits
 
-- Boats, carpets and other travel with NPCs are not included.
-- Levers, and most scripted tiles, are not included. A place behind them
-  gives "No route found" or a detour.
+- Boats, carpets and other travel with NPCs, levers, wells, and most scripted
+  tiles are only used with `--last-resort`, and only if there is no other way.
+  Their conditions are not checked: a lever may need several players, an item or
+  a finished mission. Without the option, a place behind them gives "No route
+  found" or a detour.
 - House tiles count as blocked.
 - The time does not include fighting or monsters in the way.
 - The route is one way. The way back can be different.

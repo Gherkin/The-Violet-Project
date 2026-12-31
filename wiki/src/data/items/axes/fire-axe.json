@@ -47,7 +47,7 @@
    "npc": "Nah'Bob",
    "town": "Darashia",
    "price": 8000,
-   "quest": "Blue Djinn quest"
+   "quest": "Blue Djinn Quest"
   },
   {
    "npc": "H.L.",
@@ -57,6 +57,7 @@
  ],
  "quests": [
   {
+   "name": "Fire Axe Quest",
    "text": "Use the pile of bones 133 tiles west and 164 tiles north of Edron, 5 floors underground (33084, 31650, 12)."
   }
  ],

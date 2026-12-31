@@ -1,0 +1,45 @@
+{
+ "name": "Bone key 5050",
+ "town": "Thais",
+ "chests": [
+  {
+   "id": 2092,
+   "name": "bone key",
+   "amount": 1,
+   "key": 5050
+  }
+ ],
+ "dangers": [
+  {
+   "monster": "monk",
+   "amount": 3,
+   "position": [
+    32611,
+    32382,
+    10
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "assassin",
+   "amount": 4,
+   "position": [
+    32611,
+    32382,
+    10
+   ],
+   "dangerous": false
+  }
+ ],
+ "places": [
+  {
+   "title": "Bone key 5050",
+   "position": [
+    32611,
+    32382,
+    10
+   ],
+   "text": "242 tiles east and 141 tiles south of Thais, 3 floors underground"
+  }
+ ]
+}

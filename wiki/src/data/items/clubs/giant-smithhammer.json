@@ -23,6 +23,7 @@
  ],
  "quests": [
   {
+   "name": "Giant Smithhammer Quest",
    "text": "Use the chest 181 tiles west and 177 tiles south of Venore, 1 floor underground (32776, 32253, 8)."
   }
  ],

@@ -34,6 +34,7 @@
  "buyers": [],
  "quests": [
   {
+   "name": "Skull of Ratha Quest",
    "text": "Use the box 110 tiles west and 159 tiles north of Venore, 1 floor up (32847, 31917, 6). You also get: dwarven ring."
   }
  ],

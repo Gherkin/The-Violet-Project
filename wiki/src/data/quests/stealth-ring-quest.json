@@ -1,0 +1,243 @@
+{
+ "name": "Stealth Ring Quest",
+ "town": "Darashia",
+ "chests": [
+  {
+   "id": 2200,
+   "name": "protection amulet",
+   "amount": 1
+  },
+  {
+   "id": 2165,
+   "name": "stealth ring",
+   "amount": 1
+  }
+ ],
+ "dangers": [
+  {
+   "monster": "minotaur-guard",
+   "amount": 4,
+   "position": [
+    33309,
+    32284,
+    10
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "minotaur-mage",
+   "amount": 5,
+   "position": [
+    33308,
+    32279,
+    11
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "mummy",
+   "amount": 1,
+   "position": [
+    33308,
+    32279,
+    11
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "minotaur-archer",
+   "amount": 7,
+   "position": [
+    33311,
+    32284,
+    10
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "minotaur",
+   "amount": 11,
+   "position": [
+    33310,
+    32285,
+    8
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "wasp",
+   "amount": 3,
+   "position": [
+    33297,
+    32345,
+    7
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "poison-spider",
+   "amount": 3,
+   "position": [
+    33282,
+    32382,
+    7
+   ],
+   "dangerous": false
+  }
+ ],
+ "places": [
+  {
+   "title": "Protection amulet, stealth ring",
+   "position": [
+    33315,
+    32277,
+    11
+   ],
+   "text": "102 tiles east and 177 tiles north of Darashia, 4 floors underground",
+   "from": "Darashia",
+   "steps": [
+    {
+     "floor": 1,
+     "line": "33213,32454 33216,32454 33216,32451",
+     "walk": "3 tiles northeast",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 2,
+     "line": "33216,32452 33212,32452",
+     "walk": "4 tiles west",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 3,
+     "line": "33212,32453 33215,32453",
+     "walk": "3 tiles east",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 4,
+     "line": "33215,32454 33212,32454 33212,32453",
+     "walk": "3 tiles west",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 5,
+     "line": "33212,32454 33215,32454 33215,32453",
+     "walk": "3 tiles east",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33215,32454 33212,32454 33212,32453",
+     "walk": "3 tiles west",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "33212,32454 33214,32454 33214,32450 33220,32450 33220,32438 33234,32438 33234,32415 33247,32415 33247,32394 33265,32394 33265,32386 33282,32386 33282,32349 33297,32349 33297,32296 33298,32296 33298,32294 33299,32293 33300,32293 33300,32292 33302,32292 33302,32291 33305,32291 33305,32290 33312,32290 33312,32281",
+     "walk": "70 tiles northeast, then 105 tiles north",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 8,
+     "line": "33312,32282 33312,32285 33304,32285 33304,32290 33300,32290",
+     "walk": "12 tiles southwest",
+     "how": "Go down the stairs, ramp or hole",
+     "dangers": [
+      {
+       "monster": "minotaur-guard",
+       "amount": 2,
+       "position": [
+        33312,
+        32284,
+        8
+       ]
+      }
+     ],
+     "dangerous": [
+      "33312,32282 33312,32285 33304,32285 33304,32290 33300,32290"
+     ]
+    },
+    {
+     "floor": 9,
+     "line": "33300,32291 33304,32291 33304,32289 33313,32289 33313,32285 33315,32285 33315,32283",
+     "walk": "15 tiles northeast",
+     "how": "Go down the stairs, ramp or hole",
+     "dangers": [
+      {
+       "monster": "minotaur-guard",
+       "amount": 3,
+       "position": [
+        33300,
+        32291,
+        9
+       ]
+      }
+     ],
+     "dangerous": [
+      "33300,32291 33304,32291 33304,32289 33311,32289",
+      "33313,32286 33313,32285 33315,32285 33315,32283"
+     ]
+    },
+    {
+     "floor": 10,
+     "line": "33315,32284 33308,32284 33308,32278",
+     "walk": "7 tiles northwest",
+     "how": "Go down the stairs, ramp or hole",
+     "dangers": [
+      {
+       "monster": "minotaur-guard",
+       "amount": 4,
+       "position": [
+        33309,
+        32284,
+        10
+       ]
+      },
+      {
+       "monster": "minotaur-mage",
+       "amount": 2,
+       "position": [
+        33311,
+        32284,
+        10
+       ]
+      }
+     ],
+     "dangerous": [
+      "33315,32284 33308,32284 33308,32278"
+     ]
+    },
+    {
+     "floor": 11,
+     "line": "33308,32279 33314,32279 33314,32277",
+     "walk": "6 tiles east",
+     "dangers": [
+      {
+       "monster": "minotaur-mage",
+       "amount": 5,
+       "position": [
+        33308,
+        32279,
+        11
+       ]
+      },
+      {
+       "monster": "mummy",
+       "amount": 1,
+       "position": [
+        33308,
+        32279,
+        11
+       ]
+      }
+     ],
+     "dangerous": [
+      "33308,32279 33314,32279 33314,32277"
+     ]
+    }
+   ],
+   "tools": []
+  }
+ ]
+}

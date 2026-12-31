@@ -1,0 +1,154 @@
+{
+ "name": "Orc Shaman Quest",
+ "town": "Venore",
+ "chests": [
+  {
+   "id": 2162,
+   "name": "magic light wand",
+   "amount": 1
+  },
+  {
+   "id": 2208,
+   "name": "axe ring",
+   "amount": 1
+  },
+  {
+   "id": 2260,
+   "name": "blank rune",
+   "amount": 1
+  }
+ ],
+ "dangers": [
+  {
+   "monster": "orc-shaman",
+   "amount": 1,
+   "position": [
+    33077,
+    32021,
+    9
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "orc-spearman",
+   "amount": 2,
+   "position": [
+    33072,
+    32020,
+    8
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "orc",
+   "amount": 3,
+   "position": [
+    33061,
+    32027,
+    8
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "snake",
+   "amount": 6,
+   "position": [
+    33065,
+    32025,
+    8
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "rabbit",
+   "amount": 2,
+   "position": [
+    33045,
+    32053,
+    7
+   ],
+   "dangerous": false
+  }
+ ],
+ "places": [
+  {
+   "title": "Magic light wand, axe ring, blank rune",
+   "position": [
+    33089,
+    32030,
+    9
+   ],
+   "text": "132 tiles east and 46 tiles north of Venore, 2 floors underground",
+   "from": "Venore",
+   "steps": [
+    {
+     "floor": 7,
+     "line": "32957,32076 32957,32077 32953,32077",
+     "walk": "4 tiles west",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "32953,32076 32954,32076 32954,32096 32936,32096 32936,32159",
+     "walk": "20 tiles south, then 18 tiles west, then 63 tiles south",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "32936,32160 32953,32160 32953,32159 32960,32159 32960,32157 32961,32157 32961,32156 32962,32156 32962,32154 32964,32154 32964,32128 32965,32128 32965,32127 32967,32127 32967,32126 32972,32126 32972,32123 32975,32123 32975,32122 32977,32122 32977,32109 32976,32108 32976,32104 32975,32104 32975,32099 32976,32099 32976,32098 32977,32098 32977,32096 32978,32096 32978,32093 32979,32092 32995,32092 32995,32093 33007,32093 33007,32091 33008,32091 33008,32089 33007,32089 33007,32083 33008,32083 33008,32082 33010,32082 33010,32081 33012,32081 33012,32079 33015,32079 33015,32078 33016,32078 33016,32075 33018,32075 33018,32073 33027,32073 33027,32072 33030,32072 33030,32071 33032,32071 33032,32066 33036,32066 33036,32060 33037,32060 33037,32057 33038,32057 33038,32056 33039,32056 33039,32055 33040,32055 33040,32054 33041,32054 33041,32053 33048,32053 33048,32052",
+     "walk": "28 tiles east, then 62 tiles north, then 69 tiles northeast",
+     "how": "Go up the stairs, ramp or hole",
+     "needs": [
+      {
+       "text": "Cut a way through with a machete",
+       "position": [
+        32979,
+        32092,
+        7
+       ]
+      }
+     ]
+    },
+    {
+     "floor": 6,
+     "line": "33048,32051 33048,32038",
+     "walk": "13 tiles north",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "33048,32037 33050,32037 33050,32036 33055,32036 33055,32033",
+     "walk": "7 tiles northeast",
+     "how": "Use the ladder"
+    },
+    {
+     "floor": 6,
+     "line": "33055,32033 33056,32033 33056,32032 33058,32032 33058,32029",
+     "walk": "4 tiles northeast",
+     "how": "Open the hole with a shovel"
+    },
+    {
+     "floor": 7,
+     "line": "33059,32028 33056,32028 33056,32029 33055,32029",
+     "walk": "4 tiles west",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 8,
+     "line": "33055,32029 33056,32029 33056,32028 33061,32028 33061,32027 33063,32027 33063,32026 33065,32026 33065,32025 33069,32025 33069,32023 33070,32023 33070,32021 33072,32021 33072,32017 33074,32017 33074,32016 33075,32016 33075,32015",
+     "walk": "20 tiles northeast",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 9,
+     "line": "33075,32015 33075,32021 33077,32021 33077,32022 33078,32022 33078,32023 33079,32023 33079,32024 33082,32024 33082,32026 33083,32026 33083,32028 33084,32028 33084,32029 33085,32029 33085,32030 33089,32030",
+     "walk": "15 tiles southeast"
+    }
+   ],
+   "tools": [
+    "machete",
+    "shovel"
+   ]
+  }
+ ]
+}

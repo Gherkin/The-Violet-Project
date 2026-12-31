@@ -22,7 +22,7 @@
    "npc": "Alesar",
    "town": "Darashia",
    "price": 2000,
-   "quest": "Green Djinn quest"
+   "quest": "Green Djinn Quest"
   },
   {
    "npc": "H.L.",
@@ -32,9 +32,11 @@
  ],
  "quests": [
   {
+   "name": "Deeper Fibula Quest",
    "text": "Use the dead human 113 tiles west and 259 tiles south of Thais, 3 floors underground (32256, 32500, 10)."
   },
   {
+   "name": "Orc Fortress Quest",
    "text": "Use the box 237 tiles west and 87 tiles north of Edron, 2 floors underground (32980, 31727, 9)."
   }
  ],

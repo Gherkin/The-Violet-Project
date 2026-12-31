@@ -70,6 +70,7 @@
  ],
  "quests": [
   {
+   "name": "Katana Quest",
    "text": "Use the dead human 78 tiles east and 74 tiles north of Rookgaard, 4 floors underground (32175, 32145, 11)."
   }
  ],

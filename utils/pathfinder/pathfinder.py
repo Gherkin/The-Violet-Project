@@ -31,6 +31,8 @@ LADDERS, GRATE = {1386, 3678}, 430
 ROPE, SHOVEL, FALL = {384, 418}, {468, 481, 483}, {293, 461, 3310}
 MACHETE, FALSE_WALL = {2782, 3985, 1499}, {464, 466}
 AID_SANDHOLE, AID_PICKHOLE, AID_STONE, AID_BLOCK = 4002, 4003, 4004, 4005
+# Extra cost in seconds of a lever, a tile that only works sometimes, or a trip with an NPC: only if there is no other way.
+LAST_RESORT = 1200
 DOWN, NORTH, SOUTH, EAST, WEST = 1, 2, 4, 8, 16
 FLOOR = {'down': DOWN, 'north': NORTH, 'south': SOUTH, 'east': EAST, 'west': WEST}
 
@@ -115,6 +117,49 @@ def load_scripts():
     return out
 
 
+POSITION = r'\{x ?= ?(\d+), y ?= ?(\d+), z ?= ?(\d+)\}'
+
+
+def load_extras(world):
+    """Ways that need more than walking: {'opens': {tile: text}, 'ways': [(from, to or None, floor change, text)]}.
+
+    The scripts have conditions that are not checked here, such as a lever, an item on an altar or a finished mission."""
+    items, opens, ways = load_items(), {}, []
+    at = lambda m: key(*map(int, m))
+    tiles = {}  # action id -> tiles
+    for k, a in world['aids'].items(): tiles.setdefault(a, []).append(k)
+    for folder in ('actions/map', 'movements/map'):
+        for f in sorted((DATA / 'scripts' / folder).rglob('*.lua')):
+            text, name = f.read_text('latin-1'), f.stem.replace('_', ' ')
+            how = 'use a lever or switch' if folder == 'actions/map' else 'a script opens the way'
+            if 'quests' == f.stem or 'home' in f.stem: continue
+            for a, b in ((at(m[:3]), at(m[3:])) for m in re.findall(rf'doRelocate\({POSITION}, ?{POSITION}\)', text)):
+                (ax, ay, az), (bx, by, bz) = pos(a), pos(b)
+                if max(abs(ax - bx), abs(ay - by)) > 2 or abs(az - bz) > 1:  # else it only pushes you off the tile
+                    ways.append((a, b, 0, f'{how}: it moves you ({name})'))
+            for m in re.findall(rf'Game\.removeItemInPosition ?\({POSITION}', text): opens.setdefault(at(m), f'{how} ({name})')
+            made = [(at(m[:3]), int(m[3])) for m in re.findall(rf'Game\.transformItemInPosition ?\({POSITION}, ?\d+, ?(\d+)', text)]
+            made += [(at(m[1:]), int(m[0])) for m in re.findall(rf'Game\.createItem\((\d+), ?\d+, ?{POSITION}', text)]
+            for k, i in made:
+                it = items.get(i)
+                if it and it[5]: ways.append((k, None, it[5], f'{how}, then take the stairs, ramp or hole ({name})'))
+                elif it and not it[1]: opens.setdefault(k, f'{how} ({name})')
+            for go in re.findall(rf'player:teleportTo\({POSITION}\)', text):
+                for a in re.findall(r'action:aid\((\d+)\)', text):
+                    for k in tiles.get(int(a), []): ways.append((k, at(go), 0, f'go down with "use" ({name})'))
+            for part in text.split('MoveEvent()')[1:]:
+                go = re.findall(rf'doRelocate\(item:getPosition\(\), ?{POSITION}\)', part)
+                for a in {int(a) for ids in re.findall(r':aid\(([\d, ]+)\)', part) for a in ids.split(',')}:
+                    for k in tiles.get(a, []):
+                        for m in go: ways.append((k, at(m), 0, f'step on the magic tile ({name})'))
+    sys.path.insert(0, str(HERE.parent / 'loot-value'))
+    from loot_value import load_npcs
+    for name, _, (x, y, z), _, lines in load_npcs():
+        for m in {m for _, line in lines for m in re.findall(r'\bTeleport\((\d+),(\d+),(\d+)\)', line) if 'WRONG' not in line and 'HEHE' not in line}:
+            ways.append((key(x, y, z), at(m), 0, f'travel with the NPC {name.title()}'))
+    return dict(opens=opens, ways=ways)
+
+
 def load_map():
     stamp = [max([p.stat().st_mtime] + [f.stat().st_mtime for f in p.rglob('*')]) for p in SOURCES]
     if CACHE.is_file():
@@ -124,7 +169,7 @@ def load_map():
     items, scripts = load_items(), load_scripts()
     unknown = [False, False, True, 0, 0, 0, False, False]
     keys, speeds, colors, walk, kinds = [], [], [], [], []
-    special, notes, towns = [], {}, {}
+    special, notes, towns, aids = [], {}, {}, {}
 
     def finish(k, house, stack):
         ground = speed = color = change = 0
@@ -136,6 +181,7 @@ def load_map():
             if fc and not change: change = fc
             at = attributes(props) if len(props) > 2 else {}
             aid = at.get(4, 0)
+            if 2000 <= aid < 4000: aids[k] = aid  # levers, wells and magic tiles
             if aid == AID_BLOCK: blocked = True
             elif aid in scripts:
                 dest, name = scripts[aid]
@@ -185,7 +231,7 @@ def load_map():
     order = np.argsort(np.array(keys, np.int64), kind='stable')
     pick = lambda v, t: np.array(v, t)[order]
     world = dict(keys=pick(keys, np.int64), speed=pick(speeds, np.int32), color=pick(colors, np.uint8),
-                 walk=pick(walk, bool), kind=pick(kinds, np.int8), special=special, notes=notes, towns=towns)
+                 walk=pick(walk, bool), kind=pick(kinds, np.int8), special=special, notes=notes, towns=towns, aids=aids)
     CACHE.parent.mkdir(exist_ok=True)
     with CACHE.open('wb') as f:
         pickle.dump(stamp, f); pickle.dump(world, f, protocol=5)
@@ -193,9 +239,13 @@ def load_map():
 
 
 class Router:
-    def __init__(self, world, level):
-        self.w, self.level = world, level
-        self.keys, self.walk = world['keys'], world['walk']
+    def __init__(self, world, level, extras=None):
+        self.w, self.level, self.extras = world, level, extras or dict(opens={}, ways=[])
+        self.keys, self.walk = world['keys'], world['walk'].copy()
+        self.opened = {}  # tile number -> what opens it
+        for k, text in self.extras['opens'].items():
+            i = self.find(k)
+            if i >= 0 and not self.walk[i]: self.walk[i], self.opened[i] = True, text
         self.build()
 
     def find(self, k):
@@ -229,6 +279,7 @@ class Router:
         for k, note in w['notes'].items():
             i = self.find(k)
             if w['kind'][i] == LDOOR and note > self.level: extra[i] = 3600
+        for i in self.opened: extra[i] = LAST_RESORT
         steptime = lambda f: .05 * ((50 + 1000 * w['speed'] * f // speed - 1) // 50)  # Creature::onCreatureMove
         straight, diagonal = steptime(1) + extra, steptime(3) + extra
 
@@ -251,9 +302,19 @@ class Router:
                     f = self.find(k + dx + (dy << 16))
                     if f >= 0 and self.walk[f]: self.special[f, j] = (1 if how in ('up', 'below') else 2, text)
 
+        for k, to, change, text in self.extras['ways']:
+            i, j = self.find(k), self.find(to or self.stairs(k, change, changes))
+            if i < 0 or j < 0 or i == j: continue
+            # an NPC stands on a tile that you cannot use yourself, and is often behind a counter
+            reach = 3 if text.startswith('travel') else 1 if not self.walk[i] else 0
+            for dy in range(-reach, reach + 1):
+                for dx in range(-reach, reach + 1):
+                    f = self.find(k + dx + (dy << 16))
+                    if f >= 0 and self.walk[f] and f != j: self.special.setdefault((f, j), (LAST_RESORT, text))
+
         # A blocked tile can still be left, if stairs put you there
         src = np.flatnonzero(exits & (self.walk | np.isin(np.arange(n), [j for _, j in self.special])))
-        self.special = {e: v for e, v in self.special.items() if exits[e[0]] or not v[1].startswith('use')}
+        self.special = {e: v for e, v in self.special.items() if exits[e[0]] or not v[1].startswith('use the')}
         rows, cols, cost = [], [], []
         for dy in (-1, 0, 1):
             for dx in (-1, 0, 1):
@@ -278,6 +339,28 @@ class Router:
         d = np.maximum(abs((k & 0xffff) - x), abs((k >> 16 & 0xffff) - y))
         d = np.where(ok[lo:hi], d, 9999)
         return lo + int(d.argmin()) if len(d) and d.min() <= reach else -1
+
+
+    def path(self, before, goal):
+        path = [goal]
+        while before[path[-1]] >= 0: path.append(int(before[path[-1]]))
+        return path[::-1]
+
+    def legs(self, path):
+        """([(positions, how to go on)], [(part number, position, obstacle)])"""
+        world, legs, warnings, leg = self.w, [], [], [pos(self.keys[path[0]])]
+        for i, j in zip(path, path[1:]):
+            p, k = pos(self.keys[j]), int(world['kind'][j])
+            if (i, j) in self.special:
+                text = self.special[i, j][1].replace('take the stairs', f"go {'down' if p[2] > leg[-1][2] else 'up'} the stairs")
+                legs.append((leg, text)); leg = [p]
+            else: leg.append(p)
+            if j in self.opened: warnings.append((len(legs) + 1, p, self.opened[j]))
+            elif k in SHOWN:
+                note = world['notes'].get(int(self.keys[j]), OBSTACLE[k][1])
+                warnings.append((len(legs) + 1, p, f'level door, level {note}' if k == LDOOR else note))
+        legs.append((leg, 'arrive'))
+        return legs, warnings
 
 
 def heading(a, b):
@@ -345,6 +428,7 @@ def main():
     ap.add_argument('--from', dest='start', help='town name or x,y,z (default: the closest town)')
     ap.add_argument('--level', type=int, default=30, help='for walking speed and level doors (default: 30)')
     ap.add_argument('--image', help='write the route to this PNG file')
+    ap.add_argument('--last-resort', action='store_true', help='also use levers, scripted tiles and NPC travel, if there is no other way')
     ap.add_argument('--towns', action='store_true')
     a = ap.parse_args()
     world = load_map()
@@ -360,31 +444,20 @@ def main():
         if not starts: ap.error('unknown town, see --towns')
     else: starts = towns
 
-    r = Router(world, a.level)
+    r = Router(world, a.level, load_extras(world) if a.last_resort else None)
     index = {r.closest(p, r.walk, 5): n for n, p in starts.items()}
     index.pop(-1, None)
     if not index: sys.exit('no walkable tile near the start')
     dist, before, _ = r.distances(list(index))
     goal, target = r.closest(point(a.to), np.isfinite(dist) & r.walk, 12), point(a.to)
     if goal < 0: sys.exit(f'No route found from {a.start or "any town"}. It may need a boat, a lever or a quest.')
-    path = [goal]
-    while before[path[-1]] >= 0: path.append(int(before[path[-1]]))
-    path.reverse()
+    path = r.path(before, goal)
 
-    legs, warnings, leg = [], [], [pos(r.keys[path[0]])]
-    for i, j in zip(path, path[1:]):
-        p, k = pos(r.keys[j]), int(world['kind'][j])
-        if (i, j) in r.special:
-            text = r.special[i, j][1].replace('take the stairs', f"go {'down' if p[2] > leg[-1][2] else 'up'} the stairs")
-            legs.append((leg, text)); leg = [p]
-        else: leg.append(p)
-        if k in SHOWN:
-            note = world['notes'].get(int(r.keys[j]), OBSTACLE[k][1])
-            warnings.append((len(legs) + 1, p, f'level door, level {note}' if k == LDOOR else note))
-    legs.append((leg, 'arrive'))
+    legs, warnings = r.legs(path)
     # stairs that lead straight to other stairs give legs with one tile: keep them, they are floors you pass
     penalty = sum(3600 for i in path[1:] if world['kind'][i] in (KEY, QDOOR) or
                   world['kind'][i] == LDOOR and world['notes'].get(int(r.keys[i]), 0) > a.level)
+    penalty += LAST_RESORT * (sum(i in r.opened for i in path[1:]) + sum(r.special.get(e, (0,))[0] == LAST_RESORT for e in zip(path, path[1:])))
     seconds = dist[goal] - penalty
     title = f"{index[path[0]]} to {a.to}: {len(path) - 1} steps, about {int(seconds // 60)}:{int(seconds % 60):02} min at level {a.level}"
     print(title)

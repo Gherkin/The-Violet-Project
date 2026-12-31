@@ -1,0 +1,92 @@
+{
+ "name": "Book near Ankrahmun (33155, 32840)",
+ "town": "Ankrahmun",
+ "chests": [
+  {
+   "id": 1950,
+   "name": "book",
+   "amount": 1
+  }
+ ],
+ "dangers": [],
+ "places": [
+  {
+   "title": "Book",
+   "position": [
+    33155,
+    32840,
+    6
+   ],
+   "text": "40 tiles west and 13 tiles north of Ankrahmun, 1 floor up",
+   "from": "Ankrahmun",
+   "steps": [
+    {
+     "floor": 8,
+     "line": "33195,32853 33195,32850",
+     "walk": "3 tiles north",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "33195,32849 33196,32849 33196,32858 33184,32858",
+     "walk": "11 tiles southwest",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33183,32858 33182,32858",
+     "walk": "1 tile west",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 5,
+     "line": "33181,32858 33180,32858",
+     "walk": "1 tile west",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 4,
+     "line": "33179,32858 33178,32858",
+     "walk": "1 tile west",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 3,
+     "line": "33177,32858 33177,32859 33173,32859",
+     "walk": "4 tiles west",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 4,
+     "line": "33172,32859 33171,32859",
+     "walk": "1 tile west",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 5,
+     "line": "33170,32859 33169,32859",
+     "walk": "1 tile west",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33168,32859 33168,32858 33167,32858",
+     "walk": "1 tile northwest",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "33166,32858 33163,32858 33163,32856 33151,32856 33151,32851 33152,32851 33152,32848 33155,32848 33155,32846 33157,32846 33157,32838 33153,32838 33153,32836 33151,32836 33151,32840",
+     "walk": "15 tiles west, then 16 tiles north",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33151,32841 33151,32848 33155,32848 33155,32847 33156,32847 33156,32839",
+     "walk": "5 tiles northeast"
+    }
+   ],
+   "tools": []
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "name": "Pick Quest",
+ "town": "Rookgaard",
+ "npc": "Al Dee",
+ "text": "Bring a small axe to Al Dee and ask for a pick.",
+ "rewards": [
+  {
+   "id": 2553,
+   "name": "pick",
+   "amount": 1
+  }
+ ],
+ "chests": [
+  {
+   "id": 2559,
+   "name": "small axe",
+   "amount": 1
+  }
+ ],
+ "dangers": [
+  {
+   "monster": "skeleton",
+   "amount": 2,
+   "position": [
+    31978,
+    32247,
+    10
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "spider",
+   "amount": 2,
+   "position": [
+    32000,
+    32208,
+    7
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "cave-rat",
+   "amount": 2,
+   "position": [
+    31983,
+    32239,
+    9
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "snake",
+   "amount": 4,
+   "position": [
+    31982,
+    32221,
+    7
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "deer",
+   "amount": 2,
+   "position": [
+    32013,
+    32205,
+    7
+   ],
+   "dangerous": false
+  }
+ ],
+ "places": [
+  {
+   "title": "Al Dee",
+   "position": [
+    32063,
+    32180,
+    7
+   ],
+   "text": "34 tiles west and 39 tiles north of Rookgaard, on the ground floor",
+   "from": "Rookgaard",
+   "steps": [
+    {
+     "floor": 7,
+     "line": "32097,32219 32096,32219 32096,32214 32095,32214 32095,32205 32082,32205 32082,32195 32081,32195 32081,32193 32061,32193 32061,32178",
+     "walk": "26 tiles northwest, then 20 tiles west, then 15 tiles north"
+    }
+   ],
+   "tools": []
+  },
+  {
+   "title": "Small axe",
+   "position": [
+    31984,
+    32246,
+    10
+   ],
+   "text": "113 tiles west and 27 tiles south of Rookgaard, 3 floors underground",
+   "from": "Rookgaard",
+   "steps": [
+    {
+     "floor": 7,
+     "line": "32097,32219 32096,32219 32096,32214 32095,32214 32095,32205 32082,32205 32082,32195 32081,32195 32081,32193 32051,32193 32051,32194 32049,32194 32049,32195 32047,32195 32047,32196 32041,32196 32041,32197 32040,32197 32040,32198 32034,32198 32034,32202 32031,32202 32031,32203 32025,32203",
+     "walk": "26 tiles northwest, then 56 tiles west",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "32025,32202 32024,32202 32024,32203 32019,32203",
+     "walk": "6 tiles west",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "32019,32204 32019,32205 32010,32205 32010,32207 32003,32207 32003,32208 31998,32208 31998,32210 31996,32210 31996,32213 31995,32213 31995,32214 31993,32214 31993,32217 31985,32217 31985,32218 31983,32218 31983,32219 31982,32219 31982,32221 31981,32221 31981,32227 31978,32227",
+     "walk": "41 tiles southwest",
+     "how": "Open the hole with a shovel"
+    },
+    {
+     "floor": 8,
+     "line": "31977,32228 31976,32228 31976,32229",
+     "walk": "1 tile southwest",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 9,
+     "line": "31976,32229 31976,32230 31977,32230 31977,32231 31978,32231 31978,32232 31982,32232 31982,32233 31983,32233 31983,32244 31981,32244 31981,32245 31978,32245 31978,32247 31977,32247",
+     "walk": "18 tiles south",
+     "how": "Go down the stairs, ramp or hole",
+     "dangers": [
+      {
+       "monster": "skeleton",
+       "amount": 1,
+       "position": [
+        31977,
+        32230,
+        9
+       ]
+      }
+     ],
+     "dangerous": [
+      "31977,32230 31977,32231 31978,32231 31978,32232 31982,32232 31982,32233 31983,32233 31983,32242"
+     ]
+    },
+    {
+     "floor": 10,
+     "line": "31977,32247 31979,32247 31979,32245 31983,32245",
+     "walk": "6 tiles east",
+     "dangers": [
+      {
+       "monster": "skeleton",
+       "amount": 2,
+       "position": [
+        31978,
+        32247,
+        10
+       ]
+      }
+     ],
+     "dangerous": [
+      "31977,32247 31979,32247 31979,32245 31983,32245"
+     ]
+    }
+   ],
+   "tools": [
+    "shovel"
+   ]
+  }
+ ]
+}

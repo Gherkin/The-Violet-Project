@@ -129,6 +129,7 @@
  ],
  "quests": [
   {
+   "name": "Edron Goblin Quest",
    "text": "Use the box 122 tiles west and 13 tiles north of Edron, 3 floors underground (33095, 31801, 10)."
   }
  ],

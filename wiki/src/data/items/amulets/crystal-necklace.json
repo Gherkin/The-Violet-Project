@@ -46,6 +46,7 @@
  "buyers": [],
  "quests": [
   {
+   "name": "Skull of Ratha Quest",
    "text": "Use the chest 90 tiles west and 167 tiles north of Venore, 1 floor underground (32867, 31909, 8). You also get: 2× black pearl, 100× gold coin."
   }
  ],

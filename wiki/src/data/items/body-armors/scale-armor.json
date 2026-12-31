@@ -58,6 +58,7 @@
  ],
  "quests": [
   {
+   "name": "Scale Armor Quest",
    "text": "Use the chest 12 tiles west and 111 tiles north of Thais, 2 floors underground (32357, 32130, 9)."
   }
  ],

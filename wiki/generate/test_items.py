@@ -38,6 +38,12 @@ class Quests(unittest.TestCase):
         self.assertEqual(find_on_map(raw, 1022), [])
 
 
+class Places(unittest.TestCase):
+    def test_rookgaard_is_an_island(self):
+        self.assertEqual(place(32177, 32219, 7), '80 tiles east of Rookgaard, on the ground floor')
+        self.assertIn('of Thais', place(32226, 32265, 10))
+
+
 class Weapons(unittest.TestCase):
     def test_kinds(self):
         self.assertEqual(kind_of(dict(name='tempest rod', weapontype='wand')), 'rods')
@@ -75,7 +81,7 @@ class Text(unittest.TestCase):
 
     def test_shops(self):
         rows = shop_rows([(5, 'sam', 'Thais'), (9, 'alesar', 'Darashia')], False)
-        self.assertEqual(rows, [dict(npc='Alesar', town='Darashia', price=9, quest='Green Djinn quest'),
+        self.assertEqual(rows, [dict(npc='Alesar', town='Darashia', price=9, quest='Green Djinn Quest'),
                                 dict(npc='Sam', town='Thais', price=5)])
 
 

@@ -16,8 +16,104 @@ OUT = WIKI / 'src/data/items'
 KINDS = {'body': 'body-armors', 'head': 'helmets', 'legs': 'legs', 'sword': 'swords', 'axe': 'axes', 'club': 'clubs',
          'wand': 'wands', 'distance': 'distance-weapons', 'ammunition': 'distance-weapons',
          'shield': 'shields', 'ring': 'rings', 'necklace': 'amulets'}
-# Only names that the server files use: quests.lua, and explorer.ndb for the spectral dress.
-QUEST_NAMES = {1203: 'Annihilator', 1319: 'Explorer Society'}
+# The names that players use, by the action number of the chest. The server has no names for most quests, so these are
+# from TibiaWiki, for quests with the same rewards at the same place. Leave a chest out if no known quest fits.
+QUEST_NAMES = {number: name for name, numbers in {
+    'Adorned UH Rune Quest': [1181],
+    "Alawar's Vault Quest": [1052, 1053, 1054, 1113, 1114],
+    'Annihilator Quest': [1203],
+    'Ape City Quest': [1294, 1295, 1298, 1324, 1331],
+    'Banshee Quest': [1193, 1194, 1195, 1196, 1197, 1198],
+    'Barbarian Axe Quest': [1080, 1081],
+    'Battle Axe Quest': [1128],
+    'Bear Room Quest': [1019, 1021, 1022, 1023],
+    'Behemoth Quest': [1166, 1167, 1168, 1169],
+    'Berserker Treasure Quest': [1082],
+    'Black Knight Quest': [1049, 1050, 1154, 1208],
+    'Blood Herb Quest': [1153, 1226],
+    'Bright Sword Quest': [1129, 1130, 1131, 1132, 1133],
+    'Captain Iglues Treasure Quest': [1058],
+    'Circle Room Quest': [1135, 1136],
+    'Combat Knife Quest': [1035],
+    'Crusader Helmet Quest': [1137],
+    'Crystal Wand Quest': [1162, 1163],
+    'Dark Armor Quest': [1108],
+    'Dead Archer Quest': [1037],
+    'Deeper Fibula Quest': [1170, 1171, 1172, 1173, 1174, 1175],
+    'Demon Helmet Quest': [1187, 1188, 1189],
+    'Demona Ring Quest': [1164, 1165],
+    'Desert Dungeon Quest': [1190, 1191, 1210],
+    'Devil Helmet Quest': [1039, 1145, 1146, 1147],
+    'Double Hero Quest': [1179, 1180],
+    'Doublet Quest': [1224],
+    'Draconia Quest': [1065, 1076, 1077, 1078],
+    'Dragon Corpse Quest': [1024],
+    'Dragon Tower Quest': [1091, 1092],
+    'Edron Goblin Quest': [1084, 1085],
+    'Elephant Tusk Quest': [1292],
+    'Elvenbane Quest': [1072, 1073, 1074, 1075],
+    "Emperor's Cookies Quest": [1014, 1015, 1016],
+    'Explorer Brooch Quest': [1332],
+    'Explorer Society Quest': [1312, 1314, 1319, 1326, 1328, 1329, 1330],
+    'Fanfare Quest': [1060, 1061],
+    'Fire Axe Quest': [1122, 1123],
+    'Geomancer Quest': [1134],
+    'Ghoul Room Quest': [1055, 1140, 1141],
+    'Giant Smithhammer Quest': [1116, 1117, 1118, 1119],
+    'Goblin Temple Quest': [1025, 1026],
+    'Griffin Shield Quest': [1156, 1157, 1158],
+    'Helmet of the Ancients Quest': [1261, 1262, 1263, 1264, 1265, 1266, 1267],
+    'Iron Hammer Quest': [1069],
+    'Iron Helmet Quest': [1121],
+    'Isle of the Mists Quest': [1120],
+    'Katana Quest': [1028, 1029, 1030],
+    'Life Ring Quest': [1109],
+    'Longsword Quest': [1093, 1094, 1095],
+    'Mad Mage Room Quest': [1056, 1148, 1149, 1150, 1209],
+    'Medusa Shield Quest': [1127],
+    'Minotaur Hell Quest': [1032, 1033, 1034],
+    'Mintwallin Cyclops Quest': [1057, 1143],
+    'Naginata Quest': [1155],
+    'Noble Armor Quest': [1151, 1152],
+    'Orc Fortress Quest': [1200, 1201, 1202],
+    'Orc Shaman Quest': [1099],
+    'Ornamented Shield Quest': [1124, 1216],
+    'Panpipe Quest': [1192, 1206],
+    'Paradox Tower Quest': [1036, 1041, 1042, 1043, 1044],
+    'Parchment Room Quest': [1051],
+    'Pick Quest': [1031],
+    'Plate Armor Quest': [1110],
+    'Poison Daggers Quest': [1079],
+    'Postman Quest': [1232, 1243, 1247],
+    'Power Bolts Quest': [1213, 1214, 1215],
+    'Power Ring Quest': [1125, 1126],
+    'Present Quest': [1020],
+    'Purple Tome Quest': [1159, 1160, 1161],
+    'Rapier Quest': [1059],
+    'Ring Quest': [1183, 1184],
+    "Sam's Old Backpack Quest": [1290],
+    'Scale Armor Quest': [1100],
+    'Serpentine Tower Quest': [1257],
+    'Shaman Treasure Quest': [1083],
+    'Short Sword Quest': [1018],
+    'Silver Brooch Quest': [1115],
+    'Skull of Ratha Quest': [1096, 1097, 1098],
+    'Spike Sword Quest': [1254],
+    'Stealth Ring Quest': [1111, 1112],
+    'Steel Helmet Quest': [1067, 1068, 1070, 1071],
+    'Studded Legs Quest': [1027],
+    'Studded Shield Quest': [1017],
+    'Thais Lighthouse Quest': [1106, 1107],
+    'Throwing Star Quest': [1144],
+    'Time Ring Quest': [1088, 1089, 1090],
+    'Torch Quest': [1223],
+    'Triangle Tower Quest': [1253],
+    'Troll Cave Quest': [1086, 1087],
+    'Vampire Shield Quest': [1176, 1177, 1178],
+    'Voodoo Doll Quest': [1138, 1139],
+    'Wedding Ring Quest': [1185, 1186],
+    'White Raven Monastery Quest': [1207, 1221, 1225],
+}.items() for number in numbers}
 # What to do for an item that an NPC gives, by item number. The generator stops if one is missing here.
 FREE_SAMPLE = 'Every {} gets one for free, only once. Ask one of these: {{npc}}.'
 NPC_REWARDS = {
@@ -42,7 +138,7 @@ OTHER_SOURCES = {
 HELMET, GLOWING_HELMET = 2342, 2343
 # droploot.lua
 SCRIPT_EFFECTS = {2173: 'If you die, you lose only the amulet and keep your other items. It does not work with a red skull'}
-SHOP_QUESTS = {'blue': 'Blue Djinn quest', 'green': 'Green Djinn quest'}
+SHOP_QUESTS = {'blue': 'Blue Djinn Quest', 'green': 'Green Djinn Quest'}
 
 
 def kind_of(item):
@@ -51,9 +147,14 @@ def kind_of(item):
     return KINDS.get(item.get('weapontype') or item.get('slottype'))
 
 
+def nearest_town(x, y):
+    """Rookgaard is an island: east of it, at the lighthouse of Thais, it can be the nearest but is not the right one."""
+    return min((t for t in TOWNS if t != 'Rookgaard' or x < 32200), key=lambda t: max(abs(TOWNS[t][0] - x), abs(TOWNS[t][1] - y)))
+
+
 def place(x, y, z):
     """Like "5 tiles east and 12 tiles south of Thais, 2 floors underground"."""
-    town = min(TOWNS, key=lambda t: max(abs(TOWNS[t][0] - x), abs(TOWNS[t][1] - y)))
+    town = nearest_town(x, y)
     dx, dy = x - TOWNS[town][0], y - TOWNS[town][1]
     tiles = lambda d, plus, minus: f"{abs(d)} tile{'s' if abs(d) != 1 else ''} {plus if d > 0 else minus}"
     way = ' and '.join(t for d, t in ((dx, tiles(dx, 'east', 'west')), (dy, tiles(dy, 'south', 'north'))) if d)
@@ -82,7 +183,11 @@ def parse_quests(lua):
 
 def find_on_map(raw, action):
     """[((x, y, z), item)] of the items on the map with this action number."""
-    esc = lambda b: b''.join(b'\xfd' + bytes([c]) if c >= 0xFD else bytes([c]) for c in b)
+    return find_all_on_map(raw, {action}).get(action, [])
+
+
+def find_all_on_map(raw, actions):
+    """action number -> [((x, y, z), item)] of the items on the map, for these action numbers."""
     plain = lambda b: re.sub(rb'\xfd(.)', rb'\1', b, flags=re.S)
 
     def node_before(end, kinds):
@@ -92,12 +197,14 @@ def find_on_map(raw, action):
                 return plain(raw[end + 1:end + 20])
         raise ValueError('broken map file')
 
-    out = []
+    out = {}
     # A map item node: 6, item number, then attribute 4 with the action number.
-    for m in re.finditer(rb'\xfe\x06((?:\xfd.|[^\xfd-\xff]){2})\x04' + re.escape(esc(struct.pack('<H', action))), raw, re.S):
+    for m in re.finditer(rb'\xfe\x06((?:\xfd.|[^\xfd-\xff]){2})\x04((?:\xfd.|[^\xfd-\xff]){2})', raw, re.S):
+        action = struct.unpack('<H', plain(m[2]))[0]
+        if action not in actions: continue
         tile = node_before(m.start(), (b'\x05', b'\x0e'))
         x, y, z = struct.unpack_from('<HHB', node_before(m.start(), (b'\x04',)), 1)
-        out.append(((x + tile[1], y + tile[2], z), struct.unpack('<H', plain(m[1]))[0]))
+        out.setdefault(action, []).append(((x + tile[1], y + tile[2], z), struct.unpack('<H', plain(m[1]))[0]))
     return out
 
 
@@ -123,12 +230,13 @@ def quests(items, wanted):
             if others: text += f" You can take only one reward. The others are: {', '.join(others)}."
             out.setdefault(i, []).append(dict(**({'name': QUEST_NAMES[action]} if action in QUEST_NAMES else {}), text=text))
 
+    on_map = find_all_on_map(raw, chests.keys() | {1203})
     for action, reward in chests.items():
         if any(i in wanted for i, _ in reward[1]):
-            found = find_on_map(raw, action)
+            found = on_map.get(action)
             if not found: sys.exit(f'the quest chest with action {action} is not on the map')
             for position, container in found: add(action, position, container, reward)
-    shared = {p: i for p, i in find_on_map(raw, 1203)}
+    shared = {p: i for p, i in on_map[1203]}
     for position, reward in fixed.items():
         if any(i in wanted for i, _ in reward[1]): add(1203, position, shared[position], reward)
     return out

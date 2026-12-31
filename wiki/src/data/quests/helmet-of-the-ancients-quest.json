@@ -1,0 +1,3195 @@
+{
+ "name": "Helmet of the Ancients Quest",
+ "town": "Ankrahmun",
+ "chests": [
+  {
+   "id": 2335,
+   "name": "helmet ornament",
+   "amount": 1
+  },
+  {
+   "id": 2336,
+   "name": "gem holder",
+   "amount": 1
+  },
+  {
+   "id": 2337,
+   "name": "right horn",
+   "amount": 1
+  },
+  {
+   "id": 2338,
+   "name": "left horn",
+   "amount": 1
+  },
+  {
+   "id": 2339,
+   "name": "damaged helmet",
+   "amount": 1
+  },
+  {
+   "id": 2340,
+   "name": "helmet piece",
+   "amount": 1
+  },
+  {
+   "id": 2341,
+   "name": "helmet adornement",
+   "amount": 1
+  }
+ ],
+ "dangers": [
+  {
+   "monster": "warlock",
+   "amount": 1,
+   "position": [
+    33119,
+    32735,
+    14
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "rahemos",
+   "amount": 1,
+   "position": [
+    33084,
+    32782,
+    14
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "mahrdis",
+   "amount": 1,
+   "position": [
+    33190,
+    32948,
+    15
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "morguthis",
+   "amount": 1,
+   "position": [
+    33164,
+    32694,
+    14
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "omruc",
+   "amount": 1,
+   "position": [
+    33205,
+    33002,
+    14
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "thalas",
+   "amount": 1,
+   "position": [
+    33397,
+    32836,
+    14
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "vashresamun",
+   "amount": 1,
+   "position": [
+    33128,
+    32656,
+    15
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "dipthrah",
+   "amount": 1,
+   "position": [
+    33095,
+    32590,
+    15
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "behemoth",
+   "amount": 2,
+   "position": [
+    33227,
+    32644,
+    14
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "dragon-lord",
+   "amount": 1,
+   "position": [
+    33190,
+    32949,
+    15
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "banshee",
+   "amount": 3,
+   "position": [
+    33128,
+    32627,
+    15
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "giant-spider",
+   "amount": 1,
+   "position": [
+    33400,
+    32787,
+    14
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "lich",
+   "amount": 2,
+   "position": [
+    33112,
+    32735,
+    14
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "ancient-scarab",
+   "amount": 2,
+   "position": [
+    33400,
+    32789,
+    14
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "dragon",
+   "amount": 2,
+   "position": [
+    33186,
+    32793,
+    15
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "bonebeast",
+   "amount": 2,
+   "position": [
+    33400,
+    32791,
+    14
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "necromancer",
+   "amount": 4,
+   "position": [
+    33397,
+    32837,
+    14
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "priestess",
+   "amount": 3,
+   "position": [
+    33058,
+    32625,
+    14
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "vampire",
+   "amount": 4,
+   "position": [
+    33204,
+    32858,
+    15
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "demon-skeleton",
+   "amount": 4,
+   "position": [
+    33186,
+    32789,
+    15
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "fire-elemental",
+   "amount": 4,
+   "position": [
+    33186,
+    32790,
+    15
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "crypt-shambler",
+   "amount": 3,
+   "position": [
+    33215,
+    32861,
+    15
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "green-djinn",
+   "amount": 5,
+   "position": [
+    33112,
+    32735,
+    14
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "beholder",
+   "amount": 6,
+   "position": [
+    33118,
+    32735,
+    14
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "slime",
+   "amount": 5,
+   "position": [
+    33400,
+    32778,
+    14
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "stone-golem",
+   "amount": 4,
+   "position": [
+    33223,
+    32644,
+    14
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "gargoyle",
+   "amount": 3,
+   "position": [
+    33206,
+    32653,
+    13
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "mummy",
+   "amount": 8,
+   "position": [
+    33110,
+    32996,
+    14
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "ghost",
+   "amount": 4,
+   "position": [
+    33135,
+    32626,
+    15
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "scarab",
+   "amount": 5,
+   "position": [
+    33400,
+    32783,
+    14
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "stalker",
+   "amount": 4,
+   "position": [
+    33234,
+    32599,
+    14
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "ghoul",
+   "amount": 4,
+   "position": [
+    33231,
+    32684,
+    13
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "scorpion",
+   "amount": 5,
+   "position": [
+    33299,
+    32742,
+    13
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "larva",
+   "amount": 2,
+   "position": [
+    33015,
+    32870,
+    12
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "skeleton",
+   "amount": 3,
+   "position": [
+    33151,
+    32683,
+    12
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "cobra",
+   "amount": 2,
+   "position": [
+    33311,
+    32743,
+    13
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "lion",
+   "amount": 2,
+   "position": [
+    33091,
+    32837,
+    12
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "illusion",
+   "amount": 9,
+   "position": [
+    33118,
+    32802,
+    15
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "poison-spider",
+   "amount": 4,
+   "position": [
+    33170,
+    32653,
+    11
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "hyaena",
+   "amount": 3,
+   "position": [
+    33258,
+    32547,
+    9
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "flamethrower",
+   "amount": 4,
+   "position": [
+    33190,
+    32951,
+    15
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "magicthrower",
+   "amount": 6,
+   "position": [
+    33203,
+    33002,
+    14
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "plaguethrower",
+   "amount": 6,
+   "position": [
+    33397,
+    32846,
+    14
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "shredderthrower",
+   "amount": 8,
+   "position": [
+    33166,
+    32694,
+    14
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "cave-rat",
+   "amount": 4,
+   "position": [
+    33251,
+    32848,
+    12
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "snake",
+   "amount": 4,
+   "position": [
+    33186,
+    32660,
+    12
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "deathslicer",
+   "amount": 2,
+   "position": [
+    33249,
+    32677,
+    13
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "deer",
+   "amount": 5,
+   "position": [
+    33140,
+    32657,
+    7
+   ],
+   "dangerous": false
+  }
+ ],
+ "places": [
+  {
+   "title": "Helmet ornament",
+   "position": [
+    33174,
+    32932,
+    15
+   ],
+   "text": "21 tiles west and 79 tiles south of Ankrahmun, 8 floors underground",
+   "from": "Ankrahmun",
+   "steps": [
+    {
+     "floor": 8,
+     "line": "33195,32853 33195,32850",
+     "walk": "3 tiles north",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "33195,32849 33196,32849 33196,32858 33204,32858 33204,32857 33209,32857",
+     "walk": "14 tiles southeast",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33210,32857 33211,32857",
+     "walk": "1 tile east",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 5,
+     "line": "33212,32857 33213,32857",
+     "walk": "1 tile east",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 4,
+     "line": "33214,32856 33215,32856 33215,32855",
+     "walk": "1 tile northeast",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 3,
+     "line": "33216,32854 33218,32854 33218,32852 33219,32851",
+     "walk": "3 tiles northeast",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 4,
+     "line": "33220,32850 33221,32849",
+     "walk": "1 tile northeast",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 5,
+     "line": "33222,32848 33223,32847",
+     "walk": "1 tile northeast",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33224,32846 33225,32845",
+     "walk": "1 tile northeast",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "33226,32844 33226,32843 33227,32843 33227,32841 33229,32841 33229,32840",
+     "walk": "4 tiles northeast",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33230,32839 33231,32839 33231,32838",
+     "walk": "1 tile northeast",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 5,
+     "line": "33232,32837 33233,32837 33233,32836",
+     "walk": "1 tile northeast",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 4,
+     "line": "33234,32835 33235,32835 33235,32834 33236,32833",
+     "walk": "2 tiles northeast",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 5,
+     "line": "33237,32832 33237,32831",
+     "walk": "1 tile north",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33237,32830 33237,32829",
+     "walk": "1 tile north",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "33237,32828 33237,32825",
+     "walk": "3 tiles north",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33237,32824 33237,32823",
+     "walk": "1 tile north",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 5,
+     "line": "33237,32822 33237,32821",
+     "walk": "1 tile north",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 4,
+     "line": "33238,32820 33239,32819",
+     "walk": "1 tile northeast",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 5,
+     "line": "33240,32818 33241,32817",
+     "walk": "1 tile northeast",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33242,32816 33242,32815",
+     "walk": "1 tile north",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "33242,32814 33242,32803",
+     "walk": "11 tiles north",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33242,32802 33242,32799",
+     "walk": "3 tiles north",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "33242,32798 33242,32797 33249,32797 33249,32831 33251,32831 33251,32832 33254,32832",
+     "walk": "34 tiles south",
+     "how": "Dig in the sand with a shovel (may take several tries)"
+    },
+    {
+     "floor": 8,
+     "line": "33255,32833 33255,32834 33252,32834",
+     "walk": "3 tiles west",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 9,
+     "line": "33252,32835 33255,32835 33255,32834",
+     "walk": "3 tiles east",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 10,
+     "line": "33256,32834 33256,32844",
+     "walk": "10 tiles south",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 11,
+     "line": "33256,32845 33256,32848 33252,32848",
+     "walk": "4 tiles southwest",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 12,
+     "line": "33251,32848 33237,32848",
+     "walk": "14 tiles west",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 13,
+     "line": "33236,32848 33236,32851 33234,32851 33234,32856 33240,32856",
+     "walk": "8 tiles southeast",
+     "how": "A script opens the way: it moves you (mahrdis scarab coin)",
+     "far": true
+    },
+    {
+     "floor": 13,
+     "line": "33246,32850 33246,32853",
+     "walk": "3 tiles south",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 14,
+     "line": "33246,32854 33246,32856 33238,32856 33238,32857 33236,32857 33236,32858 33234,32858",
+     "walk": "12 tiles west",
+     "how": "Go down the stairs, ramp or hole",
+     "dangers": [
+      {
+       "monster": "crypt-shambler",
+       "amount": 2,
+       "position": [
+        33240,
+        32856,
+        14
+       ]
+      }
+     ],
+     "dangerous": [
+      "33240,32856 33238,32856 33238,32857 33236,32857 33236,32858 33234,32858"
+     ]
+    },
+    {
+     "floor": 15,
+     "line": "33234,32859 33234,32861 33204,32861 33204,32825 33203,32825 33203,32823 33200,32823 33200,32822 33185,32822 33185,32795 33186,32795 33186,32775 33185,32775 33185,32771 33184,32771 33184,32767",
+     "walk": "30 tiles west, then 94 tiles north",
+     "how": "Teleport",
+     "far": true,
+     "dangers": [
+      {
+       "monster": "dragon",
+       "amount": 2,
+       "position": [
+        33186,
+        32793,
+        15
+       ]
+      },
+      {
+       "monster": "necromancer",
+       "amount": 3,
+       "position": [
+        33186,
+        32786,
+        15
+       ]
+      },
+      {
+       "monster": "vampire",
+       "amount": 4,
+       "position": [
+        33204,
+        32858,
+        15
+       ]
+      },
+      {
+       "monster": "demon-skeleton",
+       "amount": 4,
+       "position": [
+        33186,
+        32789,
+        15
+       ]
+      },
+      {
+       "monster": "fire-elemental",
+       "amount": 4,
+       "position": [
+        33186,
+        32790,
+        15
+       ]
+      },
+      {
+       "monster": "crypt-shambler",
+       "amount": 3,
+       "position": [
+        33215,
+        32861,
+        15
+       ]
+      },
+      {
+       "monster": "green-djinn",
+       "amount": 2,
+       "position": [
+        33186,
+        32786,
+        15
+       ]
+      },
+      {
+       "monster": "mummy",
+       "amount": 4,
+       "position": [
+        33186,
+        32789,
+        15
+       ]
+      }
+     ],
+     "dangerous": [
+      "33234,32859 33234,32861 33222,32861",
+      "33220,32861 33204,32861 33204,32846",
+      "33204,32841 33204,32829",
+      "33204,32827 33204,32825 33203,32825 33203,32823 33200,32823 33200,32822 33195,32822",
+      "33192,32822 33185,32822 33185,32800",
+      "33186,32793 33186,32775 33185,32775 33185,32774"
+     ]
+    },
+    {
+     "floor": 15,
+     "line": "33158,32771 33165,32771 33165,32772 33166,32772 33166,32773 33167,32773 33167,32775 33168,32775 33168,32780 33158,32780 33158,32778",
+     "walk": "10 tiles southeast, then 10 tiles west",
+     "how": "Go up the stairs, ramp or hole",
+     "needs": [
+      {
+       "text": "Level door: you need level 75",
+       "position": [
+        33168,
+        32776,
+        15
+       ]
+      }
+     ]
+    },
+    {
+     "floor": 14,
+     "line": "33158,32777 33157,32777 33157,32773 33158,32773 33158,32772 33159,32772 33159,32771 33165,32771 33165,32772 33166,32772 33166,32773 33167,32773 33167,32781 33159,32781",
+     "walk": "9 tiles northeast, then 8 tiles southwest",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 13,
+     "line": "33158,32781 33158,32774 33159,32774 33159,32773 33160,32773 33160,32772 33162,32772 33162,32763",
+     "walk": "18 tiles north",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 14,
+     "line": "33162,32762 33162,32756",
+     "walk": "6 tiles north",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 15,
+     "line": "33162,32755 33164,32755 33164,32732 33182,32732 33182,32757 33183,32757",
+     "walk": "23 tiles north, then 18 tiles east, then 25 tiles south",
+     "how": "Teleport",
+     "far": true
+    },
+    {
+     "floor": 15,
+     "line": "33190,32947 33190,32959 33191,32959",
+     "walk": "12 tiles south",
+     "how": "Step on the magic tile (mahrdis exit)",
+     "far": true,
+     "dangers": [
+      {
+       "monster": "mahrdis",
+       "amount": 1,
+       "position": [
+        33190,
+        32948,
+        15
+       ]
+      },
+      {
+       "monster": "dragon-lord",
+       "amount": 1,
+       "position": [
+        33190,
+        32949,
+        15
+       ]
+      },
+      {
+       "monster": "dragon",
+       "amount": 2,
+       "position": [
+        33190,
+        32948,
+        15
+       ]
+      }
+     ],
+     "dangerous": [
+      "33190,32948 33190,32959 33191,32959"
+     ]
+    },
+    {
+     "floor": 15,
+     "line": "33174,32937 33174,32933",
+     "walk": "4 tiles north"
+    }
+   ],
+   "tools": [
+    "shovel"
+   ]
+  },
+  {
+   "title": "Gem holder",
+   "position": [
+    33349,
+    32825,
+    14
+   ],
+   "text": "154 tiles east and 28 tiles north of Ankrahmun, 7 floors underground",
+   "from": "Ankrahmun",
+   "steps": [
+    {
+     "floor": 8,
+     "line": "33195,32853 33195,32850",
+     "walk": "3 tiles north",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "33195,32849 33196,32849 33196,32858 33204,32858 33204,32857 33209,32857",
+     "walk": "14 tiles southeast",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33210,32857 33211,32857",
+     "walk": "1 tile east",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 5,
+     "line": "33212,32857 33213,32857",
+     "walk": "1 tile east",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 4,
+     "line": "33214,32856 33215,32856 33215,32855",
+     "walk": "1 tile northeast",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 3,
+     "line": "33216,32854 33218,32854 33218,32852 33219,32851",
+     "walk": "3 tiles northeast",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 4,
+     "line": "33220,32850 33221,32849",
+     "walk": "1 tile northeast",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 5,
+     "line": "33222,32848 33223,32847",
+     "walk": "1 tile northeast",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33224,32846 33225,32845",
+     "walk": "1 tile northeast",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "33226,32844 33226,32843 33227,32843 33227,32841 33229,32841 33229,32840",
+     "walk": "4 tiles northeast",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33230,32839 33231,32839 33231,32838",
+     "walk": "1 tile northeast",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 5,
+     "line": "33232,32837 33233,32837 33233,32836",
+     "walk": "1 tile northeast",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 4,
+     "line": "33234,32835 33235,32835 33235,32834 33236,32833",
+     "walk": "2 tiles northeast",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 5,
+     "line": "33237,32832 33237,32831",
+     "walk": "1 tile north",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33237,32830 33237,32829",
+     "walk": "1 tile north",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "33237,32828 33237,32825",
+     "walk": "3 tiles north",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33237,32824 33237,32823",
+     "walk": "1 tile north",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 5,
+     "line": "33237,32822 33237,32821",
+     "walk": "1 tile north",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 4,
+     "line": "33238,32820 33239,32819",
+     "walk": "1 tile northeast",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 5,
+     "line": "33240,32818 33241,32817",
+     "walk": "1 tile northeast",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33242,32816 33242,32815",
+     "walk": "1 tile north",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "33242,32814 33242,32803",
+     "walk": "11 tiles north",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33242,32802 33242,32799",
+     "walk": "3 tiles north",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "33242,32798 33242,32797 33279,32797 33279,32788 33280,32788 33280,32772 33281,32772 33281,32744",
+     "walk": "37 tiles east, then 53 tiles north",
+     "how": "Dig in the sand with a shovel (may take several tries)"
+    },
+    {
+     "floor": 8,
+     "line": "33282,32743 33281,32743",
+     "walk": "1 tile west",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 9,
+     "line": "33281,32743 33282,32743",
+     "walk": "1 tile east",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 10,
+     "line": "33282,32743 33284,32743 33284,32742",
+     "walk": "2 tiles northeast",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 11,
+     "line": "33285,32742 33285,32739",
+     "walk": "3 tiles north",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 12,
+     "line": "33284,32739 33284,32742 33281,32742 33281,32743",
+     "walk": "4 tiles southwest",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 13,
+     "line": "33282,32743 33286,32743 33286,32742 33293,32742",
+     "walk": "11 tiles east",
+     "how": "A script opens the way: it moves you (thalas scarab coin)",
+     "far": true
+    },
+    {
+     "floor": 13,
+     "line": "33299,32742 33300,32742 33300,32743 33331,32743 33331,32758 33352,32758 33352,32746 33391,32746 33391,32738 33390,32738 33390,32730 33392,32730 33392,32731",
+     "walk": "92 tiles east, then 15 tiles north",
+     "how": "Go down the stairs, ramp or hole",
+     "dangers": [
+      {
+       "monster": "crypt-shambler",
+       "amount": 2,
+       "position": [
+        33324,
+        32743,
+        13
+       ]
+      },
+      {
+       "monster": "beholder",
+       "amount": 1,
+       "position": [
+        33390,
+        32733,
+        13
+       ]
+      },
+      {
+       "monster": "slime",
+       "amount": 2,
+       "position": [
+        33319,
+        32743,
+        13
+       ]
+      }
+     ],
+     "dangerous": [
+      "33319,32743 33331,32743 33331,32747",
+      "33351,32758 33352,32758 33352,32750",
+      "33391,32743 33391,32738 33390,32738 33390,32730 33392,32730 33392,32731"
+     ]
+    },
+    {
+     "floor": 14,
+     "line": "33392,32732 33392,32735 33397,32735 33397,32737 33398,32737 33398,32738 33400,32738 33400,32801 33399,32801 33399,32802",
+     "walk": "70 tiles south",
+     "how": "Step on the magic tile (thalas lever puzzle)",
+     "far": true,
+     "dangers": [
+      {
+       "monster": "giant-spider",
+       "amount": 1,
+       "position": [
+        33400,
+        32787,
+        14
+       ]
+      },
+      {
+       "monster": "ancient-scarab",
+       "amount": 2,
+       "position": [
+        33400,
+        32789,
+        14
+       ]
+      },
+      {
+       "monster": "bonebeast",
+       "amount": 2,
+       "position": [
+        33400,
+        32791,
+        14
+       ]
+      },
+      {
+       "monster": "vampire",
+       "amount": 2,
+       "position": [
+        33394,
+        32735,
+        14
+       ]
+      },
+      {
+       "monster": "crypt-shambler",
+       "amount": 3,
+       "position": [
+        33400,
+        32773,
+        14
+       ]
+      },
+      {
+       "monster": "slime",
+       "amount": 5,
+       "position": [
+        33400,
+        32778,
+        14
+       ]
+      },
+      {
+       "monster": "mummy",
+       "amount": 2,
+       "position": [
+        33400,
+        32753,
+        14
+       ]
+      }
+     ],
+     "dangerous": [
+      "33392,32732 33392,32735 33397,32735 33397,32737 33398,32737 33398,32738 33400,32738 33400,32742",
+      "33400,32753 33400,32765",
+      "33400,32768 33400,32801 33399,32801 33399,32802"
+     ]
+    },
+    {
+     "floor": 14,
+     "line": "33367,32805 33367,32806 33368,32806 33368,32808 33366,32808 33366,32809 33365,32809 33365,32816 33367,32816 33367,32822 33364,32822 33364,32829 33371,32829 33371,32836 33364,32836 33364,32843 33371,32843 33371,32850 33367,32850 33367,32852",
+     "walk": "47 tiles south",
+     "how": "Travel with the NPC Cobra",
+     "far": true,
+     "needs": [
+      {
+       "text": "Level door: you need level 75",
+       "position": [
+        33368,
+        32807,
+        14
+       ]
+      }
+     ]
+    },
+    {
+     "floor": 14,
+     "line": "33397,32836 33397,32851 33396,32851 33396,32852",
+     "walk": "16 tiles south",
+     "how": "Step on the magic tile (thalas exit)",
+     "far": true,
+     "dangers": [
+      {
+       "monster": "thalas",
+       "amount": 1,
+       "position": [
+        33397,
+        32836,
+        14
+       ]
+      },
+      {
+       "monster": "necromancer",
+       "amount": 4,
+       "position": [
+        33397,
+        32837,
+        14
+       ]
+      }
+     ],
+     "dangerous": [
+      "33397,32836 33397,32849"
+     ]
+    },
+    {
+     "floor": 14,
+     "line": "33349,32830 33349,32826",
+     "walk": "4 tiles north"
+    }
+   ],
+   "tools": [
+    "shovel"
+   ]
+  },
+  {
+   "title": "Right horn",
+   "position": [
+    33182,
+    32712,
+    14
+   ],
+   "text": "13 tiles west and 141 tiles north of Ankrahmun, 7 floors underground",
+   "from": "Ankrahmun",
+   "steps": [
+    {
+     "floor": 8,
+     "line": "33195,32853 33195,32850",
+     "walk": "3 tiles north",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "33195,32849 33196,32849 33196,32858 33198,32858 33198,32857",
+     "walk": "8 tiles south",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33198,32856 33198,32855",
+     "walk": "1 tile north",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 5,
+     "line": "33198,32854 33198,32848 33199,32847",
+     "walk": "7 tiles north",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33200,32846 33201,32845",
+     "walk": "1 tile northeast",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "33202,32844 33204,32844 33204,32843 33209,32843 33209,32839",
+     "walk": "7 tiles northeast",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33210,32838 33211,32838 33211,32837",
+     "walk": "1 tile northeast",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 5,
+     "line": "33212,32836 33213,32836 33213,32835",
+     "walk": "1 tile northeast",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 4,
+     "line": "33214,32834 33215,32834 33215,32833",
+     "walk": "1 tile northeast",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 3,
+     "line": "33216,32832 33216,32829",
+     "walk": "3 tiles north",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 4,
+     "line": "33216,32828 33216,32827",
+     "walk": "1 tile north",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 5,
+     "line": "33216,32826 33216,32825",
+     "walk": "1 tile north",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33216,32824 33216,32823",
+     "walk": "1 tile north",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "33216,32822 33219,32822 33219,32818",
+     "walk": "4 tiles northeast",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33220,32817 33221,32817 33221,32816",
+     "walk": "1 tile northeast",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 5,
+     "line": "33222,32815 33223,32815 33223,32814",
+     "walk": "1 tile northeast",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 4,
+     "line": "33224,32813 33225,32812",
+     "walk": "1 tile northeast",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 5,
+     "line": "33226,32811 33227,32810",
+     "walk": "1 tile northeast",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33228,32809 33229,32808",
+     "walk": "1 tile northeast",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "33230,32807 33238,32807 33238,32803",
+     "walk": "8 tiles northeast",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33238,32802 33238,32799",
+     "walk": "3 tiles north",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "33238,32798 33238,32797 33236,32797 33236,32789 33235,32789 33235,32710 33233,32710 33233,32705",
+     "walk": "93 tiles north",
+     "how": "Dig in the sand with a shovel (may take several tries)"
+    },
+    {
+     "floor": 8,
+     "line": "33233,32704 33233,32702",
+     "walk": "2 tiles north",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 9,
+     "line": "33234,32702 33234,32704 33233,32704",
+     "walk": "2 tiles southwest",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 10,
+     "line": "33232,32704 33232,32703 33233,32703 33233,32702",
+     "walk": "2 tiles northeast",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 11,
+     "line": "33234,32702 33234,32704 33233,32704",
+     "walk": "2 tiles southwest",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 12,
+     "line": "33232,32704 33232,32703 33233,32703 33233,32700",
+     "walk": "4 tiles north",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 13,
+     "line": "33232,32700 33232,32701 33235,32701 33235,32694 33234,32694 33234,32692",
+     "walk": "8 tiles north",
+     "how": "A script opens the way: it moves you (morguthis scarab coin)",
+     "far": true
+    },
+    {
+     "floor": 13,
+     "line": "33234,32687 33233,32687 33233,32686 33232,32686 33232,32684 33224,32684 33224,32671 33230,32671 33230,32664 33236,32664 33236,32657 33228,32657 33228,32653 33197,32653 33197,32639 33192,32639 33192,32632 33190,32632 33190,32630",
+     "walk": "16 tiles northwest, then 14 tiles northeast, then 39 tiles west, then 23 tiles north",
+     "how": "Go down the stairs, ramp or hole",
+     "dangers": [
+      {
+       "monster": "gargoyle",
+       "amount": 3,
+       "position": [
+        33206,
+        32653,
+        13
+       ]
+      }
+     ],
+     "dangerous": [
+      "33206,32653 33197,32653 33197,32646"
+     ]
+    },
+    {
+     "floor": 14,
+     "line": "33190,32629 33191,32629 33191,32620 33201,32620 33201,32644 33238,32644",
+     "walk": "11 tiles northeast, then 24 tiles south, then 37 tiles east",
+     "how": "Teleport",
+     "far": true,
+     "dangers": [
+      {
+       "monster": "behemoth",
+       "amount": 2,
+       "position": [
+        33227,
+        32644,
+        14
+       ]
+      },
+      {
+       "monster": "bonebeast",
+       "amount": 1,
+       "position": [
+        33213,
+        32644,
+        14
+       ]
+      },
+      {
+       "monster": "vampire",
+       "amount": 2,
+       "position": [
+        33225,
+        32644,
+        14
+       ]
+      },
+      {
+       "monster": "demon-skeleton",
+       "amount": 3,
+       "position": [
+        33218,
+        32644,
+        14
+       ]
+      },
+      {
+       "monster": "crypt-shambler",
+       "amount": 2,
+       "position": [
+        33190,
+        32629,
+        14
+       ]
+      },
+      {
+       "monster": "stone-golem",
+       "amount": 4,
+       "position": [
+        33223,
+        32644,
+        14
+       ]
+      },
+      {
+       "monster": "gargoyle",
+       "amount": 3,
+       "position": [
+        33201,
+        32635,
+        14
+       ]
+      },
+      {
+       "monster": "mummy",
+       "amount": 2,
+       "position": [
+        33225,
+        32644,
+        14
+       ]
+      }
+     ],
+     "dangerous": [
+      "33190,32629 33191,32629 33191,32620 33201,32620 33201,32621",
+      "33201,32635 33201,32644 33210,32644",
+      "33213,32644 33238,32644"
+     ]
+    },
+    {
+     "floor": 13,
+     "line": "33258,32708 33258,32707 33262,32707 33262,32704 33264,32704 33264,32696 33251,32696 33251,32689 33265,32689 33265,32679 33249,32679 33249,32671 33263,32671 33263,32668",
+     "walk": "12 tiles northeast, then 13 tiles northwest, then 14 tiles northeast, then 16 tiles northwest, then 14 tiles east",
+     "how": "Step on the magic tile (deathslicer puzzle)",
+     "far": true,
+     "needs": [
+      {
+       "text": "Level door: you need level 75",
+       "position": [
+        33262,
+        32706,
+        13
+       ]
+      }
+     ]
+    },
+    {
+     "floor": 14,
+     "line": "33164,32694 33174,32694",
+     "walk": "10 tiles east",
+     "how": "Step on the magic tile (morguthis exit)",
+     "far": true,
+     "dangers": [
+      {
+       "monster": "morguthis",
+       "amount": 1,
+       "position": [
+        33164,
+        32694,
+        14
+       ]
+      }
+     ],
+     "dangerous": [
+      "33164,32694 33174,32694"
+     ]
+    },
+    {
+     "floor": 14,
+     "line": "33182,32715 33182,32713",
+     "walk": "2 tiles north"
+    }
+   ],
+   "tools": [
+    "shovel"
+   ]
+  },
+  {
+   "title": "Left horn",
+   "position": [
+    33145,
+    32663,
+    15
+   ],
+   "text": "50 tiles west and 190 tiles north of Ankrahmun, 8 floors underground",
+   "from": "Darashia",
+   "steps": [
+    {
+     "floor": 1,
+     "line": "33213,32454 33216,32454 33216,32451",
+     "walk": "3 tiles northeast",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 2,
+     "line": "33216,32452 33212,32452",
+     "walk": "4 tiles west",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 3,
+     "line": "33212,32453 33215,32453",
+     "walk": "3 tiles east",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 4,
+     "line": "33215,32454 33212,32454 33212,32453",
+     "walk": "3 tiles west",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 5,
+     "line": "33212,32454 33215,32454 33215,32453",
+     "walk": "3 tiles east",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33215,32454 33212,32454 33212,32453",
+     "walk": "3 tiles west",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "33212,32454 33213,32454 33213,32450 33212,32450 33212,32449 33210,32449 33210,32477 33201,32477 33201,32478 33196,32478 33196,32487 33195,32487 33195,32521 33194,32521 33194,32522 33192,32522 33192,32523 33185,32523 33185,32525 33183,32525 33183,32526 33178,32526 33178,32527 33177,32527 33177,32528 33176,32528 33176,32529",
+     "walk": "67 tiles south, then 19 tiles southwest",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33176,32530 33176,32545 33174,32545 33174,32548 33173,32548 33173,32549 33172,32549 33172,32551 33171,32551 33171,32552",
+     "walk": "22 tiles south",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 5,
+     "line": "33171,32553 33171,32558 33174,32558",
+     "walk": "5 tiles southeast",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33175,32558 33176,32558 33177,32557",
+     "walk": "2 tiles northeast",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "33178,32557 33179,32557 33179,32590 33207,32590",
+     "walk": "33 tiles south, then 28 tiles east",
+     "how": "Dig in the sand with a shovel (may take several tries)"
+    },
+    {
+     "floor": 8,
+     "line": "33208,32591 33209,32591 33209,32579 33222,32579 33222,32568 33224,32568 33224,32567 33239,32567 33239,32557 33249,32557 33249,32548 33250,32548 33250,32546",
+     "walk": "45 tiles northeast",
+     "how": "Go down the stairs, ramp or hole",
+     "needs": [
+      {
+       "text": "Magic field",
+       "position": [
+        33222,
+        32576,
+        8
+       ]
+      }
+     ]
+    },
+    {
+     "floor": 9,
+     "line": "33250,32547 33290,32547 33290,32554 33291,32554",
+     "walk": "41 tiles east",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 10,
+     "line": "33291,32555 33289,32555 33289,32552",
+     "walk": "3 tiles northwest",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 11,
+     "line": "33289,32551 33290,32551 33290,32555 33291,32555",
+     "walk": "4 tiles southeast",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 12,
+     "line": "33291,32556 33290,32556 33290,32555",
+     "walk": "1 tile northwest",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 13,
+     "line": "33290,32556 33289,32556 33289,32553",
+     "walk": "3 tiles north",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 14,
+     "line": "33289,32554 33286,32554 33286,32553 33276,32553",
+     "walk": "13 tiles west",
+     "how": "A script opens the way: it moves you (vashresamun scarab coin)",
+     "far": true
+    },
+    {
+     "floor": 14,
+     "line": "33271,32553 33271,32554 33265,32554 33265,32599 33229,32599",
+     "walk": "46 tiles south, then 36 tiles west",
+     "how": "Go down the stairs, ramp or hole",
+     "dangers": [
+      {
+       "monster": "bonebeast",
+       "amount": 1,
+       "position": [
+        33233,
+        32599,
+        14
+       ]
+      },
+      {
+       "monster": "slime",
+       "amount": 1,
+       "position": [
+        33262,
+        32599,
+        14
+       ]
+      }
+     ],
+     "dangerous": [
+      "33262,32599 33246,32599",
+      "33233,32599 33229,32599"
+     ]
+    },
+    {
+     "floor": 15,
+     "line": "33229,32600 33196,32600 33196,32626 33183,32626 33183,32625 33181,32625 33181,32626 33134,32626 33134,32625 33129,32625 33129,32627 33117,32627",
+     "walk": "33 tiles west, then 26 tiles south, then 79 tiles west",
+     "how": "Teleport",
+     "far": true,
+     "dangers": [
+      {
+       "monster": "banshee",
+       "amount": 3,
+       "position": [
+        33128,
+        32627,
+        15
+       ]
+      },
+      {
+       "monster": "lich",
+       "amount": 1,
+       "position": [
+        33135,
+        32626,
+        15
+       ]
+      },
+      {
+       "monster": "vampire",
+       "amount": 2,
+       "position": [
+        33196,
+        32605,
+        15
+       ]
+      },
+      {
+       "monster": "demon-skeleton",
+       "amount": 3,
+       "position": [
+        33190,
+        32626,
+        15
+       ]
+      },
+      {
+       "monster": "crypt-shambler",
+       "amount": 2,
+       "position": [
+        33196,
+        32619,
+        15
+       ]
+      },
+      {
+       "monster": "beholder",
+       "amount": 1,
+       "position": [
+        33229,
+        32600,
+        15
+       ]
+      },
+      {
+       "monster": "mummy",
+       "amount": 4,
+       "position": [
+        33143,
+        32626,
+        15
+       ]
+      }
+     ],
+     "dangerous": [
+      "33229,32600 33224,32600",
+      "33196,32605 33196,32617",
+      "33196,32619 33196,32626 33183,32626 33183,32625 33181,32625 33181,32626 33174,32626",
+      "33143,32626 33134,32626 33134,32625 33129,32625 33129,32627 33117,32627"
+     ]
+    },
+    {
+     "floor": 15,
+     "line": "33193,32664 33193,32665 33191,32665 33191,32666 33185,32666 33185,32665 33178,32665 33178,32664",
+     "walk": "15 tiles west",
+     "how": "Teleport",
+     "far": true,
+     "needs": [
+      {
+       "text": "Level door: you need level 75",
+       "position": [
+        33192,
+        32665,
+        15
+       ]
+      },
+      {
+       "text": "Quest door: it only opens for players who have done what it asks for",
+       "position": [
+        33184,
+        32665,
+        15
+       ]
+      }
+     ]
+    },
+    {
+     "floor": 15,
+     "line": "33128,32656 33116,32656",
+     "walk": "12 tiles west",
+     "how": "Step on the magic tile (vashresamun exit)",
+     "far": true,
+     "dangers": [
+      {
+       "monster": "vashresamun",
+       "amount": 1,
+       "position": [
+        33128,
+        32656,
+        15
+       ]
+      },
+      {
+       "monster": "banshee",
+       "amount": 2,
+       "position": [
+        33128,
+        32656,
+        15
+       ]
+      }
+     ],
+     "dangerous": [
+      "33128,32656 33116,32656"
+     ]
+    },
+    {
+     "floor": 15,
+     "line": "33146,32666 33145,32666 33145,32664",
+     "walk": "2 tiles northwest"
+    }
+   ],
+   "tools": [
+    "shovel"
+   ]
+  },
+  {
+   "title": "Damaged helmet",
+   "position": [
+    33126,
+    32589,
+    15
+   ],
+   "text": "87 tiles west and 135 tiles south of Darashia, 8 floors underground",
+   "from": "Darashia",
+   "steps": [
+    {
+     "floor": 1,
+     "line": "33213,32454 33216,32454 33216,32451",
+     "walk": "3 tiles northeast",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 2,
+     "line": "33216,32452 33212,32452",
+     "walk": "4 tiles west",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 3,
+     "line": "33212,32453 33215,32453",
+     "walk": "3 tiles east",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 4,
+     "line": "33215,32454 33212,32454 33212,32453",
+     "walk": "3 tiles west",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 5,
+     "line": "33212,32454 33215,32454 33215,32453",
+     "walk": "3 tiles east",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33215,32454 33212,32454 33212,32453",
+     "walk": "3 tiles west",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "33212,32454 33213,32454 33213,32450 33212,32450 33212,32449 33210,32449 33210,32477 33201,32477 33201,32478 33196,32478 33196,32487 33195,32487 33195,32521 33194,32521 33194,32522 33192,32522 33192,32523 33185,32523 33185,32525 33183,32525 33183,32526 33178,32526 33178,32527 33177,32527 33177,32528 33176,32528 33176,32529",
+     "walk": "67 tiles south, then 19 tiles southwest",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33176,32530 33176,32545 33174,32545 33174,32548 33173,32548 33173,32549 33172,32549 33172,32551 33171,32551 33171,32552",
+     "walk": "22 tiles south",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 5,
+     "line": "33171,32553 33171,32558 33174,32558",
+     "walk": "5 tiles southeast",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33175,32558 33176,32558 33177,32557",
+     "walk": "2 tiles northeast",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "33178,32557 33179,32557 33179,32567 33134,32567",
+     "walk": "10 tiles south, then 45 tiles west",
+     "how": "Dig in the sand with a shovel (may take several tries)"
+    },
+    {
+     "floor": 8,
+     "line": "33133,32568 33082,32568 33082,32572 33076,32572",
+     "walk": "57 tiles west",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 9,
+     "line": "33075,32572 33075,32574 33071,32574",
+     "walk": "4 tiles southwest",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 10,
+     "line": "33070,32574 33067,32574",
+     "walk": "3 tiles west",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 11,
+     "line": "33066,32574 33062,32574",
+     "walk": "4 tiles west",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 12,
+     "line": "33062,32575 33062,32579 33066,32579",
+     "walk": "4 tiles southeast",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 13,
+     "line": "33066,32580 33066,32583 33067,32583 33067,32590 33073,32590",
+     "walk": "10 tiles southeast",
+     "how": "A script opens the way: it moves you (dipthrah scarab coin)",
+     "far": true
+    },
+    {
+     "floor": 13,
+     "line": "33080,32588 33081,32588 33081,32585 33083,32585 33083,32569",
+     "walk": "19 tiles north",
+     "how": "Step on the magic tile (dipthrah puzzle teleport)",
+     "dangers": [
+      {
+       "monster": "mummy",
+       "amount": 2,
+       "position": [
+        33083,
+        32573,
+        13
+       ]
+      }
+     ],
+     "dangerous": [
+      "33083,32573 33083,32569"
+     ]
+    },
+    {
+     "floor": 14,
+     "line": "33083,32571 33083,32586 33058,32586 33058,32636 33056,32636",
+     "walk": "15 tiles south, then 25 tiles west, then 50 tiles south",
+     "how": "Teleport",
+     "far": true,
+     "dangers": [
+      {
+       "monster": "lich",
+       "amount": 1,
+       "position": [
+        33058,
+        32622,
+        14
+       ]
+      },
+      {
+       "monster": "bonebeast",
+       "amount": 1,
+       "position": [
+        33083,
+        32571,
+        14
+       ]
+      },
+      {
+       "monster": "necromancer",
+       "amount": 3,
+       "position": [
+        33058,
+        32618,
+        14
+       ]
+      },
+      {
+       "monster": "priestess",
+       "amount": 3,
+       "position": [
+        33058,
+        32625,
+        14
+       ]
+      },
+      {
+       "monster": "vampire",
+       "amount": 4,
+       "position": [
+        33058,
+        32611,
+        14
+       ]
+      },
+      {
+       "monster": "demon-skeleton",
+       "amount": 3,
+       "position": [
+        33058,
+        32613,
+        14
+       ]
+      },
+      {
+       "monster": "beholder",
+       "amount": 3,
+       "position": [
+        33058,
+        32621,
+        14
+       ]
+      },
+      {
+       "monster": "gargoyle",
+       "amount": 2,
+       "position": [
+        33058,
+        32607,
+        14
+       ]
+      },
+      {
+       "monster": "mummy",
+       "amount": 2,
+       "position": [
+        33065,
+        32586,
+        14
+       ]
+      }
+     ],
+     "dangerous": [
+      "33083,32571 33083,32574",
+      "33065,32586 33058,32586 33058,32591",
+      "33058,32594 33058,32636 33056,32636"
+     ]
+    },
+    {
+     "floor": 14,
+     "line": "33083,32610 33083,32637",
+     "walk": "27 tiles south",
+     "how": "Go down the stairs, ramp or hole",
+     "needs": [
+      {
+       "text": "Level door: you need level 75",
+       "position": [
+        33083,
+        32620,
+        14
+       ]
+      }
+     ]
+    },
+    {
+     "floor": 15,
+     "line": "33083,32638 33083,32639 33073,32639 33073,32603",
+     "walk": "10 tiles west, then 36 tiles north",
+     "how": "Step on the magic tile (door hallway puzzle teleport)",
+     "far": true
+    },
+    {
+     "floor": 15,
+     "line": "33095,32590 33103,32590",
+     "walk": "8 tiles east",
+     "how": "Step on the magic tile (dipthrah exit)",
+     "far": true,
+     "dangers": [
+      {
+       "monster": "dipthrah",
+       "amount": 1,
+       "position": [
+        33095,
+        32590,
+        15
+       ]
+      },
+      {
+       "monster": "beholder",
+       "amount": 5,
+       "position": [
+        33095,
+        32590,
+        15
+       ]
+      }
+     ],
+     "dangerous": [
+      "33095,32590 33103,32590"
+     ]
+    },
+    {
+     "floor": 15,
+     "line": "33126,32592 33126,32590",
+     "walk": "2 tiles north"
+    }
+   ],
+   "tools": [
+    "shovel"
+   ]
+  },
+  {
+   "title": "Helmet piece",
+   "position": [
+    33051,
+    32774,
+    14
+   ],
+   "text": "144 tiles west and 79 tiles north of Ankrahmun, 7 floors underground",
+   "from": "Ankrahmun",
+   "steps": [
+    {
+     "floor": 8,
+     "line": "33195,32853 33195,32855 33190,32855 33190,32847 33191,32847 33191,32846 33192,32846 33192,32845",
+     "walk": "8 tiles north",
+     "how": "Teleport",
+     "far": true
+    },
+    {
+     "floor": 4,
+     "line": "33195,32852 33194,32852 33194,32849",
+     "walk": "3 tiles north",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 5,
+     "line": "33194,32848 33194,32847",
+     "walk": "1 tile north",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33194,32846 33194,32845",
+     "walk": "1 tile north",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "33194,32844 33194,32839",
+     "walk": "5 tiles north",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33194,32838 33193,32838 33193,32837",
+     "walk": "1 tile northwest",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 5,
+     "line": "33193,32836 33193,32835",
+     "walk": "1 tile north",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 4,
+     "line": "33193,32834 33193,32833",
+     "walk": "1 tile north",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 3,
+     "line": "33194,32832 33194,32829",
+     "walk": "3 tiles north",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 4,
+     "line": "33194,32828 33194,32827",
+     "walk": "1 tile north",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 5,
+     "line": "33194,32826 33194,32825",
+     "walk": "1 tile north",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33194,32824 33194,32823",
+     "walk": "1 tile north",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "33194,32822 33194,32817",
+     "walk": "5 tiles north",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33194,32816 33194,32815",
+     "walk": "1 tile north",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 5,
+     "line": "33193,32814 33192,32814 33192,32813",
+     "walk": "1 tile northwest",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 4,
+     "line": "33191,32812 33190,32812 33190,32811",
+     "walk": "1 tile northwest",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 3,
+     "line": "33189,32810 33188,32810 33188,32809 33187,32808",
+     "walk": "2 tiles northwest",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 4,
+     "line": "33186,32807 33185,32806",
+     "walk": "1 tile northwest",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 5,
+     "line": "33184,32805 33183,32804",
+     "walk": "1 tile northwest",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33182,32803 33181,32802",
+     "walk": "1 tile northwest",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "33180,32801 33177,32801 33177,32800",
+     "walk": "3 tiles west",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33176,32799 33175,32799 33175,32798",
+     "walk": "1 tile northwest",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 5,
+     "line": "33174,32797 33173,32797 33173,32796",
+     "walk": "1 tile northwest",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 4,
+     "line": "33172,32795 33172,32791",
+     "walk": "4 tiles north",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 5,
+     "line": "33172,32790 33172,32789",
+     "walk": "1 tile north",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33172,32788 33172,32787",
+     "walk": "1 tile north",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "33172,32786 33172,32783",
+     "walk": "3 tiles north",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33172,32782 33172,32781",
+     "walk": "1 tile north",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 5,
+     "line": "33172,32780 33170,32780",
+     "walk": "2 tiles west",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33169,32780 33168,32780",
+     "walk": "1 tile west",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "33167,32780 33164,32780 33164,32779",
+     "walk": "3 tiles west",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33163,32778 33162,32778 33162,32777",
+     "walk": "1 tile northwest",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 5,
+     "line": "33161,32776 33158,32776 33158,32773 33157,32772",
+     "walk": "4 tiles northwest",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33156,32771 33155,32770",
+     "walk": "1 tile northwest",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "33154,32769 33154,32766",
+     "walk": "3 tiles north",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33154,32765 33152,32765 33152,32762",
+     "walk": "3 tiles northwest",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "33152,32761 33152,32760 33141,32760 33141,32659 33140,32659 33140,32655 33139,32655 33139,32654 33136,32654 33136,32652 33135,32652 33135,32651 33134,32651 33134,32641",
+     "walk": "120 tiles north",
+     "how": "Dig in the sand with a shovel (may take several tries)"
+    },
+    {
+     "floor": 8,
+     "line": "33133,32640 33133,32641 33131,32641",
+     "walk": "2 tiles southwest",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 9,
+     "line": "33131,32642 33133,32642 33133,32641",
+     "walk": "2 tiles northeast",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 10,
+     "line": "33133,32642 33131,32642",
+     "walk": "2 tiles west",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 11,
+     "line": "33131,32643 33135,32643 33135,32639 33170,32639 33170,32658 33172,32658 33172,32659 33186,32659",
+     "walk": "39 tiles east, then 19 tiles south, then 16 tiles east",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 12,
+     "line": "33186,32660 33186,32674 33180,32674 33180,32675 33179,32675 33179,32676 33178,32676 33178,32677 33177,32677 33177,32678 33176,32678 33176,32679 33175,32679 33175,32680 33174,32680 33174,32681 33173,32681 33173,32682 33168,32682 33168,32683 33135,32683",
+     "walk": "22 tiles southwest, then 38 tiles west",
+     "how": "A script opens the way: it moves you (rahemos scarab coin)",
+     "far": true,
+     "dangers": [
+      {
+       "monster": "slime",
+       "amount": 2,
+       "position": [
+        33175,
+        32679,
+        12
+       ]
+      },
+      {
+       "monster": "mummy",
+       "amount": 1,
+       "position": [
+        33149,
+        32683,
+        12
+       ]
+      }
+     ],
+     "dangerous": [
+      "33175,32679 33175,32680 33174,32680 33174,32681 33173,32681 33173,32682 33168,32682 33168,32683 33159,32683",
+      "33149,32683 33135,32683"
+     ]
+    },
+    {
+     "floor": 12,
+     "line": "33130,32683 33127,32683",
+     "walk": "3 tiles west",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 13,
+     "line": "33127,32684 33125,32684 33125,32663 33075,32663 33075,32675 33051,32675 33051,32667 33047,32667 33047,32661",
+     "walk": "21 tiles north, then 74 tiles west, then 14 tiles north",
+     "how": "Go down the stairs, ramp or hole",
+     "dangers": [
+      {
+       "monster": "lich",
+       "amount": 1,
+       "position": [
+        33051,
+        32670,
+        13
+       ]
+      },
+      {
+       "monster": "beholder",
+       "amount": 2,
+       "position": [
+        33051,
+        32669,
+        13
+       ]
+      },
+      {
+       "monster": "mummy",
+       "amount": 2,
+       "position": [
+        33075,
+        32670,
+        13
+       ]
+      }
+     ],
+     "dangerous": [
+      "33075,32670 33075,32675 33066,32675",
+      "33051,32670 33051,32667 33047,32667 33047,32661"
+     ]
+    },
+    {
+     "floor": 14,
+     "line": "33047,32662 33047,32667 33049,32667 33049,32679 33077,32679 33077,32710 33084,32710 33084,32735 33125,32735 33125,32736 33130,32736",
+     "walk": "17 tiles south, then 28 tiles east, then 56 tiles south, then 46 tiles east",
+     "how": "Teleport",
+     "far": true,
+     "dangers": [
+      {
+       "monster": "warlock",
+       "amount": 1,
+       "position": [
+        33119,
+        32735,
+        14
+       ]
+      },
+      {
+       "monster": "lich",
+       "amount": 2,
+       "position": [
+        33112,
+        32735,
+        14
+       ]
+      },
+      {
+       "monster": "necromancer",
+       "amount": 1,
+       "position": [
+        33106,
+        32735,
+        14
+       ]
+      },
+      {
+       "monster": "vampire",
+       "amount": 3,
+       "position": [
+        33100,
+        32735,
+        14
+       ]
+      },
+      {
+       "monster": "green-djinn",
+       "amount": 5,
+       "position": [
+        33112,
+        32735,
+        14
+       ]
+      },
+      {
+       "monster": "beholder",
+       "amount": 6,
+       "position": [
+        33118,
+        32735,
+        14
+       ]
+      },
+      {
+       "monster": "gargoyle",
+       "amount": 2,
+       "position": [
+        33077,
+        32703,
+        14
+       ]
+      },
+      {
+       "monster": "mummy",
+       "amount": 3,
+       "position": [
+        33077,
+        32684,
+        14
+       ]
+      }
+     ],
+     "dangerous": [
+      "33077,32684 33077,32696",
+      "33077,32703 33077,32710 33084,32710 33084,32715",
+      "33094,32735 33125,32735 33125,32736 33130,32736"
+     ]
+    },
+    {
+     "floor": 14,
+     "line": "33125,32760 33125,32762 33122,32762 33122,32768 33125,32768 33125,32771 33123,32771 33123,32774 33125,32774 33125,32778 33123,32778 33123,32779 33120,32779 33120,32782 33116,32782 33116,32783 33115,32783 33115,32787 33120,32787 33120,32792 33116,32792 33116,32795 33115,32795 33115,32798 33117,32798 33117,32801 33118,32801",
+     "walk": "41 tiles south",
+     "how": "Go down the stairs, ramp or hole",
+     "needs": [
+      {
+       "text": "Level door: you need level 75",
+       "position": [
+        33123,
+        32762,
+        14
+       ]
+      },
+      {
+       "text": "Quest door: it only opens for players who have done what it asks for",
+       "position": [
+        33122,
+        32765,
+        14
+       ]
+      }
+     ]
+    },
+    {
+     "floor": 15,
+     "line": "33118,32802 33118,32811 33120,32811",
+     "walk": "9 tiles south",
+     "how": "Teleport",
+     "far": true
+    },
+    {
+     "floor": 14,
+     "line": "33085,32781 33085,32782 33073,32782 33073,32781",
+     "walk": "12 tiles west",
+     "how": "Step on the magic tile (rahemos exit)",
+     "far": true,
+     "dangers": [
+      {
+       "monster": "warlock",
+       "amount": 1,
+       "position": [
+        33085,
+        32781,
+        14
+       ]
+      },
+      {
+       "monster": "rahemos",
+       "amount": 1,
+       "position": [
+        33084,
+        32782,
+        14
+       ]
+      }
+     ],
+     "dangerous": [
+      "33085,32781 33085,32782 33073,32782 33073,32781"
+     ]
+    },
+    {
+     "floor": 14,
+     "line": "33051,32777 33051,32775",
+     "walk": "2 tiles north"
+    }
+   ],
+   "tools": [
+    "shovel"
+   ]
+  },
+  {
+   "title": "Helmet adornement",
+   "position": [
+    33178,
+    33013,
+    14
+   ],
+   "text": "17 tiles west and 160 tiles south of Ankrahmun, 7 floors underground",
+   "from": "Ankrahmun",
+   "steps": [
+    {
+     "floor": 8,
+     "line": "33195,32853 33195,32850",
+     "walk": "3 tiles north",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "33195,32849 33196,32849 33196,32858 33184,32858",
+     "walk": "11 tiles southwest",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33183,32858 33182,32858",
+     "walk": "1 tile west",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 5,
+     "line": "33181,32858 33180,32858",
+     "walk": "1 tile west",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 4,
+     "line": "33179,32858 33178,32858",
+     "walk": "1 tile west",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 3,
+     "line": "33177,32858 33177,32856 33174,32856 33173,32855",
+     "walk": "4 tiles northwest",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 4,
+     "line": "33172,32854 33171,32853",
+     "walk": "1 tile northwest",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 5,
+     "line": "33170,32852 33169,32852",
+     "walk": "1 tile west",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33168,32852 33167,32852",
+     "walk": "1 tile west",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "33166,32852 33162,32852",
+     "walk": "4 tiles west",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33161,32852 33160,32852",
+     "walk": "1 tile west",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 5,
+     "line": "33159,32851 33158,32851 33158,32850",
+     "walk": "1 tile northwest",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 4,
+     "line": "33157,32849 33156,32849 33156,32848",
+     "walk": "1 tile northwest",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 3,
+     "line": "33155,32847 33154,32847 33154,32846",
+     "walk": "1 tile northwest",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 2,
+     "line": "33153,32845 33148,32845",
+     "walk": "5 tiles west",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 3,
+     "line": "33147,32845 33146,32845",
+     "walk": "1 tile west",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 4,
+     "line": "33145,32845 33144,32845",
+     "walk": "1 tile west",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 5,
+     "line": "33143,32845 33142,32845",
+     "walk": "1 tile west",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33141,32845 33140,32845",
+     "walk": "1 tile west",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "33139,32845 33135,32845",
+     "walk": "4 tiles west",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33134,32845 33133,32845",
+     "walk": "1 tile west",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 5,
+     "line": "33132,32845 33131,32845",
+     "walk": "1 tile west",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 4,
+     "line": "33130,32845 33129,32845",
+     "walk": "1 tile west",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 3,
+     "line": "33128,32845 33125,32845 33125,32842 33124,32841",
+     "walk": "4 tiles northwest",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 4,
+     "line": "33123,32840 33122,32839",
+     "walk": "1 tile northwest",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 5,
+     "line": "33121,32838 33120,32837",
+     "walk": "1 tile northwest",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33119,32836 33118,32835",
+     "walk": "1 tile northwest",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "33117,32834 33117,32827",
+     "walk": "7 tiles north",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33116,32826 33115,32826 33115,32825",
+     "walk": "1 tile northwest",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 5,
+     "line": "33114,32824 33113,32824 33113,32823",
+     "walk": "1 tile northwest",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 4,
+     "line": "33112,32822 33111,32822 33111,32821",
+     "walk": "1 tile northwest",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 3,
+     "line": "33110,32820 33108,32820 33108,32818 33107,32817",
+     "walk": "3 tiles northwest",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 4,
+     "line": "33106,32816 33105,32815",
+     "walk": "1 tile northwest",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 5,
+     "line": "33104,32814 33103,32813",
+     "walk": "1 tile northwest",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33102,32812 33101,32811",
+     "walk": "1 tile northwest",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "33100,32810 33098,32810 33098,32809 33096,32809",
+     "walk": "4 tiles west",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33095,32808 33094,32808 33094,32807",
+     "walk": "1 tile northwest",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 5,
+     "line": "33093,32806 33092,32806 33092,32805",
+     "walk": "1 tile northwest",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 4,
+     "line": "33091,32804 33090,32804 33090,32803",
+     "walk": "1 tile northwest",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 3,
+     "line": "33089,32802 33088,32801",
+     "walk": "1 tile northwest",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 4,
+     "line": "33087,32800 33086,32799",
+     "walk": "1 tile northwest",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 5,
+     "line": "33085,32798 33085,32797",
+     "walk": "1 tile north",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33085,32796 33085,32795",
+     "walk": "1 tile north",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "33085,32794 33085,32787",
+     "walk": "7 tiles north",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33085,32786 33085,32784",
+     "walk": "2 tiles north",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "33085,32783 33085,32782 33083,32782 33083,32783 33080,32783 33080,32785 33075,32785 33075,32797 33073,32797 33073,32798 33071,32798 33071,32801 33060,32801 33060,32819 33059,32819 33059,32820 33058,32820 33058,32825 33057,32825 33057,32832 33054,32832 33054,32838 33053,32838 33053,32839 33052,32839 33052,32840 33050,32840 33050,32842 33049,32842 33049,32848 33048,32848 33048,32849 33046,32849 33046,32850 33045,32850 33045,32851 33044,32851 33044,32852 33043,32852 33043,32865 33042,32865 33042,32868 33028,32868",
+     "walk": "85 tiles southwest",
+     "how": "Dig in the sand with a shovel (may take several tries)"
+    },
+    {
+     "floor": 8,
+     "line": "33027,32869 33027,32871",
+     "walk": "2 tiles south",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 9,
+     "line": "33027,32872 33030,32872 33030,32869",
+     "walk": "3 tiles northeast",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 10,
+     "line": "33030,32870 33032,32870 33032,32866 33028,32866 33028,32867 33022,32867 33022,32870 33020,32870",
+     "walk": "10 tiles west",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 11,
+     "line": "33020,32871 33015,32871 33015,32869",
+     "walk": "5 tiles northwest",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 12,
+     "line": "33015,32870 33026,32870 33026,32862 33066,32862 33066,32854 33090,32854 33090,32852 33091,32852 33091,32813",
+     "walk": "75 tiles east, then 41 tiles north",
+     "how": "Go down the stairs, ramp or hole",
+     "dangers": [
+      {
+       "monster": "crypt-shambler",
+       "amount": 2,
+       "position": [
+        33091,
+        32833,
+        12
+       ]
+      }
+     ],
+     "dangerous": [
+      "33091,32833 33091,32821"
+     ]
+    },
+    {
+     "floor": 13,
+     "line": "33091,32814 33097,32814 33097,32816",
+     "walk": "6 tiles east",
+     "how": "A script opens the way: it moves you (omruc scarab coin)",
+     "far": true
+    },
+    {
+     "floor": 13,
+     "line": "33093,32824 33093,32852 33100,32852 33100,32887 33098,32887 33098,32909 33100,32909 33100,32924 33104,32924 33104,32928 33108,32928 33108,32938 33124,32938 33124,32933 33126,32933 33126,32930",
+     "walk": "100 tiles south, then 26 tiles east",
+     "how": "Go down the stairs, ramp or hole",
+     "dangers": [
+      {
+       "monster": "vampire",
+       "amount": 2,
+       "position": [
+        33100,
+        32860,
+        13
+       ]
+      },
+      {
+       "monster": "crypt-shambler",
+       "amount": 1,
+       "position": [
+        33101,
+        32924,
+        13
+       ]
+      },
+      {
+       "monster": "mummy",
+       "amount": 3,
+       "position": [
+        33093,
+        32845,
+        13
+       ]
+      }
+     ],
+     "dangerous": [
+      "33093,32845 33093,32852 33100,32852 33100,32857",
+      "33100,32860 33100,32872",
+      "33101,32924 33104,32924 33104,32928 33108,32928 33108,32936"
+     ]
+    },
+    {
+     "floor": 14,
+     "line": "33125,32930 33125,32933 33120,32933 33120,32960 33110,32960 33110,32998 33111,32998 33111,33007 33110,33007 33110,33008 33109,33008 33109,33009",
+     "walk": "30 tiles south, then 10 tiles west, then 49 tiles south",
+     "how": "Teleport",
+     "far": true,
+     "dangers": [
+      {
+       "monster": "ancient-scarab",
+       "amount": 1,
+       "position": [
+        33110,
+        32994,
+        14
+       ]
+      },
+      {
+       "monster": "bonebeast",
+       "amount": 1,
+       "position": [
+        33110,
+        32994,
+        14
+       ]
+      },
+      {
+       "monster": "necromancer",
+       "amount": 1,
+       "position": [
+        33111,
+        33000,
+        14
+       ]
+      },
+      {
+       "monster": "vampire",
+       "amount": 4,
+       "position": [
+        33110,
+        32991,
+        14
+       ]
+      },
+      {
+       "monster": "demon-skeleton",
+       "amount": 1,
+       "position": [
+        33111,
+        32999,
+        14
+       ]
+      },
+      {
+       "monster": "mummy",
+       "amount": 8,
+       "position": [
+        33110,
+        32996,
+        14
+       ]
+      }
+     ],
+     "dangerous": [
+      "33120,32953 33120,32960 33111,32960",
+      "33110,32975 33110,32987",
+      "33110,32991 33110,32998 33111,32998 33111,33007 33110,33007 33110,33008 33109,33008 33109,33009"
+     ]
+    },
+    {
+     "floor": 14,
+     "line": "33204,32956 33204,32957 33206,32957 33206,32961 33204,32961 33204,32963 33205,32963 33205,32965 33206,32965 33206,32967 33208,32967 33208,32965 33209,32965 33209,32963 33212,32963 33212,32965 33213,32965 33213,32967 33212,32967 33212,32970 33210,32970 33210,32972 33208,32972 33208,32971 33206,32971 33206,32974 33209,32974 33209,32976 33204,32976 33204,32973 33202,32973 33202,32974 33198,32974 33198,32976 33199,32976 33199,32979 33204,32979 33204,32981 33206,32981 33206,32982",
+     "walk": "9 tiles southeast, then 15 tiles southwest, then 8 tiles southeast",
+     "how": "Teleport",
+     "far": true,
+     "needs": [
+      {
+       "text": "Level door: you need level 75",
+       "position": [
+        33206,
+        32958,
+        14
+       ]
+      }
+     ]
+    },
+    {
+     "floor": 14,
+     "line": "33205,33002 33195,33002",
+     "walk": "10 tiles west",
+     "how": "Step on the magic tile (omruc exit)",
+     "far": true,
+     "dangers": [
+      {
+       "monster": "omruc",
+       "amount": 1,
+       "position": [
+        33205,
+        33002,
+        14
+       ]
+      }
+     ],
+     "dangerous": [
+      "33205,33002 33195,33002"
+     ]
+    },
+    {
+     "floor": 14,
+     "line": "33178,33016 33178,33014",
+     "walk": "2 tiles north"
+    }
+   ],
+   "tools": [
+    "shovel"
+   ]
+  }
+ ]
+}

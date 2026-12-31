@@ -1,0 +1,286 @@
+{
+ "name": "Ghoul Room Quest",
+ "town": "Thais",
+ "chests": [
+  {
+   "id": 2209,
+   "name": "club ring",
+   "amount": 1
+  },
+  {
+   "id": 2199,
+   "name": "garlic necklace",
+   "amount": 1
+  },
+  {
+   "id": 2088,
+   "name": "silver key",
+   "amount": 1,
+   "key": 3600
+  }
+ ],
+ "dangers": [
+  {
+   "monster": "dragon",
+   "amount": 1,
+   "position": [
+    32531,
+    32216,
+    12
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "ghoul",
+   "amount": 3,
+   "position": [
+    32508,
+    32176,
+    14
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "minotaur",
+   "amount": 3,
+   "position": [
+    32520,
+    32212,
+    13
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "orc-warrior",
+   "amount": 2,
+   "position": [
+    32398,
+    32210,
+    11
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "rotworm",
+   "amount": 10,
+   "position": [
+    32357,
+    32152,
+    11
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "orc-spearman",
+   "amount": 6,
+   "position": [
+    32397,
+    32207,
+    11
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "skeleton",
+   "amount": 6,
+   "position": [
+    32506,
+    32177,
+    13
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "orc",
+   "amount": 3,
+   "position": [
+    32397,
+    32207,
+    11
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "poison-spider",
+   "amount": 9,
+   "position": [
+    32389,
+    32180,
+    11
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "dog",
+   "amount": 1,
+   "position": [
+    32369,
+    32220,
+    7
+   ],
+   "dangerous": false
+  }
+ ],
+ "places": [
+  {
+   "title": "Club ring, garlic necklace",
+   "position": [
+    32500,
+    32175,
+    14
+   ],
+   "text": "131 tiles east and 66 tiles north of Thais, 7 floors underground",
+   "from": "Thais",
+   "steps": [
+    {
+     "floor": 7,
+     "line": "32369,32241 32369,32180 32367,32180 32367,32175 32366,32175 32366,32173 32365,32173 32365,32172 32356,32172 32356,32170",
+     "walk": "61 tiles north, then 13 tiles northwest",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 8,
+     "line": "32356,32171 32356,32173",
+     "walk": "2 tiles south",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 9,
+     "line": "32356,32174 32357,32174 32357,32162 32363,32162 32363,32146 32355,32146 32355,32141 32354,32141 32354,32138",
+     "walk": "28 tiles north, then 9 tiles northwest",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 10,
+     "line": "32354,32138 32355,32138",
+     "walk": "1 tile east",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 11,
+     "line": "32355,32138 32355,32151 32357,32151 32357,32154 32368,32154 32368,32153 32374,32153 32374,32154 32389,32154 32389,32164 32390,32164 32390,32179 32389,32179 32389,32202 32397,32202 32397,32207 32398,32207 32398,32210 32399,32210 32399,32212 32401,32212 32401,32216 32442,32216 32442,32214 32445,32214 32445,32215 32480,32215 32480,32213 32481,32213 32481,32211 32484,32211 32484,32213 32493,32213 32493,32212 32496,32212 32496,32213 32499,32213 32499,32214 32504,32214 32504,32215 32508,32215 32508,32214 32509,32214 32509,32213 32510,32213 32510,32199 32529,32199 32529,32197 32532,32197 32532,32198 32536,32198 32536,32215 32534,32215",
+     "walk": "78 tiles southeast, then 133 tiles east",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 12,
+     "line": "32534,32216 32521,32216 32521,32212 32520,32212 32520,32211",
+     "walk": "14 tiles west",
+     "how": "Go down the stairs, ramp or hole",
+     "dangers": [
+      {
+       "monster": "dragon",
+       "amount": 1,
+       "position": [
+        32531,
+        32216,
+        12
+       ]
+      }
+     ],
+     "dangerous": [
+      "32531,32216 32521,32216 32521,32212 32520,32212 32520,32211"
+     ]
+    },
+    {
+     "floor": 13,
+     "line": "32520,32211 32520,32217 32516,32217 32516,32210 32504,32210 32504,32207 32503,32207 32503,32201 32502,32201 32502,32195 32501,32195 32501,32181 32503,32181 32503,32180 32506,32180 32506,32177",
+     "walk": "16 tiles west, then 33 tiles north",
+     "how": "Go down with \"use\" (skeleton draw well)"
+    },
+    {
+     "floor": 14,
+     "line": "32508,32176 32507,32176 32507,32175 32500,32175",
+     "walk": "8 tiles west",
+     "needs": [
+      {
+       "text": "Locked door: you need key 3600, from a chest of the Ghoul Room Quest",
+       "position": [
+        32506,
+        32175,
+        14
+       ]
+      },
+      {
+       "text": "Push an object away",
+       "position": [
+        32500,
+        32175,
+        14
+       ]
+      }
+     ]
+    }
+   ],
+   "tools": []
+  },
+  {
+   "title": "Silver key 3600",
+   "position": [
+    32509,
+    32181,
+    13
+   ],
+   "text": "140 tiles east and 60 tiles north of Thais, 6 floors underground",
+   "from": "Thais",
+   "steps": [
+    {
+     "floor": 7,
+     "line": "32369,32241 32369,32180 32367,32180 32367,32175 32366,32175 32366,32173 32365,32173 32365,32172 32356,32172 32356,32170",
+     "walk": "61 tiles north, then 13 tiles northwest",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 8,
+     "line": "32356,32171 32356,32173",
+     "walk": "2 tiles south",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 9,
+     "line": "32356,32174 32357,32174 32357,32162 32363,32162 32363,32146 32355,32146 32355,32141 32354,32141 32354,32138",
+     "walk": "28 tiles north, then 9 tiles northwest",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 10,
+     "line": "32354,32138 32355,32138",
+     "walk": "1 tile east",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 11,
+     "line": "32355,32138 32355,32151 32357,32151 32357,32154 32368,32154 32368,32153 32374,32153 32374,32154 32389,32154 32389,32164 32390,32164 32390,32179 32389,32179 32389,32202 32397,32202 32397,32207 32398,32207 32398,32210 32399,32210 32399,32212 32401,32212 32401,32216 32442,32216 32442,32214 32445,32214 32445,32215 32480,32215 32480,32213 32481,32213 32481,32211 32484,32211 32484,32213 32493,32213 32493,32212 32496,32212 32496,32213 32499,32213 32499,32214 32504,32214 32504,32215 32508,32215 32508,32214 32509,32214 32509,32213 32510,32213 32510,32199 32529,32199 32529,32197 32532,32197 32532,32198 32536,32198 32536,32215 32534,32215",
+     "walk": "78 tiles southeast, then 133 tiles east",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 12,
+     "line": "32534,32216 32521,32216 32521,32212 32520,32212 32520,32211",
+     "walk": "14 tiles west",
+     "how": "Go down the stairs, ramp or hole",
+     "dangers": [
+      {
+       "monster": "dragon",
+       "amount": 1,
+       "position": [
+        32531,
+        32216,
+        12
+       ]
+      }
+     ],
+     "dangerous": [
+      "32531,32216 32521,32216 32521,32212 32520,32212 32520,32211"
+     ]
+    },
+    {
+     "floor": 13,
+     "line": "32520,32211 32520,32217 32516,32217 32516,32210 32504,32210 32504,32207 32503,32207 32503,32201 32502,32201 32502,32195 32501,32195 32501,32181 32509,32181",
+     "walk": "16 tiles west, then 29 tiles north"
+    }
+   ],
+   "tools": []
+  }
+ ]
+}

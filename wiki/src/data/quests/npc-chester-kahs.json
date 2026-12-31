@@ -1,0 +1,61 @@
+{
+ "name": "Life ring near Thais",
+ "town": "Thais",
+ "npc": "Chester Kahs",
+ "text": "Tell Chester Kahs about the plans of Gamel the rebel, and give up the magic crystal.",
+ "rewards": [
+  {
+   "id": 2168,
+   "name": "life ring",
+   "amount": 1
+  }
+ ],
+ "dangers": [
+  {
+   "monster": "dog",
+   "amount": 1,
+   "position": [
+    32367,
+    32220,
+    7
+   ],
+   "dangerous": false
+  }
+ ],
+ "places": [
+  {
+   "title": "Chester Kahs",
+   "position": [
+    32348,
+    32184,
+    6
+   ],
+   "text": "21 tiles west and 57 tiles north of Thais, 1 floor up",
+   "from": "Thais",
+   "steps": [
+    {
+     "floor": 7,
+     "line": "32369,32241 32367,32241 32367,32192 32366,32192 32366,32191 32348,32191 32348,32182 32350,32182 32350,32181",
+     "walk": "49 tiles north, then 19 tiles west, then 10 tiles north",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "32350,32180 32349,32180 32349,32181 32347,32181 32347,32184 32348,32184",
+     "walk": "4 tiles southwest",
+     "needs": [
+      {
+       "text": "Locked door: you need key 30",
+       "position": [
+        32348,
+        32181,
+        6
+       ]
+      }
+     ]
+    }
+   ],
+   "tools": []
+  }
+ ]
+}

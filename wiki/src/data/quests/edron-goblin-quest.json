@@ -1,0 +1,152 @@
+{
+ "name": "Edron Goblin Quest",
+ "town": "Edron",
+ "chests": [
+  {
+   "id": 2170,
+   "name": "silver amulet",
+   "amount": 1
+  },
+  {
+   "id": 2509,
+   "name": "steel shield",
+   "amount": 1
+  }
+ ],
+ "dangers": [
+  {
+   "monster": "goblin",
+   "amount": 7,
+   "position": [
+    33099,
+    31846,
+    8
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "wasp",
+   "amount": 2,
+   "position": [
+    33095,
+    31808,
+    10
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "rat",
+   "amount": 3,
+   "position": [
+    33139,
+    31816,
+    11
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "blue-butterfly",
+   "amount": 2,
+   "position": [
+    33123,
+    31813,
+    7
+   ],
+   "dangerous": false
+  }
+ ],
+ "places": [
+  {
+   "title": "Silver amulet, steel shield",
+   "position": [
+    33095,
+    31800,
+    10
+   ],
+   "text": "122 tiles west and 14 tiles north of Edron, 3 floors underground",
+   "from": "Edron",
+   "steps": [
+    {
+     "floor": 8,
+     "line": "33217,31814 33217,31815 33211,31815 33211,31814",
+     "walk": "6 tiles west",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "33211,31813 33209,31813 33209,31815 33205,31815 33205,31820 33187,31820 33187,31821 33170,31821 33170,31824 33169,31824 33169,31827 33165,31827",
+     "walk": "46 tiles west",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 8,
+     "line": "33165,31827 33166,31827 33166,31825 33167,31825 33167,31824",
+     "walk": "3 tiles northeast",
+     "how": "Use the sewer grate"
+    },
+    {
+     "floor": 9,
+     "line": "33168,31823 33168,31824 33166,31824 33166,31825 33165,31825 33165,31826 33154,31826 33154,31824 33152,31824 33152,31822 33151,31822 33151,31820",
+     "walk": "17 tiles west",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 10,
+     "line": "33151,31820 33151,31824 33147,31824",
+     "walk": "4 tiles southwest",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 11,
+     "line": "33147,31824 33145,31824 33145,31823 33144,31823 33144,31821 33143,31821 33143,31820 33142,31820 33142,31819 33141,31819 33141,31818 33140,31818 33140,31817 33139,31817 33139,31815 33138,31815 33138,31814 33137,31814 33137,31811 33136,31811 33136,31809 33134,31809 33134,31806",
+     "walk": "18 tiles northwest",
+     "how": "Use a rope"
+    },
+    {
+     "floor": 10,
+     "line": "33133,31806 33133,31808 33131,31808",
+     "walk": "2 tiles southwest",
+     "how": "Use a rope"
+    },
+    {
+     "floor": 9,
+     "line": "33130,31810 33131,31810 33131,31807",
+     "walk": "3 tiles north",
+     "how": "Use a rope"
+    },
+    {
+     "floor": 8,
+     "line": "33131,31807 33131,31809 33129,31809",
+     "walk": "2 tiles southwest",
+     "how": "Use a rope"
+    },
+    {
+     "floor": 7,
+     "line": "33128,31811 33128,31812 33124,31812 33124,31813 33123,31813 33123,31814 33122,31814 33122,31816 33121,31816 33121,31818 33119,31818 33119,31820 33118,31820 33118,31826 33115,31826 33115,31842 33101,31842 33101,31843 33100,31843 33100,31850 33104,31850 33104,31851 33105,31851 33105,31852 33107,31852 33107,31853 33109,31853 33109,31850 33108,31850 33108,31847 33107,31847",
+     "walk": "31 tiles southwest, then 15 tiles west, then 7 tiles southeast",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 8,
+     "line": "33107,31847 33103,31847 33103,31846 33093,31846 33093,31845 33092,31845 33092,31837",
+     "walk": "15 tiles northwest",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 9,
+     "line": "33092,31837 33092,31835 33091,31835 33091,31833 33090,31833 33090,31830 33089,31830 33089,31827 33095,31827 33095,31822 33098,31822 33098,31824 33102,31824 33102,31822",
+     "walk": "10 tiles north, then 13 tiles east",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 10,
+     "line": "33102,31822 33101,31822 33101,31820 33099,31820 33099,31817 33098,31817 33098,31813 33099,31813 33099,31809 33095,31809 33095,31806 33097,31806 33097,31801 33095,31801 33095,31800",
+     "walk": "22 tiles north"
+    }
+   ],
+   "tools": [
+    "rope"
+   ]
+  }
+ ]
+}

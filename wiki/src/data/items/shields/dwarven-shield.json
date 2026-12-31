@@ -31,6 +31,7 @@
  ],
  "quests": [
   {
+   "name": "Elvenbane Quest",
    "text": "Use the chest 141 tiles west and 13 tiles south of Ab'Dendriel, 4 floors up (32591, 31647, 3)."
   }
  ],

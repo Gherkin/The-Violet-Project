@@ -1,0 +1,61 @@
+{
+ "name": "Explorer Brooch Quest",
+ "town": "Kazordoon",
+ "chests": [
+  {
+   "id": 4873,
+   "name": "explorer brooch",
+   "amount": 1
+  }
+ ],
+ "dangers": [
+  {
+   "monster": "rat",
+   "amount": 1,
+   "position": [
+    32637,
+    31873,
+    10
+   ],
+   "dangerous": false
+  }
+ ],
+ "places": [
+  {
+   "title": "Explorer brooch",
+   "position": [
+    32636,
+    31873,
+    10
+   ],
+   "text": "13 tiles west and 52 tiles north of Kazordoon, 3 floors underground",
+   "from": "Kazordoon",
+   "steps": [
+    {
+     "floor": 11,
+     "line": "32649,31925 32613,31925",
+     "walk": "36 tiles west",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 10,
+     "line": "32613,31924 32605,31924 32605,31920",
+     "walk": "8 tiles northwest",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 9,
+     "line": "32605,31919 32611,31919 32611,31902 32639,31902 32639,31898 32640,31898 32640,31897 32641,31897 32641,31884 32640,31884 32640,31875 32638,31875 32638,31874",
+     "walk": "17 tiles north, then 28 tiles east, then 28 tiles north",
+     "how": "Use the sewer grate"
+    },
+    {
+     "floor": 10,
+     "line": "32637,31873 32636,31873",
+     "walk": "1 tile west"
+    }
+   ],
+   "tools": []
+  }
+ ]
+}

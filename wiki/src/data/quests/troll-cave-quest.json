@@ -1,0 +1,172 @@
+{
+ "name": "Troll Cave Quest",
+ "town": "Edron",
+ "chests": [
+  {
+   "id": 2199,
+   "name": "garlic necklace",
+   "amount": 1
+  },
+  {
+   "id": 2478,
+   "name": "brass legs",
+   "amount": 1
+  }
+ ],
+ "dangers": [
+  {
+   "monster": "swamp-troll",
+   "amount": 2,
+   "position": [
+    33129,
+    31727,
+    10
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "bear",
+   "amount": 3,
+   "position": [
+    33128,
+    31727,
+    10
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "frost-troll",
+   "amount": 1,
+   "position": [
+    33130,
+    31725,
+    10
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "troll",
+   "amount": 7,
+   "position": [
+    33132,
+    31724,
+    10
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "rat",
+   "amount": 3,
+   "position": [
+    33139,
+    31816,
+    11
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "blue-butterfly",
+   "amount": 2,
+   "position": [
+    33123,
+    31811,
+    7
+   ],
+   "dangerous": false
+  }
+ ],
+ "places": [
+  {
+   "title": "Garlic necklace, brass legs",
+   "position": [
+    33143,
+    31719,
+    10
+   ],
+   "text": "74 tiles west and 95 tiles north of Edron, 3 floors underground",
+   "from": "Edron",
+   "steps": [
+    {
+     "floor": 8,
+     "line": "33217,31814 33217,31815 33211,31815 33211,31814",
+     "walk": "6 tiles west",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "33211,31813 33209,31813 33209,31815 33205,31815 33205,31820 33187,31820 33187,31821 33170,31821 33170,31824 33169,31824 33169,31827 33165,31827",
+     "walk": "46 tiles west",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 8,
+     "line": "33165,31827 33166,31827 33166,31825 33167,31825 33167,31824",
+     "walk": "3 tiles northeast",
+     "how": "Use the sewer grate"
+    },
+    {
+     "floor": 9,
+     "line": "33168,31823 33168,31824 33166,31824 33166,31825 33165,31825 33165,31826 33154,31826 33154,31824 33152,31824 33152,31822 33151,31822 33151,31820",
+     "walk": "17 tiles west",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 10,
+     "line": "33151,31820 33151,31824 33147,31824",
+     "walk": "4 tiles southwest",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 11,
+     "line": "33147,31824 33145,31824 33145,31823 33144,31823 33144,31821 33143,31821 33143,31820 33142,31820 33142,31819 33141,31819 33141,31818 33140,31818 33140,31817 33139,31817 33139,31815 33138,31815 33138,31814 33137,31814 33137,31811 33136,31811 33136,31809 33134,31809 33134,31806",
+     "walk": "18 tiles northwest",
+     "how": "Use a rope"
+    },
+    {
+     "floor": 10,
+     "line": "33133,31806 33133,31808 33131,31808",
+     "walk": "2 tiles southwest",
+     "how": "Use a rope"
+    },
+    {
+     "floor": 9,
+     "line": "33130,31810 33131,31810 33131,31807",
+     "walk": "3 tiles north",
+     "how": "Use a rope"
+    },
+    {
+     "floor": 8,
+     "line": "33131,31807 33131,31809 33129,31809",
+     "walk": "2 tiles southwest",
+     "how": "Use a rope"
+    },
+    {
+     "floor": 7,
+     "line": "33128,31811 33118,31811 33118,31778 33117,31778 33117,31775",
+     "walk": "10 tiles west, then 36 tiles north",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 8,
+     "line": "33117,31775 33113,31775 33113,31774 33111,31774 33111,31766 33110,31766 33110,31762 33107,31762 33107,31757 33108,31757 33108,31756 33109,31756 33109,31755 33110,31755 33110,31754 33114,31754 33114,31753 33116,31753 33116,31748 33119,31748 33119,31740",
+     "walk": "18 tiles northwest, then 17 tiles northeast",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 9,
+     "line": "33119,31740 33120,31740 33120,31738 33121,31738 33121,31737 33123,31737 33123,31736 33124,31736 33124,31735 33125,31735 33125,31734 33127,31734 33127,31731 33128,31731 33128,31729",
+     "walk": "11 tiles northeast",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 10,
+     "line": "33128,31729 33128,31727 33129,31727 33129,31725 33132,31725 33132,31724 33133,31724 33133,31722 33135,31722 33135,31721 33137,31721 33137,31719 33143,31719",
+     "walk": "15 tiles northeast"
+    }
+   ],
+   "tools": [
+    "rope"
+   ]
+  }
+ ]
+}

@@ -45,9 +45,11 @@
  ],
  "quests": [
   {
+   "name": "Behemoth Quest",
    "text": "Use the chest 80 tiles east and 156 tiles north of Edron, 6 floors underground (33297, 31658, 13)."
   },
   {
+   "name": "Demon Helmet Quest",
    "text": "Use the chest 96 tiles east and 222 tiles north of Edron, 8 floors underground (33313, 31592, 15)."
   }
  ],

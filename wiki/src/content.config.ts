@@ -206,7 +206,53 @@ const spawns = defineCollection({
 	}),
 });
 
-// Written by hand. notes/monsters/dragon.mdx is shown on /monsters/dragon/.
+const reward = z.strictObject({ id: z.number(), name: z.string(), amount: z.number(), key: z.number().optional() });
+
+const tile = z.tuple([z.number(), z.number(), z.number()]); // x, y, floor
+
+// Written by generate/quests.py. Do not edit the files by hand.
+const quests = defineCollection({
+	loader: glob({ pattern: '*.json', base: './src/data/quests' }),
+	schema: z.strictObject({
+		name: z.string(), // the name that players use, or made from the reward if there is none
+		town: z.string(), // the closest
+		npc: z.string().optional(), // where the quest starts
+		text: z.string().optional(), // what the NPC wants
+		rewards: z.array(reward).optional(), // from the NPC
+		other: z.string().optional(), // from the NPC, not an item
+		chests: z.array(reward).optional(), // from chests
+		note: z.string().optional(), // about the chests
+		// Monsters near the routes, the strongest first. The amount is how many can be on one screen, most of them near the position.
+		dangers: z.array(z.strictObject({ monster: z.string(), amount: z.number(), position: tile, dangerous: z.boolean() })),
+		// Chests that are close together are one place. Without a route there are no steps.
+		places: z.array(
+			z.strictObject({
+				title: z.string(), // the NPC or what is in the chests
+				position: tile,
+				text: z.string(),
+				from: z.string().optional(), // the town where the route starts
+				steps: z
+					.array(
+						z.strictObject({
+							floor: z.number(),
+							line: z.string(), // the corners of the walk, for the map: "32369,32241 32375,32241"
+							walk: z.string().optional(), // the same in words
+							how: z.string().optional(), // how to go on at the end, not for the last step
+							// Only the dangerous monsters near this step, and the parts of the line near them.
+							dangers: z.array(z.strictObject({ monster: z.string(), amount: z.number(), position: tile })).optional(),
+							dangerous: z.array(z.string()).optional(),
+							far: z.boolean().optional(), // the next step starts somewhere else
+							needs: z.array(z.strictObject({ text: z.string(), position: tile })).optional(), // doors and other obstacles
+						}),
+					)
+					.optional(),
+				tools: z.array(z.string()).optional(),
+			}),
+		),
+	}),
+});
+
+// Written by hand. notes/monsters/dragon.mdx is shown on /monsters/dragon/, notes/quests/annihilator-quest.mdx on /quests/annihilator-quest/.
 const notes = defineCollection({
 	loader: glob({ pattern: '**/*.{md,mdx}', base: './src/content/notes' }),
 	schema: z.strictObject({
@@ -220,5 +266,6 @@ export const collections = {
 	items,
 	spells,
 	spawns,
+	quests,
 	notes,
 };

@@ -1,0 +1,97 @@
+---
+import { getCollection, getEntry, render } from 'astro:content';
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import * as starlight from '@astrojs/starlight/components';
+import LootTable from '../../components/LootTable.astro';
+import MapLink from '../../components/MapLink.astro';
+import Monster from '../../components/Monster.astro';
+import Rewards from '../../components/Rewards.astro';
+import { cap } from '../../lib/monsters';
+
+export const getStaticPaths = async () => (await getCollection('quests')).map((quest) => ({ params: { slug: quest.id }, props: { quest } }));
+
+const { quest } = Astro.props;
+const q = quest.data;
+const note = await getEntry('notes', `quests/${quest.id}`);
+const written = note?.body?.trim() ? await render(note) : undefined;
+
+const dangerous = q.dangers.filter((d) => d.dangerous);
+const others = q.dangers.filter((d) => !d.dangerous);
+// [x, y] of the first or last tile of a step.
+const end = (line: string, last = true) => line.split(' ').at(last ? -1 : 0)!.split(',').map(Number) as [number, number];
+const noRoute = q.places.some((p) => !p.steps);
+
+const heading = (slug: string, text: string) => ({ depth: 2, slug, text });
+const headings = [
+	heading('dangers', 'Dangers'),
+	heading('location', 'Location'),
+	heading('reward', 'Reward'),
+	...(written ? [heading('notes', 'Notes'), ...written.headings.map((h) => ({ ...h, depth: Math.max(3, h.depth) }))] : []),
+];
+---
+<StarlightPage frontmatter={{ title: q.name, description: note?.data.summary ?? `${q.name}: dangers, location and reward.` }} headings={headings}>
+	{note?.data.summary && <p>{note.data.summary}</p>}
+	{q.npc && <p>This quest starts at the NPC {q.npc}. {q.text}</p>}
+
+	<h2 id="dangers">Dangers</h2>
+	{dangerous.length > 0 && (
+		<table class="stats">
+			<thead><tr><th>Dangerous monster</th><th>At the same time</th></tr></thead>
+			<tbody>{dangerous.map((d) => <tr><th scope="row"><Monster name={d.monster} /></th><td><MapLink x={d.position[0]} y={d.position[1]} z={d.position[2]} zoom={16} monster={d.monster} quest={quest.id} title="Show it on the map">{d.amount === 1 ? '1' : `up to ${d.amount}`}</MapLink></td></tr>)}</tbody>
+		</table>
+	)}
+	{others.length > 0 && <p>{dangerous.length > 0 ? 'Also' : 'You may run into'}: {others.map((d, i) => <>{i > 0 && ', '}<Monster name={d.monster} /></>)}.</p>}
+	{q.dangers.length === 0 && <p>{noRoute ? 'No monsters found at the place itself.' : 'No monsters found on the way.'}</p>}
+	{q.dangers.length > 0 && noRoute && <p>The way to a part of this quest is not known, so there can be more monsters.</p>}
+	<p class="small">
+		These are the monsters that spawn near the {q.places.length > 1 ? 'routes' : 'route'} below. The amount is how many spawn within one screen, and links to that place on the map. Monsters walk around, so there can be more or
+		fewer. Raids, and the monsters that other monsters summon, are not included.
+	</p>
+
+	<h2 id="location">Location</h2>
+	{q.places.map((p, i) => {
+		const [x, y, z] = p.position;
+		const route = (<>
+			<p>{cap(p.text)}. <MapLink x={x} y={y} z={z} quest={quest.id} place={i}>Show {p.steps ? 'the route' : 'it'} on the map</MapLink>.</p>
+			{p.steps ? (<>
+				<p>From {p.from}{p.tools!.length > 0 && <>. Bring: <strong>{p.tools!.join(', ')}</strong></>}:</p>
+				<ol>{p.steps.map((s, step) => {
+					const [ax, ay] = end(s.line);
+					const next = p.steps![step + 1];
+					const [bx, by] = next ? end(next.line, false) : [0, 0];
+					return (
+						<li>
+							{s.walk && `Go ${s.walk}. `}
+							{s.how ? <>{s.how} at <MapLink x={ax} y={ay} z={s.floor} quest={quest.id} place={i}>{ax}, {ay}</MapLink>.</> : 'You are there.'}
+							{s.far && next && <> You arrive at <MapLink x={bx} y={by} z={next.floor} quest={quest.id} place={i}>{bx}, {by}</MapLink>.</>}
+							{s.dangers && (
+								<p class="danger">
+									<strong>Danger:</strong> {s.dangers.map((d, k) => <>{k > 0 && ', '}<MapLink x={d.position[0]} y={d.position[1]} z={d.position[2]} zoom={16} monster={d.monster} quest={quest.id} place={i} title="Show it on the map">{d.amount > 1 && 'up to '}{d.amount}</MapLink> <Monster name={d.monster} /></>)}
+								</p>
+							)}
+							{s.needs && <ul>{s.needs.map(({ text, position: [nx, ny, nz] }) => <li>{text}, at <MapLink x={nx} y={ny} z={nz} quest={quest.id} place={i}>{nx}, {ny}</MapLink>.</li>)}</ul>}
+						</li>
+					);
+				})}</ol>
+			</>) : <p>No route from a town was found automatically.</p>}
+		</>);
+		return q.places.length > 1 ? <details open={i === 0}><summary>{p.title}</summary>{route}</details> : route;
+	})}
+	<p class="small">
+		Steps with a red line have dangerous monsters nearby. On the map, those parts of the route are red.
+		The routes are calculated from the map and were not walked in the game. They are the shortest way, not always the safest one. Levers, magic tiles and quest doors can have conditions that
+		are not listed here, like more players, an item or a finished mission.
+	</p>
+
+	<h2 id="reward">Reward</h2>
+	{(q.rewards?.length || q.other) && <p>{q.chests && `From ${q.npc}: `}<Rewards rewards={q.rewards ?? []} note={q.other} /></p>}
+	{q.chests && <p>{q.npc && 'From chests: '}<Rewards rewards={q.chests} note={q.note} /></p>}
+
+	{written && (<>
+		<h2 id="notes">Notes</h2>
+		<div class="notes"><written.Content components={{ ...starlight, Monster, LootTable, MapLink }} /></div>
+	</>)}
+	{import.meta.env.DEV && !written && (
+		<p class="small">No notes yet. Write them in <code>src/content/notes/quests/{quest.id}.mdx</code>. This line is only shown in dev mode.</p>
+	)}
+</StarlightPage>

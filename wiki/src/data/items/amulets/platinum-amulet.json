@@ -52,6 +52,7 @@
  "buyers": [],
  "quests": [
   {
+   "name": "Behemoth Quest",
    "text": "Use the chest 77 tiles east and 156 tiles north of Edron, 6 floors underground (33294, 31658, 13). You also get: life ring, crystal ring, 3× small diamond, 4× small sapphire."
   }
  ],

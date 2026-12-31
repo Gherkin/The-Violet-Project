@@ -1,0 +1,230 @@
+{
+ "name": "Studded Legs Quest",
+ "town": "Rookgaard",
+ "npc": "Lee'Delle",
+ "text": "Bring a honey flower to Lee'Delle.",
+ "rewards": [
+  {
+   "id": 2468,
+   "name": "studded legs",
+   "amount": 1
+  }
+ ],
+ "chests": [
+  {
+   "id": 2103,
+   "name": "honey flower",
+   "amount": 1
+  }
+ ],
+ "dangers": [
+  {
+   "monster": "wasp",
+   "amount": 4,
+   "position": [
+    32002,
+    32141,
+    4
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "wolf",
+   "amount": 3,
+   "position": [
+    32055,
+    32154,
+    7
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "spider",
+   "amount": 3,
+   "position": [
+    32088,
+    32147,
+    6
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "snake",
+   "amount": 2,
+   "position": [
+    32086,
+    32156,
+    7
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "deer",
+   "amount": 6,
+   "position": [
+    32045,
+    32154,
+    7
+   ],
+   "dangerous": false
+  }
+ ],
+ "places": [
+  {
+   "title": "Lee'Delle",
+   "position": [
+    32024,
+    32196,
+    7
+   ],
+   "text": "73 tiles west and 23 tiles north of Rookgaard, on the ground floor",
+   "from": "Rookgaard",
+   "steps": [
+    {
+     "floor": 7,
+     "line": "32097,32219 32096,32219 32096,32214 32095,32214 32095,32205 32082,32205 32082,32195 32081,32195 32081,32193 32051,32193 32051,32194 32049,32194 32049,32195 32026,32195 32026,32194",
+     "walk": "26 tiles northwest, then 55 tiles west"
+    }
+   ],
+   "tools": []
+  },
+  {
+   "title": "Honey flower",
+   "position": [
+    32005,
+    32139,
+    3
+   ],
+   "text": "92 tiles west and 80 tiles north of Rookgaard, 4 floors up",
+   "from": "Rookgaard",
+   "steps": [
+    {
+     "floor": 7,
+     "line": "32097,32219 32096,32219 32096,32214 32095,32214 32095,32205 32091,32205 32091,32178",
+     "walk": "41 tiles north",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "32091,32177 32091,32168",
+     "walk": "9 tiles north",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "32091,32169 32089,32169 32089,32167 32086,32167 32086,32156 32089,32156 32089,32147",
+     "walk": "22 tiles north",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "32088,32147 32078,32147 32078,32148 32069,32148 32069,32151 32067,32151 32067,32152 32066,32152 32066,32153 32065,32153 32065,32155",
+     "walk": "23 tiles west",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "32065,32156 32062,32156 32062,32153 32059,32153 32059,32154 32028,32154 32028,32153 32027,32153 32027,32152 32016,32152 32016,32151 32015,32150 32012,32150 32012,32148 32008,32148 32007,32147 32006,32147 32005,32146 32000,32146 32000,32140",
+     "walk": "65 tiles west",
+     "how": "Use a rope",
+     "dangers": [
+      {
+       "monster": "wasp",
+       "amount": 1,
+       "position": [
+        32009,
+        32148,
+        7
+       ]
+      }
+     ],
+     "dangerous": [
+      "32009,32148 32008,32148 32007,32147 32006,32147 32005,32146 32000,32146"
+     ]
+    },
+    {
+     "floor": 6,
+     "line": "32000,32140 32001,32140 32001,32138",
+     "walk": "2 tiles northeast",
+     "how": "Use a rope",
+     "dangers": [
+      {
+       "monster": "wasp",
+       "amount": 2,
+       "position": [
+        32000,
+        32140,
+        6
+       ]
+      }
+     ],
+     "dangerous": [
+      "32000,32140 32001,32140 32001,32138"
+     ]
+    },
+    {
+     "floor": 5,
+     "line": "32000,32138 32000,32139 32001,32139",
+     "walk": "1 tile southeast",
+     "how": "Use a rope",
+     "dangers": [
+      {
+       "monster": "wasp",
+       "amount": 3,
+       "position": [
+        32000,
+        32138,
+        5
+       ]
+      }
+     ],
+     "dangerous": [
+      "32000,32138 32000,32139 32001,32139"
+     ]
+    },
+    {
+     "floor": 4,
+     "line": "32002,32141 32001,32141",
+     "walk": "1 tile west",
+     "how": "Use a rope",
+     "dangers": [
+      {
+       "monster": "wasp",
+       "amount": 4,
+       "position": [
+        32002,
+        32141,
+        4
+       ]
+      }
+     ],
+     "dangerous": [
+      "32002,32141 32001,32141"
+     ]
+    },
+    {
+     "floor": 3,
+     "line": "32000,32141 32004,32141 32004,32140 32005,32140 32005,32139",
+     "walk": "5 tiles northeast",
+     "dangers": [
+      {
+       "monster": "wasp",
+       "amount": 4,
+       "position": [
+        32000,
+        32141,
+        3
+       ]
+      }
+     ],
+     "dangerous": [
+      "32000,32141 32004,32141 32004,32140 32005,32140 32005,32139"
+     ]
+    }
+   ],
+   "tools": [
+    "rope"
+   ]
+  }
+ ]
+}

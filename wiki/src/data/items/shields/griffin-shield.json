@@ -15,6 +15,7 @@
  ],
  "quests": [
   {
+   "name": "Griffin Shield Quest",
    "text": "Use the pile of bones 140 tiles east and 61 tiles north of Carlin, 8 floors underground (32500, 31721, 15)."
   }
  ],

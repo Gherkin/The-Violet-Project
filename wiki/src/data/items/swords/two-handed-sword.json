@@ -140,6 +140,7 @@
  ],
  "quests": [
   {
+   "name": "Power Bolts Quest",
    "text": "Use the pile of bones 140 tiles west and 207 tiles south of Venore, 1 floor underground (32817, 32283, 8)."
   }
  ],

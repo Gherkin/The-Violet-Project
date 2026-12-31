@@ -26,7 +26,7 @@
    "npc": "Alesar",
    "town": "Darashia",
    "price": 150,
-   "quest": "Green Djinn quest"
+   "quest": "Green Djinn Quest"
   },
   {
    "npc": "H.L.",
@@ -36,6 +36,7 @@
  ],
  "quests": [
   {
+   "name": "Barbarian Axe Quest",
    "text": "Use the box 32 tiles west and 131 tiles south of Edron, 4 floors underground (33185, 31945, 11)."
   }
  ],

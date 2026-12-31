@@ -1,0 +1,141 @@
+{
+ "name": "Plate Armor Quest",
+ "town": "Venore",
+ "chests": [
+  {
+   "id": 2463,
+   "name": "plate armor",
+   "amount": 1
+  }
+ ],
+ "dangers": [
+  {
+   "monster": "vampire",
+   "amount": 2,
+   "position": [
+    33319,
+    32184,
+    7
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "demon-skeleton",
+   "amount": 1,
+   "position": [
+    33319,
+    32184,
+    7
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "ghost",
+   "amount": 1,
+   "position": [
+    33319,
+    32184,
+    7
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "ghoul",
+   "amount": 2,
+   "position": [
+    33324,
+    32176,
+    6
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "skeleton",
+   "amount": 3,
+   "position": [
+    33324,
+    32176,
+    6
+   ],
+   "dangerous": false
+  }
+ ],
+ "places": [
+  {
+   "title": "Plate armor",
+   "position": [
+    33327,
+    32182,
+    7
+   ],
+   "text": "114 tiles east and 272 tiles north of Darashia, on the ground floor",
+   "from": "Venore",
+   "steps": [
+    {
+     "floor": 7,
+     "line": "32957,32076 32957,32077 32953,32077",
+     "walk": "4 tiles west",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "32953,32076 32954,32076 32954,32025",
+     "walk": "51 tiles north",
+     "how": "Travel with the NPC Captain Fearless",
+     "far": true
+    },
+    {
+     "floor": 5,
+     "line": "33330,32172 33330,32173",
+     "walk": "1 tile south",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33330,32174 33329,32174 33329,32173 33328,32173 33327,32174 33327,32175 33324,32175 33324,32182 33322,32182 33322,32184 33319,32184",
+     "walk": "11 tiles southwest",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "33319,32184 33326,32184 33326,32182 33327,32181",
+     "walk": "8 tiles east",
+     "needs": [
+      {
+       "text": "Magic field",
+       "position": [
+        33319,
+        32184,
+        7
+       ]
+      }
+     ],
+     "dangers": [
+      {
+       "monster": "vampire",
+       "amount": 2,
+       "position": [
+        33319,
+        32184,
+        7
+       ]
+      },
+      {
+       "monster": "demon-skeleton",
+       "amount": 1,
+       "position": [
+        33319,
+        32184,
+        7
+       ]
+      }
+     ],
+     "dangerous": [
+      "33319,32184 33326,32184 33326,32182 33327,32181"
+     ]
+    }
+   ],
+   "tools": []
+  }
+ ]
+}

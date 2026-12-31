@@ -20,6 +20,7 @@
  ],
  "quests": [
   {
+   "name": "Dragon Corpse Quest",
    "text": "Use the dead dragon 82 tiles east and 5 tiles south of Rookgaard, 2 floors underground (32179, 32224, 9). You also get: copper shield."
   },
   {

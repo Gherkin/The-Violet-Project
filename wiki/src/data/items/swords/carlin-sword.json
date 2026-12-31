@@ -43,6 +43,7 @@
  ],
  "quests": [
   {
+   "name": "Minotaur Hell Quest",
    "text": "Use the box 27 tiles east and 155 tiles north of Rookgaard, 5 floors underground (32124, 32064, 12)."
   }
  ],

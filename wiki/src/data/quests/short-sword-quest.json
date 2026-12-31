@@ -1,0 +1,152 @@
+{
+ "name": "Short Sword Quest",
+ "town": "Rookgaard",
+ "npc": "Amber",
+ "text": "Bring the lost notebook to Amber.",
+ "rewards": [
+  {
+   "id": 2406,
+   "name": "short sword",
+   "amount": 1
+  }
+ ],
+ "chests": [
+  {
+   "id": 1955,
+   "name": "book",
+   "amount": 1
+  }
+ ],
+ "dangers": [
+  {
+   "monster": "poison-spider",
+   "amount": 2,
+   "position": [
+    32169,
+    32190,
+    7
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "bug",
+   "amount": 3,
+   "position": [
+    32155,
+    32185,
+    7
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "wolf",
+   "amount": 2,
+   "position": [
+    32137,
+    32183,
+    7
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "spider",
+   "amount": 4,
+   "position": [
+    32157,
+    32186,
+    7
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "deer",
+   "amount": 4,
+   "position": [
+    32115,
+    32171,
+    7
+   ],
+   "dangerous": false
+  }
+ ],
+ "places": [
+  {
+   "title": "Amber",
+   "position": [
+    32103,
+    32182,
+    8
+   ],
+   "text": "6 tiles east and 37 tiles north of Rookgaard, 1 floor underground",
+   "from": "Rookgaard",
+   "steps": [
+    {
+     "floor": 7,
+     "line": "32097,32219 32097,32192 32096,32192 32096,32190",
+     "walk": "29 tiles north",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 8,
+     "line": "32096,32191 32097,32191 32097,32188 32103,32188 32103,32182",
+     "walk": "9 tiles northeast"
+    }
+   ],
+   "tools": []
+  },
+  {
+   "title": "Book",
+   "position": [
+    32171,
+    32197,
+    7
+   ],
+   "text": "74 tiles east and 22 tiles north of Rookgaard, on the ground floor",
+   "from": "Rookgaard",
+   "steps": [
+    {
+     "floor": 7,
+     "line": "32097,32219 32096,32219 32096,32214 32095,32214 32095,32205 32091,32205 32091,32178",
+     "walk": "41 tiles north",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "32091,32177 32091,32168",
+     "walk": "9 tiles north",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "32091,32169 32094,32169 32094,32170 32106,32170 32107,32169 32108,32169 32108,32171 32111,32171 32112,32172 32113,32172 32113,32171 32115,32171 32115,32172 32120,32172 32120,32174 32121,32174 32122,32175 32127,32175 32127,32177 32132,32177 32132,32180 32133,32181 32135,32181 32136,32182 32136,32183 32152,32183 32153,32184 32154,32184 32155,32185 32156,32185 32156,32186 32157,32186 32157,32187 32158,32187 32158,32188 32160,32188 32160,32189 32167,32189 32168,32190 32169,32190 32169,32191 32171,32191 32171,32192 32172,32192 32172,32197 32171,32197",
+     "walk": "80 tiles east",
+     "needs": [
+      {
+       "text": "Push an object away",
+       "position": [
+        32171,
+        32197,
+        7
+       ]
+      }
+     ],
+     "dangers": [
+      {
+       "monster": "poison-spider",
+       "amount": 2,
+       "position": [
+        32169,
+        32190,
+        7
+       ]
+      }
+     ],
+     "dangerous": [
+      "32169,32190 32169,32191 32171,32191"
+     ]
+    }
+   ],
+   "tools": []
+  }
+ ]
+}

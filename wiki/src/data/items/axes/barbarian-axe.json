@@ -28,6 +28,7 @@
  ],
  "quests": [
   {
+   "name": "Barbarian Axe Quest",
    "text": "Use the box 33 tiles west and 131 tiles south of Edron, 4 floors underground (33184, 31945, 11)."
   }
  ],

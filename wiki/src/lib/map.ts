@@ -6,7 +6,7 @@ export type Place = CollectionEntry<'spawns'>['data']['places'][number];
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 
 /** The address of the map with a mark on a tile. The page reads these values in scripts/map.ts. */
-export function mapUrl(to: { x: number; y: number; z: number; zoom?: number; monster?: string }) {
+export function mapUrl(to: { x: number; y: number; z: number; zoom?: number; monster?: string; quest?: string; place?: number }) {
 	const values = Object.entries(to).filter(([, value]) => value !== undefined);
 	return `${base}/map/?${new URLSearchParams(values.map(([key, value]) => [key, String(value)]))}`;
 }

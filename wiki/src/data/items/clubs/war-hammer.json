@@ -25,7 +25,7 @@
    "npc": "Nah'Bob",
    "town": "Darashia",
    "price": 10000,
-   "quest": "Blue Djinn quest"
+   "quest": "Blue Djinn Quest"
   }
  ],
  "buyers": [
@@ -33,7 +33,7 @@
    "npc": "Nah'Bob",
    "town": "Darashia",
    "price": 1200,
-   "quest": "Blue Djinn quest"
+   "quest": "Blue Djinn Quest"
   },
   {
    "npc": "Habdel",
@@ -58,6 +58,7 @@
  ],
  "quests": [
   {
+   "name": "Circle Room Quest",
    "text": "Use the box 154 tiles west and 67 tiles south of Kazordoon, 7 floors underground (32495, 31992, 14)."
   }
  ],

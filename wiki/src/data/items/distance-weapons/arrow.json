@@ -103,9 +103,11 @@
  "buyers": [],
  "quests": [
   {
+   "name": "Bear Room Quest",
    "text": "Use the chest 49 tiles east and 122 tiles north of Rookgaard, 4 floors underground (32146, 32097, 11). You get 12. You also get: 40× gold coin."
   },
   {
+   "name": "Minotaur Hell Quest",
    "text": "Use the box 30 tiles east and 154 tiles north of Rookgaard, 5 floors underground (32127, 32065, 12). You get 10. You also get: 4× poison arrow."
   }
  ],

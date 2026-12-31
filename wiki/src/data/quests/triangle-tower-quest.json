@@ -1,0 +1,242 @@
+{
+ "name": "Triangle Tower Quest",
+ "town": "Thais",
+ "chests": [
+  {
+   "id": 2213,
+   "name": "dwarven ring",
+   "amount": 1
+  },
+  {
+   "id": 2146,
+   "name": "small sapphire",
+   "amount": 2
+  },
+  {
+   "id": 2199,
+   "name": "garlic necklace",
+   "amount": 1
+  }
+ ],
+ "dangers": [
+  {
+   "monster": "dwarf-geomancer",
+   "amount": 1,
+   "position": [
+    32564,
+    32116,
+    3
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "demon-skeleton",
+   "amount": 3,
+   "position": [
+    32564,
+    32116,
+    5
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "monk",
+   "amount": 1,
+   "position": [
+    32564,
+    32116,
+    3
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "witch",
+   "amount": 1,
+   "position": [
+    32564,
+    32116,
+    3
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "stalker",
+   "amount": 2,
+   "position": [
+    32560,
+    32116,
+    4
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "ghoul",
+   "amount": 4,
+   "position": [
+    32560,
+    32116,
+    6
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "skeleton",
+   "amount": 4,
+   "position": [
+    32566,
+    32113,
+    7
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "dog",
+   "amount": 1,
+   "position": [
+    32369,
+    32220,
+    7
+   ],
+   "dangerous": false
+  }
+ ],
+ "places": [
+  {
+   "title": "Dwarven ring, small sapphire, garlic necklace",
+   "position": [
+    32565,
+    32119,
+    3
+   ],
+   "text": "84 tiles west and 194 tiles south of Kazordoon, 4 floors up",
+   "from": "Thais",
+   "steps": [
+    {
+     "floor": 7,
+     "line": "32369,32241 32369,32179 32370,32179 32370,32164 32378,32164 32378,32163 32403,32163 32403,32162 32407,32162 32407,32161 32409,32161 32409,32159 32411,32159 32411,32158 32412,32158 32412,32156 32413,32156 32413,32154 32414,32154 32414,32152 32415,32152 32415,32151 32416,32151 32416,32150 32419,32150 32419,32148 32422,32148 32422,32147 32423,32147 32423,32146 32424,32146 32424,32145 32432,32145 32432,32137 32447,32137 32447,32132 32448,32132 32448,32127 32449,32127 32449,32125 32468,32125 32468,32124 32497,32124 32497,32119 32498,32119 32498,32118 32499,32118 32499,32114 32500,32114 32500,32113 32501,32113 32501,32106 32503,32106 32503,32105 32504,32105 32504,32103 32507,32103 32507,32102 32508,32102 32508,32097 32509,32097 32509,32093 32511,32093 32511,32092 32515,32092 32515,32090 32519,32090 32519,32089 32520,32089 32520,32087 32524,32087",
+     "walk": "77 tiles north, then 154 tiles northeast",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "32525,32087 32531,32087",
+     "walk": "6 tiles east",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "32532,32087 32535,32087 32535,32086 32536,32086 32536,32085 32541,32085 32541,32081 32544,32081 32544,32080 32545,32080 32545,32079 32547,32079 32547,32078 32548,32078 32548,32077",
+     "walk": "16 tiles northeast",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "32549,32077 32554,32077",
+     "walk": "5 tiles east",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "32555,32077 32555,32078 32557,32078 32557,32080 32560,32080 32560,32086 32564,32086 32564,32087 32565,32087 32565,32112 32566,32112 32566,32115 32567,32115 32567,32119 32564,32119 32564,32121 32561,32121 32561,32120 32560,32120 32560,32117",
+     "walk": "10 tiles southeast, then 30 tiles south",
+     "how": "Go up the stairs, ramp or hole",
+     "needs": [
+      {
+       "text": "Use a lever or switch (triangle tower lever entrance)",
+       "position": [
+        32566,
+        32119,
+        7
+       ]
+      }
+     ]
+    },
+    {
+     "floor": 6,
+     "line": "32560,32116 32561,32116 32561,32117 32564,32117",
+     "walk": "4 tiles east",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 5,
+     "line": "32564,32116 32563,32116 32563,32121 32561,32121 32561,32119 32560,32119 32560,32117",
+     "walk": "4 tiles west",
+     "how": "Go up the stairs, ramp or hole",
+     "dangers": [
+      {
+       "monster": "demon-skeleton",
+       "amount": 3,
+       "position": [
+        32564,
+        32116,
+        5
+       ]
+      }
+     ],
+     "dangerous": [
+      "32564,32116 32563,32116 32563,32121 32561,32121 32561,32119 32560,32119 32560,32117"
+     ]
+    },
+    {
+     "floor": 4,
+     "line": "32560,32116 32561,32116 32561,32118 32564,32118 32564,32117",
+     "walk": "4 tiles east",
+     "how": "Go up the stairs, ramp or hole",
+     "dangers": [
+      {
+       "monster": "demon-skeleton",
+       "amount": 2,
+       "position": [
+        32560,
+        32116,
+        4
+       ]
+      }
+     ],
+     "dangerous": [
+      "32560,32116 32561,32116 32561,32118 32564,32118 32564,32117"
+     ]
+    },
+    {
+     "floor": 3,
+     "line": "32564,32116 32563,32116 32563,32119 32565,32119",
+     "walk": "3 tiles south",
+     "needs": [
+      {
+       "text": "Push an object away",
+       "position": [
+        32565,
+        32119,
+        3
+       ]
+      }
+     ],
+     "dangers": [
+      {
+       "monster": "dwarf-geomancer",
+       "amount": 1,
+       "position": [
+        32564,
+        32116,
+        3
+       ]
+      },
+      {
+       "monster": "monk",
+       "amount": 1,
+       "position": [
+        32564,
+        32116,
+        3
+       ]
+      }
+     ],
+     "dangerous": [
+      "32564,32116 32563,32116 32563,32119 32565,32119"
+     ]
+    }
+   ],
+   "tools": []
+  }
+ ]
+}

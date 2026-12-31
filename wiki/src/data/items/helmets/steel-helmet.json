@@ -108,6 +108,7 @@
  ],
  "quests": [
   {
+   "name": "Steel Helmet Quest",
    "text": "Use the box 102 tiles east and 165 tiles south of Carlin, 3 floors up (32462, 31947, 4)."
   }
  ],

@@ -126,7 +126,8 @@
  ],
  "quests": [
   {
-   "text": "Use the chest 128 tiles east and 46 tiles south of Rookgaard, 3 floors underground (32225, 32265, 10)."
+   "name": "Thais Lighthouse Quest",
+   "text": "Use the chest 144 tiles west and 24 tiles south of Thais, 3 floors underground (32225, 32265, 10)."
   }
  ],
  "spells": []

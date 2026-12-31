@@ -21,7 +21,7 @@
    "npc": "Alesar",
    "town": "Darashia",
    "price": 6000,
-   "quest": "Green Djinn quest"
+   "quest": "Green Djinn Quest"
   }
  ],
  "buyers": [
@@ -29,7 +29,7 @@
    "npc": "Alesar",
    "town": "Darashia",
    "price": 900,
-   "quest": "Green Djinn quest"
+   "quest": "Green Djinn Quest"
   },
   {
    "npc": "H.L.",
@@ -39,6 +39,7 @@
  ],
  "quests": [
   {
+   "name": "Draconia Quest",
    "text": "Use the chest 71 tiles east and 52 tiles north of Ab'Dendriel, 5 floors up (32803, 31582, 2). You also get: ice rapier."
   }
  ],

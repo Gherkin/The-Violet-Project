@@ -23,7 +23,7 @@
    "npc": "Alesar",
    "town": "Darashia",
    "price": 1500,
-   "quest": "Green Djinn quest"
+   "quest": "Green Djinn Quest"
   }
  ],
  "buyers": [
@@ -31,7 +31,7 @@
    "npc": "Alesar",
    "town": "Darashia",
    "price": 400,
-   "quest": "Green Djinn quest"
+   "quest": "Green Djinn Quest"
   },
   {
    "npc": "H.L.",
@@ -41,6 +41,7 @@
  ],
  "quests": [
   {
+   "name": "Dark Armor Quest",
    "text": "Use the dead human 35 tiles west and 55 tiles south of Edron, 5 floors underground (33182, 31869, 12)."
   }
  ],

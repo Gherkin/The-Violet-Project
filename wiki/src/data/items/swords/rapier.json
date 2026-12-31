@@ -173,6 +173,7 @@
  ],
  "quests": [
   {
+   "name": "Rapier Quest",
    "text": "Use the box 2 tiles east and 21 tiles north of Rookgaard, 2 floors underground (32099, 32198, 9)."
   }
  ],

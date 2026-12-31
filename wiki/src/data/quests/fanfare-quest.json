@@ -1,0 +1,99 @@
+{
+ "name": "Fanfare Quest",
+ "town": "Carlin",
+ "chests": [
+  {
+   "id": 2076,
+   "name": "fanfare",
+   "amount": 1
+  },
+  {
+   "id": 2092,
+   "name": "bone key",
+   "amount": 1,
+   "key": 3520
+  }
+ ],
+ "dangers": [
+  {
+   "monster": "troll",
+   "amount": 4,
+   "position": [
+    32402,
+    31787,
+    9
+   ],
+   "dangerous": false
+  }
+ ],
+ "places": [
+  {
+   "title": "Fanfare",
+   "position": [
+    32390,
+    31769,
+    9
+   ],
+   "text": "30 tiles east and 13 tiles north of Carlin, 2 floors underground",
+   "from": "Carlin",
+   "steps": [
+    {
+     "floor": 7,
+     "line": "32360,31782 32360,31789 32384,31789 32384,31787 32394,31787 32394,31786 32397,31786 32397,31784 32402,31784 32402,31776 32407,31776 32407,31784 32408,31784 32408,31789 32407,31789 32407,31790 32404,31790",
+     "walk": "24 tiles east, then 23 tiles northeast, then 14 tiles south",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 8,
+     "line": "32404,31791 32401,31791 32401,31789 32399,31789 32399,31787 32392,31787",
+     "walk": "12 tiles west",
+     "how": "Go down the stairs, ramp or hole",
+     "needs": [
+      {
+       "text": "Locked door: you need key 3520, from a chest of the Fanfare Quest",
+       "position": [
+        32400,
+        31789,
+        8
+       ]
+      }
+     ]
+    },
+    {
+     "floor": 9,
+     "line": "32392,31787 32392,31788 32400,31788 32400,31787 32403,31787 32403,31783 32402,31783 32402,31779 32399,31779 32399,31775 32398,31775 32398,31773 32397,31773 32397,31772 32394,31772 32394,31771 32390,31771 32390,31769",
+     "walk": "11 tiles east, then 14 tiles northwest",
+     "needs": [
+      {
+       "text": "Push an object away",
+       "position": [
+        32390,
+        31769,
+        9
+       ]
+      }
+     ]
+    }
+   ],
+   "tools": []
+  },
+  {
+   "title": "Bone key 3520",
+   "position": [
+    32376,
+    31802,
+    7
+   ],
+   "text": "16 tiles east and 20 tiles south of Carlin, on the ground floor",
+   "from": "Carlin",
+   "steps": [
+    {
+     "floor": 7,
+     "line": "32360,31782 32360,31790 32361,31790 32361,31791 32367,31791 32367,31792 32368,31792 32368,31805 32376,31805 32376,31802",
+     "walk": "23 tiles south, then 8 tiles east"
+    }
+   ],
+   "tools": []
+  }
+ ]
+}

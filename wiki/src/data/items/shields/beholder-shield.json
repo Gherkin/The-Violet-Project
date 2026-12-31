@@ -23,7 +23,7 @@
    "npc": "Nah'Bob",
    "town": "Darashia",
    "price": 7000,
-   "quest": "Blue Djinn quest"
+   "quest": "Blue Djinn Quest"
   }
  ],
  "buyers": [
@@ -31,7 +31,7 @@
    "npc": "Nah'Bob",
    "town": "Darashia",
    "price": 1200,
-   "quest": "Blue Djinn quest"
+   "quest": "Blue Djinn Quest"
   },
   {
    "npc": "H.L.",

@@ -19,7 +19,7 @@
    "npc": "Nah'Bob",
    "town": "Darashia",
    "price": 9000,
-   "quest": "Blue Djinn quest"
+   "quest": "Blue Djinn Quest"
   },
   {
    "npc": "H.L.",
@@ -29,6 +29,7 @@
  ],
  "quests": [
   {
+   "name": "Vampire Shield Quest",
    "text": "Use the box 28 tiles west and 126 tiles north of Edron, 7 floors underground (33189, 31688, 14)."
   }
  ],
