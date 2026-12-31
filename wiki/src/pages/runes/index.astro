@@ -1,0 +1,39 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import { n } from '../../lib/monsters';
+import { itemPicture } from '../../lib/pictures';
+import { allRunes, runeUrl, spellUrl, vocations } from '../../lib/spells';
+
+const columns = ['Name', 'Magic level', 'Charges', 'Buy for', 'Spell', 'Words', 'Made by'];
+---
+<StarlightPage frontmatter={{ title: 'Runes', description: 'All runes, with magic level, charges, price and the spell that makes them.', tableOfContents: false }}>
+	<p><label>Filter by name, words or vocation: <input id="filter" type="search" autocomplete="off" /></label></p>
+	<table class="sortable">
+		<thead>
+			<tr><td></td>{columns.map((c, i) => <th aria-sort={i === 0 ? 'ascending' : 'none'}><button type="button">{c}</button></th>)}</tr>
+		</thead>
+		<tbody>
+			{allRunes.map(({ id, data: s }) => {
+				const rune = s.rune!;
+				const price = rune.sellers[0]?.price;
+				return (
+					<tr data-search={`${s.words} ${vocations(s.vocations)}`}>
+						<td class="picture"><img class="sprite" {...itemPicture(rune.id)} alt="" loading="lazy" /></td>
+						<td data-value={rune.name}><a href={runeUrl(id)}>{rune.name}</a></td>
+						<td data-value={rune.magicLevel}>{rune.magicLevel}</td>
+						<td data-value={rune.charges}>{rune.charges}</td>
+						<td data-value={price ?? ''}>{price !== undefined && `${n(price)} gp`}</td>
+						<td data-value={s.name}><a href={spellUrl(id)}>{s.name}</a></td>
+						<td data-value={s.words}><em>{s.words}</em></td>
+						<td class="long" data-value={vocations(s.vocations)}>{vocations(s.vocations)}</td>
+					</tr>
+				);
+			})}
+		</tbody>
+	</table>
+	<p class="small">Magic level is what you need to use the rune. The price is the lowest in all shops. The last three columns are about the spell that makes the rune.</p>
+</StarlightPage>
+
+<script>
+	import '../../scripts/sortable-table';
+</script>

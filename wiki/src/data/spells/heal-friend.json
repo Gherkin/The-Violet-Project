@@ -1,0 +1,37 @@
+{
+ "name": "Heal Friend",
+ "words": "exura sio",
+ "group": "healing",
+ "level": 18,
+ "magicLevel": 0,
+ "mana": 70,
+ "soul": 0,
+ "premium": true,
+ "learn": true,
+ "exhaust": 1,
+ "vocations": [
+  "Druid"
+ ],
+ "parameter": "name",
+ "text": "Heals a player that you name. They must be on your floor, at most 7 tiles to the left or right and 5 tiles up or down on the screen.",
+ "aim": "player",
+ "effect": {
+  "power": {
+   "kind": "heal",
+   "min": 80,
+   "max": 160,
+   "atLeast": 100
+  },
+  "cures": "paralysis"
+ },
+ "teachers": [
+  {
+   "npc": "Ursula",
+   "town": "Edron",
+   "price": 800,
+   "vocations": [
+    "Druid"
+   ]
+  }
+ ]
+}

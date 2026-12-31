@@ -4,7 +4,7 @@
   sprites.py CLIENT_FOLDER     the folder with Tibia.dat and Tibia.spr
 
 Writes a walking animation for each monster and an icon for each dropped item,
-armor and weapon. Run monsters.py and items.py first. Needs Pillow. The client must be 8.00, because the item
+rune, and item with a page. Run monsters.py, items.py and spells.py first. Needs Pillow. The client must be 8.00, because the item
 numbers in items.otb are for that version.
 """
 import argparse, colorsys, json, struct, sys
@@ -154,7 +154,9 @@ def main():
         save_gif([draw_outfit(spr, thing, f, looks[m['name']]) for f in range(first, thing['frames'])], path)
         keep.add(path)
     armors = {json.loads(f.read_text('utf-8'))['id'] for f in (WIKI / 'src/data/items').rglob('*.json')}
-    for i in sorted(armors | {l['id'] for m in monsters.values() for l in m['loot']}):
+    spells = [json.loads(f.read_text('utf-8')) for f in (WIKI / 'src/data/spells').glob('*.json')]
+    made = {s[k]['id'] for s in spells for k in ('rune', 'makes') if k in s}
+    for i in sorted(armors | made | {l['id'] for m in monsters.values() for l in m['loot']}):
         path = OUT / f'items/{i}.png'
         draw(spr, things.items[ids[i]]).save(path, optimize=True)
         keep.add(path)

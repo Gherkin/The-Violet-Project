@@ -1,0 +1,150 @@
+{
+ "name": "Sudden Death",
+ "words": "adori vita vis",
+ "group": "runes",
+ "level": 45,
+ "magicLevel": 0,
+ "mana": 880,
+ "soul": 5,
+ "premium": false,
+ "learn": true,
+ "exhaust": 1,
+ "vocations": [
+  "Sorcerer"
+ ],
+ "rune": {
+  "id": 2268,
+  "name": "Sudden Death Rune",
+  "charges": 1,
+  "magicLevel": 15,
+  "mana": 0,
+  "exhaust": 2.0,
+  "onCreature": true,
+  "vocations": [],
+  "effect": {
+   "power": {
+    "kind": "damage",
+    "min": 130,
+    "max": 170,
+    "element": "physical"
+   }
+  },
+  "weight": 1.2,
+  "blankPrice": 10,
+  "drops": [],
+  "sellers": [
+   {
+    "npc": "Asima",
+    "town": "Darashia",
+    "price": 325
+   },
+   {
+    "npc": "Fenech",
+    "town": "Ankrahmun",
+    "price": 325
+   },
+   {
+    "npc": "Frans",
+    "town": "Venore",
+    "price": 325
+   },
+   {
+    "npc": "Rachel",
+    "town": "Carlin",
+    "price": 325
+   },
+   {
+    "npc": "Shiriel",
+    "town": "Ab'Dendriel",
+    "price": 325
+   },
+   {
+    "npc": "Sigurd",
+    "town": "Kazordoon",
+    "price": 325
+   },
+   {
+    "npc": "Tandros",
+    "town": "Port Hope",
+    "price": 325
+   },
+   {
+    "npc": "Topsy",
+    "town": "Thais",
+    "price": 325
+   },
+   {
+    "npc": "Xodet",
+    "town": "Thais",
+    "price": 325
+   }
+  ],
+  "buyers": [],
+  "quests": [
+   {
+    "text": "Use the dead human 188 tiles west and 149 tiles south of Venore, on the ground floor (32769, 32225, 7). You also get: stamped letter, longsword, iron helmet, leather armor, worn leather boots."
+   },
+   {
+    "text": "Use the chest 119 tiles east and 171 tiles north of Carlin, 8 floors underground (32479, 31611, 15). You also get: parchment."
+   }
+  ]
+ },
+ "teachers": [
+  {
+   "npc": "Chatterbone",
+   "town": "Venore",
+   "price": 3000,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Etzel",
+   "town": "Kazordoon",
+   "price": 3000,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Lea",
+   "town": "Carlin",
+   "price": 3000,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Muriel",
+   "town": "Thais",
+   "price": 3000,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Myra",
+   "town": "Port Hope",
+   "price": 3000,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Shalmar",
+   "town": "Darashia",
+   "price": 3000,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Tothdral",
+   "town": "Ankrahmun",
+   "price": 3000,
+   "vocations": [
+    "Sorcerer"
+   ]
+  }
+ ]
+}

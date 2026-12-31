@@ -1,0 +1,47 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import { itemUrl, pageOfItem } from '../../lib/items';
+import { n } from '../../lib/monsters';
+import { itemPicture } from '../../lib/pictures';
+import { allSpells, groups, runeUrl, sentence, spellUrl, vocations } from '../../lib/spells';
+
+const columns = ['Name', 'Words', 'Type', 'Level', 'Mana', 'Soul', 'Vocations', 'Premium', 'Price'];
+---
+<StarlightPage frontmatter={{ title: 'Spells', description: 'All spells, with words, level, mana, vocations and price.', tableOfContents: false }}>
+	<p><label>Filter by name, words, type or vocation: <input id="filter" type="search" autocomplete="off" /></label></p>
+	<table class="sortable">
+		<thead>
+			<tr><td></td>{columns.map((c, i) => <th aria-sort={i === 0 ? 'ascending' : 'none'}><button type="button">{c}</button></th>)}</tr>
+		</thead>
+		<tbody>
+			{allSpells.map(({ id, data: s }) => {
+				const made = s.rune ?? s.makes;
+				const page = s.makes && pageOfItem.get(s.makes.id);
+				const url = s.rune ? runeUrl(id) : page && itemUrl(page);
+				const price = s.teachers[0]?.price;
+				return (
+					<tr data-search={`${s.words} ${groups[s.group]} ${vocations(s.vocations)}`}>
+						<td class="picture">{made && <img class="sprite" {...itemPicture(made.id)} alt="" loading="lazy" />}</td>
+						<td data-value={s.name}><a href={spellUrl(id)}>{s.name}</a></td>
+						<td data-value={s.words}><em>{sentence(s)}</em></td>
+						<td data-value={groups[s.group]}>{url ? <a href={url}>{groups[s.group]}</a> : groups[s.group]}</td>
+						<td data-value={s.level || ''}>{s.level || ''}</td>
+						<td data-value={s.mana || ''}>{s.manaPercent ? `${s.manaPercent}%` : s.mana ? n(s.mana) : ''}</td>
+						<td data-value={s.soul || ''}>{s.soul || ''}</td>
+						<td class="long" data-value={vocations(s.vocations)}>{vocations(s.vocations)}</td>
+						<td data-value={s.premium ? 'Yes' : ''}>{s.premium ? 'Yes' : ''}</td>
+						<td data-value={price ?? ''}>{price !== undefined && `${n(price)} gp`}</td>
+					</tr>
+				);
+			})}
+		</tbody>
+	</table>
+	<p class="small">
+		Vocations include the promoted ones: a master sorcerer can cast everything that a sorcerer can. Price is what the cheapest NPC asks to teach it.
+		The links under "Type" go to the rune or item that the spell makes. Berserk costs a part of your maximum mana, and Summon Creature costs mana that depends on the monster.
+	</p>
+</StarlightPage>
+
+<script>
+	import '../../scripts/sortable-table';
+</script>

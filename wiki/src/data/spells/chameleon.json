@@ -1,0 +1,137 @@
+{
+ "name": "Chameleon",
+ "words": "adevo ina",
+ "group": "runes",
+ "level": 27,
+ "magicLevel": 1,
+ "mana": 600,
+ "soul": 2,
+ "premium": false,
+ "learn": true,
+ "exhaust": 1,
+ "vocations": [
+  "Druid"
+ ],
+ "text": "Makes you look like the item that you use the rune on, for 200 seconds. The item must be one that can be moved.",
+ "rune": {
+  "id": 2291,
+  "name": "Chameleon Rune",
+  "charges": 1,
+  "magicLevel": 4,
+  "mana": 0,
+  "exhaust": 1,
+  "onCreature": false,
+  "vocations": [],
+  "effect": {},
+  "weight": 1.2,
+  "blankPrice": 10,
+  "drops": [],
+  "sellers": [
+   {
+    "npc": "Asima",
+    "town": "Darashia",
+    "price": 210
+   },
+   {
+    "npc": "Fenech",
+    "town": "Ankrahmun",
+    "price": 210
+   },
+   {
+    "npc": "Frans",
+    "town": "Venore",
+    "price": 210
+   },
+   {
+    "npc": "Rachel",
+    "town": "Carlin",
+    "price": 210
+   },
+   {
+    "npc": "Shiriel",
+    "town": "Ab'Dendriel",
+    "price": 210
+   },
+   {
+    "npc": "Sigurd",
+    "town": "Kazordoon",
+    "price": 210
+   },
+   {
+    "npc": "Tandros",
+    "town": "Port Hope",
+    "price": 210
+   },
+   {
+    "npc": "Topsy",
+    "town": "Thais",
+    "price": 210
+   },
+   {
+    "npc": "Xodet",
+    "town": "Thais",
+    "price": 210
+   }
+  ],
+  "buyers": [],
+  "quests": []
+ },
+ "teachers": [
+  {
+   "npc": "Eroth",
+   "town": "Ab'Dendriel",
+   "price": 1300,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Marvik",
+   "town": "Thais",
+   "price": 1300,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Padreia",
+   "town": "Carlin",
+   "price": 1300,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Rahkem",
+   "town": "Ankrahmun",
+   "price": 1300,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Shalmar",
+   "town": "Darashia",
+   "price": 1300,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Smiley",
+   "town": "Venore",
+   "price": 1300,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Ustan",
+   "town": "Port Hope",
+   "price": 1300,
+   "vocations": [
+    "Druid"
+   ]
+  }
+ ]
+}

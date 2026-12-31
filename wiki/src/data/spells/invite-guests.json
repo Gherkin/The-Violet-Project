@@ -1,0 +1,17 @@
+{
+ "name": "Invite Guests",
+ "words": "aleta sio",
+ "group": "houses",
+ "level": 0,
+ "magicLevel": 0,
+ "mana": 0,
+ "soul": 0,
+ "premium": false,
+ "learn": false,
+ "exhaust": 1,
+ "vocations": [],
+ "text": "Opens the guest list of the house that you are in.",
+ "aim": "around",
+ "effect": {},
+ "teachers": []
+}

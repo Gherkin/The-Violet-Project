@@ -1,0 +1,35 @@
+{
+ "name": "Wild Growth",
+ "words": "exevo grav vita",
+ "group": "support",
+ "level": 27,
+ "magicLevel": 0,
+ "mana": 220,
+ "soul": 0,
+ "premium": true,
+ "learn": true,
+ "exhaust": 2.0,
+ "vocations": [
+  "Elder Druid"
+ ],
+ "text": "Makes a rush wood in front of you that nobody can walk through.",
+ "aim": "front",
+ "effect": {
+  "field": [
+   {
+    "seconds": 45
+   }
+  ]
+ },
+ "teachers": [
+  {
+   "npc": "Eremo",
+   "town": "Edron",
+   "price": 2000,
+   "vocations": [
+    "Druid"
+   ],
+   "promoted": true
+  }
+ ]
+}

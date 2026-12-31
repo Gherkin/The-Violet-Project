@@ -1,0 +1,56 @@
+{
+ "name": "Envenom",
+ "words": "adevo res pox",
+ "group": "runes",
+ "level": 21,
+ "magicLevel": 0,
+ "mana": 400,
+ "soul": 2,
+ "premium": true,
+ "learn": true,
+ "exhaust": 1,
+ "vocations": [
+  "Druid"
+ ],
+ "rune": {
+  "id": 2292,
+  "name": "Envenom Rune",
+  "charges": 1,
+  "magicLevel": 4,
+  "mana": 0,
+  "exhaust": 2.0,
+  "onCreature": true,
+  "vocations": [],
+  "effect": {
+   "power": {
+    "kind": "over time",
+    "min": 50,
+    "max": 50,
+    "element": "poison",
+    "atLeast": 100
+   }
+  },
+  "weight": 1.2,
+  "blankPrice": 10,
+  "drops": [],
+  "sellers": [
+   {
+    "npc": "Alexander",
+    "town": "Edron",
+    "price": 130
+   }
+  ],
+  "buyers": [],
+  "quests": []
+ },
+ "teachers": [
+  {
+   "npc": "Ursula",
+   "town": "Edron",
+   "price": 1000,
+   "vocations": [
+    "Druid"
+   ]
+  }
+ ]
+}

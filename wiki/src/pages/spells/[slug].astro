@@ -1,0 +1,91 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import SpellEffect from '../../components/SpellEffect.astro';
+import { itemUrl, pageOfItem } from '../../lib/items';
+import { cap, n } from '../../lib/monsters';
+import { itemPicture } from '../../lib/pictures';
+import { allSpells, effectRows, groups, mana, powerName, runeUrl, sentence, vocations } from '../../lib/spells';
+
+export const getStaticPaths = () => allSpells.map((spell) => ({ params: { slug: spell.id }, props: { spell } }));
+
+const { spell } = Astro.props;
+const s = spell.data;
+const { rune, makes, effect } = s;
+const picture = (rune ?? makes) && itemPicture((rune ?? makes)!.id);
+const page = makes && pageOfItem.get(makes.id);
+const madeUrl = rune ? runeUrl(spell.id) : page && itemUrl(page);
+const costsMana = s.mana > 0 || s.manaPercent;
+
+const stats = (
+	[
+		['Words', sentence(s)],
+		['Type', groups[s.group]],
+		['Vocations', vocations(s.vocations)],
+		s.level > 0 && ['Level', `${s.level}`],
+		s.magicLevel > 0 && ['Magic level', `${s.magicLevel}`],
+		['Mana', costsMana ? mana(s) : s.name === 'Summon Creature' ? 'Depends on the monster' : 'None'],
+		s.soul > 0 && ['Soul points', `${s.soul}`],
+		['Premium', s.premium ? 'Yes' : 'No'],
+		['Wait after it', `${s.exhaust} second${s.exhaust === 1 ? '' : 's'} until your next spell`],
+		s.aim === 'front' && !effect?.area && ['Target', 'The tile in front of you'],
+		s.aim === 'self' && ['Target', 'You'],
+		...(effect ? effectRows(effect) : []),
+	] as (false | [string, string])[]
+).filter((row) => !!row);
+
+// An NPC only teaches some vocations. Eremo and others name the vocation before the promotion.
+const before: Record<string, string> = { 'Master Sorcerer': 'Sorcerer', 'Elder Druid': 'Druid', 'Royal Paladin': 'Paladin', 'Elite Knight': 'Knight' };
+const untaught = s.vocations.filter((v) => !s.teachers.some((t) => t.vocations.includes(before[v] ?? v)));
+
+const heading = (slug: string, text: string) => ({ depth: 2, slug, text });
+const headings = [
+	heading('stats', 'Stats'),
+	...(rune || makes ? [heading('makes', 'Makes')] : []),
+	...(effect?.power ? [heading('calculator', `${powerName(effect.power)} at your level`)] : []),
+	...(effect?.area ? [heading('area', 'Area')] : []),
+	heading('learn', 'Learn it from'),
+];
+---
+<StarlightPage
+	frontmatter={{ title: s.name, description: `${s.name} (${s.words}): ${s.text ?? `${costsMana ? `${mana(s)} mana, ` : ''}for ${vocations(s.vocations).toLowerCase()}.`}` }}
+	headings={headings}
+>
+	{picture && <img class="sprite" src={picture.src} width={picture.width * 2} height={picture.height * 2} alt="" />}
+	{s.text && !rune && <p>{s.text}</p>}
+	{rune && <p>Makes the <a href={runeUrl(spell.id)}>{rune.name}</a>. What the rune does is on its own page.</p>}
+
+	<h2 id="stats">Stats</h2>
+	<table class="stats">
+		<tbody>{stats.map(([name, value]) => <tr><th scope="row">{name}</th><td>{name === 'Words' ? <em>{value}</em> : value}</td></tr>)}</tbody>
+	</table>
+	{s.parameter && <p class="small">Say the words and then the {s.parameter === 'up or down' ? 'word up or down' : `${s.parameter} in quotes`}.</p>}
+
+	{(rune || makes) && (<>
+		<h2 id="makes">Makes</h2>
+		<p>
+			{madeUrl ? <a href={madeUrl}>{cap((rune ?? makes)!.name)}</a> : cap((rune ?? makes)!.name)}{rune ? `, with ${rune.charges} charge${rune.charges > 1 ? 's' : ''}.` : makes!.from ? `, from a ${makes!.from} in your hand.` : `, ${makes!.amount} at a time.`}
+		</p>
+		{rune && (
+			<p>
+				Hold a blank rune in your hand when you cast it. A blank rune costs {rune.blankPrice} gp in a magic shop.
+				With a blank rune in each hand and mana for both, you make two at once and pay the soul points only once.
+			</p>
+		)}
+	</>)}
+
+	{effect && <SpellEffect effect={effect} aim={s.aim} level={Math.max(s.level, 1)} magicLevel={s.vocations.includes('Knight') ? 5 : 20} />}
+
+	<h2 id="learn">Learn it from</h2>
+	{s.teachers.length > 0 ? (<>
+		<table>
+			<thead><tr><th>NPC</th><th>Nearest town</th><th>Price</th><th>Teaches</th></tr></thead>
+			<tbody>
+				{s.teachers.map((t) => (
+					<tr><td>{t.npc}{t.promoted && ' (only if you are promoted)'}</td><td>{t.town}</td><td>{n(t.price)} gp</td><td>{t.vocations.length === 4 ? 'Everyone' : t.vocations.join(', ')}</td></tr>
+				))}
+			</tbody>
+		</table>
+		{untaught.length > 0 && <p>No NPC teaches it to a {untaught.join(' or ').toLowerCase()}.</p>}
+		<p class="small">You need the level for the spell before you can learn it.</p>
+	</>) : <p>{s.learn ? 'No NPC teaches it.' : 'You do not have to learn it.'}</p>}
+</StarlightPage>

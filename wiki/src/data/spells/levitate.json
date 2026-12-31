@@ -1,0 +1,35 @@
+{
+ "name": "Levitate",
+ "words": "exani hur",
+ "group": "support",
+ "level": 12,
+ "magicLevel": 0,
+ "mana": 50,
+ "soul": 0,
+ "premium": true,
+ "learn": true,
+ "exhaust": 1,
+ "vocations": [
+  "Sorcerer",
+  "Druid",
+  "Paladin",
+  "Knight"
+ ],
+ "parameter": "up or down",
+ "text": "Moves you one floor up or down, to the tile in front of you. It does not work between the ground floor and the floor below it.",
+ "aim": "around",
+ "effect": {},
+ "teachers": [
+  {
+   "npc": "Puffels",
+   "town": "Edron",
+   "price": 500,
+   "vocations": [
+    "Sorcerer",
+    "Druid",
+    "Paladin",
+    "Knight"
+   ]
+  }
+ ]
+}

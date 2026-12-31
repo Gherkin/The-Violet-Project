@@ -23,6 +23,7 @@ FREE_SAMPLE = 'Every {} gets one for free, only once. Ask one of these: {{npc}}.
 NPC_REWARDS = {
     2190: FREE_SAMPLE.format('sorcerer'),
     2182: FREE_SAMPLE.format('druid'),
+    2266: 'Bring a pan to {npc}.',
     2168: 'Tell {npc}, about the plans of Gamel the rebel, and give up the magic crystal.',
     2406: 'Bring the lost notebook to {npc}.',
     2468: 'Give a honey flower to {npc}.',

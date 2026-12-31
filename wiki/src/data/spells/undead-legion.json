@@ -1,0 +1,94 @@
+{
+ "name": "Undead Legion",
+ "words": "exana mas mort",
+ "group": "support",
+ "level": 30,
+ "magicLevel": 0,
+ "mana": 500,
+ "soul": 0,
+ "premium": true,
+ "learn": true,
+ "exhaust": 1,
+ "vocations": [
+  "Druid"
+ ],
+ "text": "Turns the dead bodies around you into skeletons that fight for you.",
+ "aim": "around",
+ "effect": {
+  "area": [
+   [
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0
+   ],
+   [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   [
+    1,
+    1,
+    1,
+    3,
+    1,
+    1,
+    1
+   ],
+   [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   [
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   [
+    0,
+    0,
+    1,
+    1,
+    1,
+    0,
+    0
+   ]
+  ]
+ },
+ "teachers": [
+  {
+   "npc": "Gundralph",
+   "town": "Edron",
+   "price": 2000,
+   "vocations": [
+    "Druid"
+   ]
+  }
+ ]
+}

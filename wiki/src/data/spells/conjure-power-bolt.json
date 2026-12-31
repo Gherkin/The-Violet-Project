@@ -1,0 +1,33 @@
+{
+ "name": "Conjure Power Bolt",
+ "words": "exevo con vis",
+ "group": "conjuring",
+ "level": 59,
+ "magicLevel": 0,
+ "mana": 800,
+ "soul": 3,
+ "premium": true,
+ "learn": true,
+ "exhaust": 1,
+ "vocations": [
+  "Royal Paladin"
+ ],
+ "makes": {
+  "id": 2547,
+  "amount": 1,
+  "name": "power bolt"
+ },
+ "aim": "around",
+ "effect": {},
+ "teachers": [
+  {
+   "npc": "Eremo",
+   "town": "Edron",
+   "price": 2000,
+   "vocations": [
+    "Paladin"
+   ],
+   "promoted": true
+  }
+ ]
+}

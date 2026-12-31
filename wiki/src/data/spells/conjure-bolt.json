@@ -1,0 +1,32 @@
+{
+ "name": "Conjure Bolt",
+ "words": "exevo con mort",
+ "group": "conjuring",
+ "level": 17,
+ "magicLevel": 0,
+ "mana": 140,
+ "soul": 2,
+ "premium": false,
+ "learn": true,
+ "exhaust": 1,
+ "vocations": [
+  "Paladin"
+ ],
+ "makes": {
+  "id": 2543,
+  "amount": 5,
+  "name": "bolt"
+ },
+ "aim": "around",
+ "effect": {},
+ "teachers": [
+  {
+   "npc": "Ursula",
+   "town": "Edron",
+   "price": 750,
+   "vocations": [
+    "Paladin"
+   ]
+  }
+ ]
+}

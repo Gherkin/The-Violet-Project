@@ -1,0 +1,99 @@
+{
+ "name": "Energy Beam",
+ "words": "exevo vis lux",
+ "group": "attack",
+ "level": 23,
+ "magicLevel": 0,
+ "mana": 100,
+ "soul": 0,
+ "premium": false,
+ "learn": true,
+ "exhaust": 2.0,
+ "vocations": [
+  "Sorcerer"
+ ],
+ "aim": "front",
+ "effect": {
+  "power": {
+   "kind": "damage",
+   "min": 40,
+   "max": 80,
+   "element": "energy"
+  },
+  "area": [
+   [
+    1
+   ],
+   [
+    1
+   ],
+   [
+    1
+   ],
+   [
+    1
+   ],
+   [
+    3
+   ]
+  ]
+ },
+ "teachers": [
+  {
+   "npc": "Chatterbone",
+   "town": "Venore",
+   "price": 1000,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Etzel",
+   "town": "Kazordoon",
+   "price": 1000,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Lea",
+   "town": "Carlin",
+   "price": 1000,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Muriel",
+   "town": "Thais",
+   "price": 1000,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Myra",
+   "town": "Port Hope",
+   "price": 1000,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Shalmar",
+   "town": "Darashia",
+   "price": 1000,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Tothdral",
+   "town": "Ankrahmun",
+   "price": 1000,
+   "vocations": [
+    "Sorcerer"
+   ]
+  }
+ ]
+}

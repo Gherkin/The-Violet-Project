@@ -1,0 +1,147 @@
+{
+ "name": "Antidote Rune",
+ "words": "adana pox",
+ "group": "runes",
+ "level": 15,
+ "magicLevel": 0,
+ "mana": 200,
+ "soul": 1,
+ "premium": false,
+ "learn": true,
+ "exhaust": 1,
+ "vocations": [
+  "Druid"
+ ],
+ "rune": {
+  "id": 2266,
+  "name": "Antidote Rune",
+  "charges": 1,
+  "magicLevel": 0,
+  "mana": 0,
+  "exhaust": 1,
+  "onCreature": true,
+  "vocations": [],
+  "effect": {
+   "cures": "poison"
+  },
+  "weight": 1.2,
+  "blankPrice": 10,
+  "drops": [],
+  "sellers": [
+   {
+    "npc": "Lily",
+    "town": "Rookgaard",
+    "price": 40
+   },
+   {
+    "npc": "Asima",
+    "town": "Darashia",
+    "price": 65
+   },
+   {
+    "npc": "Fenech",
+    "town": "Ankrahmun",
+    "price": 65
+   },
+   {
+    "npc": "Frans",
+    "town": "Venore",
+    "price": 65
+   },
+   {
+    "npc": "Rachel",
+    "town": "Carlin",
+    "price": 65
+   },
+   {
+    "npc": "Shiriel",
+    "town": "Ab'Dendriel",
+    "price": 65
+   },
+   {
+    "npc": "Sigurd",
+    "town": "Kazordoon",
+    "price": 65
+   },
+   {
+    "npc": "Tandros",
+    "town": "Port Hope",
+    "price": 65
+   },
+   {
+    "npc": "Topsy",
+    "town": "Thais",
+    "price": 65
+   },
+   {
+    "npc": "Xodet",
+    "town": "Thais",
+    "price": 65
+   }
+  ],
+  "buyers": [],
+  "quests": [
+   {
+    "text": "Bring a pan to Billy, 60 tiles west and 14 tiles north of Rookgaard, on the ground floor."
+   }
+  ]
+ },
+ "teachers": [
+  {
+   "npc": "Maealil",
+   "town": "Ab'Dendriel",
+   "price": 600,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Marvik",
+   "town": "Thais",
+   "price": 600,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Padreia",
+   "town": "Carlin",
+   "price": 600,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Rahkem",
+   "town": "Ankrahmun",
+   "price": 600,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Shalmar",
+   "town": "Darashia",
+   "price": 600,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Smiley",
+   "town": "Venore",
+   "price": 600,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Ustan",
+   "town": "Port Hope",
+   "price": 600,
+   "vocations": [
+    "Druid"
+   ]
+  }
+ ]
+}

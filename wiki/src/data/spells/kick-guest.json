@@ -1,0 +1,18 @@
+{
+ "name": "Kick Guest",
+ "words": "alana sio",
+ "group": "houses",
+ "level": 0,
+ "magicLevel": 0,
+ "mana": 0,
+ "soul": 0,
+ "premium": false,
+ "learn": false,
+ "exhaust": 1,
+ "vocations": [],
+ "parameter": "name",
+ "text": "Sends a player out of the house that you are in. With your own name, you leave the house yourself.",
+ "aim": "around",
+ "effect": {},
+ "teachers": []
+}

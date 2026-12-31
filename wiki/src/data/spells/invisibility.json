@@ -1,0 +1,176 @@
+{
+ "name": "Invisibility",
+ "words": "utana vid",
+ "group": "support",
+ "level": 35,
+ "magicLevel": 0,
+ "mana": 440,
+ "soul": 0,
+ "premium": false,
+ "learn": true,
+ "exhaust": 1,
+ "vocations": [
+  "Sorcerer",
+  "Druid",
+  "Paladin"
+ ],
+ "text": "Makes you invisible for 200 seconds. Some monsters can still see you.",
+ "aim": "self",
+ "effect": {},
+ "teachers": [
+  {
+   "npc": "Asrak",
+   "town": "Venore",
+   "price": 2000,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Chatterbone",
+   "town": "Venore",
+   "price": 2000,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Dario",
+   "town": "Ankrahmun",
+   "price": 2000,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Elane",
+   "town": "Thais",
+   "price": 2000,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Eroth",
+   "town": "Ab'Dendriel",
+   "price": 2000,
+   "vocations": [
+    "Druid",
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Etzel",
+   "town": "Kazordoon",
+   "price": 2000,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Helor",
+   "town": "Port Hope",
+   "price": 2000,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Lea",
+   "town": "Carlin",
+   "price": 2000,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Legola",
+   "town": "Carlin",
+   "price": 2000,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Marvik",
+   "town": "Thais",
+   "price": 2000,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Muriel",
+   "town": "Thais",
+   "price": 2000,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Myra",
+   "town": "Port Hope",
+   "price": 2000,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Padreia",
+   "town": "Carlin",
+   "price": 2000,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Rahkem",
+   "town": "Ankrahmun",
+   "price": 2000,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Razan",
+   "town": "Darashia",
+   "price": 2000,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Shalmar",
+   "town": "Darashia",
+   "price": 2000,
+   "vocations": [
+    "Sorcerer",
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Smiley",
+   "town": "Venore",
+   "price": 2000,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Tothdral",
+   "town": "Ankrahmun",
+   "price": 2000,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Ustan",
+   "town": "Port Hope",
+   "price": 2000,
+   "vocations": [
+    "Druid"
+   ]
+  }
+ ]
+}

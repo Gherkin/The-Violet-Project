@@ -117,6 +117,74 @@ const items = defineCollection({
 	}),
 });
 
+// What a spell or a rune does.
+const effect = z.strictObject({
+	// Percent of 2 × level + 3 × magic level.
+	power: z
+		.strictObject({
+			kind: z.enum(['damage', 'heal', 'over time']),
+			min: z.number(),
+			max: z.number(),
+			element: z.string().optional(),
+			atLeast: z.number().optional(), // the sum counts as at least this
+			atMost: z.number().optional(),
+			timesLevel: z.number().optional(), // also times level / this
+		})
+		.optional(),
+	cures: z.string().optional(),
+	area: z.array(z.array(z.number())).optional(), // seen when you look north: 1 is hit, 3 is hit and the middle
+	// The stages of what it leaves on the ground. "after" is damage over time.
+	field: z.array(z.strictObject({ seconds: z.number(), element: z.string().optional(), damage: z.number().optional(), after: z.number().optional() })).optional(),
+	haste: z.strictObject({ percent: z.number(), seconds: z.number() }).optional(),
+	light: z.strictObject({ level: z.number(), seconds: z.number() }).optional(),
+});
+
+// Written by generate/spells.py. Do not edit the files by hand.
+const spells = defineCollection({
+	loader: glob({ pattern: '*.json', base: './src/data/spells' }),
+	schema: z.strictObject({
+		name: z.string(),
+		words: z.string(),
+		group: z.enum(['attack', 'healing', 'support', 'conjuring', 'runes', 'houses']),
+		level: z.number(),
+		magicLevel: z.number(),
+		mana: z.number(),
+		manaPercent: z.number().optional(), // of your maximum mana
+		soul: z.number(),
+		premium: z.boolean(),
+		learn: z.boolean(),
+		exhaust: z.number(), // seconds
+		vocations: z.array(z.string()), // empty: all
+		parameter: z.string().optional(), // said after the words
+		text: z.string().optional(),
+		aim: z.enum(['front', 'self', 'player', 'around']).optional(),
+		effect: effect.optional(),
+		makes: z.strictObject({ id: z.number(), name: z.string(), amount: z.number(), from: z.string().optional() }).optional(),
+		// Shown on /runes/ with the same page name.
+		rune: z
+			.strictObject({
+				id: z.number(),
+				name: z.string(),
+				charges: z.number(),
+				magicLevel: z.number(),
+				mana: z.number(), // to use the rune
+				exhaust: z.number(),
+				onCreature: z.boolean(),
+				range: z.number().optional(),
+				vocations: z.array(z.string()),
+				effect,
+				weight: z.number(),
+				blankPrice: z.number(),
+				drops: z.array(z.strictObject({ monster: z.string(), chance: z.number() })),
+				sellers: offers,
+				buyers: offers,
+				quests: z.array(z.strictObject({ name: z.string().optional(), text: z.string() })),
+			})
+			.optional(),
+		teachers: z.array(z.strictObject({ npc: z.string(), town: z.string(), price: z.number(), vocations: z.array(z.string()), promoted: z.boolean().optional() })),
+	}),
+});
+
 // Written by hand. notes/monsters/dragon.mdx is shown on /monsters/dragon/.
 const notes = defineCollection({
 	loader: glob({ pattern: '**/*.{md,mdx}', base: './src/content/notes' }),
@@ -129,5 +197,6 @@ export const collections = {
 	docs: defineCollection({ loader: docsLoader(), schema: docsSchema() }),
 	monsters,
 	items,
+	spells,
 	notes,
 };

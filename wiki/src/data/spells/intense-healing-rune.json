@@ -1,0 +1,144 @@
+{
+ "name": "Intense Healing Rune",
+ "words": "adura gran",
+ "group": "runes",
+ "level": 15,
+ "magicLevel": 0,
+ "mana": 240,
+ "soul": 2,
+ "premium": false,
+ "learn": true,
+ "exhaust": 1,
+ "vocations": [
+  "Druid"
+ ],
+ "rune": {
+  "id": 2265,
+  "name": "Intense Healing Rune",
+  "charges": 1,
+  "magicLevel": 1,
+  "mana": 0,
+  "exhaust": 0,
+  "onCreature": true,
+  "vocations": [],
+  "effect": {
+   "power": {
+    "kind": "heal",
+    "min": 40,
+    "max": 100,
+    "atLeast": 100
+   },
+   "cures": "paralysis"
+  },
+  "weight": 1.2,
+  "blankPrice": 10,
+  "drops": [],
+  "sellers": [
+   {
+    "npc": "Asima",
+    "town": "Darashia",
+    "price": 95
+   },
+   {
+    "npc": "Fenech",
+    "town": "Ankrahmun",
+    "price": 95
+   },
+   {
+    "npc": "Frans",
+    "town": "Venore",
+    "price": 95
+   },
+   {
+    "npc": "Rachel",
+    "town": "Carlin",
+    "price": 95
+   },
+   {
+    "npc": "Shiriel",
+    "town": "Ab'Dendriel",
+    "price": 95
+   },
+   {
+    "npc": "Sigurd",
+    "town": "Kazordoon",
+    "price": 95
+   },
+   {
+    "npc": "Tandros",
+    "town": "Port Hope",
+    "price": 95
+   },
+   {
+    "npc": "Topsy",
+    "town": "Thais",
+    "price": 95
+   },
+   {
+    "npc": "Xodet",
+    "town": "Thais",
+    "price": 95
+   }
+  ],
+  "buyers": [],
+  "quests": []
+ },
+ "teachers": [
+  {
+   "npc": "Maealil",
+   "town": "Ab'Dendriel",
+   "price": 600,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Marvik",
+   "town": "Thais",
+   "price": 600,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Padreia",
+   "town": "Carlin",
+   "price": 600,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Rahkem",
+   "town": "Ankrahmun",
+   "price": 600,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Shalmar",
+   "town": "Darashia",
+   "price": 600,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Smiley",
+   "town": "Venore",
+   "price": 600,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Ustan",
+   "town": "Port Hope",
+   "price": 600,
+   "vocations": [
+    "Druid"
+   ]
+  }
+ ]
+}

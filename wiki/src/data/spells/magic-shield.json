@@ -1,0 +1,176 @@
+{
+ "name": "Magic Shield",
+ "words": "utamo vita",
+ "group": "support",
+ "level": 14,
+ "magicLevel": 0,
+ "mana": 50,
+ "soul": 0,
+ "premium": false,
+ "learn": true,
+ "exhaust": 1,
+ "vocations": [
+  "Sorcerer",
+  "Druid",
+  "Paladin"
+ ],
+ "text": "Damage takes your mana first, and then your health. It lasts 200 seconds.",
+ "aim": "self",
+ "effect": {},
+ "teachers": [
+  {
+   "npc": "Asrak",
+   "town": "Venore",
+   "price": 450,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Chatterbone",
+   "town": "Venore",
+   "price": 450,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Dario",
+   "town": "Ankrahmun",
+   "price": 450,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Elane",
+   "town": "Thais",
+   "price": 450,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Eroth",
+   "town": "Ab'Dendriel",
+   "price": 450,
+   "vocations": [
+    "Druid",
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Etzel",
+   "town": "Kazordoon",
+   "price": 450,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Helor",
+   "town": "Port Hope",
+   "price": 450,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Lea",
+   "town": "Carlin",
+   "price": 450,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Legola",
+   "town": "Carlin",
+   "price": 450,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Marvik",
+   "town": "Thais",
+   "price": 450,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Muriel",
+   "town": "Thais",
+   "price": 450,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Myra",
+   "town": "Port Hope",
+   "price": 450,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Padreia",
+   "town": "Carlin",
+   "price": 450,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Rahkem",
+   "town": "Ankrahmun",
+   "price": 450,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Razan",
+   "town": "Darashia",
+   "price": 450,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Shalmar",
+   "town": "Darashia",
+   "price": 450,
+   "vocations": [
+    "Sorcerer",
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Smiley",
+   "town": "Venore",
+   "price": 450,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Tothdral",
+   "town": "Ankrahmun",
+   "price": 450,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Ustan",
+   "town": "Port Hope",
+   "price": 450,
+   "vocations": [
+    "Druid"
+   ]
+  }
+ ]
+}

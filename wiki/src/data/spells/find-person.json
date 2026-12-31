@@ -1,0 +1,220 @@
+{
+ "name": "Find Person",
+ "words": "exiva",
+ "group": "support",
+ "level": 8,
+ "magicLevel": 0,
+ "mana": 20,
+ "soul": 0,
+ "premium": false,
+ "learn": true,
+ "exhaust": 1,
+ "vocations": [
+  "Sorcerer",
+  "Druid",
+  "Paladin",
+  "Knight"
+ ],
+ "parameter": "name",
+ "text": "Tells you in which direction a player is and about how far away. Up to 100 tiles away, it also tells if they are higher or lower than you. The player must be online.",
+ "aim": "around",
+ "effect": {},
+ "teachers": [
+  {
+   "npc": "Asrak",
+   "town": "Venore",
+   "price": 80,
+   "vocations": [
+    "Paladin",
+    "Knight"
+   ]
+  },
+  {
+   "npc": "Chatterbone",
+   "town": "Venore",
+   "price": 80,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Dario",
+   "town": "Ankrahmun",
+   "price": 80,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Duria",
+   "town": "Kazordoon",
+   "price": 80,
+   "vocations": [
+    "Knight"
+   ]
+  },
+  {
+   "npc": "Elane",
+   "town": "Thais",
+   "price": 80,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Etzel",
+   "town": "Kazordoon",
+   "price": 80,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Faluae",
+   "town": "Ab'Dendriel",
+   "price": 80,
+   "vocations": [
+    "Druid",
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Gregor",
+   "town": "Thais",
+   "price": 80,
+   "vocations": [
+    "Knight"
+   ]
+  },
+  {
+   "npc": "Helor",
+   "town": "Port Hope",
+   "price": 80,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Lea",
+   "town": "Carlin",
+   "price": 80,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Legola",
+   "town": "Carlin",
+   "price": 80,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Marvik",
+   "town": "Thais",
+   "price": 80,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Muriel",
+   "town": "Thais",
+   "price": 80,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Myra",
+   "town": "Port Hope",
+   "price": 80,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Ormuhn",
+   "town": "Ankrahmun",
+   "price": 80,
+   "vocations": [
+    "Knight"
+   ]
+  },
+  {
+   "npc": "Padreia",
+   "town": "Carlin",
+   "price": 80,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Rahkem",
+   "town": "Ankrahmun",
+   "price": 80,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Razan",
+   "town": "Darashia",
+   "price": 80,
+   "vocations": [
+    "Paladin",
+    "Knight"
+   ]
+  },
+  {
+   "npc": "Shalmar",
+   "town": "Darashia",
+   "price": 80,
+   "vocations": [
+    "Sorcerer",
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Smiley",
+   "town": "Venore",
+   "price": 80,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Tothdral",
+   "town": "Ankrahmun",
+   "price": 80,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Trisha",
+   "town": "Carlin",
+   "price": 80,
+   "vocations": [
+    "Knight"
+   ]
+  },
+  {
+   "npc": "Uso",
+   "town": "Port Hope",
+   "price": 80,
+   "vocations": [
+    "Knight"
+   ]
+  },
+  {
+   "npc": "Ustan",
+   "town": "Port Hope",
+   "price": 80,
+   "vocations": [
+    "Druid"
+   ]
+  }
+ ]
+}

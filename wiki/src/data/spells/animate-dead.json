@@ -1,0 +1,50 @@
+{
+ "name": "Animate Dead",
+ "words": "adana mort",
+ "group": "runes",
+ "level": 27,
+ "magicLevel": 0,
+ "mana": 600,
+ "soul": 4,
+ "premium": false,
+ "learn": true,
+ "exhaust": 1,
+ "vocations": [
+  "Sorcerer"
+ ],
+ "text": "Turns a dead body on the ground into a skeleton that fights for you.",
+ "rune": {
+  "id": 2316,
+  "name": "Animate Dead Rune",
+  "charges": 1,
+  "magicLevel": 4,
+  "mana": 0,
+  "exhaust": 1,
+  "onCreature": false,
+  "vocations": [],
+  "effect": {},
+  "weight": 1.2,
+  "blankPrice": 10,
+  "drops": [],
+  "sellers": [
+   {
+    "npc": "Alexander",
+    "town": "Edron",
+    "price": 375
+   }
+  ],
+  "buyers": [],
+  "quests": []
+ },
+ "teachers": [
+  {
+   "npc": "Ursula",
+   "town": "Edron",
+   "price": 1200,
+   "vocations": [
+    "Sorcerer",
+    "Druid"
+   ]
+  }
+ ]
+}

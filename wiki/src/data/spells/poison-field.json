@@ -1,0 +1,195 @@
+{
+ "name": "Poison Field",
+ "words": "adevo grav pox",
+ "group": "runes",
+ "level": 14,
+ "magicLevel": 0,
+ "mana": 200,
+ "soul": 1,
+ "premium": false,
+ "learn": true,
+ "exhaust": 1,
+ "vocations": [
+  "Sorcerer",
+  "Druid"
+ ],
+ "rune": {
+  "id": 2285,
+  "name": "Poison Field Rune",
+  "charges": 3,
+  "magicLevel": 0,
+  "mana": 0,
+  "exhaust": 2.0,
+  "onCreature": false,
+  "vocations": [],
+  "effect": {
+   "field": [
+    {
+     "seconds": 250,
+     "element": "poison",
+     "damage": 0,
+     "after": 100
+    }
+   ]
+  },
+  "weight": 1.2,
+  "blankPrice": 10,
+  "drops": [],
+  "sellers": [
+   {
+    "npc": "Asima",
+    "town": "Darashia",
+    "price": 65
+   },
+   {
+    "npc": "Fenech",
+    "town": "Ankrahmun",
+    "price": 65
+   },
+   {
+    "npc": "Frans",
+    "town": "Venore",
+    "price": 65
+   },
+   {
+    "npc": "Rachel",
+    "town": "Carlin",
+    "price": 65
+   },
+   {
+    "npc": "Shiriel",
+    "town": "Ab'Dendriel",
+    "price": 65
+   },
+   {
+    "npc": "Sigurd",
+    "town": "Kazordoon",
+    "price": 65
+   },
+   {
+    "npc": "Tandros",
+    "town": "Port Hope",
+    "price": 65
+   },
+   {
+    "npc": "Topsy",
+    "town": "Thais",
+    "price": 65
+   },
+   {
+    "npc": "Xodet",
+    "town": "Thais",
+    "price": 65
+   }
+  ],
+  "buyers": [],
+  "quests": []
+ },
+ "teachers": [
+  {
+   "npc": "Chatterbone",
+   "town": "Venore",
+   "price": 300,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Etzel",
+   "town": "Kazordoon",
+   "price": 300,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Lea",
+   "town": "Carlin",
+   "price": 300,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Marvik",
+   "town": "Thais",
+   "price": 300,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Muriel",
+   "town": "Thais",
+   "price": 300,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Myra",
+   "town": "Port Hope",
+   "price": 300,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Padreia",
+   "town": "Carlin",
+   "price": 300,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Rahkem",
+   "town": "Ankrahmun",
+   "price": 300,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Shalmar",
+   "town": "Darashia",
+   "price": 300,
+   "vocations": [
+    "Sorcerer",
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Shanar",
+   "town": "Ab'Dendriel",
+   "price": 300,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Smiley",
+   "town": "Venore",
+   "price": 300,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Tothdral",
+   "town": "Ankrahmun",
+   "price": 300,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Ustan",
+   "town": "Port Hope",
+   "price": 300,
+   "vocations": [
+    "Druid"
+   ]
+  }
+ ]
+}

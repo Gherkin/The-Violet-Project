@@ -49,15 +49,16 @@ The build on GitHub stops if a link is broken.
 ## Generated data
 
 `src/data/monsters/*.json` is written by `generate/monsters.py`, and
-`src/data/items` (armors, weapons, shields, rings and amulets) by `generate/items.py`. Do not edit them.
-After a change to monsters, items, NPC shops, raids or quest chests, run:
+`src/data/items` (armors, weapons, shields, rings and amulets) by `generate/items.py`, and
+`src/data/spells` (spells, and the runes that they make) by `generate/spells.py`. Do not edit them.
+After a change to monsters, items, spells, NPC shops, raids or quest chests, run:
 
 ```sh
 npm run generate
 ```
 
 and commit the result. It needs Python 3, and `spawns.xml` and `map.otbm` in
-`gameserver/data/world`, from `gameserver/data/world.7z`. Both scripts take `--check`,
+`gameserver/data/world`, from `gameserver/data/world.7z`. The scripts take `--check`,
 which tells whether the files are up to date.
 
 The server has no names for most quests. A name in `QUEST_NAMES` in
@@ -66,7 +67,7 @@ The server has no names for most quests. A name in `QUEST_NAMES` in
 ## Pictures
 
 `public/img` holds a walking animation for each monster and an icon for each
-dropped item and each item with a page. They are made from the files of a Tibia 8.00 client, which are not
+dropped item, each rune and each item with a page. They are made from the files of a Tibia 8.00 client, which are not
 in this repository. After adding a monster, a drop or a new look, run
 `npm run generate` first, and then (needs Pillow):
 
@@ -76,6 +77,12 @@ python3 generate/sprites.py /path/to/tibia-8.00
 
 The build stops if a picture is missing. The artwork is copyright CipSoft GmbH and
 is not covered by the license of this repository.
+
+## Spells
+
+The texts about what a spell does are in `TEXTS` in `generate/spells.py`, for spells where the numbers in the
+script do not say enough. The levels are for `spellRequirementSystem = "level"`. The damage formula is in
+`src/lib/spells.ts`, and must be the same as `Player:computeDamage` in `functions.lua`.
 
 ## Rates
 

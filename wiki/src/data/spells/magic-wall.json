@@ -1,0 +1,55 @@
+{
+ "name": "Magic Wall",
+ "words": "adevo grav tera",
+ "group": "runes",
+ "level": 32,
+ "magicLevel": 0,
+ "mana": 750,
+ "soul": 5,
+ "premium": true,
+ "learn": true,
+ "exhaust": 1,
+ "vocations": [
+  "Sorcerer"
+ ],
+ "text": "Makes a wall that nobody can walk through.",
+ "rune": {
+  "id": 2293,
+  "name": "Magic Wall Rune",
+  "charges": 3,
+  "magicLevel": 9,
+  "mana": 0,
+  "exhaust": 2.0,
+  "onCreature": false,
+  "vocations": [],
+  "effect": {
+   "field": [
+    {
+     "seconds": 20
+    }
+   ]
+  },
+  "weight": 1.2,
+  "blankPrice": 10,
+  "drops": [],
+  "sellers": [
+   {
+    "npc": "Alexander",
+    "town": "Edron",
+    "price": 350
+   }
+  ],
+  "buyers": [],
+  "quests": []
+ },
+ "teachers": [
+  {
+   "npc": "Gundralph",
+   "town": "Edron",
+   "price": 2100,
+   "vocations": [
+    "Sorcerer"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,237 @@
+{
+ "name": "Destroy Field",
+ "words": "adito grav",
+ "group": "runes",
+ "level": 17,
+ "magicLevel": 0,
+ "mana": 120,
+ "soul": 2,
+ "premium": false,
+ "learn": true,
+ "exhaust": 1,
+ "vocations": [
+  "Sorcerer",
+  "Druid",
+  "Paladin"
+ ],
+ "text": "Removes a fire, poison or energy field.",
+ "rune": {
+  "id": 2261,
+  "name": "Destroy Field Rune",
+  "charges": 3,
+  "magicLevel": 3,
+  "mana": 0,
+  "exhaust": 2.0,
+  "onCreature": false,
+  "vocations": [],
+  "effect": {},
+  "weight": 1.2,
+  "blankPrice": 10,
+  "drops": [],
+  "sellers": [
+   {
+    "npc": "Asima",
+    "town": "Darashia",
+    "price": 45
+   },
+   {
+    "npc": "Fenech",
+    "town": "Ankrahmun",
+    "price": 45
+   },
+   {
+    "npc": "Frans",
+    "town": "Venore",
+    "price": 45
+   },
+   {
+    "npc": "Rachel",
+    "town": "Carlin",
+    "price": 45
+   },
+   {
+    "npc": "Shiriel",
+    "town": "Ab'Dendriel",
+    "price": 45
+   },
+   {
+    "npc": "Sigurd",
+    "town": "Kazordoon",
+    "price": 45
+   },
+   {
+    "npc": "Tandros",
+    "town": "Port Hope",
+    "price": 45
+   },
+   {
+    "npc": "Topsy",
+    "town": "Thais",
+    "price": 45
+   },
+   {
+    "npc": "Xodet",
+    "town": "Thais",
+    "price": 45
+   }
+  ],
+  "buyers": [],
+  "quests": []
+ },
+ "teachers": [
+  {
+   "npc": "Asrak",
+   "town": "Venore",
+   "price": 700,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Chatterbone",
+   "town": "Venore",
+   "price": 700,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Dario",
+   "town": "Ankrahmun",
+   "price": 700,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Elane",
+   "town": "Thais",
+   "price": 700,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Eroth",
+   "town": "Ab'Dendriel",
+   "price": 700,
+   "vocations": [
+    "Druid",
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Etzel",
+   "town": "Kazordoon",
+   "price": 700,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Helor",
+   "town": "Port Hope",
+   "price": 700,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Lea",
+   "town": "Carlin",
+   "price": 700,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Legola",
+   "town": "Carlin",
+   "price": 700,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Marvik",
+   "town": "Thais",
+   "price": 700,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Muriel",
+   "town": "Thais",
+   "price": 700,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Myra",
+   "town": "Port Hope",
+   "price": 700,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Padreia",
+   "town": "Carlin",
+   "price": 700,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Rahkem",
+   "town": "Ankrahmun",
+   "price": 700,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Razan",
+   "town": "Darashia",
+   "price": 700,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Shalmar",
+   "town": "Darashia",
+   "price": 700,
+   "vocations": [
+    "Sorcerer",
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Smiley",
+   "town": "Venore",
+   "price": 700,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Tothdral",
+   "town": "Ankrahmun",
+   "price": 700,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Ustan",
+   "town": "Port Hope",
+   "price": 700,
+   "vocations": [
+    "Druid"
+   ]
+  }
+ ]
+}

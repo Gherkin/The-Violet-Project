@@ -1,0 +1,80 @@
+{
+ "name": "Poisoned Arrow",
+ "words": "exevo con pox",
+ "group": "conjuring",
+ "level": 16,
+ "magicLevel": 0,
+ "mana": 130,
+ "soul": 2,
+ "premium": false,
+ "learn": true,
+ "exhaust": 1,
+ "vocations": [
+  "Paladin"
+ ],
+ "makes": {
+  "id": 2545,
+  "amount": 5,
+  "name": "poison arrow"
+ },
+ "aim": "around",
+ "effect": {},
+ "teachers": [
+  {
+   "npc": "Asrak",
+   "town": "Venore",
+   "price": 700,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Dario",
+   "town": "Ankrahmun",
+   "price": 700,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Elane",
+   "town": "Thais",
+   "price": 700,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Helor",
+   "town": "Port Hope",
+   "price": 700,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Irea",
+   "town": "Ab'Dendriel",
+   "price": 700,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Legola",
+   "town": "Carlin",
+   "price": 700,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Razan",
+   "town": "Darashia",
+   "price": 700,
+   "vocations": [
+    "Paladin"
+   ]
+  }
+ ]
+}

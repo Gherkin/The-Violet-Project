@@ -1,0 +1,54 @@
+{
+ "name": "Desintegrate",
+ "words": "adito tera",
+ "group": "runes",
+ "level": 21,
+ "magicLevel": 0,
+ "mana": 200,
+ "soul": 3,
+ "premium": false,
+ "learn": true,
+ "exhaust": 1,
+ "vocations": [
+  "Sorcerer",
+  "Druid",
+  "Paladin"
+ ],
+ "text": "Removes the items on a tile next to you that can be moved, but not the bodies of dead players.",
+ "rune": {
+  "id": 2310,
+  "name": "Desintegrate Rune",
+  "charges": 3,
+  "magicLevel": 4,
+  "mana": 0,
+  "exhaust": 0,
+  "onCreature": false,
+  "range": 1,
+  "vocations": [],
+  "effect": {},
+  "weight": 1.2,
+  "blankPrice": 10,
+  "drops": [],
+  "sellers": [
+   {
+    "npc": "Alexander",
+    "town": "Edron",
+    "price": 80
+   }
+  ],
+  "buyers": [],
+  "quests": []
+ },
+ "teachers": [
+  {
+   "npc": "Ursula",
+   "town": "Edron",
+   "price": 900,
+   "vocations": [
+    "Sorcerer",
+    "Druid",
+    "Paladin"
+   ]
+  }
+ ]
+}

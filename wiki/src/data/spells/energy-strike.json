@@ -1,0 +1,36 @@
+{
+ "name": "Energy Strike",
+ "words": "exori vis",
+ "group": "attack",
+ "level": 12,
+ "magicLevel": 0,
+ "mana": 20,
+ "soul": 0,
+ "premium": true,
+ "learn": true,
+ "exhaust": 1.0,
+ "vocations": [
+  "Sorcerer",
+  "Druid"
+ ],
+ "aim": "front",
+ "effect": {
+  "power": {
+   "kind": "damage",
+   "min": 35,
+   "max": 55,
+   "element": "energy"
+  }
+ },
+ "teachers": [
+  {
+   "npc": "Puffels",
+   "town": "Edron",
+   "price": 800,
+   "vocations": [
+    "Sorcerer",
+    "Druid"
+   ]
+  }
+ ]
+}

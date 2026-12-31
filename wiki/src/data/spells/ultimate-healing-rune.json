@@ -1,0 +1,148 @@
+{
+ "name": "Ultimate Healing Rune",
+ "words": "adura vita",
+ "group": "runes",
+ "level": 24,
+ "magicLevel": 0,
+ "mana": 400,
+ "soul": 4,
+ "premium": false,
+ "learn": true,
+ "exhaust": 1,
+ "vocations": [
+  "Druid"
+ ],
+ "rune": {
+  "id": 2273,
+  "name": "Ultimate Healing Rune",
+  "charges": 1,
+  "magicLevel": 4,
+  "mana": 0,
+  "exhaust": 0,
+  "onCreature": true,
+  "vocations": [],
+  "effect": {
+   "power": {
+    "kind": "heal",
+    "min": 250,
+    "max": 250,
+    "atLeast": 100
+   },
+   "cures": "paralysis"
+  },
+  "weight": 1.2,
+  "blankPrice": 10,
+  "drops": [],
+  "sellers": [
+   {
+    "npc": "Asima",
+    "town": "Darashia",
+    "price": 175
+   },
+   {
+    "npc": "Fenech",
+    "town": "Ankrahmun",
+    "price": 175
+   },
+   {
+    "npc": "Frans",
+    "town": "Venore",
+    "price": 175
+   },
+   {
+    "npc": "Rachel",
+    "town": "Carlin",
+    "price": 175
+   },
+   {
+    "npc": "Shiriel",
+    "town": "Ab'Dendriel",
+    "price": 175
+   },
+   {
+    "npc": "Sigurd",
+    "town": "Kazordoon",
+    "price": 175
+   },
+   {
+    "npc": "Tandros",
+    "town": "Port Hope",
+    "price": 175
+   },
+   {
+    "npc": "Topsy",
+    "town": "Thais",
+    "price": 175
+   },
+   {
+    "npc": "Xodet",
+    "town": "Thais",
+    "price": 175
+   }
+  ],
+  "buyers": [],
+  "quests": [
+   {
+    "text": "Use the box 81 tiles west and 213 tiles north of Edron, 8 floors underground (33136, 31601, 15)."
+   }
+  ]
+ },
+ "teachers": [
+  {
+   "npc": "Maealil",
+   "town": "Ab'Dendriel",
+   "price": 1500,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Marvik",
+   "town": "Thais",
+   "price": 1500,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Padreia",
+   "town": "Carlin",
+   "price": 1500,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Rahkem",
+   "town": "Ankrahmun",
+   "price": 1500,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Shalmar",
+   "town": "Darashia",
+   "price": 1500,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Smiley",
+   "town": "Venore",
+   "price": 1500,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Ustan",
+   "town": "Port Hope",
+   "price": 1500,
+   "vocations": [
+    "Druid"
+   ]
+  }
+ ]
+}

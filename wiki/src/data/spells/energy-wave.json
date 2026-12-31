@@ -1,0 +1,109 @@
+{
+ "name": "Energy Wave",
+ "words": "exevo mort hur",
+ "group": "attack",
+ "level": 38,
+ "magicLevel": 0,
+ "mana": 250,
+ "soul": 0,
+ "premium": true,
+ "learn": true,
+ "exhaust": 2.0,
+ "vocations": [
+  "Sorcerer"
+ ],
+ "aim": "front",
+ "effect": {
+  "power": {
+   "kind": "damage",
+   "min": 100,
+   "max": 200,
+   "element": "energy"
+  },
+  "area": [
+   [
+    1,
+    1,
+    1
+   ],
+   [
+    1,
+    1,
+    1
+   ],
+   [
+    1,
+    1,
+    1
+   ],
+   [
+    0,
+    1,
+    0
+   ],
+   [
+    0,
+    3,
+    0
+   ]
+  ]
+ },
+ "teachers": [
+  {
+   "npc": "Chatterbone",
+   "town": "Venore",
+   "price": 2500,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Etzel",
+   "town": "Kazordoon",
+   "price": 2500,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Lea",
+   "town": "Carlin",
+   "price": 2500,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Muriel",
+   "town": "Thais",
+   "price": 2500,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Myra",
+   "town": "Port Hope",
+   "price": 2500,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Shalmar",
+   "town": "Darashia",
+   "price": 2500,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Tothdral",
+   "town": "Ankrahmun",
+   "price": 2500,
+   "vocations": [
+    "Sorcerer"
+   ]
+  }
+ ]
+}

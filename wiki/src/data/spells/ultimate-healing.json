@@ -1,0 +1,183 @@
+{
+ "name": "Ultimate Healing",
+ "words": "exura vita",
+ "group": "healing",
+ "level": 20,
+ "magicLevel": 0,
+ "mana": 160,
+ "soul": 0,
+ "premium": false,
+ "learn": true,
+ "exhaust": 1,
+ "vocations": [
+  "Sorcerer",
+  "Druid",
+  "Paladin"
+ ],
+ "aim": "self",
+ "effect": {
+  "power": {
+   "kind": "heal",
+   "min": 200,
+   "max": 300,
+   "atLeast": 100
+  },
+  "cures": "paralysis"
+ },
+ "teachers": [
+  {
+   "npc": "Asrak",
+   "town": "Venore",
+   "price": 1000,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Chatterbone",
+   "town": "Venore",
+   "price": 1000,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Dario",
+   "town": "Ankrahmun",
+   "price": 1000,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Elane",
+   "town": "Thais",
+   "price": 1000,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Etzel",
+   "town": "Kazordoon",
+   "price": 1000,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Helor",
+   "town": "Port Hope",
+   "price": 1000,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Lea",
+   "town": "Carlin",
+   "price": 1000,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Legola",
+   "town": "Carlin",
+   "price": 1000,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Maealil",
+   "town": "Ab'Dendriel",
+   "price": 1000,
+   "vocations": [
+    "Druid",
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Marvik",
+   "town": "Thais",
+   "price": 1000,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Muriel",
+   "town": "Thais",
+   "price": 1000,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Myra",
+   "town": "Port Hope",
+   "price": 1000,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Padreia",
+   "town": "Carlin",
+   "price": 1000,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Rahkem",
+   "town": "Ankrahmun",
+   "price": 1000,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Razan",
+   "town": "Darashia",
+   "price": 1000,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Shalmar",
+   "town": "Darashia",
+   "price": 1000,
+   "vocations": [
+    "Sorcerer",
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Smiley",
+   "town": "Venore",
+   "price": 1000,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Tothdral",
+   "town": "Ankrahmun",
+   "price": 1000,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Ustan",
+   "town": "Port Hope",
+   "price": 1000,
+   "vocations": [
+    "Druid"
+   ]
+  }
+ ]
+}

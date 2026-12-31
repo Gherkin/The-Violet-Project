@@ -104,3 +104,30 @@ table:has(img.sprite) td {
 .kinds p {
 	margin: 0;
 }
+
+.calculator {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.5rem 1.5rem;
+}
+.calculator > * {
+	margin: 0;
+}
+.calculator input {
+	width: 5rem;
+}
+.calculator output {
+	font-size: var(--sl-text-xl);
+	font-weight: 600;
+}
+
+svg.area rect {
+	fill: var(--sl-color-gray-6);
+}
+svg.area rect.hit {
+	fill: var(--sl-color-accent);
+}
+svg.area circle {
+	fill: var(--sl-color-white);
+}

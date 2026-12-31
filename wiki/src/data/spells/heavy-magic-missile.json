@@ -1,0 +1,244 @@
+{
+ "name": "Heavy Magic Missile",
+ "words": "adori gran",
+ "group": "runes",
+ "level": 25,
+ "magicLevel": 0,
+ "mana": 280,
+ "soul": 4,
+ "premium": false,
+ "learn": true,
+ "exhaust": 1,
+ "vocations": [
+  "Sorcerer",
+  "Druid",
+  "Paladin"
+ ],
+ "rune": {
+  "id": 2311,
+  "name": "Heavy Magic Missile Rune",
+  "charges": 5,
+  "magicLevel": 3,
+  "mana": 0,
+  "exhaust": 2.0,
+  "onCreature": true,
+  "vocations": [],
+  "effect": {
+   "power": {
+    "kind": "damage",
+    "min": 20,
+    "max": 40,
+    "element": "energy",
+    "atLeast": 100
+   }
+  },
+  "weight": 1.2,
+  "blankPrice": 10,
+  "drops": [],
+  "sellers": [
+   {
+    "npc": "Asima",
+    "town": "Darashia",
+    "price": 125
+   },
+   {
+    "npc": "Fenech",
+    "town": "Ankrahmun",
+    "price": 125
+   },
+   {
+    "npc": "Frans",
+    "town": "Venore",
+    "price": 125
+   },
+   {
+    "npc": "Rachel",
+    "town": "Carlin",
+    "price": 125
+   },
+   {
+    "npc": "Shiriel",
+    "town": "Ab'Dendriel",
+    "price": 125
+   },
+   {
+    "npc": "Sigurd",
+    "town": "Kazordoon",
+    "price": 125
+   },
+   {
+    "npc": "Tandros",
+    "town": "Port Hope",
+    "price": 125
+   },
+   {
+    "npc": "Topsy",
+    "town": "Thais",
+    "price": 125
+   },
+   {
+    "npc": "Xodet",
+    "town": "Thais",
+    "price": 125
+   }
+  ],
+  "buyers": [],
+  "quests": []
+ },
+ "teachers": [
+  {
+   "npc": "Asrak",
+   "town": "Venore",
+   "price": 1500,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Chatterbone",
+   "town": "Venore",
+   "price": 1500,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Dario",
+   "town": "Ankrahmun",
+   "price": 1500,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Elane",
+   "town": "Thais",
+   "price": 1500,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Elathriel",
+   "town": "Ab'Dendriel",
+   "price": 1500,
+   "vocations": [
+    "Druid",
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Etzel",
+   "town": "Kazordoon",
+   "price": 1500,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Helor",
+   "town": "Port Hope",
+   "price": 1500,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Lea",
+   "town": "Carlin",
+   "price": 1500,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Legola",
+   "town": "Carlin",
+   "price": 1500,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Marvik",
+   "town": "Thais",
+   "price": 1500,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Muriel",
+   "town": "Thais",
+   "price": 1500,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Myra",
+   "town": "Port Hope",
+   "price": 1500,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Padreia",
+   "town": "Carlin",
+   "price": 1500,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Rahkem",
+   "town": "Ankrahmun",
+   "price": 1500,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Razan",
+   "town": "Darashia",
+   "price": 1500,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Shalmar",
+   "town": "Darashia",
+   "price": 1500,
+   "vocations": [
+    "Sorcerer",
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Smiley",
+   "town": "Venore",
+   "price": 1500,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Tothdral",
+   "town": "Ankrahmun",
+   "price": 1500,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Ustan",
+   "town": "Port Hope",
+   "price": 1500,
+   "vocations": [
+    "Druid"
+   ]
+  }
+ ]
+}

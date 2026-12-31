@@ -1,4 +1,5 @@
 // Sorts and filters table.sortable. The first cell of a row is a picture, the second is the name.
+// The filter also looks in data-search of the row.
 const table = document.querySelector<HTMLTableElement>('table.sortable')!;
 const body = table.tBodies[0]!;
 const heads = [...table.querySelectorAll('th')];
@@ -26,5 +27,5 @@ heads.forEach((head, i) => {
 
 document.querySelector<HTMLInputElement>('#filter')!.addEventListener('input', (event) => {
 	const text = (event.target as HTMLInputElement).value.trim().toLowerCase();
-	for (const row of body.rows) row.hidden = !value(row, 0).toLowerCase().includes(text);
+	for (const row of body.rows) row.hidden = !`${value(row, 0)} ${row.dataset.search ?? ''}`.toLowerCase().includes(text);
 });

@@ -1,0 +1,34 @@
+{
+ "name": "Ultimate Light",
+ "words": "utevo vis lux",
+ "group": "support",
+ "level": 26,
+ "magicLevel": 0,
+ "mana": 140,
+ "soul": 0,
+ "premium": true,
+ "learn": true,
+ "exhaust": 1,
+ "vocations": [
+  "Sorcerer",
+  "Druid"
+ ],
+ "aim": "self",
+ "effect": {
+  "light": {
+   "level": 9,
+   "seconds": 1990
+  }
+ },
+ "teachers": [
+  {
+   "npc": "Gundralph",
+   "town": "Edron",
+   "price": 1600,
+   "vocations": [
+    "Sorcerer",
+    "Druid"
+   ]
+  }
+ ]
+}

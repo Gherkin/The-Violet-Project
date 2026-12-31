@@ -10,7 +10,7 @@ on:
       - gameserver/data/npc/**
       - gameserver/data/raids/**
       - gameserver/data/scripts/actions/map/quests.lua
-      - gameserver/data/scripts/spells/conjuring/**
+      - gameserver/data/scripts/spells/**
       - gameserver/data/scripts/weapons/**
       - gameserver/data/scripts/movements/map/ankrahmun/helmet_of_the_ancients_final.lua
       - gameserver/data/world.7z
@@ -45,6 +45,7 @@ jobs:
           7z x ../gameserver/data/world.7z -o../gameserver/data world/spawns.xml world/map.otbm
           python3 generate/monsters.py --check
           python3 generate/items.py --check
+          python3 generate/spells.py --check
 
       - run: npm ci
 

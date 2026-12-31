@@ -1,0 +1,126 @@
+{
+ "name": "Food",
+ "words": "exevo pan",
+ "group": "conjuring",
+ "level": 14,
+ "magicLevel": 0,
+ "mana": 120,
+ "soul": 0,
+ "premium": false,
+ "learn": true,
+ "exhaust": 1,
+ "vocations": [
+  "Druid",
+  "Paladin"
+ ],
+ "text": "Makes 1 or 2 random foods: meat, ham, grapes, an apple, bread, a roll or cheese.",
+ "aim": "around",
+ "effect": {},
+ "teachers": [
+  {
+   "npc": "Asrak",
+   "town": "Venore",
+   "price": 300,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Dario",
+   "town": "Ankrahmun",
+   "price": 300,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Elane",
+   "town": "Thais",
+   "price": 300,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Faluae",
+   "town": "Ab'Dendriel",
+   "price": 300,
+   "vocations": [
+    "Druid",
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Helor",
+   "town": "Port Hope",
+   "price": 300,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Legola",
+   "town": "Carlin",
+   "price": 300,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Marvik",
+   "town": "Thais",
+   "price": 300,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Padreia",
+   "town": "Carlin",
+   "price": 300,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Rahkem",
+   "town": "Ankrahmun",
+   "price": 300,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Razan",
+   "town": "Darashia",
+   "price": 300,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Shalmar",
+   "town": "Darashia",
+   "price": 300,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Smiley",
+   "town": "Venore",
+   "price": 300,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Ustan",
+   "town": "Port Hope",
+   "price": 300,
+   "vocations": [
+    "Druid"
+   ]
+  }
+ ]
+}

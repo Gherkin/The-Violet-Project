@@ -1,0 +1,51 @@
+{
+ "name": "Paralyze",
+ "words": "adana ani",
+ "group": "runes",
+ "level": 54,
+ "magicLevel": 0,
+ "mana": 900,
+ "soul": 3,
+ "premium": true,
+ "learn": true,
+ "exhaust": 1,
+ "vocations": [
+  "Druid"
+ ],
+ "text": "Stops a creature for 10 seconds. Using the rune costs mana too, and only druids can use it.",
+ "rune": {
+  "id": 2278,
+  "name": "Paralyze Rune",
+  "charges": 1,
+  "magicLevel": 18,
+  "mana": 900,
+  "exhaust": 0,
+  "onCreature": true,
+  "vocations": [
+   "Druid"
+  ],
+  "effect": {},
+  "weight": 1.2,
+  "blankPrice": 10,
+  "drops": [],
+  "sellers": [
+   {
+    "npc": "Alexander",
+    "town": "Edron",
+    "price": 700
+   }
+  ],
+  "buyers": [],
+  "quests": []
+ },
+ "teachers": [
+  {
+   "npc": "Zoltan",
+   "town": "Edron",
+   "price": 1900,
+   "vocations": [
+    "Druid"
+   ]
+  }
+ ]
+}

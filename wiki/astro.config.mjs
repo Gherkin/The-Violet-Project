@@ -33,6 +33,8 @@ export default defineConfig({
 						{ label: 'Distance weapons', link: '/distance-weapons/' },
 					],
 				},
+				{ label: 'Spells', link: '/spells/' },
+				{ label: 'Runes', link: '/runes/' },
 				{ label: 'Rings', link: '/rings/' },
 				{ label: 'Amulets and necklaces', link: '/amulets/' },
 				{ label: 'Guides', items: [{ autogenerate: { directory: 'guides' } }] },

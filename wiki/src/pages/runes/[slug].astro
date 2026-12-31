@@ -1,0 +1,82 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import Monster from '../../components/Monster.astro';
+import ShopTable from '../../components/ShopTable.astro';
+import SpellEffect from '../../components/SpellEffect.astro';
+import { oz, range } from '../../lib/items';
+import { n, percent } from '../../lib/monsters';
+import { itemPicture } from '../../lib/pictures';
+import { allRunes, effectRows, powerName, spellUrl, vocations } from '../../lib/spells';
+
+export const getStaticPaths = () => allRunes.map((spell) => ({ params: { slug: spell.id }, props: { spell } }));
+
+const { spell } = Astro.props;
+const s = spell.data;
+const rune = s.rune!;
+const picture = itemPicture(rune.id);
+
+const stats = (
+	[
+		['Magic level', `${rune.magicLevel}`],
+		['Vocations', rune.vocations.length ? vocations(rune.vocations) : 'Everyone can use it'],
+		rune.mana > 0 && ['Mana', `${n(rune.mana)} each time you use it`],
+		['Charges', `${rune.charges}`],
+		['Wait after it', rune.exhaust ? `${rune.exhaust} second${rune.exhaust === 1 ? '' : 's'} until your next spell or rune` : 'None'],
+		rune.onCreature && ['Target', 'A creature or player'],
+		rune.range && ['Range', range(rune.range)],
+		...effectRows(rune.effect),
+		['Weight', oz(rune.weight)],
+	] as (false | 0 | undefined | [string, string])[]
+).filter((row) => !!row);
+
+const heading = (slug: string, text: string) => ({ depth: 2, slug, text });
+const headings = [
+	heading('stats', 'Stats'),
+	...(rune.effect.power ? [heading('calculator', `${powerName(rune.effect.power)} at your level`)] : []),
+	...(rune.effect.area ? [heading('area', 'Area')] : []),
+	heading('make', 'Make it'),
+	heading('buy', 'Buy from'),
+	...(rune.buyers.length ? [heading('sell', 'Sell to')] : []),
+	...(rune.drops.length ? [heading('drops', 'Dropped by')] : []),
+	...(rune.quests.length ? [heading('quests', 'Quests')] : []),
+];
+---
+<StarlightPage frontmatter={{ title: rune.name, description: `${rune.name}: ${stats.map(([name, value]) => `${name.toLowerCase()} ${value}`).join(', ')}.` }} headings={headings}>
+	<img class="sprite" src={picture.src} width={picture.width * 2} height={picture.height * 2} alt={rune.name} />
+	{s.text && <p>{s.text}</p>}
+
+	<h2 id="stats">Stats</h2>
+	<table class="stats">
+		<tbody>{stats.map(([name, value]) => <tr><th scope="row">{name}</th><td>{value}</td></tr>)}</tbody>
+	</table>
+
+	<SpellEffect effect={rune.effect} level={Math.max(s.level, 1)} magicLevel={Math.max(rune.magicLevel, 20)} rune />
+
+	<h2 id="make">Make it</h2>
+	<p>
+		The spell <a href={spellUrl(spell.id)}>{s.name}</a> (<em>{s.words}</em>) turns a blank rune into it.
+		It costs {n(s.mana)} mana and {s.soul} soul point{s.soul === 1 ? '' : 's'}, and needs level {s.level}. For: {vocations(s.vocations)}.
+	</p>
+
+	<h2 id="buy">Buy from</h2>
+	{rune.sellers.length > 0 ? <ShopTable offers={rune.sellers} /> : <p>No shop sells it.</p>}
+
+	{rune.buyers.length > 0 && (<>
+		<h2 id="sell">Sell to</h2>
+		<ShopTable offers={rune.buyers} />
+	</>)}
+
+	{rune.drops.length > 0 && (<>
+		<h2 id="drops">Dropped by</h2>
+		<table>
+			<thead><tr><th>Monster</th><th>Chance</th></tr></thead>
+			<tbody>{rune.drops.map((d) => <tr><td><Monster name={d.monster} /></td><td>{percent(d.chance)}</td></tr>)}</tbody>
+		</table>
+		<p class="small">Chances are for loot rate 1.</p>
+	</>)}
+
+	{rune.quests.length > 0 && (<>
+		<h2 id="quests">Quests</h2>
+		<ul>{rune.quests.map((q) => <li>{q.name && <><strong>{q.name}</strong>: </>}{q.text}</li>)}</ul>
+	</>)}
+</StarlightPage>

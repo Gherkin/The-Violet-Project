@@ -1,0 +1,80 @@
+{
+ "name": "Explosive Arrow",
+ "words": "exevo con flam",
+ "group": "conjuring",
+ "level": 25,
+ "magicLevel": 0,
+ "mana": 290,
+ "soul": 3,
+ "premium": true,
+ "learn": true,
+ "exhaust": 1,
+ "vocations": [
+  "Paladin"
+ ],
+ "makes": {
+  "id": 2546,
+  "amount": 3,
+  "name": "burst arrow"
+ },
+ "aim": "around",
+ "effect": {},
+ "teachers": [
+  {
+   "npc": "Asrak",
+   "town": "Venore",
+   "price": 1000,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Dario",
+   "town": "Ankrahmun",
+   "price": 1000,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Elane",
+   "town": "Thais",
+   "price": 1000,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Helor",
+   "town": "Port Hope",
+   "price": 1000,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Irea",
+   "town": "Ab'Dendriel",
+   "price": 1000,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Legola",
+   "town": "Carlin",
+   "price": 1000,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Razan",
+   "town": "Darashia",
+   "price": 1000,
+   "vocations": [
+    "Paladin"
+   ]
+  }
+ ]
+}

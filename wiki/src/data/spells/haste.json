@@ -1,0 +1,38 @@
+{
+ "name": "Haste",
+ "words": "utani hur",
+ "group": "support",
+ "level": 14,
+ "magicLevel": 0,
+ "mana": 60,
+ "soul": 0,
+ "premium": true,
+ "learn": true,
+ "exhaust": 1,
+ "vocations": [
+  "Sorcerer",
+  "Druid",
+  "Paladin",
+  "Knight"
+ ],
+ "aim": "self",
+ "effect": {
+  "haste": {
+   "percent": 30,
+   "seconds": 30
+  }
+ },
+ "teachers": [
+  {
+   "npc": "Puffels",
+   "town": "Edron",
+   "price": 600,
+   "vocations": [
+    "Sorcerer",
+    "Druid",
+    "Paladin",
+    "Knight"
+   ]
+  }
+ ]
+}

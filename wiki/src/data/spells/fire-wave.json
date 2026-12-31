@@ -1,0 +1,113 @@
+{
+ "name": "Fire Wave",
+ "words": "exevo flam hur",
+ "group": "attack",
+ "level": 18,
+ "magicLevel": 0,
+ "mana": 80,
+ "soul": 0,
+ "premium": false,
+ "learn": true,
+ "exhaust": 2.0,
+ "vocations": [
+  "Sorcerer"
+ ],
+ "aim": "front",
+ "effect": {
+  "power": {
+   "kind": "damage",
+   "min": 20,
+   "max": 40,
+   "element": "fire",
+   "atLeast": 100
+  },
+  "area": [
+   [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   [
+    0,
+    1,
+    1,
+    1,
+    0
+   ],
+   [
+    0,
+    1,
+    1,
+    1,
+    0
+   ],
+   [
+    0,
+    0,
+    3,
+    0,
+    0
+   ]
+  ]
+ },
+ "teachers": [
+  {
+   "npc": "Chatterbone",
+   "town": "Venore",
+   "price": 850,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Etzel",
+   "town": "Kazordoon",
+   "price": 850,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Lea",
+   "town": "Carlin",
+   "price": 850,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Muriel",
+   "town": "Thais",
+   "price": 850,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Myra",
+   "town": "Port Hope",
+   "price": 850,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Shalmar",
+   "town": "Darashia",
+   "price": 850,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Tothdral",
+   "town": "Ankrahmun",
+   "price": 850,
+   "vocations": [
+    "Sorcerer"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+---
+// The area and the damage calculator of a spell or rune.
+import { powerName, tiles, type Effect } from '../lib/spells';
+import { result } from '../lib/power';
+type Props = { effect: Effect; aim?: string; level: number; magicLevel: number; rune?: boolean };
+const { effect, aim, level, magicLevel, rune = false } = Astro.props as Props;
+const { power, area } = effect;
+
+// A spell that goes forward starts on the tile in front of you, so you are one row below its middle.
+const rows = area?.map((row) => [...row]);
+if (rows && aim === 'front' && rows.at(-1)!.includes(3)) rows.push(rows[0]!.map(() => 0));
+const middle = rows?.findIndex((row) => row.includes(3)) ?? 0;
+const dot = rows && { x: rows[middle]!.indexOf(3), y: middle + (aim === 'front' ? 1 : 0) };
+const size = 16;
+const explanation = rune
+	? `The dot is the tile that you use the rune on.${rows && rows.length !== rows[0]!.length ? ' It is always across the direction that you throw it in.' : ''}`
+	: aim === 'front' ? 'The dot is you, looking up.' : `The dot is you.${power && power.kind !== 'heal' ? ' Your own spell does not hurt you.' : ''}`;
+---
+{power && (<>
+	<h2 id="calculator">{powerName(power)} at your level</h2>
+	<p class="calculator" data-power={JSON.stringify(power)}>
+		<label>Level <input name="level" type="number" min="1" max="999" value={level} /></label>
+		<label>Magic level <input name="magic" type="number" min="0" max="200" value={magicLevel} /></label>
+		<output>{result(power, level, magicLevel)}</output>
+	</p>
+	{power.kind === 'damage' && <p class="small">This is before the protection of the target. Other players take half.</p>}
+</>)}
+
+{rows && dot && (<>
+	<h2 id="area">Area</h2>
+	<svg class="area" width={rows[0]!.length * size} height={rows.length * size} role="img" aria-label={`${tiles(area!)} tiles`}>
+		{rows.flatMap((row, y) => row.map((hit, x) => (
+			<rect class:list={{ hit }} x={x * size + 0.5} y={y * size + 0.5} width={size - 1} height={size - 1} />
+		)))}
+		<circle cx={(dot.x + 0.5) * size} cy={(dot.y + 0.5) * size} r={size / 4} />
+	</svg>
+	<p class="small">{tiles(area!)} tiles. {explanation}</p>
+</>)}
+
+<script>
+	import { result } from '../lib/power';
+	for (const box of document.querySelectorAll<HTMLElement>('.calculator')) {
+		const power = JSON.parse(box.dataset.power!);
+		const [level, magic] = box.querySelectorAll('input');
+		box.addEventListener('input', () => {
+			box.querySelector('output')!.value = result(power, Math.max(1, level!.valueAsNumber || 1), Math.max(0, magic!.valueAsNumber || 0));
+		});
+	}
+</script>

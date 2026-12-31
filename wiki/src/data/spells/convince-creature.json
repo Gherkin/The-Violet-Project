@@ -1,0 +1,137 @@
+{
+ "name": "Convince Creature",
+ "words": "adeta sio",
+ "group": "runes",
+ "level": 16,
+ "magicLevel": 0,
+ "mana": 200,
+ "soul": 3,
+ "premium": false,
+ "learn": true,
+ "exhaust": 1,
+ "vocations": [
+  "Druid"
+ ],
+ "text": "Makes a monster fight for you. It also costs you mana, how much depends on the monster. You cannot have 2 or more summons already, and it does not work on every monster.",
+ "rune": {
+  "id": 2290,
+  "name": "Convince Creature Rune",
+  "charges": 1,
+  "magicLevel": 5,
+  "mana": 0,
+  "exhaust": 2.0,
+  "onCreature": true,
+  "vocations": [],
+  "effect": {},
+  "weight": 1.2,
+  "blankPrice": 10,
+  "drops": [],
+  "sellers": [
+   {
+    "npc": "Asima",
+    "town": "Darashia",
+    "price": 80
+   },
+   {
+    "npc": "Fenech",
+    "town": "Ankrahmun",
+    "price": 80
+   },
+   {
+    "npc": "Frans",
+    "town": "Venore",
+    "price": 80
+   },
+   {
+    "npc": "Rachel",
+    "town": "Carlin",
+    "price": 80
+   },
+   {
+    "npc": "Shiriel",
+    "town": "Ab'Dendriel",
+    "price": 80
+   },
+   {
+    "npc": "Sigurd",
+    "town": "Kazordoon",
+    "price": 80
+   },
+   {
+    "npc": "Tandros",
+    "town": "Port Hope",
+    "price": 80
+   },
+   {
+    "npc": "Topsy",
+    "town": "Thais",
+    "price": 80
+   },
+   {
+    "npc": "Xodet",
+    "town": "Thais",
+    "price": 80
+   }
+  ],
+  "buyers": [],
+  "quests": []
+ },
+ "teachers": [
+  {
+   "npc": "Eroth",
+   "town": "Ab'Dendriel",
+   "price": 800,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Marvik",
+   "town": "Thais",
+   "price": 800,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Padreia",
+   "town": "Carlin",
+   "price": 800,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Rahkem",
+   "town": "Ankrahmun",
+   "price": 800,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Shalmar",
+   "town": "Darashia",
+   "price": 800,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Smiley",
+   "town": "Venore",
+   "price": 800,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Ustan",
+   "town": "Port Hope",
+   "price": 800,
+   "vocations": [
+    "Druid"
+   ]
+  }
+ ]
+}

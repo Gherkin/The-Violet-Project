@@ -1,0 +1,17 @@
+{
+ "name": "Edit Door",
+ "words": "aleta grav",
+ "group": "houses",
+ "level": 0,
+ "magicLevel": 0,
+ "mana": 0,
+ "soul": 0,
+ "premium": false,
+ "learn": false,
+ "exhaust": 1,
+ "vocations": [],
+ "text": "Opens the list of players who can use the house door in front of you.",
+ "aim": "around",
+ "effect": {},
+ "teachers": []
+}

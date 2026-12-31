@@ -1,0 +1,220 @@
+{
+ "name": "Antidote",
+ "words": "exana pox",
+ "group": "support",
+ "level": 10,
+ "magicLevel": 0,
+ "mana": 30,
+ "soul": 0,
+ "premium": false,
+ "learn": true,
+ "exhaust": 1,
+ "vocations": [
+  "Sorcerer",
+  "Druid",
+  "Paladin",
+  "Knight"
+ ],
+ "aim": "self",
+ "effect": {
+  "cures": "poison"
+ },
+ "teachers": [
+  {
+   "npc": "Asrak",
+   "town": "Venore",
+   "price": 150,
+   "vocations": [
+    "Paladin",
+    "Knight"
+   ]
+  },
+  {
+   "npc": "Chatterbone",
+   "town": "Venore",
+   "price": 150,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Dario",
+   "town": "Ankrahmun",
+   "price": 150,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Duria",
+   "town": "Kazordoon",
+   "price": 150,
+   "vocations": [
+    "Knight"
+   ]
+  },
+  {
+   "npc": "Elane",
+   "town": "Thais",
+   "price": 150,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Etzel",
+   "town": "Kazordoon",
+   "price": 150,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Gregor",
+   "town": "Thais",
+   "price": 150,
+   "vocations": [
+    "Knight"
+   ]
+  },
+  {
+   "npc": "Helor",
+   "town": "Port Hope",
+   "price": 150,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Lea",
+   "town": "Carlin",
+   "price": 150,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Legola",
+   "town": "Carlin",
+   "price": 150,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Maealil",
+   "town": "Ab'Dendriel",
+   "price": 150,
+   "vocations": [
+    "Druid",
+    "Paladin"
+   ]
+  },
+  {
+   "npc": "Marvik",
+   "town": "Thais",
+   "price": 150,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Muriel",
+   "town": "Thais",
+   "price": 150,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Myra",
+   "town": "Port Hope",
+   "price": 150,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Ormuhn",
+   "town": "Ankrahmun",
+   "price": 150,
+   "vocations": [
+    "Knight"
+   ]
+  },
+  {
+   "npc": "Padreia",
+   "town": "Carlin",
+   "price": 150,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Rahkem",
+   "town": "Ankrahmun",
+   "price": 150,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Razan",
+   "town": "Darashia",
+   "price": 150,
+   "vocations": [
+    "Paladin",
+    "Knight"
+   ]
+  },
+  {
+   "npc": "Shalmar",
+   "town": "Darashia",
+   "price": 150,
+   "vocations": [
+    "Sorcerer",
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Smiley",
+   "town": "Venore",
+   "price": 150,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "npc": "Tothdral",
+   "town": "Ankrahmun",
+   "price": 150,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "npc": "Trisha",
+   "town": "Carlin",
+   "price": 150,
+   "vocations": [
+    "Knight"
+   ]
+  },
+  {
+   "npc": "Uso",
+   "town": "Port Hope",
+   "price": 150,
+   "vocations": [
+    "Knight"
+   ]
+  },
+  {
+   "npc": "Ustan",
+   "town": "Port Hope",
+   "price": 150,
+   "vocations": [
+    "Druid"
+   ]
+  }
+ ]
+}
