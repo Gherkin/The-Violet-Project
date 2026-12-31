@@ -14,11 +14,14 @@ export default defineConfig({
 			customCss: ['./src/styles/wiki.css'],
 			sidebar: [
 				{ label: 'Monsters', link: '/monsters/' },
-				{ label: 'Body armors', link: '/body-armors/' },
-				{ label: 'Helmets', link: '/helmets/' },
-				{ label: 'Legs', link: '/legs/' },
-				{
-					label: 'Weapons',
+                { label: 'Armor',
+                    items: [
+                        { label: 'Body armors', link: '/body-armors/' },
+                        { label: 'Helmets', link: '/helmets/' },
+                        { label: 'Legs', link: '/legs/' },
+                    ],
+                },
+				{ label: 'Weapons',
 					items: [
 						{ label: 'All weapons', link: '/weapons/' },
 						{ label: 'Swords', link: '/swords/' },
