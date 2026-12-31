@@ -46,6 +46,7 @@ jobs:
           python3 generate/monsters.py --check
           python3 generate/items.py --check
           python3 generate/spells.py --check
+          python3 generate/worldmap.py --check
 
       - run: npm ci
 

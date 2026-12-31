@@ -3,8 +3,10 @@ import { getEntry, render } from 'astro:content';
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 import * as starlight from '@astrojs/starlight/components';
 import AbilityTable from '../../components/AbilityTable.astro';
+import MapLink from '../../components/MapLink.astro';
 import LootTable from '../../components/LootTable.astro';
 import Monster from '../../components/Monster.astro';
+import SpawnPlaces from '../../components/SpawnPlaces.astro';
 import { allMonsters, cap, n } from '../../lib/monsters';
 import { monsterPicture } from '../../lib/pictures';
 
@@ -49,6 +51,7 @@ const headings = [
 	...(m.attacks.length ? [heading('attacks', 'Attacks')] : []),
 	...(m.abilities.length ? [heading('abilities', 'Abilities')] : []),
 	...(m.summons.length || m.summonedBy.length ? [heading('summons', 'Summons')] : []),
+	heading('places', 'Where to find it'),
 	heading('drops', 'Drops'),
 	heading('behaviour', 'Behaviour'),
 	...(m.voices.length ? [heading('sounds', 'Sounds')] : []),
@@ -90,6 +93,9 @@ const headings = [
 		{m.summons.length > 1 && <p>At most {m.maxSummons} summons in total.</p>}
 	</>)}
 
+	<h2 id="places">Where to find it</h2>
+	<SpawnPlaces monster={monster.id} />
+
 	<h2 id="drops">Drops</h2>
 	{m.loot.length > 0 ? (<>
 		<LootTable monster={monster.id} />
@@ -107,7 +113,7 @@ const headings = [
 
 	{written && (<>
 		<h2 id="notes">Notes</h2>
-		<div class="notes"><written.Content components={{ ...starlight, Monster, LootTable }} /></div>
+		<div class="notes"><written.Content components={{ ...starlight, Monster, LootTable, MapLink }} /></div>
 	</>)}
 	{import.meta.env.DEV && !written && (
 		<p class="small">No notes yet. Write them in <code>src/content/notes/monsters/{monster.id}.mdx</code>. This line is only shown in dev mode.</p>

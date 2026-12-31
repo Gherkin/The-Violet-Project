@@ -1,0 +1,22 @@
+{"places": [
+  {"town": "Port Hope", "kind": "above", "x": 32696, "y": 32591, "z": 7, "size": 58, "amount": 6},
+  {"town": "Port Hope", "kind": "above", "x": 32616, "y": 32641, "z": 7, "size": 0, "amount": 3},
+  {"town": "Darashia", "kind": "above", "x": 32935, "y": 32519, "z": 7, "size": 0, "amount": 3},
+  {"town": "Darashia", "kind": "above", "x": 32985, "y": 32530, "z": 7, "size": 0, "amount": 3},
+  {"town": "Port Hope", "kind": "above", "x": 32659, "y": 32842, "z": 7, "size": 0, "amount": 2},
+  {"town": "Port Hope", "kind": "above", "x": 32697, "y": 32875, "z": 7, "size": 0, "amount": 2},
+  {"town": "Port Hope", "kind": "above", "x": 32573, "y": 32855, "z": 7, "size": 0, "amount": 1},
+  {"town": "Port Hope", "kind": "above", "x": 32643, "y": 32894, "z": 7, "size": 0, "amount": 1}],
+ "raids": [],
+ "spawns": [
+  [32573, 32855, 7, 1, 600],
+  [32616, 32641, 7, 3, 600],
+  [32643, 32894, 7, 1, 600],
+  [32659, 32842, 7, 2, 600],
+  [32673, 32583, 7, 2, 600],
+  [32696, 32591, 7, 1, 600],
+  [32697, 32875, 7, 2, 600],
+  [32724, 32616, 7, 1, 600],
+  [32731, 32590, 7, 2, 600],
+  [32935, 32519, 7, 3, 600],
+  [32985, 32530, 7, 3, 600]]}

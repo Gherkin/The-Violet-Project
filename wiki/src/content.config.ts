@@ -185,6 +185,27 @@ const spells = defineCollection({
 	}),
 });
 
+const position = { x: z.number(), y: z.number(), z: z.number() };
+
+// Written by generate/worldmap.py. Do not edit the files by hand. The page name is the one of the monster.
+const spawns = defineCollection({
+	loader: glob({ pattern: '*.json', base: './src/data/spawns' }),
+	schema: z.strictObject({
+		places: z.array(
+			z.strictObject({
+				town: z.string(), // the nearest one
+				kind: z.enum(['above', 'below']), // the ground
+				cave: z.string().optional(), // the monster that the cave is named after
+				...position,
+				size: z.number(), // tiles
+				amount: z.number(), // the most that can be alive at once
+			}),
+		),
+		raids: z.array(z.strictObject({ town: z.string(), ...position })),
+		spawns: z.array(z.tuple([z.number(), z.number(), z.number(), z.number(), z.number()])), // x, y, floor, amount, seconds
+	}),
+});
+
 // Written by hand. notes/monsters/dragon.mdx is shown on /monsters/dragon/.
 const notes = defineCollection({
 	loader: glob({ pattern: '**/*.{md,mdx}', base: './src/content/notes' }),
@@ -198,5 +219,6 @@ export const collections = {
 	monsters,
 	items,
 	spells,
+	spawns,
 	notes,
 };

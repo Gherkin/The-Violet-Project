@@ -1,0 +1,15 @@
+---
+// A link to a place on the map: <MapLink x={32369} y={32241} z={7}>the temple</MapLink>
+import { mapUrl } from '../lib/map';
+import { findMonster } from '../lib/monsters';
+interface Props {
+	x: number;
+	y: number;
+	z: number;
+	zoom?: number;
+	monster?: string;
+	title?: string;
+}
+const { x, y, z, zoom, monster, title } = Astro.props;
+---
+<a href={mapUrl({ x, y, z, zoom, monster: monster && findMonster(monster).id })} title={title}><slot>{x}, {y}, {z}</slot></a>

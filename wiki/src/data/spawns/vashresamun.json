@@ -1,0 +1,5 @@
+{"places": [
+  {"town": "Ankrahmun", "kind": "below", "x": 33121, "y": 32656, "z": 15, "size": 0, "amount": 1}],
+ "raids": [],
+ "spawns": [
+  [33121, 32656, 15, 1, 600]]}

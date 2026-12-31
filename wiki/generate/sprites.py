@@ -4,7 +4,7 @@
   sprites.py CLIENT_FOLDER     the folder with Tibia.dat and Tibia.spr
 
 Writes a walking animation for each monster and an icon for each dropped item,
-rune, and item with a page. Run monsters.py, items.py and spells.py first. Needs Pillow. The client must be 8.00, because the item
+rune, and item with a page. Also writes minimap-colours.json for worldmap.py. Run monsters.py, items.py and spells.py first. Needs Pillow. The client must be 8.00, because the item
 numbers in items.otb are for that version.
 """
 import argparse, colorsys, json, struct, sys
@@ -12,6 +12,7 @@ from pathlib import Path
 
 WIKI = Path(__file__).resolve().parents[1]
 OUT = WIKI / 'public/img'
+COLOURS = WIKI / 'generate/minimap-colours.json'  # client item number -> colour
 sys.path.insert(0, str(WIKI.parent / 'utils/loot-value'))
 from loot_value import DATA, xml  # noqa: E402
 
@@ -19,6 +20,7 @@ SIGNATURES = (0x467FD7E6, 0x467F9E74)  # Tibia.dat and Tibia.spr of client 8.00
 # Bytes after each flag in Tibia.dat, see itemeditor-rs/otformats/src/dat.rs. Other flags have none.
 FLAG_BYTES = {0x00: 2, 0x09: 2, 0x0A: 2, 0x16: 4, 0x19: 4, 0x1A: 2, 0x1D: 2, 0x1E: 2}
 ANIMATE_ALWAYS = 0x1C
+MINIMAP_COLOUR = 0x1D
 SOUTH = 2
 
 
@@ -34,11 +36,12 @@ class Things:
             sys.exit('Tibia.dat has an unknown format')
 
     def read(self):
-        flags = set()
+        flags, colour = set(), 0
         while (flag := self.data[self.pos]) != 0xFF:
             if flag > 0x20:
                 sys.exit(f'Tibia.dat: unknown flag {flag:#x}')
             flags.add(flag)
+            if flag == MINIMAP_COLOUR: colour = struct.unpack_from('<H', self.data, self.pos + 1)[0]
             self.pos += 1 + FLAG_BYTES.get(flag, 0)
         w, h = self.data[self.pos + 1:self.pos + 3]
         self.pos += 4 if w > 1 or h > 1 else 3
@@ -46,7 +49,7 @@ class Things:
         n = w*h*layers*px*py*pz*frames
         ids = struct.unpack_from(f'<{n}H', self.data, self.pos + 5)
         self.pos += 5 + 2*n
-        return dict(flags=flags, w=w, h=h, layers=layers, px=px, per_frame=layers*px*py*pz*w*h, frames=frames, ids=ids)
+        return dict(flags=flags, colour=colour, w=w, h=h, layers=layers, px=px, per_frame=layers*px*py*pz*w*h, frames=frames, ids=ids)
 
 
 def decode(packed):
@@ -141,6 +144,8 @@ def main():
     if tuple(struct.unpack_from('<I', f)[0] for f in (dat, spr)) != SIGNATURES:
         sys.exit('these are not the files of client 8.00')
     things, ids = Things(dat), client_ids()
+    colours = {i: t['colour'] for i, t in things.items.items() if t['colour']}
+    COLOURS.write_text(json.dumps(colours, separators=(',\n', ':')) + '\n')
     monsters = {f.stem: json.loads(f.read_text('utf-8')) for f in (WIKI / 'src/data/monsters').glob('*.json')}
     looks = {r.get('name'): xml(DATA / 'monster' / r.get('file')).find('look') for r in xml(DATA / 'monster/monsters.xml')}
 

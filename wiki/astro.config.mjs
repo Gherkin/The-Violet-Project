@@ -14,6 +14,7 @@ export default defineConfig({
 			customCss: ['./src/styles/wiki.css'],
 			sidebar: [
 				{ label: 'Monsters', link: '/monsters/' },
+				{ label: 'Map', link: '/map/' },
                 { label: 'Armor',
                     items: [
                         { label: 'Body armors', link: '/body-armors/' },

@@ -1,0 +1,41 @@
+---
+import { getCollection } from 'astro:content';
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import world from '../../data/map.json';
+import { floorName } from '../../lib/map';
+import { allMonsters } from '../../lib/monsters';
+
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const placed = new Set((await getCollection('spawns')).filter((e) => e.data.spawns.length > 0).map((e) => e.id));
+const floors = Array.from({ length: 16 }, (_, z) => z);
+---
+<StarlightPage frontmatter={{ title: 'Map', description: 'Every floor of the world, and where each monster lives.', tableOfContents: false }}>
+	<div id="map" class="not-content" data-base={base} data-world={JSON.stringify(world)}>
+		<div class="bar">
+			<label>Monster
+				<select id="map-monster">
+					<option value="">None</option>
+					{allMonsters.filter((m) => placed.has(m.id)).map((m) => <option value={m.id}>{m.data.name}</option>)}
+				</select>
+			</label>
+			<label>Floor
+				<select id="map-floor">{floors.map((z) => <option value={z} selected={z === 7}>{z}: {floorName(z)}</option>)}</select>
+			</label>
+			<span class="buttons">
+				<button type="button" id="map-up">Up</button>
+				<button type="button" id="map-down">Down</button>
+				<button type="button" id="map-in" aria-label="Zoom in">+</button>
+				<button type="button" id="map-out" aria-label="Zoom out">−</button>
+			</span>
+			<label><input type="checkbox" id="map-others" checked /> Show the ground floor and spawns on other floors faintly</label>
+		</div>
+		<canvas tabindex="0" aria-label="Map. Arrow keys move it, plus and minus zoom, page up and page down change the floor."></canvas>
+		<p id="map-status" class="small" aria-live="polite"></p>
+	</div>
+	<noscript><p>The map needs JavaScript.</p></noscript>
+	<p class="small">Drag to move and scroll to zoom. Click a tile to mark it. The address of the page then leads to that tile. A circle is a spawn of the chosen monster.</p>
+</StarlightPage>
+
+<script>
+	import '../../scripts/map';
+</script>

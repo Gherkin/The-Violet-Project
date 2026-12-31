@@ -1,0 +1,22 @@
+---
+// Where a monster lives, with links to the map.
+import { floorName, groupPlaces, spawnsOf, zoomFor } from '../lib/map';
+import { n } from '../lib/monsters';
+import MapLink from './MapLink.astro';
+const { monster } = Astro.props as { monster: string };
+const { places, raids } = await spawnsOf(monster);
+const groups = groupPlaces(places);
+---
+{groups.length > 0 ? (<>
+	<ul>
+		{groups.map((group) => (
+			<li>
+				{group.name} ({group.places.map((p, i) => <>{i > 0 && ', '}<MapLink x={p.x} y={p.y} z={p.z} zoom={zoomFor(p.size)} monster={monster} title={`${n(p.amount)} here, ${floorName(p.z)}`}>here</MapLink></>)}): {n(group.amount)}
+			</li>
+		))}
+	</ul>
+	<p class="small">The numbers are how many can be alive at once. The town is the nearest one.</p>
+</>) : <p>It does not live in a fixed place.</p>}
+{raids.length > 0 && (
+	<p>Comes during raids near {raids.map((r, i) => <>{i > 0 && ', '}<MapLink x={r.x} y={r.y} z={r.z} zoom={4}>{r.town}</MapLink></>)}.</p>
+)}

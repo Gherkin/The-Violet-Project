@@ -1,0 +1,7 @@
+{"places": [
+  {"town": "Darashia", "kind": "below", "cave": "black-sheep", "x": 33010, "y": 32371, "z": 10, "size": 0, "amount": 7},
+  {"town": "Kazordoon", "kind": "above", "x": 32599, "y": 31805, "z": 4, "size": 0, "amount": 1}],
+ "raids": [],
+ "spawns": [
+  [32599, 31805, 4, 1, 600],
+  [33010, 32371, 10, 7, 600]]}

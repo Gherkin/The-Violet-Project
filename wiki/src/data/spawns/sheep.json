@@ -1,0 +1,17 @@
+{"places": [
+  {"town": "Kazordoon", "kind": "above", "x": 32597, "y": 31805, "z": 4, "size": 0, "amount": 6},
+  {"town": "Carlin", "kind": "above", "x": 32262, "y": 31802, "z": 7, "size": 0, "amount": 6},
+  {"town": "Rookgaard", "kind": "above", "x": 32069, "y": 32212, "z": 7, "size": 0, "amount": 5},
+  {"town": "Edron", "kind": "above", "x": 33283, "y": 31732, "z": 7, "size": 0, "amount": 5},
+  {"town": "Rookgaard", "kind": "above", "x": 32079, "y": 32115, "z": 4, "size": 0, "amount": 4},
+  {"town": "Thais", "kind": "above", "x": 32407, "y": 32238, "z": 7, "size": 0, "amount": 4},
+  {"town": "Rookgaard", "kind": "above", "x": 32254, "y": 32061, "z": 7, "size": 0, "amount": 3}],
+ "raids": [],
+ "spawns": [
+  [32079, 32115, 4, 4, 600],
+  [32597, 31805, 4, 6, 600],
+  [32069, 32212, 7, 5, 100],
+  [32254, 32061, 7, 3, 850],
+  [32262, 31802, 7, 6, 800],
+  [32407, 32238, 7, 4, 900],
+  [33283, 31732, 7, 5, 600]]}

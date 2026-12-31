@@ -35,7 +35,7 @@ Text, and a link to <Monster name="dragon lord" />.
 <LootTable monster="dragon" />
 ```
 
-Notes can use `Monster`, `LootTable` and all Starlight components (`Tabs`,
+Notes can use `Monster`, `LootTable`, `MapLink` and all Starlight components (`Tabs`,
 `Steps`, `Card` and so on) without importing them. Pages in `docs/` must import
 them first. New components go in `src/components/`. To use one in notes without
 an import, add it to the list in `src/pages/monsters/[slug].astro`.
@@ -64,6 +64,27 @@ which tells whether the files are up to date.
 The server has no names for most quests. A name in `QUEST_NAMES` in
 `generate/items.py` must come from the server files, not from another wiki.
 
+## Map
+
+`/map/` shows the world in the colours of the minimap. To link to a place from a note:
+
+```mdx
+The dragons are <MapLink x={32820} y={32150} z={8}>in this cave</MapLink>.
+```
+
+To get the numbers, click on the map: they are shown below it, and in the address. Floor 7 is the ground and
+8 is the first floor underground. `monster="dragon"` also marks the spawns of a monster, and `zoom={4}` sets the
+size of a tile in pixels.
+
+`generate/worldmap.py` (part of `npm run generate`) makes the floors in `public/img/map` from `map.otbm`, and
+`src/data/spawns` from `spawns.xml`. A tile gets the colour of its topmost item, as in the map editor.
+"Where to find it" on a monster page groups the spawns like this:
+
+- Underground, a place is all that you can walk to without going above ground. It is named after its most common
+  monster, on the pages of monsters that are at least a quarter of it.
+- Above ground, spawns with at most 30 tiles between them are one place.
+- A place belongs to the nearest town. `REGIONS` in `worldmap.py` has the exceptions.
+
 ## Pictures
 
 `public/img` holds a walking animation for each monster and an icon for each
@@ -74,6 +95,9 @@ in this repository. After adding a monster, a drop or a new look, run
 ```sh
 python3 generate/sprites.py /path/to/tibia-8.00
 ```
+
+The script also writes `generate/minimap-colours.json`, the map colour of each item, so that the map can be
+made without the client.
 
 The build stops if a picture is missing. The artwork is copyright CipSoft GmbH and
 is not covered by the license of this repository.
