@@ -1,0 +1,42 @@
+{
+ "id": 2208,
+ "name": "axe ring",
+ "effects": [
+  "+4 axe fighting"
+ ],
+ "wearMinutes": 30.0,
+ "weight": 0.9,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "dwarf-guard",
+   "chance": 0.2
+  },
+  {
+   "monster": "dwarf-soldier",
+   "chance": 0.1
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Haroun",
+   "town": "Darashia",
+   "price": 500,
+   "quest": "Blue Djinn quest"
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Haroun",
+   "town": "Darashia",
+   "price": 100,
+   "quest": "Blue Djinn quest"
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the box 132 tiles east and 46 tiles north of Venore, 2 floors underground (33089, 32030, 9). You also get: magic light wand, blank rune."
+  }
+ ],
+ "spells": []
+}

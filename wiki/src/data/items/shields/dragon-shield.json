@@ -1,0 +1,39 @@
+{
+ "id": 2516,
+ "name": "dragon shield",
+ "defense": 31,
+ "weight": 60.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "dragon",
+   "chance": 0.3
+  }
+ ],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "Nah'Bob",
+   "town": "Darashia",
+   "price": 4000,
+   "quest": "Blue Djinn quest"
+  },
+  {
+   "npc": "Hardek",
+   "town": "Thais",
+   "price": 360
+  },
+  {
+   "npc": "Shanar",
+   "town": "Ab'Dendriel",
+   "price": 360
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 115
+  }
+ ],
+ "quests": [],
+ "spells": []
+}

@@ -1,0 +1,19 @@
+{
+ "id": 2522,
+ "name": "great shield",
+ "description": "The shield is made of dragon scales.",
+ "defense": 38,
+ "weight": 84.0,
+ "absorbs": {},
+ "drops": [],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 480
+  }
+ ],
+ "quests": [],
+ "spells": []
+}

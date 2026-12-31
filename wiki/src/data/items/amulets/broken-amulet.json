@@ -1,0 +1,18 @@
+{
+ "id": 2196,
+ "name": "broken amulet",
+ "effects": [],
+ "weight": 4.2,
+ "absorbs": {},
+ "drops": [],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "Eremo",
+   "town": "Edron",
+   "price": 50000
+  }
+ ],
+ "quests": [],
+ "spells": []
+}

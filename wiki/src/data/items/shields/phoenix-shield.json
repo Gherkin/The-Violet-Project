@@ -1,0 +1,25 @@
+{
+ "id": 2539,
+ "name": "phoenix shield",
+ "description": "This shield feels warm to the touch.",
+ "defense": 34,
+ "weight": 35.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "mahrdis",
+   "chance": 0.1
+  }
+ ],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "Nah'Bob",
+   "town": "Darashia",
+   "price": 16000,
+   "quest": "Blue Djinn quest"
+  }
+ ],
+ "quests": [],
+ "spells": []
+}

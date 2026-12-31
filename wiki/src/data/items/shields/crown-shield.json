@@ -1,0 +1,33 @@
+{
+ "id": 2519,
+ "name": "crown shield",
+ "defense": 32,
+ "weight": 62.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "hero",
+   "chance": 0.4
+  }
+ ],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "Nah'Bob",
+   "town": "Darashia",
+   "price": 8000,
+   "quest": "Blue Djinn quest"
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 109
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the dead tree 89 tiles west and 121 tiles north of Venore, 4 floors underground (32868, 31955, 11)."
+  }
+ ],
+ "spells": []
+}

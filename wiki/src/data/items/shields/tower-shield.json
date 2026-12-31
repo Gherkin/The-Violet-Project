@@ -1,0 +1,44 @@
+{
+ "id": 2528,
+ "name": "tower shield",
+ "defense": 32,
+ "weight": 82.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "demodras",
+   "chance": 0.6
+  },
+  {
+   "monster": "serpent-spawn",
+   "chance": 0.4
+  },
+  {
+   "monster": "dragon-lord",
+   "chance": 0.3
+  }
+ ],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "Alesar",
+   "town": "Darashia",
+   "price": 8000,
+   "quest": "Green Djinn quest"
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 90
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the pile of bones 130 tiles west and 230 tiles south of Thais, 3 floors underground (32239, 32471, 10)."
+  },
+  {
+   "text": "Use the chest 148 tiles west and 128 tiles south of Carlin, 8 floors underground (32212, 31910, 15)."
+  }
+ ],
+ "spells": []
+}

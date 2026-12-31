@@ -1,0 +1,43 @@
+{
+ "id": 2515,
+ "name": "guardian shield",
+ "defense": 30,
+ "weight": 55.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "fire-devil",
+   "chance": 0.2
+  },
+  {
+   "monster": "demon-skeleton",
+   "chance": 0.1
+  }
+ ],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "Nah'Bob",
+   "town": "Darashia",
+   "price": 2000,
+   "quest": "Blue Djinn quest"
+  },
+  {
+   "npc": "Hardek",
+   "town": "Thais",
+   "price": 180
+  },
+  {
+   "npc": "Shanar",
+   "town": "Ab'Dendriel",
+   "price": 180
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 150
+  }
+ ],
+ "quests": [],
+ "spells": []
+}

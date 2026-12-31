@@ -1,0 +1,48 @@
+{
+ "id": 2514,
+ "name": "mastermind shield",
+ "description": "It's an enchanted shield.",
+ "defense": 37,
+ "weight": 57.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "apocalypse",
+   "chance": 7.5
+  },
+  {
+   "monster": "bazir",
+   "chance": 7.5
+  },
+  {
+   "monster": "ferumbras",
+   "chance": 7.5
+  },
+  {
+   "monster": "infernatil",
+   "chance": 7.5
+  },
+  {
+   "monster": "morgaroth",
+   "chance": 7.5
+  },
+  {
+   "monster": "orshabaal",
+   "chance": 7.5
+  },
+  {
+   "monster": "demon",
+   "chance": 0.5
+  }
+ ],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 550
+  }
+ ],
+ "quests": [],
+ "spells": []
+}

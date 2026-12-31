@@ -1,6 +1,6 @@
 import unittest
 
-from items import find_on_map, kind_of, parse_quests, place, shop_rows, weapon
+from items import absorbs, find_on_map, jewelry, kind_of, parse_quests, place, shop_rows, weapon
 
 LUA = '''local chests = {
 	[1100] = {
@@ -44,14 +44,28 @@ class Weapons(unittest.TestCase):
         self.assertEqual(kind_of(dict(name='wand of plague', weapontype='wand')), 'wands')
         self.assertEqual(kind_of(dict(name='halberd', weapontype='axe', slottype='two-handed')), 'axes')
         self.assertEqual(kind_of(dict(name='steel helmet', slottype='head')), 'helmets')
-        self.assertIsNone(kind_of(dict(name='dragon shield', weapontype='shield')))
-        self.assertIsNone(kind_of(dict(name='life ring', slottype='ring')))
+        self.assertEqual(kind_of(dict(name='dragon shield', weapontype='shield')), 'shields')
+        self.assertEqual(kind_of(dict(name='life ring', slottype='ring')), 'rings')
+        self.assertEqual(kind_of(dict(name='scarf', slottype='necklace')), 'amulets')
+        self.assertIsNone(kind_of(dict(name='leather boots', slottype='feet')))
 
     def test_values(self):
         halberd = dict(weapontype='axe', slottype='two-handed', attack='35', defense='14')
         self.assertEqual(weapon(1, halberd, {}, {}), dict(attack=35, defense=14, twoHanded=True))
         arrow = dict(weapontype='ammunition', ammotype='arrow', attack='10', poisondamagecycles='50')
         self.assertEqual(weapon(1, arrow, {}, {}), dict(attack=10, twoHanded=False, ammoFor='bow', poison=50))
+
+
+class Jewelry(unittest.TestCase):
+    def test_ring_uses_the_worn_item(self):
+        items = {2: dict(slottype='ring', duration='450', healthgain='1', healthticks='1000', managain='4', manaticks='3000')}
+        self.assertEqual(jewelry(1, dict(slottype='ring', transformequipto='2'), items),
+                         dict(effects=['+1 health every second', '+4 mana every 3 seconds'], wearMinutes=7.5))
+
+    def test_amulet(self):
+        self.assertEqual(jewelry(1, dict(slottype='necklace', charges='5'), {}), dict(effects=[], charges=5))
+        self.assertEqual(absorbs(dict(absorbpercentmagic='5', absorbpercentlifedrain='20')),
+                         {'energy': 5, 'fire': 5, 'poison': 5, 'life drain': 20})
 
 
 class Text(unittest.TestCase):

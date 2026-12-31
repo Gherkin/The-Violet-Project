@@ -1,0 +1,17 @@
+{
+ "id": 2535,
+ "name": "castle shield",
+ "defense": 28,
+ "weight": 49.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "lich",
+   "chance": 0.2
+  }
+ ],
+ "sellers": [],
+ "buyers": [],
+ "quests": [],
+ "spells": []
+}

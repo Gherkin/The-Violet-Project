@@ -1,0 +1,22 @@
+{
+ "id": 2521,
+ "name": "dark shield",
+ "defense": 25,
+ "weight": 52.0,
+ "absorbs": {},
+ "drops": [],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 60
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the chest 129 tiles east and 46 tiles south of Rookgaard, 3 floors underground (32226, 32265, 10)."
+  }
+ ],
+ "spells": []
+}

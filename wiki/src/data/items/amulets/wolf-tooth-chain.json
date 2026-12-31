@@ -1,0 +1,41 @@
+{
+ "id": 2129,
+ "name": "wolf tooth chain",
+ "effects": [],
+ "weight": 3.3,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "fernfang",
+   "chance": 10.0
+  },
+  {
+   "monster": "orc-rider",
+   "chance": 10.0
+  },
+  {
+   "monster": "witch",
+   "chance": 10.0
+  },
+  {
+   "monster": "yeti",
+   "chance": 0.5
+  },
+  {
+   "monster": "cyclops",
+   "chance": 0.2
+  },
+  {
+   "monster": "gargoyle",
+   "chance": 0.2
+  }
+ ],
+ "sellers": [],
+ "buyers": [],
+ "quests": [
+  {
+   "text": "Use the box 110 tiles west and 159 tiles north of Venore, 1 floor up (32847, 31917, 6). You also get: dwarven ring."
+  }
+ ],
+ "spells": []
+}

@@ -1,0 +1,69 @@
+{
+ "id": 2121,
+ "name": "wedding ring",
+ "effects": [],
+ "weight": 0.4,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "hero",
+   "chance": 5.0
+  },
+  {
+   "monster": "banshee",
+   "chance": 0.5
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Briasol",
+   "town": "Ab'Dendriel",
+   "price": 990
+  },
+  {
+   "npc": "Carina",
+   "town": "Venore",
+   "price": 990
+  },
+  {
+   "npc": "Gail",
+   "town": "Port Hope",
+   "price": 990
+  },
+  {
+   "npc": "Hanna",
+   "town": "Thais",
+   "price": 990
+  },
+  {
+   "npc": "Ishina",
+   "town": "Darashia",
+   "price": 990
+  },
+  {
+   "npc": "Iwan",
+   "town": "Edron",
+   "price": 990
+  },
+  {
+   "npc": "Tesha",
+   "town": "Ankrahmun",
+   "price": 990
+  },
+  {
+   "npc": "Tezila",
+   "town": "Kazordoon",
+   "price": 990
+  }
+ ],
+ "buyers": [],
+ "quests": [
+  {
+   "text": "Use the chest 44 tiles south of Kazordoon, 2 floors underground (32649, 31969, 9). You also get: wooden doll, mirror."
+  },
+  {
+   "text": "Use the box 59 tiles west and 193 tiles north of Edron, 8 floors underground (33158, 31621, 15)."
+  }
+ ],
+ "spells": []
+}

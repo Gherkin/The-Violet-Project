@@ -1,0 +1,78 @@
+{
+ "id": 2200,
+ "name": "protection amulet",
+ "effects": [],
+ "charges": 250,
+ "weight": 5.5,
+ "absorbs": {
+  "physical": 6
+ },
+ "drops": [
+  {
+   "monster": "apocalypse",
+   "chance": 4.5
+  },
+  {
+   "monster": "bazir",
+   "chance": 4.5
+  },
+  {
+   "monster": "ferumbras",
+   "chance": 4.5
+  },
+  {
+   "monster": "infernatil",
+   "chance": 4.5
+  },
+  {
+   "monster": "morgaroth",
+   "chance": 4.5
+  },
+  {
+   "monster": "orshabaal",
+   "chance": 4.5
+  },
+  {
+   "monster": "orc-warlord",
+   "chance": 2.0
+  },
+  {
+   "monster": "valkyrie",
+   "chance": 1.1
+  },
+  {
+   "monster": "kongra",
+   "chance": 1.0
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Eremo",
+   "town": "Edron",
+   "price": 700
+  },
+  {
+   "npc": "Yaman",
+   "town": "Darashia",
+   "price": 700,
+   "quest": "Green Djinn quest"
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Yaman",
+   "town": "Darashia",
+   "price": 100,
+   "quest": "Green Djinn quest"
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the stone coffin 102 tiles east and 177 tiles north of Darashia, 4 floors underground (33315, 32277, 11)."
+  },
+  {
+   "text": "Use the chest 26 tiles east and 144 tiles south of Kazordoon, 1 floor underground (32675, 32069, 8). You also get: ring of healing, ankh, magic light wand."
+  }
+ ],
+ "spells": []
+}

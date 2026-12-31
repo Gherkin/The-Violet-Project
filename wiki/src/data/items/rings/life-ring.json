@@ -1,0 +1,62 @@
+{
+ "id": 2168,
+ "name": "life ring",
+ "effects": [
+  "+1 health every 3 seconds",
+  "+4 mana every 3 seconds"
+ ],
+ "wearMinutes": 20.0,
+ "weight": 0.8,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "mahrdis",
+   "chance": 5.0
+  },
+  {
+   "monster": "serpent-spawn",
+   "chance": 3.0
+  },
+  {
+   "monster": "ghoul",
+   "chance": 0.2
+  },
+  {
+   "monster": "lizard-snakecharmer",
+   "chance": 0.2
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Alexander",
+   "town": "Edron",
+   "price": 900
+  },
+  {
+   "npc": "Yaman",
+   "town": "Darashia",
+   "price": 900,
+   "quest": "Green Djinn quest"
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Yaman",
+   "town": "Darashia",
+   "price": 50,
+   "quest": "Green Djinn quest"
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the box 74 tiles east and 3 tiles north of Thais, 4 floors underground (32443, 32238, 11). You also get: dragon necklace."
+  },
+  {
+   "text": "Use the chest 77 tiles east and 156 tiles north of Edron, 6 floors underground (33294, 31658, 13). You also get: platinum amulet, crystal ring, 3× small diamond, 4× small sapphire."
+  },
+  {
+   "text": "Tell Chester Kahs, 21 tiles west and 57 tiles north of Thais, 1 floor up, about the plans of Gamel the rebel, and give up the magic crystal."
+  }
+ ],
+ "spells": []
+}

@@ -1,0 +1,22 @@
+{
+ "id": 2533,
+ "name": "griffin shield",
+ "defense": 29,
+ "weight": 50.0,
+ "absorbs": {},
+ "drops": [],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 59
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the pile of bones 140 tiles east and 61 tiles north of Carlin, 8 floors underground (32500, 31721, 15)."
+  }
+ ],
+ "spells": []
+}

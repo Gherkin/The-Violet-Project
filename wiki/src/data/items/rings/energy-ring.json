@@ -1,0 +1,81 @@
+{
+ "id": 2167,
+ "name": "energy ring",
+ "effects": [
+  "Damage takes your mana first, and then your health"
+ ],
+ "wearMinutes": 10.0,
+ "weight": 0.8,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "apocalypse",
+   "chance": 13.5
+  },
+  {
+   "monster": "bazir",
+   "chance": 13.5
+  },
+  {
+   "monster": "ferumbras",
+   "chance": 13.5
+  },
+  {
+   "monster": "infernatil",
+   "chance": 13.5
+  },
+  {
+   "monster": "morgaroth",
+   "chance": 13.5
+  },
+  {
+   "monster": "orshabaal",
+   "chance": 13.5
+  },
+  {
+   "monster": "demodras",
+   "chance": 10.0
+  },
+  {
+   "monster": "dipthrah",
+   "chance": 5.0
+  },
+  {
+   "monster": "dragon-lord",
+   "chance": 5.0
+  },
+  {
+   "monster": "serpent-spawn",
+   "chance": 3.0
+  },
+  {
+   "monster": "warlock",
+   "chance": 3.0
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Yaman",
+   "town": "Darashia",
+   "price": 2000,
+   "quest": "Green Djinn quest"
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Yaman",
+   "town": "Darashia",
+   "price": 100,
+   "quest": "Green Djinn quest"
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the chest 72 tiles east and 52 tiles north of Ab'Dendriel, 5 floors up (32804, 31582, 2). You also get: stone skin amulet."
+  },
+  {
+   "text": "Use the chest 155 tiles east and 186 tiles north of Carlin, 7 floors underground (32515, 31596, 14)."
+  }
+ ],
+ "spells": []
+}

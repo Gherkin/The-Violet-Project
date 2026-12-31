@@ -1,0 +1,110 @@
+{
+ "id": 2513,
+ "name": "battle shield",
+ "defense": 23,
+ "weight": 62.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "general-murius",
+   "chance": 18.0
+  },
+  {
+   "monster": "dwarf-guard",
+   "chance": 7.5
+  },
+  {
+   "monster": "minotaur-guard",
+   "chance": 2.0
+  },
+  {
+   "monster": "the-horned-fox",
+   "chance": 2.0
+  },
+  {
+   "monster": "assassin",
+   "chance": 1.5
+  },
+  {
+   "monster": "cyclops",
+   "chance": 1.5
+  },
+  {
+   "monster": "gargoyle",
+   "chance": 1.5
+  },
+  {
+   "monster": "demon-skeleton",
+   "chance": 1.0
+  },
+  {
+   "monster": "orc-rider",
+   "chance": 1.0
+  }
+ ],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "Brengus",
+   "town": "Port Hope",
+   "price": 95
+  },
+  {
+   "npc": "Hardek",
+   "town": "Thais",
+   "price": 95
+  },
+  {
+   "npc": "Memech",
+   "town": "Ankrahmun",
+   "price": 95
+  },
+  {
+   "npc": "Sam",
+   "town": "Thais",
+   "price": 95
+  },
+  {
+   "npc": "Shanar",
+   "town": "Ab'Dendriel",
+   "price": 95
+  },
+  {
+   "npc": "Turvy",
+   "town": "Thais",
+   "price": 95
+  },
+  {
+   "npc": "Willard",
+   "town": "Edron",
+   "price": 95
+  },
+  {
+   "npc": "Yanni",
+   "town": "Venore",
+   "price": 95
+  },
+  {
+   "npc": "Azil",
+   "town": "Darashia",
+   "price": 60
+  },
+  {
+   "npc": "Cornelia",
+   "town": "Carlin",
+   "price": 60
+  },
+  {
+   "npc": "Kroox",
+   "town": "Kazordoon",
+   "price": 60
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 50
+  }
+ ],
+ "quests": [],
+ "spells": []
+}

@@ -1,0 +1,41 @@
+{
+ "id": 2179,
+ "name": "gold ring",
+ "effects": [],
+ "weight": 1.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "apocalypse",
+   "chance": 8.0
+  },
+  {
+   "monster": "bazir",
+   "chance": 8.0
+  },
+  {
+   "monster": "ferumbras",
+   "chance": 8.0
+  },
+  {
+   "monster": "infernatil",
+   "chance": 8.0
+  },
+  {
+   "monster": "morgaroth",
+   "chance": 8.0
+  },
+  {
+   "monster": "orshabaal",
+   "chance": 8.0
+  },
+  {
+   "monster": "demon",
+   "chance": 1.1
+  }
+ ],
+ "sellers": [],
+ "buyers": [],
+ "quests": [],
+ "spells": []
+}

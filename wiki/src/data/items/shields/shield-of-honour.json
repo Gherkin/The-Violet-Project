@@ -1,0 +1,19 @@
+{
+ "id": 2517,
+ "name": "shield of honour",
+ "description": "A mighty shield warded by the gods of Tibia.",
+ "defense": 33,
+ "weight": 54.0,
+ "absorbs": {},
+ "drops": [],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 520
+  }
+ ],
+ "quests": [],
+ "spells": []
+}

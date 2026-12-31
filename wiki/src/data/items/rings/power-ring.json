@@ -1,0 +1,61 @@
+{
+ "id": 2166,
+ "name": "power ring",
+ "effects": [
+  "+6 fist fighting"
+ ],
+ "wearMinutes": 30.0,
+ "weight": 0.8,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "grorlam",
+   "chance": 5.5
+  },
+  {
+   "monster": "stone-golem",
+   "chance": 5.0
+  },
+  {
+   "monster": "fernfang",
+   "chance": 0.5
+  },
+  {
+   "monster": "kongra",
+   "chance": 0.5
+  },
+  {
+   "monster": "dark-monk",
+   "chance": 0.1
+  },
+  {
+   "monster": "monk",
+   "chance": 0.1
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Haroun",
+   "town": "Darashia",
+   "price": 100,
+   "quest": "Blue Djinn quest"
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Haroun",
+   "town": "Darashia",
+   "price": 50,
+   "quest": "Blue Djinn quest"
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the box 133 tiles west and 142 tiles south of Ab'Dendriel, 2 floors underground (32599, 31776, 9)."
+  },
+  {
+   "text": "Use the chest 5 tiles west and 206 tiles south of Kazordoon, 1 floor underground (32644, 32131, 8). You also get: 2× small amethyst, panpipes."
+  }
+ ],
+ "spells": []
+}

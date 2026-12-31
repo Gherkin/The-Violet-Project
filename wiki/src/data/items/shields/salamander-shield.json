@@ -1,0 +1,23 @@
+{
+ "id": 3975,
+ "name": "salamander shield",
+ "defense": 26,
+ "weight": 59.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "lizard-templar",
+   "chance": 0.1
+  }
+ ],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "Brengus",
+   "town": "Port Hope",
+   "price": 280
+  }
+ ],
+ "quests": [],
+ "spells": []
+}

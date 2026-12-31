@@ -2,7 +2,7 @@
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 import Monster from '../../components/Monster.astro';
 import ShopTable from '../../components/ShopTable.astro';
-import { allItems, distanceType, oz, range } from '../../lib/items';
+import { allItems, distanceType, effect, lasts, oz, protection, range } from '../../lib/items';
 import { cap, n, percent } from '../../lib/monsters';
 import { itemPicture } from '../../lib/pictures';
 
@@ -15,7 +15,6 @@ const a = Astro.props.item.data;
 const title = cap(a.name);
 const picture = itemPicture(a.id);
 const m = a.magic;
-const absorbs = Object.entries(a.absorbs).map(([type, value]) => `${value}% less ${type} damage`);
 
 const stats = (
 	[
@@ -25,7 +24,10 @@ const stats = (
 		(a.shoots || a.ammoFor || a.breaks || (a.range && !m)) && ['Type', distanceType(a)],
 		a.attack !== undefined && ['Attack', `${a.attack}`],
 		a.defense !== undefined && ['Defence', `${a.defense}`],
-		a.armor !== undefined && [
+		a.effects && ['Effect', effect(a) || 'None'],
+		a.wearMinutes && ['Lasts', `${lasts(a)}, only counted while you wear it`],
+		a.effects && a.charges && ['Lasts', `${lasts(a)}. Each hit that it weakens uses one`],
+		a.armor !== undefined && !a.effects && [
 			'Defence',
 			`${a.armor}${a.boost ? `, or ${a.boost.armor} for ${a.boost.minutes} minutes after you use a ${a.boost.item} on it` : ''}`,
 		],
@@ -35,10 +37,10 @@ const stats = (
 		a.range && ['Range', range(a.range)],
 		a.twoHanded !== undefined && !a.ammoFor && ['Hands', a.twoHanded ? 'Two-handed' : 'One-handed'],
 		a.breaks && ['Breaks', `${a.breaks}% chance each time you throw it`],
-		a.charges && ['Breaks', a.charges === 1 ? 'After one hit' : `After ${a.charges} hits`],
+		a.charges && !a.effects && ['Breaks', a.charges === 1 ? 'After one hit' : `After ${a.charges} hits`],
 		a.lasts && ['Lasts', `${a.lasts.seconds} seconds, then it is a ${a.lasts.into} again`],
 		['Weight', oz(a.weight)],
-		absorbs.length > 0 && ['Protection', absorbs.join(', ')],
+		!a.effects && protection(a) && ['Protection', protection(a)],
 	] as (false | 0 | undefined | '' | [string, string])[]
 ).filter((row) => !!row);
 

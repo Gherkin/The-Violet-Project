@@ -1,0 +1,20 @@
+{
+ "id": 2173,
+ "name": "amulet of loss",
+ "effects": [
+  "If you die, you lose only the amulet and keep your other items. It does not work with a red skull"
+ ],
+ "weight": 4.2,
+ "absorbs": {},
+ "drops": [],
+ "sellers": [
+  {
+   "npc": "Eremo",
+   "town": "Edron",
+   "price": 50000
+  }
+ ],
+ "buyers": [],
+ "quests": [],
+ "spells": []
+}

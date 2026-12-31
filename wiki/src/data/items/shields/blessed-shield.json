@@ -1,0 +1,19 @@
+{
+ "id": 2523,
+ "name": "blessed shield",
+ "description": "The shield grants divine protection.",
+ "defense": 40,
+ "weight": 68.0,
+ "absorbs": {},
+ "drops": [],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 650
+  }
+ ],
+ "quests": [],
+ "spells": []
+}

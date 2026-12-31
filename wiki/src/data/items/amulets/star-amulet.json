@@ -1,0 +1,16 @@
+{
+ "id": 2131,
+ "name": "star amulet",
+ "effects": [],
+ "weight": 6.1,
+ "absorbs": {},
+ "drops": [],
+ "sellers": [],
+ "buyers": [],
+ "quests": [
+  {
+   "text": "Use the chest 209 tiles east and 46 tiles north of Thais, 7 floors underground (32578, 32195, 14)."
+  }
+ ],
+ "spells": []
+}

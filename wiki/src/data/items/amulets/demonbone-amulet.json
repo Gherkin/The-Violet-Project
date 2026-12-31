@@ -1,0 +1,17 @@
+{
+ "id": 2136,
+ "name": "demonbone amulet",
+ "effects": [],
+ "weight": 6.9,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "morguthis",
+   "chance": 0.1
+  }
+ ],
+ "sellers": [],
+ "buyers": [],
+ "quests": [],
+ "spells": []
+}

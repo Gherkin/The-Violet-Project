@@ -1,0 +1,55 @@
+{
+ "id": 2520,
+ "name": "demon shield",
+ "description": "This powerful shield seems to be as light as air.",
+ "defense": 35,
+ "weight": 26.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "apocalypse",
+   "chance": 15.5
+  },
+  {
+   "monster": "bazir",
+   "chance": 15.5
+  },
+  {
+   "monster": "ferumbras",
+   "chance": 15.5
+  },
+  {
+   "monster": "infernatil",
+   "chance": 15.5
+  },
+  {
+   "monster": "morgaroth",
+   "chance": 15.5
+  },
+  {
+   "monster": "orshabaal",
+   "chance": 15.5
+  },
+  {
+   "monster": "demon",
+   "chance": 0.7
+  }
+ ],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 130
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the chest 80 tiles east and 156 tiles north of Edron, 6 floors underground (33297, 31658, 13)."
+  },
+  {
+   "text": "Use the chest 96 tiles east and 222 tiles north of Edron, 8 floors underground (33313, 31592, 15)."
+  }
+ ],
+ "spells": []
+}

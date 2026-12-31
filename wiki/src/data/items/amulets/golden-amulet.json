@@ -1,0 +1,54 @@
+{
+ "id": 2130,
+ "name": "golden amulet",
+ "description": "Many gems glitter on the amulet.",
+ "effects": [],
+ "weight": 8.3,
+ "absorbs": {},
+ "drops": [],
+ "sellers": [
+  {
+   "npc": "Briasol",
+   "town": "Ab'Dendriel",
+   "price": 6600
+  },
+  {
+   "npc": "Carina",
+   "town": "Venore",
+   "price": 6600
+  },
+  {
+   "npc": "Gail",
+   "town": "Port Hope",
+   "price": 6600
+  },
+  {
+   "npc": "Hanna",
+   "town": "Thais",
+   "price": 6600
+  },
+  {
+   "npc": "Ishina",
+   "town": "Darashia",
+   "price": 6600
+  },
+  {
+   "npc": "Iwan",
+   "town": "Edron",
+   "price": 6600
+  },
+  {
+   "npc": "Tesha",
+   "town": "Ankrahmun",
+   "price": 6600
+  },
+  {
+   "npc": "Tezila",
+   "town": "Kazordoon",
+   "price": 6600
+  }
+ ],
+ "buyers": [],
+ "quests": [],
+ "spells": []
+}

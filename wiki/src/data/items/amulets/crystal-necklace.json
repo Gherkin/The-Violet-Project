@@ -1,0 +1,53 @@
+{
+ "id": 2125,
+ "name": "crystal necklace",
+ "effects": [],
+ "weight": 4.9,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "apocalypse",
+   "chance": 1.5
+  },
+  {
+   "monster": "bazir",
+   "chance": 1.5
+  },
+  {
+   "monster": "ferumbras",
+   "chance": 1.5
+  },
+  {
+   "monster": "infernatil",
+   "chance": 1.5
+  },
+  {
+   "monster": "morgaroth",
+   "chance": 1.5
+  },
+  {
+   "monster": "orshabaal",
+   "chance": 1.5
+  },
+  {
+   "monster": "priestess",
+   "chance": 0.6
+  },
+  {
+   "monster": "behemoth",
+   "chance": 0.3
+  },
+  {
+   "monster": "amazon",
+   "chance": 0.2
+  }
+ ],
+ "sellers": [],
+ "buyers": [],
+ "quests": [
+  {
+   "text": "Use the chest 90 tiles west and 167 tiles north of Venore, 1 floor underground (32867, 31909, 8). You also get: 2× black pearl, 100× gold coin."
+  }
+ ],
+ "spells": []
+}

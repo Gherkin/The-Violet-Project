@@ -1,0 +1,18 @@
+{
+ "id": 2537,
+ "name": "amazon shield",
+ "defense": 32,
+ "weight": 62.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "orc-warlord",
+   "chance": 0.4,
+   "raid": "114 tiles west and 152 tiles north of Kazordoon, 5 floors up"
+  }
+ ],
+ "sellers": [],
+ "buyers": [],
+ "quests": [],
+ "spells": []
+}

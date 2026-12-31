@@ -1,0 +1,189 @@
+{
+ "id": 2512,
+ "name": "wooden shield",
+ "defense": 14,
+ "weight": 40.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "orc-warrior",
+   "chance": 18.0
+  },
+  {
+   "monster": "frost-troll",
+   "chance": 15.0
+  },
+  {
+   "monster": "troll",
+   "chance": 15.0
+  },
+  {
+   "monster": "beholder",
+   "chance": 3.0
+  },
+  {
+   "monster": "gazer",
+   "chance": 3.0
+  },
+  {
+   "monster": "the-evil-eye",
+   "chance": 1.5
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Al Dee",
+   "town": "Rookgaard",
+   "price": 15
+  },
+  {
+   "npc": "Azil",
+   "town": "Darashia",
+   "price": 15
+  },
+  {
+   "npc": "Brengus",
+   "town": "Port Hope",
+   "price": 15
+  },
+  {
+   "npc": "Cornelia",
+   "town": "Carlin",
+   "price": 15
+  },
+  {
+   "npc": "Dixi",
+   "town": "Rookgaard",
+   "price": 15
+  },
+  {
+   "npc": "Lee'Delle",
+   "town": "Rookgaard",
+   "price": 15
+  },
+  {
+   "npc": "Memech",
+   "town": "Ankrahmun",
+   "price": 15
+  },
+  {
+   "npc": "Norma",
+   "town": "Rookgaard",
+   "price": 15
+  },
+  {
+   "npc": "Obi",
+   "town": "Rookgaard",
+   "price": 15
+  },
+  {
+   "npc": "Sam",
+   "town": "Thais",
+   "price": 15
+  },
+  {
+   "npc": "Shanar",
+   "town": "Ab'Dendriel",
+   "price": 15
+  },
+  {
+   "npc": "Turvy",
+   "town": "Thais",
+   "price": 15
+  },
+  {
+   "npc": "Willard",
+   "town": "Edron",
+   "price": 15
+  },
+  {
+   "npc": "Yanni",
+   "town": "Venore",
+   "price": 15
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Brengus",
+   "town": "Port Hope",
+   "price": 5
+  },
+  {
+   "npc": "Memech",
+   "town": "Ankrahmun",
+   "price": 5
+  },
+  {
+   "npc": "Sam",
+   "town": "Thais",
+   "price": 5
+  },
+  {
+   "npc": "Shanar",
+   "town": "Ab'Dendriel",
+   "price": 5
+  },
+  {
+   "npc": "Turvy",
+   "town": "Thais",
+   "price": 5
+  },
+  {
+   "npc": "Willard",
+   "town": "Edron",
+   "price": 5
+  },
+  {
+   "npc": "Yanni",
+   "town": "Venore",
+   "price": 5
+  },
+  {
+   "npc": "Al Dee",
+   "town": "Rookgaard",
+   "price": 3
+  },
+  {
+   "npc": "Azil",
+   "town": "Darashia",
+   "price": 3
+  },
+  {
+   "npc": "Cornelia",
+   "town": "Carlin",
+   "price": 3
+  },
+  {
+   "npc": "Dixi",
+   "town": "Rookgaard",
+   "price": 3
+  },
+  {
+   "npc": "Kroox",
+   "town": "Kazordoon",
+   "price": 3
+  },
+  {
+   "npc": "Lee'Delle",
+   "town": "Rookgaard",
+   "price": 3
+  },
+  {
+   "npc": "Norma",
+   "town": "Rookgaard",
+   "price": 3
+  },
+  {
+   "npc": "Obi",
+   "town": "Rookgaard",
+   "price": 3
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 1
+  }
+ ],
+ "quests": [],
+ "spells": []
+}

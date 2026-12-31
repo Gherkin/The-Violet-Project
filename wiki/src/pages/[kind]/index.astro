@@ -1,6 +1,6 @@
 ---
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
-import { columnsOf, explanation, itemsOf, itemUrl, kinds, type Kind } from '../../lib/items';
+import { columnsOf, explanation, itemsOf, itemUrl, kinds, sortedByName, type Kind } from '../../lib/items';
 import { cap } from '../../lib/monsters';
 import { itemPicture } from '../../lib/pictures';
 
@@ -8,6 +8,7 @@ export const getStaticPaths = () => Object.keys(kinds).map((kind) => ({ params: 
 
 const kind = Astro.params.kind as Kind;
 const columns = columnsOf(kind);
+const byName = sortedByName(kind);
 const labels = columns.map((c) => c.label.toLowerCase());
 ---
 <StarlightPage frontmatter={{ title: kinds[kind], description: `${kinds[kind]}: ${labels.join(', ')}.`, tableOfContents: false }}>
@@ -16,8 +17,8 @@ const labels = columns.map((c) => c.label.toLowerCase());
 		<thead>
 			<tr>
 				<td></td>
-				<th aria-sort="none"><button type="button">Name</button></th>
-				{columns.map((c, i) => <th aria-sort={i === 0 ? 'descending' : 'none'}><button type="button">{c.label}</button></th>)}
+				<th aria-sort={byName ? 'ascending' : 'none'}><button type="button">Name</button></th>
+				{columns.map((c, i) => <th aria-sort={i === 0 && !byName ? 'descending' : 'none'}><button type="button">{c.label}</button></th>)}
 			</tr>
 		</thead>
 		<tbody>
@@ -27,7 +28,7 @@ const labels = columns.map((c) => c.label.toLowerCase());
 					<td data-value={data.name}><a href={itemUrl(id)}>{cap(data.name)}</a></td>
 					{columns.map((c) => {
 						const value = c.value(data);
-						return <td data-value={value ?? ''}>{value === undefined ? '' : c.text ? c.text(data) : value}</td>;
+						return <td class:list={{ long: c.long }} data-value={value ?? ''}>{value === undefined ? '' : c.text ? c.text(data) : value}</td>;
 					})}
 				</tr>
 			))}

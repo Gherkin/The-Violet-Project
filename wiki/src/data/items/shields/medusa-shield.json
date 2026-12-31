@@ -1,0 +1,21 @@
+{
+ "id": 2536,
+ "name": "medusa shield",
+ "defense": 33,
+ "weight": 58.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "hydra",
+   "chance": 0.1
+  }
+ ],
+ "sellers": [],
+ "buyers": [],
+ "quests": [
+  {
+   "text": "Use the stone coffin 164 tiles west and 55 tiles north of Darashia, 3 floors underground (33049, 32399, 10). You also get: blue robe, skull staff."
+  }
+ ],
+ "spells": []
+}

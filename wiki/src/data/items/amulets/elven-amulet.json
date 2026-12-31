@@ -1,0 +1,48 @@
+{
+ "id": 2198,
+ "name": "elven amulet",
+ "effects": [],
+ "charges": 50,
+ "weight": 2.7,
+ "absorbs": {
+  "energy": 5,
+  "fire": 5,
+  "poison": 5,
+  "physical": 5
+ },
+ "drops": [
+  {
+   "monster": "dharalion",
+   "chance": 2.0
+  },
+  {
+   "monster": "elf-arcanist",
+   "chance": 2.0
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Haroun",
+   "town": "Darashia",
+   "price": 500,
+   "quest": "Blue Djinn quest"
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Haroun",
+   "town": "Darashia",
+   "price": 100,
+   "quest": "Blue Djinn quest"
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the chest 83 tiles east and 95 tiles south of Venore, 2 floors underground (33040, 32171, 9)."
+  },
+  {
+   "text": "Use the dead dragon 124 tiles west and 251 tiles south of Thais, 3 floors underground (32245, 32492, 10)."
+  }
+ ],
+ "spells": []
+}

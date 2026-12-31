@@ -1,0 +1,105 @@
+{
+ "id": 2510,
+ "name": "plate shield",
+ "defense": 17,
+ "weight": 65.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "minotaur",
+   "chance": 20.0
+  },
+  {
+   "monster": "orc-leader",
+   "chance": 10.0
+  },
+  {
+   "monster": "assassin",
+   "chance": 2.0
+  },
+  {
+   "monster": "cyclops",
+   "chance": 2.0
+  },
+  {
+   "monster": "tarantula",
+   "chance": 2.0
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Azil",
+   "town": "Darashia",
+   "price": 125
+  },
+  {
+   "npc": "Cornelia",
+   "town": "Carlin",
+   "price": 125
+  },
+  {
+   "npc": "Kroox",
+   "town": "Kazordoon",
+   "price": 125
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Azil",
+   "town": "Darashia",
+   "price": 45
+  },
+  {
+   "npc": "Cornelia",
+   "town": "Carlin",
+   "price": 45
+  },
+  {
+   "npc": "Kroox",
+   "town": "Kazordoon",
+   "price": 45
+  },
+  {
+   "npc": "Al Dee",
+   "town": "Rookgaard",
+   "price": 40
+  },
+  {
+   "npc": "Dixi",
+   "town": "Rookgaard",
+   "price": 40
+  },
+  {
+   "npc": "Lee'Delle",
+   "town": "Rookgaard",
+   "price": 40
+  },
+  {
+   "npc": "Norma",
+   "town": "Rookgaard",
+   "price": 40
+  },
+  {
+   "npc": "Obi",
+   "town": "Rookgaard",
+   "price": 40
+  },
+  {
+   "npc": "Hardek",
+   "town": "Thais",
+   "price": 31
+  },
+  {
+   "npc": "Shanar",
+   "town": "Ab'Dendriel",
+   "price": 31
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 25
+  }
+ ],
+ "quests": [],
+ "spells": []
+}

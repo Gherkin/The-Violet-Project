@@ -1,0 +1,110 @@
+{
+ "id": 2511,
+ "name": "brass shield",
+ "defense": 16,
+ "weight": 60.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "bandit",
+   "chance": 17.0
+  },
+  {
+   "monster": "wild-warrior",
+   "chance": 17.0
+  },
+  {
+   "monster": "elf",
+   "chance": 13.0
+  },
+  {
+   "monster": "skeleton",
+   "chance": 12.0
+  },
+  {
+   "monster": "stalker",
+   "chance": 5.5
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Azil",
+   "town": "Darashia",
+   "price": 65
+  },
+  {
+   "npc": "Blind Orc",
+   "town": "Rookgaard",
+   "price": 65
+  },
+  {
+   "npc": "Cornelia",
+   "town": "Carlin",
+   "price": 65
+  },
+  {
+   "npc": "Kroox",
+   "town": "Kazordoon",
+   "price": 65
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Al Dee",
+   "town": "Rookgaard",
+   "price": 25
+  },
+  {
+   "npc": "Dixi",
+   "town": "Rookgaard",
+   "price": 25
+  },
+  {
+   "npc": "Lee'Delle",
+   "town": "Rookgaard",
+   "price": 25
+  },
+  {
+   "npc": "Norma",
+   "town": "Rookgaard",
+   "price": 25
+  },
+  {
+   "npc": "Obi",
+   "town": "Rookgaard",
+   "price": 25
+  },
+  {
+   "npc": "Azil",
+   "town": "Darashia",
+   "price": 16
+  },
+  {
+   "npc": "Cornelia",
+   "town": "Carlin",
+   "price": 16
+  },
+  {
+   "npc": "Hardek",
+   "town": "Thais",
+   "price": 16
+  },
+  {
+   "npc": "Kroox",
+   "town": "Kazordoon",
+   "price": 16
+  },
+  {
+   "npc": "Shanar",
+   "town": "Ab'Dendriel",
+   "price": 16
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 15
+  }
+ ],
+ "quests": [],
+ "spells": []
+}

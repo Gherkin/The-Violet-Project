@@ -1,0 +1,58 @@
+{
+ "id": 2133,
+ "name": "ruby necklace",
+ "effects": [],
+ "weight": 5.7,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "black-knight",
+   "chance": 0.8
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Briasol",
+   "town": "Ab'Dendriel",
+   "price": 3560
+  },
+  {
+   "npc": "Carina",
+   "town": "Venore",
+   "price": 3560
+  },
+  {
+   "npc": "Gail",
+   "town": "Port Hope",
+   "price": 3560
+  },
+  {
+   "npc": "Hanna",
+   "town": "Thais",
+   "price": 3560
+  },
+  {
+   "npc": "Ishina",
+   "town": "Darashia",
+   "price": 3560
+  },
+  {
+   "npc": "Iwan",
+   "town": "Edron",
+   "price": 3560
+  },
+  {
+   "npc": "Tesha",
+   "town": "Ankrahmun",
+   "price": 3560
+  },
+  {
+   "npc": "Tezila",
+   "town": "Kazordoon",
+   "price": 3560
+  }
+ ],
+ "buyers": [],
+ "quests": [],
+ "spells": []
+}

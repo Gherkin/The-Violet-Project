@@ -1,0 +1,51 @@
+{
+ "id": 2213,
+ "name": "dwarven ring",
+ "effects": [
+  "You do not get drunk"
+ ],
+ "wearMinutes": 60.0,
+ "weight": 1.1,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "dwarf-geomancer",
+   "chance": 0.3
+  },
+  {
+   "monster": "dwarf",
+   "chance": 0.1
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Yaman",
+   "town": "Darashia",
+   "price": 2000,
+   "quest": "Green Djinn quest"
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Yaman",
+   "town": "Darashia",
+   "price": 100,
+   "quest": "Green Djinn quest"
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the box 110 tiles west and 159 tiles north of Venore, 1 floor up (32847, 31917, 6). You also get: wolf tooth chain."
+  },
+  {
+   "text": "Use the box 193 tiles west and 83 tiles south of Kazordoon, 6 floors underground (32456, 32008, 13). You also get: small diamond, small sapphire."
+  },
+  {
+   "text": "Use the dead human 136 tiles west and 250 tiles south of Thais, 3 floors underground (32233, 32491, 10)."
+  },
+  {
+   "text": "Use the chest 84 tiles west and 194 tiles south of Kazordoon, 4 floors up (32565, 32119, 3). You also get: 2× small sapphire, garlic necklace."
+  }
+ ],
+ "spells": []
+}

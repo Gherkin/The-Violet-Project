@@ -1,0 +1,23 @@
+{
+ "id": 3973,
+ "name": "tusk shield",
+ "defense": 27,
+ "weight": 69.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "elephant",
+   "chance": 0.1
+  }
+ ],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "Brengus",
+   "town": "Port Hope",
+   "price": 850
+  }
+ ],
+ "quests": [],
+ "spells": []
+}

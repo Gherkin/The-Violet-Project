@@ -1,0 +1,82 @@
+{
+ "id": 2214,
+ "name": "ring of healing",
+ "effects": [
+  "+1 health every second",
+  "+4 mana every second"
+ ],
+ "wearMinutes": 7.5,
+ "weight": 0.8,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "apocalypse",
+   "chance": 13.0
+  },
+  {
+   "monster": "bazir",
+   "chance": 13.0
+  },
+  {
+   "monster": "ferumbras",
+   "chance": 13.0
+  },
+  {
+   "monster": "infernatil",
+   "chance": 13.0
+  },
+  {
+   "monster": "morgaroth",
+   "chance": 13.0
+  },
+  {
+   "monster": "orshabaal",
+   "chance": 13.0
+  },
+  {
+   "monster": "rahemos",
+   "chance": 5.0
+  },
+  {
+   "monster": "hydra",
+   "chance": 1.2
+  },
+  {
+   "monster": "lich",
+   "chance": 1.0
+  },
+  {
+   "monster": "banshee",
+   "chance": 0.8
+  },
+  {
+   "monster": "demon",
+   "chance": 0.5
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Yaman",
+   "town": "Darashia",
+   "price": 2000,
+   "quest": "Green Djinn quest"
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Yaman",
+   "town": "Darashia",
+   "price": 100,
+   "quest": "Green Djinn quest"
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the chest 139 tiles west and 158 tiles north of Edron, 4 floors underground (33078, 31656, 11). You also get: dragon necklace, 7× small diamond."
+  },
+  {
+   "text": "Use the chest 26 tiles east and 144 tiles south of Kazordoon, 1 floor underground (32675, 32069, 8). You also get: protection amulet, ankh, magic light wand."
+  }
+ ],
+ "spells": []
+}

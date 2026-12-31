@@ -1,0 +1,23 @@
+{
+ "id": 3974,
+ "name": "sentinel shield",
+ "defense": 22,
+ "weight": 49.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "lizard-sentinel",
+   "chance": 0.3
+  }
+ ],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "Brengus",
+   "town": "Port Hope",
+   "price": 120
+  }
+ ],
+ "quests": [],
+ "spells": []
+}

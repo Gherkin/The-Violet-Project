@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Write one JSON file per armor and weapon to src/data/items, from the server data.
+"""Write one JSON file per armor, weapon, shield, ring and amulet to src/data/items, from the server data.
 
   items.py          write the files
   items.py --check  only report whether the files are up to date
@@ -14,7 +14,8 @@ from loot_value import NPC_GROUPS, TOWNS, load_npcs
 OUT = WIKI / 'src/data/items'
 # Slot or weapon type -> folder and address. Rods have the type wand.
 KINDS = {'body': 'body-armors', 'head': 'helmets', 'legs': 'legs', 'sword': 'swords', 'axe': 'axes', 'club': 'clubs',
-         'wand': 'wands', 'distance': 'distance-weapons', 'ammunition': 'distance-weapons'}
+         'wand': 'wands', 'distance': 'distance-weapons', 'ammunition': 'distance-weapons',
+         'shield': 'shields', 'ring': 'rings', 'necklace': 'amulets'}
 # Only names that the server files use: quests.lua, and explorer.ndb for the spectral dress.
 QUEST_NAMES = {1203: 'Annihilator', 1319: 'Explorer Society'}
 # What to do for an item that an NPC gives, by item number. The generator stops if one is missing here.
@@ -22,9 +23,11 @@ FREE_SAMPLE = 'Every {} gets one for free, only once. Ask one of these: {{npc}}.
 NPC_REWARDS = {
     2190: FREE_SAMPLE.format('sorcerer'),
     2182: FREE_SAMPLE.format('druid'),
+    2168: 'Tell {npc}, about the plans of Gamel the rebel, and give up the magic crystal.',
     2406: 'Bring the lost notebook to {npc}.',
     2468: 'Give a honey flower to {npc}.',
     2480: 'Give a present to {npc}.',
+    2526: 'Give a banana to {npc}.',
     2665: 'Do the first missions for the post guild and advance to postman. You get the hat from {npc}.',
 }
 # From firstlogin.lua and snowheap.lua.
@@ -36,6 +39,8 @@ OTHER_SOURCES = {
 }
 # helmet_of_the_ancients.lua: with a small ruby, item 2342 turns into 2343 for a while.
 HELMET, GLOWING_HELMET = 2342, 2343
+# droploot.lua
+SCRIPT_EFFECTS = {2173: 'If you die, you lose only the amulet and keep your other items. It does not work with a red skull'}
 SHOP_QUESTS = {'blue': 'Blue Djinn quest', 'green': 'Green Djinn quest'}
 
 
@@ -181,6 +186,7 @@ def weapon(i, item, items, scripts):
     """The values that only weapons have."""
     kind = item.get('weapontype')
     if not kind: return {}
+    if kind == 'shield': return {'defense': int(item['defense'])}
     out = {k: int(item[k]) for k in ('attack', 'defense') if k in item}
     out['twoHanded'] = item.get('slottype') == 'two-handed'
     if 'range' in item: out['range'] = int(item['range'])
@@ -190,6 +196,39 @@ def weapon(i, item, items, scripts):
     if 'duration' in item: out['lasts'] = dict(seconds=int(item['duration']), into=items[int(item['decayto'])]['name'])
     if 'poisondamagecycles' in item: out['poison'] = over_time('poison', int(item['poisondamagecycles']), 0)[1]
     return {**out, **scripts.get(i, {})}
+
+
+def absorbs(item):
+    """Element -> percent. Items::parseItemNode: "magic" is energy, fire and poison."""
+    out = {}
+    for key, value in item.items():
+        if key.startswith('absorbpercent'):
+            kind = key.removeprefix('absorbpercent')
+            for element in ('energy', 'fire', 'poison') if kind == 'magic' else (ELEMENT[kind],):
+                out[element] = out.get(element, 0) + int(value)
+    return out
+
+
+def jewelry(i, item, items):
+    """The values that only rings and amulets have. A ring turns into another item while you wear it."""
+    if item.get('slottype') not in ('ring', 'necklace'): return {}
+    worn = items[int(item['transformequipto'])] if 'transformequipto' in item else item
+    effects = [f'+{worn[k]} {name}' for k, name in (
+        ('skillfist', 'fist fighting'), ('skillsword', 'sword fighting'), ('skillaxe', 'axe fighting'),
+        ('skillclub', 'club fighting')) if k in worn]
+    # Creature::getSpeed counts it twice, and each level gives 1 (Player::updateBaseSpeed).
+    if 'speed' in worn: effects.append(f"+{2*int(worn['speed'])} speed, as much as {worn['speed']} levels")
+    for kind in ('health', 'mana'):
+        if kind + 'gain' in worn:
+            seconds = int(worn[kind + 'ticks'])//1000
+            effects.append(f"+{worn[kind + 'gain']} {kind} every {f'{seconds} seconds' if seconds > 1 else 'second'}")
+    if 'manashield' in worn: effects.append('Damage takes your mana first, and then your health')
+    if 'invisible' in worn: effects.append('You are invisible')
+    if 'suppressdrunk' in worn: effects.append('You do not get drunk')
+    if i in SCRIPT_EFFECTS: effects.append(SCRIPT_EFFECTS[i])
+    return dict(effects=effects, **({'armor': int(item['armor'])} if 'armor' in item else {}),
+                **({'charges': int(item['charges'])} if 'charges' in item else {}),
+                **({'wearMinutes': int(worn['duration'])/60} if 'duration' in worn else {}))
 
 
 def ancient_helmet(items):
@@ -227,7 +266,7 @@ def build():
     items = load_items()
     texts = {int(e.get('id')): a.get('value') for e in xml(DATA / 'items/items.xml') if e.get('id')
              for a in e if a.get('key') == 'description'}
-    wanted = {i for i, item in items.items() if kind_of(item)} - {GLOWING_HELMET}
+    wanted = {i for i, item in items.items() if kind_of(item) and 'transformdeequipto' not in item} - {GLOWING_HELMET}
     sellers, buyers = load_shops(set(), set(), npc_sells=True), load_shops(set(), set())
     from_quests, from_raids = quests(items, wanted), raid_drops()
     for i, row in npc_rewards(wanted).items(): from_quests.setdefault(i, []).append(row)
@@ -242,10 +281,10 @@ def build():
         drops = [dict(monster=k, chance=l['chance'], **({'max': l['max']} if l['max'] > 1 else {})) for k, m in monsters.items() for l in m['loot'] if l['id'] == i]
         out[key] = dict(
             id=i, name=item['name'], **({'description': texts[i]} if i in texts else {}),
-            **(weapon(i, item, items, scripts) or {'armor': int(item.get('armor', 0))}), weight=int(item['weight'])/100,
+            **(weapon(i, item, items, scripts) or jewelry(i, item, items) or {'armor': int(item.get('armor', 0))}), weight=int(item['weight'])/100,
             **({'boost': dict(item='small ruby', armor=int(items[GLOWING_HELMET]['armor']),
                               minutes=int(items[GLOWING_HELMET]['duration'])//60)} if i == HELMET else {}),
-            absorbs={k.removeprefix('absorbpercent'): int(v) for k, v in item.items() if k.startswith('absorbpercent')},
+            absorbs=absorbs(item),
             drops=sorted(drops + from_raids.get(i, []), key=lambda d: (-d['chance'], d['monster'])),
             sellers=shop_rows(sellers.get(i, []), True), buyers=shop_rows(buyers.get(i, []), False),
             quests=from_quests.get(i, []), spells=made.get(i, []),

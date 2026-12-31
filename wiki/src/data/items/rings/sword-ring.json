@@ -1,0 +1,38 @@
+{
+ "id": 2207,
+ "name": "sword ring",
+ "effects": [
+  "+4 sword fighting"
+ ],
+ "wearMinutes": 30.0,
+ "weight": 0.9,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "orc-leader",
+   "chance": 4.0
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Haroun",
+   "town": "Darashia",
+   "price": 500,
+   "quest": "Blue Djinn quest"
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Haroun",
+   "town": "Darashia",
+   "price": 100,
+   "quest": "Blue Djinn quest"
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the box 83 tiles west and 190 tiles north of Edron, 8 floors underground (33134, 31624, 15)."
+  }
+ ],
+ "spells": []
+}

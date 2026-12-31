@@ -1,0 +1,70 @@
+{
+ "id": 2170,
+ "name": "silver amulet",
+ "effects": [],
+ "charges": 200,
+ "weight": 5.0,
+ "absorbs": {
+  "poison": 10
+ },
+ "drops": [
+  {
+   "monster": "apocalypse",
+   "chance": 13.0
+  },
+  {
+   "monster": "bazir",
+   "chance": 13.0
+  },
+  {
+   "monster": "ferumbras",
+   "chance": 13.0
+  },
+  {
+   "monster": "infernatil",
+   "chance": 13.0
+  },
+  {
+   "monster": "morgaroth",
+   "chance": 13.0
+  },
+  {
+   "monster": "orshabaal",
+   "chance": 13.0
+  },
+  {
+   "monster": "banshee",
+   "chance": 9.0
+  },
+  {
+   "monster": "mummy",
+   "chance": 0.1
+  },
+  {
+   "monster": "troll",
+   "chance": 0.1
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Yaman",
+   "town": "Darashia",
+   "price": 100,
+   "quest": "Green Djinn quest"
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Yaman",
+   "town": "Darashia",
+   "price": 50,
+   "quest": "Green Djinn quest"
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the box 122 tiles west and 14 tiles north of Edron, 3 floors underground (33095, 31800, 10)."
+  }
+ ],
+ "spells": []
+}

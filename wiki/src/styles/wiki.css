@@ -63,7 +63,19 @@ table.sortable td.picture {
 table.sortable td.picture img {
 	width: 2.5rem;
 	height: 2.5rem;
+	max-width: none;
 	object-fit: contain;
+}
+/* On a narrow screen the table scrolls sideways. */
+table.sortable td[data-value] {
+	white-space: nowrap;
+}
+table.sortable :is(th, td):not(:first-child, :last-child) {
+	padding-inline: 0.5rem;
+}
+table.sortable td.long {
+	min-width: 12rem;
+	white-space: normal;
 }
 table:has(img.sprite) td {
 	vertical-align: middle;
@@ -71,7 +83,7 @@ table:has(img.sprite) td {
 
 /* The item lists have many columns. */
 :root:has(table.sortable) {
-	--sl-content-width: 60rem;
+	--sl-content-width: 66rem;
 }
 
 .kinds {

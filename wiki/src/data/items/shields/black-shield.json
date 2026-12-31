@@ -1,0 +1,34 @@
+{
+ "id": 2529,
+ "name": "black shield",
+ "description": "An unholy creature covers the shield.",
+ "defense": 18,
+ "weight": 42.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "mummy",
+   "chance": 0.2
+  },
+  {
+   "monster": "priestess",
+   "chance": 0.2
+  }
+ ],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "Alesar",
+   "town": "Darashia",
+   "price": 800,
+   "quest": "Green Djinn quest"
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 5
+  }
+ ],
+ "quests": [],
+ "spells": []
+}

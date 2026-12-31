@@ -1,0 +1,41 @@
+{
+ "id": 2123,
+ "name": "ring of the sky",
+ "effects": [],
+ "weight": 0.4,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "apocalypse",
+   "chance": 3.5
+  },
+  {
+   "monster": "bazir",
+   "chance": 3.5
+  },
+  {
+   "monster": "ferumbras",
+   "chance": 3.5
+  },
+  {
+   "monster": "infernatil",
+   "chance": 3.5
+  },
+  {
+   "monster": "morgaroth",
+   "chance": 3.5
+  },
+  {
+   "monster": "orshabaal",
+   "chance": 3.5
+  },
+  {
+   "monster": "warlock",
+   "chance": 0.2
+  }
+ ],
+ "sellers": [],
+ "buyers": [],
+ "quests": [],
+ "spells": []
+}

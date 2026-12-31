@@ -1,0 +1,82 @@
+{
+ "id": 2526,
+ "name": "studded shield",
+ "defense": 15,
+ "weight": 58.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "orc",
+   "chance": 10.0
+  },
+  {
+   "monster": "amazon",
+   "chance": 5.0
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Al Dee",
+   "town": "Rookgaard",
+   "price": 50
+  },
+  {
+   "npc": "Dixi",
+   "town": "Rookgaard",
+   "price": 50
+  },
+  {
+   "npc": "Lee'Delle",
+   "town": "Rookgaard",
+   "price": 50
+  },
+  {
+   "npc": "Norma",
+   "town": "Rookgaard",
+   "price": 50
+  },
+  {
+   "npc": "Obi",
+   "town": "Rookgaard",
+   "price": 50
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Al Dee",
+   "town": "Rookgaard",
+   "price": 16
+  },
+  {
+   "npc": "Dixi",
+   "town": "Rookgaard",
+   "price": 16
+  },
+  {
+   "npc": "Lee'Delle",
+   "town": "Rookgaard",
+   "price": 16
+  },
+  {
+   "npc": "Norma",
+   "town": "Rookgaard",
+   "price": 16
+  },
+  {
+   "npc": "Obi",
+   "town": "Rookgaard",
+   "price": 16
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 2
+  }
+ ],
+ "quests": [
+  {
+   "text": "Give a banana to Willie, 50 tiles west and 15 tiles north of Rookgaard, on the ground floor."
+  }
+ ],
+ "spells": []
+}

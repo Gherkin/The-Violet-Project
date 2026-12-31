@@ -1,0 +1,136 @@
+{
+ "id": 2509,
+ "name": "steel shield",
+ "defense": 21,
+ "weight": 69.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "dragon",
+   "chance": 15.0
+  },
+  {
+   "monster": "grorlam",
+   "chance": 7.0
+  },
+  {
+   "monster": "stone-golem",
+   "chance": 7.0
+  },
+  {
+   "monster": "elder-beholder",
+   "chance": 6.0
+  },
+  {
+   "monster": "beholder",
+   "chance": 4.0
+  },
+  {
+   "monster": "the-evil-eye",
+   "chance": 4.0
+  },
+  {
+   "monster": "assassin",
+   "chance": 1.0
+  },
+  {
+   "monster": "wild-warrior",
+   "chance": 1.0
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Brengus",
+   "town": "Port Hope",
+   "price": 240
+  },
+  {
+   "npc": "Kroox",
+   "town": "Kazordoon",
+   "price": 240
+  },
+  {
+   "npc": "Memech",
+   "town": "Ankrahmun",
+   "price": 240
+  },
+  {
+   "npc": "Sam",
+   "town": "Thais",
+   "price": 240
+  },
+  {
+   "npc": "Shanar",
+   "town": "Ab'Dendriel",
+   "price": 240
+  },
+  {
+   "npc": "Turvy",
+   "town": "Thais",
+   "price": 240
+  },
+  {
+   "npc": "Ulrik",
+   "town": "Thais",
+   "price": 240
+  },
+  {
+   "npc": "Willard",
+   "town": "Edron",
+   "price": 240
+  },
+  {
+   "npc": "Yanni",
+   "town": "Venore",
+   "price": 240
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Brengus",
+   "town": "Port Hope",
+   "price": 80
+  },
+  {
+   "npc": "Memech",
+   "town": "Ankrahmun",
+   "price": 80
+  },
+  {
+   "npc": "Sam",
+   "town": "Thais",
+   "price": 80
+  },
+  {
+   "npc": "Shanar",
+   "town": "Ab'Dendriel",
+   "price": 80
+  },
+  {
+   "npc": "Turvy",
+   "town": "Thais",
+   "price": 80
+  },
+  {
+   "npc": "Willard",
+   "town": "Edron",
+   "price": 80
+  },
+  {
+   "npc": "Yanni",
+   "town": "Venore",
+   "price": 80
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 30
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the box 122 tiles west and 13 tiles north of Edron, 3 floors underground (33095, 31801, 10)."
+  }
+ ],
+ "spells": []
+}

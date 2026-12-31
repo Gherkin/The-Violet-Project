@@ -1,0 +1,59 @@
+{
+ "id": 2171,
+ "name": "platinum amulet",
+ "description": "It is an amulet of protection.",
+ "effects": [],
+ "armor": 2,
+ "weight": 6.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "apocalypse",
+   "chance": 4.5
+  },
+  {
+   "monster": "bazir",
+   "chance": 4.5
+  },
+  {
+   "monster": "ferumbras",
+   "chance": 4.5
+  },
+  {
+   "monster": "infernatil",
+   "chance": 4.5
+  },
+  {
+   "monster": "morgaroth",
+   "chance": 4.5
+  },
+  {
+   "monster": "orshabaal",
+   "chance": 4.5
+  },
+  {
+   "monster": "demon",
+   "chance": 0.7
+  },
+  {
+   "monster": "the-old-widow",
+   "chance": 0.2
+  },
+  {
+   "monster": "giant-spider",
+   "chance": 0.1
+  },
+  {
+   "monster": "lich",
+   "chance": 0.1
+  }
+ ],
+ "sellers": [],
+ "buyers": [],
+ "quests": [
+  {
+   "text": "Use the chest 77 tiles east and 156 tiles north of Edron, 6 floors underground (33294, 31658, 13). You also get: life ring, crystal ring, 3× small diamond, 4× small sapphire."
+  }
+ ],
+ "spells": []
+}

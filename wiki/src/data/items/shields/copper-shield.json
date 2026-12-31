@@ -1,0 +1,60 @@
+{
+ "id": 2530,
+ "name": "copper shield",
+ "defense": 19,
+ "weight": 63.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "dwarf",
+   "chance": 10.0
+  },
+  {
+   "monster": "rotworm",
+   "chance": 1.0
+  },
+  {
+   "monster": "orc-warrior",
+   "chance": 0.5
+  }
+ ],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "Al Dee",
+   "town": "Rookgaard",
+   "price": 50
+  },
+  {
+   "npc": "Dixi",
+   "town": "Rookgaard",
+   "price": 50
+  },
+  {
+   "npc": "Lee'Delle",
+   "town": "Rookgaard",
+   "price": 50
+  },
+  {
+   "npc": "Norma",
+   "town": "Rookgaard",
+   "price": 50
+  },
+  {
+   "npc": "Obi",
+   "town": "Rookgaard",
+   "price": 50
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 10
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the dead dragon 82 tiles east and 5 tiles south of Rookgaard, 2 floors underground (32179, 32224, 9). You also get: legion helmet."
+  }
+ ],
+ "spells": []
+}

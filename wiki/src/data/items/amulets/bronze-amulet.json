@@ -1,0 +1,46 @@
+{
+ "id": 2172,
+ "name": "bronze amulet",
+ "effects": [],
+ "charges": 200,
+ "weight": 5.0,
+ "absorbs": {
+  "mana drain": 20
+ },
+ "drops": [
+  {
+   "monster": "vampire",
+   "chance": 0.2
+  },
+  {
+   "monster": "dworc-venomsniper",
+   "chance": 0.1
+  },
+  {
+   "monster": "minotaur",
+   "chance": 0.1
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Haroun",
+   "town": "Darashia",
+   "price": 100,
+   "quest": "Blue Djinn quest"
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Haroun",
+   "town": "Darashia",
+   "price": 50,
+   "quest": "Blue Djinn quest"
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the box 131 tiles west and 142 tiles south of Ab'Dendriel, 2 floors underground (32601, 31776, 9)."
+  }
+ ],
+ "spells": []
+}

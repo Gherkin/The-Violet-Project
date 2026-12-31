@@ -1,0 +1,49 @@
+{
+ "id": 2209,
+ "name": "club ring",
+ "effects": [
+  "+4 club fighting"
+ ],
+ "wearMinutes": 30.0,
+ "weight": 0.9,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "kongra",
+   "chance": 0.2
+  },
+  {
+   "monster": "cyclops",
+   "chance": 0.1
+  },
+  {
+   "monster": "gargoyle",
+   "chance": 0.1
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Haroun",
+   "town": "Darashia",
+   "price": 500,
+   "quest": "Blue Djinn quest"
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Haroun",
+   "town": "Darashia",
+   "price": 100,
+   "quest": "Blue Djinn quest"
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the chest 131 tiles east and 66 tiles north of Thais, 7 floors underground (32500, 32175, 14)."
+  },
+  {
+   "text": "Use the box 107 tiles west and 135 tiles north of Edron, 6 floors underground (33110, 31679, 13)."
+  }
+ ],
+ "spells": []
+}

@@ -1,0 +1,34 @@
+{
+ "id": 2534,
+ "name": "vampire shield",
+ "description": "Dark powers enchant this shield.",
+ "defense": 34,
+ "weight": 38.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "vampire",
+   "chance": 0.1
+  }
+ ],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "Alesar",
+   "town": "Darashia",
+   "price": 15000,
+   "quest": "Green Djinn quest"
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 119
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the box 22 tiles west and 126 tiles north of Edron, 7 floors underground (33195, 31688, 14)."
+  }
+ ],
+ "spells": []
+}

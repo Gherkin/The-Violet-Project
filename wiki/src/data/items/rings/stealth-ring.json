@@ -1,0 +1,83 @@
+{
+ "id": 2165,
+ "name": "stealth ring",
+ "effects": [
+  "You are invisible"
+ ],
+ "wearMinutes": 10.0,
+ "weight": 1.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "apocalypse",
+   "chance": 9.5
+  },
+  {
+   "monster": "bazir",
+   "chance": 9.5
+  },
+  {
+   "monster": "ferumbras",
+   "chance": 9.5
+  },
+  {
+   "monster": "infernatil",
+   "chance": 9.5
+  },
+  {
+   "monster": "morgaroth",
+   "chance": 9.5
+  },
+  {
+   "monster": "orshabaal",
+   "chance": 9.5
+  },
+  {
+   "monster": "omruc",
+   "chance": 5.0
+  },
+  {
+   "monster": "demon",
+   "chance": 1.4
+  },
+  {
+   "monster": "ghost",
+   "chance": 0.2
+  },
+  {
+   "monster": "orc-warlord",
+   "chance": 0.1
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Haroun",
+   "town": "Darashia",
+   "price": 5000,
+   "quest": "Blue Djinn quest"
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Haroun",
+   "town": "Darashia",
+   "price": 200,
+   "quest": "Blue Djinn quest"
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the wooden coffin 154 tiles west and 190 tiles north of Edron, 8 floors underground (33063, 31624, 15). You also get: skull, 2× talon, bone, golden key."
+  },
+  {
+   "text": "Use the stone coffin 102 tiles east and 172 tiles north of Darashia, 4 floors underground (33315, 32282, 11)."
+  },
+  {
+   "text": "Use the chest 144 tiles east and 186 tiles north of Carlin, 7 floors underground (32504, 31596, 14)."
+  },
+  {
+   "text": "Use the chest 134 tiles west and 114 tiles south of Carlin, 8 floors underground (32226, 31896, 15)."
+  }
+ ],
+ "spells": []
+}

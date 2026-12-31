@@ -1,0 +1,18 @@
+{
+ "id": 2527,
+ "name": "rose shield",
+ "defense": 27,
+ "weight": 52.0,
+ "absorbs": {},
+ "drops": [],
+ "sellers": [],
+ "buyers": [
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 49
+  }
+ ],
+ "quests": [],
+ "spells": []
+}

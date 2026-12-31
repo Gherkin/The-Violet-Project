@@ -1,0 +1,29 @@
+{
+ "id": 2541,
+ "name": "bone shield",
+ "defense": 20,
+ "weight": 55.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "necropharus",
+   "chance": 7.5
+  },
+  {
+   "monster": "bonebeast",
+   "chance": 2.0
+  },
+  {
+   "monster": "crypt-shambler",
+   "chance": 1.0
+  },
+  {
+   "monster": "dworc-fleshhunter",
+   "chance": 1.0
+  }
+ ],
+ "sellers": [],
+ "buyers": [],
+ "quests": [],
+ "spells": []
+}

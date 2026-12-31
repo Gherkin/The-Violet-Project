@@ -1,0 +1,38 @@
+{
+ "id": 2525,
+ "name": "dwarven shield",
+ "defense": 26,
+ "weight": 55.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "dwarf-soldier",
+   "chance": 5.0
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Kroox",
+   "town": "Kazordoon",
+   "price": 500
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Kroox",
+   "town": "Kazordoon",
+   "price": 100
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 55
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the chest 141 tiles west and 13 tiles south of Ab'Dendriel, 4 floors up (32591, 31647, 3)."
+  }
+ ],
+ "spells": []
+}

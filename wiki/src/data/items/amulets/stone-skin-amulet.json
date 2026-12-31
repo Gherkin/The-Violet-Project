@@ -1,0 +1,80 @@
+{
+ "id": 2197,
+ "name": "stone skin amulet",
+ "effects": [],
+ "charges": 5,
+ "weight": 7.0,
+ "absorbs": {
+  "physical": 80
+ },
+ "drops": [
+  {
+   "monster": "morguthis",
+   "chance": 5.0
+  },
+  {
+   "monster": "apocalypse",
+   "chance": 4.0
+  },
+  {
+   "monster": "bazir",
+   "chance": 4.0
+  },
+  {
+   "monster": "ferumbras",
+   "chance": 4.0
+  },
+  {
+   "monster": "infernatil",
+   "chance": 4.0
+  },
+  {
+   "monster": "morgaroth",
+   "chance": 4.0
+  },
+  {
+   "monster": "orshabaal",
+   "chance": 4.0
+  },
+  {
+   "monster": "banshee",
+   "chance": 0.8
+  },
+  {
+   "monster": "hydra",
+   "chance": 0.8
+  },
+  {
+   "monster": "warlock",
+   "chance": 0.5
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Haroun",
+   "town": "Darashia",
+   "price": 5000,
+   "quest": "Blue Djinn quest"
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Haroun",
+   "town": "Darashia",
+   "price": 500,
+   "quest": "Blue Djinn quest"
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the chest 72 tiles east and 52 tiles north of Ab'Dendriel, 5 floors up (32804, 31582, 2). You also get: energy ring."
+  },
+  {
+   "text": "Use the chest 203 tiles east and 46 tiles north of Thais, 7 floors underground (32572, 32195, 14)."
+  },
+  {
+   "text": "Use the chest 148 tiles west and 114 tiles south of Carlin, 8 floors underground (32212, 31896, 15)."
+  }
+ ],
+ "spells": []
+}

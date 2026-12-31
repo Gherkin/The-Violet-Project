@@ -87,12 +87,15 @@ const items = defineCollection({
 		shoots: z.string().optional(),
 		ammoFor: z.string().optional(),
 		breaks: z.number().optional(), // percent, each time you throw it
-		charges: z.number().optional(), // hits before it breaks
+		charges: z.number().optional(), // hits before it breaks, also for rings and amulets
 		lasts: z.strictObject({ seconds: z.number(), into: z.string() }).optional(),
 		poison: z.number().optional(), // total damage
 		magic: z
 			.strictObject({ element: z.string(), min: z.number(), max: z.number(), mana: z.number(), level: z.number(), vocation: z.string() })
 			.optional(),
+		// Rings and amulets only.
+		effects: z.array(z.string()).optional(),
+		wearMinutes: z.number().optional(), // it is gone after this time, only counted while you wear it
 		weight: z.number(), // oz
 		boost: z.strictObject({ item: z.string(), armor: z.number(), minutes: z.number() }).optional(), // use this item on it
 		absorbs: z.record(z.string(), z.number()), // percent

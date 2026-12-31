@@ -1,0 +1,34 @@
+{
+ "id": 2161,
+ "name": "strange talisman",
+ "effects": [],
+ "charges": 200,
+ "weight": 2.9,
+ "absorbs": {
+  "energy": 10
+ },
+ "drops": [
+  {
+   "monster": "mummy",
+   "chance": 5.0
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Yaman",
+   "town": "Darashia",
+   "price": 100,
+   "quest": "Green Djinn quest"
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Yaman",
+   "town": "Darashia",
+   "price": 30,
+   "quest": "Green Djinn quest"
+  }
+ ],
+ "quests": [],
+ "spells": []
+}

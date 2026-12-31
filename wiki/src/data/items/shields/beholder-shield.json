@@ -1,0 +1,44 @@
+{
+ "id": 2518,
+ "name": "beholder shield",
+ "defense": 28,
+ "weight": 47.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "the-evil-eye",
+   "chance": 0.2
+  },
+  {
+   "monster": "beholder",
+   "chance": 0.1
+  },
+  {
+   "monster": "elder-beholder",
+   "chance": 0.1
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Nah'Bob",
+   "town": "Darashia",
+   "price": 7000,
+   "quest": "Blue Djinn quest"
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Nah'Bob",
+   "town": "Darashia",
+   "price": 1200,
+   "quest": "Blue Djinn quest"
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 79
+  }
+ ],
+ "quests": [],
+ "spells": []
+}

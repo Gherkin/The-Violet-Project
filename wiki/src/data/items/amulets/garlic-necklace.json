@@ -1,0 +1,47 @@
+{
+ "id": 2199,
+ "name": "garlic necklace",
+ "effects": [],
+ "charges": 150,
+ "weight": 3.8,
+ "absorbs": {
+  "life drain": 20
+ },
+ "drops": [
+  {
+   "monster": "witch",
+   "chance": 2.5
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Haroun",
+   "town": "Darashia",
+   "price": 100,
+   "quest": "Blue Djinn quest"
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Haroun",
+   "town": "Darashia",
+   "price": 50,
+   "quest": "Blue Djinn quest"
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the box 74 tiles west and 95 tiles north of Edron, 3 floors underground (33143, 31719, 10)."
+  },
+  {
+   "text": "Use the chest 131 tiles east and 64 tiles north of Thais, 7 floors underground (32500, 32177, 14)."
+  },
+  {
+   "text": "Use the chest 188 tiles west and 226 tiles south of Venore, 3 floors underground (32769, 32302, 10). You also get: lyre, spellbook, 5× platinum coin, time ring."
+  },
+  {
+   "text": "Use the chest 84 tiles west and 194 tiles south of Kazordoon, 4 floors up (32565, 32119, 3). You also get: dwarven ring, 2× small sapphire."
+  }
+ ],
+ "spells": []
+}

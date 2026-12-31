@@ -1,0 +1,73 @@
+{
+ "id": 2164,
+ "name": "might ring",
+ "effects": [],
+ "charges": 20,
+ "weight": 1.0,
+ "absorbs": {
+  "energy": 20,
+  "fire": 20,
+  "poison": 20,
+  "physical": 20
+ },
+ "drops": [
+  {
+   "monster": "apocalypse",
+   "chance": 5.0
+  },
+  {
+   "monster": "ashmunrah",
+   "chance": 5.0
+  },
+  {
+   "monster": "bazir",
+   "chance": 5.0
+  },
+  {
+   "monster": "ferumbras",
+   "chance": 5.0
+  },
+  {
+   "monster": "infernatil",
+   "chance": 5.0
+  },
+  {
+   "monster": "morgaroth",
+   "chance": 5.0
+  },
+  {
+   "monster": "orshabaal",
+   "chance": 5.0
+  },
+  {
+   "monster": "hero",
+   "chance": 0.5
+  },
+  {
+   "monster": "demon",
+   "chance": 0.2
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Yaman",
+   "town": "Darashia",
+   "price": 5000,
+   "quest": "Green Djinn quest"
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Yaman",
+   "town": "Darashia",
+   "price": 250,
+   "quest": "Green Djinn quest"
+  }
+ ],
+ "quests": [
+  {
+   "text": "Use the dead human 179 tiles west and 206 tiles south of Venore, 4 floors underground (32778, 32282, 11). You also get: book, spike sword, dragon necklace, crystal key."
+  }
+ ],
+ "spells": []
+}

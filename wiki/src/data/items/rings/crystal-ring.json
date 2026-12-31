@@ -1,0 +1,65 @@
+{
+ "id": 2124,
+ "name": "crystal ring",
+ "effects": [],
+ "weight": 0.9,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "apocalypse",
+   "chance": 5.5
+  },
+  {
+   "monster": "bazir",
+   "chance": 5.5
+  },
+  {
+   "monster": "ferumbras",
+   "chance": 5.5
+  },
+  {
+   "monster": "infernatil",
+   "chance": 5.5
+  },
+  {
+   "monster": "morgaroth",
+   "chance": 5.5
+  },
+  {
+   "monster": "orshabaal",
+   "chance": 5.5
+  },
+  {
+   "monster": "mummy",
+   "chance": 1.5
+  },
+  {
+   "monster": "vashresamun",
+   "chance": 1.5
+  },
+  {
+   "monster": "warlock",
+   "chance": 1.0
+  },
+  {
+   "monster": "grorlam",
+   "chance": 0.2
+  },
+  {
+   "monster": "stone-golem",
+   "chance": 0.2
+  },
+  {
+   "monster": "banshee",
+   "chance": 0.1
+  }
+ ],
+ "sellers": [],
+ "buyers": [],
+ "quests": [
+  {
+   "text": "Use the chest 77 tiles east and 156 tiles north of Edron, 6 floors underground (33294, 31658, 13). You also get: platinum amulet, life ring, 3× small diamond, 4× small sapphire."
+  }
+ ],
+ "spells": []
+}

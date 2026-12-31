@@ -1,0 +1,17 @@
+{
+ "id": 2135,
+ "name": "scarab amulet",
+ "effects": [],
+ "weight": 7.7,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "ancient-scarab",
+   "chance": 0.5
+  }
+ ],
+ "sellers": [],
+ "buyers": [],
+ "quests": [],
+ "spells": []
+}

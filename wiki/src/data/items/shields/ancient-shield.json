@@ -1,0 +1,36 @@
+{
+ "id": 2532,
+ "name": "ancient shield",
+ "defense": 27,
+ "weight": 61.0,
+ "absorbs": {},
+ "drops": [
+  {
+   "monster": "ghost",
+   "chance": 0.8
+  }
+ ],
+ "sellers": [
+  {
+   "npc": "Alesar",
+   "town": "Darashia",
+   "price": 5000,
+   "quest": "Green Djinn quest"
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Alesar",
+   "town": "Darashia",
+   "price": 900,
+   "quest": "Green Djinn quest"
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 49
+  }
+ ],
+ "quests": [],
+ "spells": []
+}

@@ -1,0 +1,29 @@
+{
+ "id": 2531,
+ "name": "viking shield",
+ "defense": 22,
+ "weight": 66.0,
+ "absorbs": {},
+ "drops": [],
+ "sellers": [
+  {
+   "npc": "Willard",
+   "town": "Edron",
+   "price": 260
+  }
+ ],
+ "buyers": [
+  {
+   "npc": "Willard",
+   "town": "Edron",
+   "price": 85
+  },
+  {
+   "npc": "H.L.",
+   "town": "Thais",
+   "price": 35
+  }
+ ],
+ "quests": [],
+ "spells": []
+}
