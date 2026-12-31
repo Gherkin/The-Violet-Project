@@ -9,6 +9,15 @@ export type Effect = Rune['effect'];
 export const allSpells = (await getCollection('spells')).sort((a, b) => a.data.name.localeCompare(b.data.name));
 /** The spells that make a rune. The page of the rune has the same name as the page of the spell. */
 export const allRunes = allSpells.filter((s) => s.data.rune);
+/** Each vocation with its name after the promotion. */
+export const promotions = { Sorcerer: 'Master Sorcerer', Druid: 'Elder Druid', Paladin: 'Royal Paladin', Knight: 'Elite Knight' };
+export type Vocation = keyof typeof promotions;
+
+/** The spells that a vocation can cast, also after the promotion. The lowest level first, and spells without a level last. */
+export const spellsOf = (vocation: Vocation) =>
+	allSpells
+		.filter(({ data: s }) => !s.vocations.length || s.vocations.includes(vocation) || s.vocations.includes(promotions[vocation]))
+		.sort((a, b) => (a.data.level || 9999) - (b.data.level || 9999));
 /** Item number -> the spell that makes this rune. */
 export const runeOfItem = new Map(allRunes.map((s) => [s.data.rune!.id, s]));
 

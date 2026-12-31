@@ -1,0 +1,13 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import SpellTable from '../components/SpellTable.astro';
+import { promotions, type Vocation } from '../lib/spells';
+
+export const getStaticPaths = () => (Object.keys(promotions) as Vocation[]).map((vocation) => ({ params: { vocation: vocation.toLowerCase() }, props: { vocation } }));
+
+const { vocation } = Astro.props;
+const promoted = promotions[vocation].toLowerCase();
+---
+<StarlightPage frontmatter={{ title: `${vocation} spells`, description: `All spells for a ${vocation.toLowerCase()} or ${promoted}, with words, level, mana and price.`, tableOfContents: false }}>
+	<SpellTable vocation={vocation} />
+</StarlightPage>
