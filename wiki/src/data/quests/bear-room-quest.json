@@ -1,5 +1,6 @@
 {
  "name": "Bear Room Quest",
+ "kind": "puzzle",
  "town": "Rookgaard",
  "chests": [
   {

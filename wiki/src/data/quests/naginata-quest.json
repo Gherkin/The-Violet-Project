@@ -1,5 +1,6 @@
 {
  "name": "Naginata Quest",
+ "kind": "chest",
  "town": "Thais",
  "chests": [
   {

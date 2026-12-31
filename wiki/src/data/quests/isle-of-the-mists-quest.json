@@ -1,5 +1,6 @@
 {
  "name": "Isle of the Mists Quest",
+ "kind": "puzzle",
  "town": "Venore",
  "chests": [
   {

@@ -1,8 +1,9 @@
 {
  "name": "Postman Quest",
+ "kind": "missions",
  "town": "Thais",
  "npc": "Kevin",
- "text": "Ask for a mission to join the post guild, and report after each one. Ask for advancement to get a higher rank.",
+ "text": "Kevin has ten missions. Report to him after each one, and ask for advancement after every second one, to get a higher rank.",
  "rewards": [
   {
    "id": 2665,
@@ -35,11 +36,221 @@
  ],
  "dangers": [
   {
+   "monster": "dragon",
+   "amount": 1,
+   "position": [
+    32531,
+    32216,
+    12
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "minotaur-guard",
+   "amount": 5,
+   "position": [
+    32444,
+    32102,
+    15
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "cyclops",
+   "amount": 2,
+   "position": [
+    32577,
+    32179,
+    14
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "minotaur-mage",
+   "amount": 2,
+   "position": [
+    32440,
+    32102,
+    15
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "dwarf-soldier",
+   "amount": 6,
+   "position": [
+    32663,
+    31975,
+    13
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "minotaur-archer",
+   "amount": 3,
+   "position": [
+    32418,
+    32147,
+    15
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "amazon",
+   "amount": 4,
+   "position": [
+    32478,
+    31774,
+    7
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "minotaur",
+   "amount": 7,
+   "position": [
+    32442,
+    32102,
+    15
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "orc-warrior",
+   "amount": 2,
+   "position": [
+    32398,
+    32210,
+    11
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "dwarf",
+   "amount": 3,
+   "position": [
+    32667,
+    31939,
+    11
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "rotworm",
+   "amount": 10,
+   "position": [
+    32357,
+    32152,
+    11
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "orc-spearman",
+   "amount": 6,
+   "position": [
+    32397,
+    32207,
+    11
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "goblin",
+   "amount": 5,
+   "position": [
+    32531,
+    31810,
+    7
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "orc",
+   "amount": 3,
+   "position": [
+    32397,
+    32207,
+    11
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "bear",
+   "amount": 2,
+   "position": [
+    32299,
+    31710,
+    7
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "frost-troll",
+   "amount": 4,
+   "position": [
+    32011,
+    31566,
+    7
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "poison-spider",
+   "amount": 9,
+   "position": [
+    32390,
+    32180,
+    11
+   ],
+   "dangerous": false
+  },
+  {
    "monster": "troll",
    "amount": 8,
    "position": [
     32475,
     32255,
+    7
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "winter-wolf",
+   "amount": 3,
+   "position": [
+    31999,
+    31711,
+    7
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "rat",
+   "amount": 3,
+   "position": [
+    32597,
+    31944,
+    10
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "blue-butterfly",
+   "amount": 1,
+   "position": [
+    32722,
+    31635,
+    7
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "deer",
+   "amount": 6,
+   "position": [
+    32310,
+    32302,
     7
    ],
    "dangerous": false
@@ -53,6 +264,91 @@
     7
    ],
    "dangerous": false
+  }
+ ],
+ "missions": [
+  {
+   "title": "Check the tours",
+   "text": "Ask Kevin to become a member. Then travel in this order: with Captain Bluebear from Thais to Carlin, with Uzon to Edron, with Captain Seahorse to Venore, and with Brodrosch to Cormaya. These trips need a premium account.",
+   "places": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "title": "The jammed mailbox",
+   "text": "Use a crowbar on the mailbox on the mountain of Folda.",
+   "places": [
+    5
+   ]
+  },
+  {
+   "title": "The bill",
+   "text": "Bring the bill to David Brassacres. He is the strange fellow in Venore. Ask him about his hat until he tells who he is, and then give him the bill.",
+   "places": [
+    6
+   ]
+  },
+  {
+   "title": "Bones",
+   "text": "Bring 20 bones to Kevin. Then ask for advancement: you become a postman and get the hat.",
+   "places": []
+  },
+  {
+   "title": "A present for Dermot",
+   "text": "Take the present behind the door in the post office, and bring it to Dermot on Fibula. Do not open it. The quest door only opens during this mission.",
+   "places": [
+    7,
+    8
+   ]
+  },
+  {
+   "title": "New uniforms",
+   "text": "Talk about the dress pattern or the uniforms with, in this order: Hugo in Venore, Kevin, Talphion in Kazordoon, Kevin, Queen Eloise in Carlin, Kevin, Noodles in Thais, Kevin, and Hugo. Noodles is the dog of the king. Tell him to SNIFF, name moldy cheese, a piece of fur or a bananaskin, and ask if he likes that, until he growls. Then report to Kevin.",
+   "places": [
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "title": "Measurements",
+   "text": "Ask for the measurements of six post officers. Dove wants grapes and Liane 12 arrows. Olrik wants to play dice for 5 gp until you win. Lokur does not know his: after asking him, ask Kroox.",
+   "places": [
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ]
+  },
+  {
+   "title": "Waldo",
+   "text": "Find the posthorn of Waldo in the tunnels under the troll mountain east of Thais, and bring it to Kevin. The quest door there only opens during this mission.",
+   "places": [
+    20
+   ]
+  },
+  {
+   "title": "Letters for Santa",
+   "text": "Take the letterbag behind the door in the post office, and use it on the mailbox on the island Vega.",
+   "places": [
+    21,
+    22
+   ]
+  },
+  {
+   "title": "A letter for Markwin",
+   "text": "Bring the letter to King Markwin in Mintwallin. He calls his guards when you greet him for the first time.",
+   "places": [
+    23
+   ]
   }
  ],
  "places": [
@@ -93,7 +389,248 @@
    "tools": []
   },
   {
-   "title": "Present, letterbag",
+   "title": "Captain Bluebear",
+   "position": [
+    32310,
+    32210,
+    6
+   ],
+   "text": "59 tiles west and 31 tiles north of Thais, 1 floor up",
+   "from": "Thais",
+   "steps": [
+    {
+     "floor": 7,
+     "line": "32369,32241 32367,32241 32367,32218 32364,32218 32364,32217 32358,32217 32358,32216 32322,32216 32322,32212",
+     "walk": "23 tiles north, then 45 tiles west",
+     "how": "Use the ladder"
+    },
+    {
+     "floor": 6,
+     "line": "32321,32212 32315,32212 32315,32211 32310,32211 32310,32210",
+     "walk": "11 tiles west"
+    }
+   ],
+   "tools": []
+  },
+  {
+   "title": "Uzon",
+   "position": [
+    32537,
+    31836,
+    4
+   ],
+   "text": "112 tiles west and 89 tiles north of Kazordoon, 3 floors up",
+   "from": "Carlin",
+   "steps": [
+    {
+     "floor": 7,
+     "line": "32360,31782 32360,31789 32384,31789 32384,31787 32394,31787 32394,31786 32397,31786 32397,31784 32402,31784 32402,31758 32403,31758 32403,31755 32404,31755 32404,31754 32406,31754 32406,31753 32409,31753 32409,31752 32416,31752 32416,31751 32445,31751 32445,31753 32446,31753 32446,31754 32459,31754 32459,31756 32460,31756 32460,31758 32461,31758 32461,31759 32463,31759 32463,31760 32464,31760 32464,31761 32467,31761 32467,31762 32468,31762 32468,31763 32469,31763 32469,31764 32470,31764 32470,31765 32472,31765 32472,31766 32473,31766 32473,31767 32474,31767 32474,31768 32475,31768 32475,31769 32476,31769 32476,31772 32477,31772 32477,31773 32478,31773 32478,31774 32496,31774 32496,31775 32498,31775 32498,31776 32499,31776 32499,31781 32500,31781 32500,31782 32506,31782 32506,31783 32508,31783 32508,31792 32523,31792 32523,31793 32527,31793 32527,31794 32530,31794 32530,31795 32531,31795 32531,31817 32529,31817 32529,31819 32526,31819 32526,31822 32523,31822 32523,31823 32522,31823 32522,31825 32521,31825 32521,31827 32520,31827 32520,31828 32518,31828 32518,31829 32516,31829 32516,31831 32515,31831 32515,31833 32514,31833 32514,31834 32513,31834 32513,31835 32512,31835 32512,31836 32511,31836 32511,31839 32512,31839",
+     "walk": "99 tiles east, then 72 tiles southeast, then 44 tiles southwest",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "32513,31839 32519,31839 32519,31838 32520,31838",
+     "walk": "7 tiles east",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 5,
+     "line": "32521,31838 32526,31838",
+     "walk": "5 tiles east",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 4,
+     "line": "32527,31838 32537,31838 32537,31836",
+     "walk": "10 tiles east"
+    }
+   ],
+   "tools": []
+  },
+  {
+   "title": "Captain Seahorse",
+   "position": [
+    33176,
+    31764,
+    6
+   ],
+   "text": "41 tiles west and 50 tiles north of Edron, 1 floor up",
+   "from": "Edron",
+   "steps": [
+    {
+     "floor": 8,
+     "line": "33217,31814 33217,31815 33210,31815 33210,31814",
+     "walk": "7 tiles west",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "33210,31813 33200,31813 33200,31792 33190,31792 33190,31779 33183,31779 33183,31778 33176,31778 33176,31776",
+     "walk": "10 tiles west, then 34 tiles north, then 14 tiles west",
+     "how": "Use the ladder"
+    },
+    {
+     "floor": 6,
+     "line": "33175,31776 33176,31776 33176,31764",
+     "walk": "12 tiles north"
+    }
+   ],
+   "tools": []
+  },
+  {
+   "title": "Brodrosch",
+   "position": [
+    32661,
+    31957,
+    15
+   ],
+   "text": "12 tiles east and 32 tiles south of Kazordoon, 8 floors underground",
+   "from": "Kazordoon",
+   "steps": [
+    {
+     "floor": 11,
+     "line": "32649,31925 32613,31925",
+     "walk": "36 tiles west",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 10,
+     "line": "32613,31924 32612,31924 32612,31926 32597,31926 32597,31939 32612,31939 32612,31938 32613,31938 32613,31937 32614,31937 32614,31936 32620,31936 32620,31937 32621,31938",
+     "walk": "16 tiles west, then 13 tiles south, then 24 tiles east",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 11,
+     "line": "32621,31938 32627,31938",
+     "walk": "6 tiles east",
+     "how": "Use the ladder"
+    },
+    {
+     "floor": 10,
+     "line": "32628,31938 32629,31938 32629,31935 32630,31935 32630,31934 32634,31934 32634,31938 32661,31938 32661,31936 32665,31936 32665,31939 32667,31939",
+     "walk": "39 tiles east",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 11,
+     "line": "32667,31939 32667,31940 32668,31940",
+     "walk": "1 tile southeast",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 12,
+     "line": "32668,31940 32667,31940 32667,31939",
+     "walk": "1 tile northwest",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 13,
+     "line": "32667,31939 32667,31940 32665,31940 32665,31953 32664,31953 32664,31963 32665,31963 32665,31971 32664,31971 32664,31972 32663,31972 32663,31978 32664,31978 32664,31979 32665,31979 32665,31980 32667,31980",
+     "walk": "41 tiles south",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 14,
+     "line": "32667,31980 32668,31980 32668,31978",
+     "walk": "2 tiles northeast",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 15,
+     "line": "32668,31978 32667,31978 32667,31975 32666,31975 32666,31970 32664,31970 32664,31967 32663,31967 32663,31966 32661,31966 32661,31964 32660,31963 32660,31959 32661,31959 32661,31957",
+     "walk": "21 tiles north"
+    }
+   ],
+   "tools": []
+  },
+  {
+   "title": "Mailbox on Folda",
+   "position": [
+    32013,
+    31562,
+    4
+   ],
+   "text": "347 tiles west and 220 tiles north of Carlin, 3 floors up",
+   "from": "Carlin",
+   "steps": [
+    {
+     "floor": 7,
+     "line": "32360,31782 32360,31789 32341,31789 32341,31786 32340,31786 32340,31744 32339,31744 32339,31741 32337,31741 32337,31740 32335,31740 32335,31739 32334,31739 32334,31738 32333,31738 32333,31737 32332,31737 32332,31736 32331,31736 32331,31734 32326,31734 32326,31733 32325,31733 32325,31731 32324,31731 32324,31730 32323,31730 32323,31727 32321,31727 32321,31726 32320,31726 32320,31722 32319,31722 32319,31721 32318,31721 32318,31719 32315,31719 32315,31718 32314,31718 32314,31717 32313,31717 32313,31716 32312,31716 32312,31715 32310,31715 32310,31714 32307,31714 32307,31713 32306,31713 32306,31712 32304,31712 32304,31710 32294,31710 32294,31706 32279,31706 32279,31698 32275,31698 32275,31689 32273,31689 32273,31688 32272,31688 32272,31680 32271,31680 32271,31679 32270,31679 32270,31677 32248,31677 32248,31676 32245,31676 32245,31675 32243,31675 32243,31674 32242,31674 32242,31673 32235,31673 32235,31674",
+     "walk": "125 tiles northwest",
+     "how": "Travel with the NPC Nielson",
+     "far": true
+    },
+    {
+     "floor": 7,
+     "line": "32048,31582 32047,31582 32047,31579 32046,31579 32046,31575 32032,31575 32032,31574 32031,31574 32030,31573 32027,31573 32027,31576 32014,31576 32014,31566 32010,31566 32010,31567 32009,31567 32009,31568 32000,31568 32000,31566",
+     "walk": "48 tiles west",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "31999,31566 31997,31566 31997,31565 31992,31565 31992,31569 31993,31569 31993,31570 31995,31570 31995,31571 31997,31571",
+     "walk": "5 tiles southwest",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 5,
+     "line": "31998,31571 31998,31570 32001,31570 32001,31567 32006,31567",
+     "walk": "8 tiles northeast",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 4,
+     "line": "32007,31567 32012,31567 32012,31563",
+     "walk": "5 tiles northeast"
+    }
+   ],
+   "tools": []
+  },
+  {
+   "title": "A Strange Fellow",
+   "position": [
+    32910,
+    32077,
+    9
+   ],
+   "text": "47 tiles west and 1 tile south of Venore, 2 floors underground",
+   "from": "Venore",
+   "steps": [
+    {
+     "floor": 7,
+     "line": "32957,32076 32957,32077 32953,32077",
+     "walk": "4 tiles west",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "32953,32076 32954,32076 32954,32074 32953,32074 32953,32071 32936,32071 32936,32075 32935,32075",
+     "walk": "18 tiles west",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "32935,32076 32931,32076 32931,32077",
+     "walk": "4 tiles west",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 8,
+     "line": "32931,32078 32931,32079 32932,32079",
+     "walk": "1 tile southeast",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 9,
+     "line": "32932,32080 32932,32081 32915,32081 32915,32078 32910,32078 32910,32077",
+     "walk": "22 tiles west"
+    }
+   ],
+   "tools": []
+  },
+  {
+   "title": "Present",
    "position": [
     32569,
     32024,
@@ -126,7 +663,7 @@
      "walk": "3 tiles southeast",
      "needs": [
       {
-       "text": "Quest door: it only opens for players who have done what it asks for",
+       "text": "Quest door: it only opens while you have to bring the present to Dermot, for Kevin",
        "position": [
         32569,
         32023,
@@ -134,6 +671,342 @@
        ]
       }
      ]
+    }
+   ],
+   "tools": []
+  },
+  {
+   "title": "Dermot",
+   "position": [
+    32165,
+    32437,
+    7
+   ],
+   "text": "204 tiles west and 196 tiles south of Thais, on the ground floor",
+   "from": "Thais",
+   "steps": [
+    {
+     "floor": 7,
+     "line": "32369,32241 32367,32241 32367,32229 32362,32229 32362,32237 32356,32237 32356,32246 32355,32246 32355,32251 32339,32251 32339,32274 32341,32274 32341,32294 32340,32294 32340,32297 32312,32297 32312,32302 32302,32302 32302,32305 32298,32305 32298,32306 32297,32306 32297,32307 32296,32307 32296,32308 32295,32308 32295,32310 32294,32310 32294,32323 32288,32323 32288,32325 32283,32325 32283,32326 32282,32326 32282,32327 32280,32327 32280,32333 32279,32333 32279,32365 32280,32365 32280,32378 32268,32378 32268,32382 32267,32382 32267,32383 32264,32383 32264,32384 32261,32384",
+     "walk": "143 tiles southwest",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 8,
+     "line": "32261,32384 32251,32384 32251,32380 32249,32380 32249,32377 32244,32377 32244,32370",
+     "walk": "17 tiles northwest",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 9,
+     "line": "32244,32370 32236,32370",
+     "walk": "8 tiles west",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 10,
+     "line": "32236,32370 32233,32370 32233,32371 32231,32371 32231,32372 32223,32372 32223,32371 32218,32371 32218,32370 32209,32370",
+     "walk": "27 tiles west",
+     "how": "Use the ladder"
+    },
+    {
+     "floor": 9,
+     "line": "32208,32371 32201,32371 32201,32368 32199,32368",
+     "walk": "9 tiles west",
+     "how": "Use the ladder"
+    },
+    {
+     "floor": 8,
+     "line": "32198,32368 32180,32368",
+     "walk": "18 tiles west",
+     "how": "Use the ladder"
+    },
+    {
+     "floor": 7,
+     "line": "32179,32368 32179,32392 32169,32392 32169,32404 32168,32404 32168,32431 32163,32431 32163,32433 32161,32433 32161,32435 32163,32435",
+     "walk": "67 tiles south"
+    }
+   ],
+   "tools": []
+  },
+  {
+   "title": "Hugo",
+   "position": [
+    32951,
+    32103,
+    5
+   ],
+   "text": "6 tiles west and 27 tiles south of Venore, 2 floors up",
+   "from": "Venore",
+   "steps": [
+    {
+     "floor": 7,
+     "line": "32957,32076 32957,32077 32953,32077",
+     "walk": "4 tiles west",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "32953,32076 32954,32076 32954,32096 32950,32096 32950,32097 32949,32097 32949,32105 32956,32105 32956,32106",
+     "walk": "30 tiles south",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 5,
+     "line": "32956,32105 32951,32105 32951,32103",
+     "walk": "5 tiles northwest"
+    }
+   ],
+   "tools": []
+  },
+  {
+   "title": "Talphion",
+   "position": [
+    32563,
+    31894,
+    12
+   ],
+   "text": "86 tiles west and 31 tiles north of Kazordoon, 5 floors underground",
+   "from": "Kazordoon",
+   "steps": [
+    {
+     "floor": 11,
+     "line": "32649,31925 32613,31925",
+     "walk": "36 tiles west",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 10,
+     "line": "32613,31924 32612,31924 32612,31926 32597,31926 32597,31949 32582,31949 32582,31947 32575,31947 32575,31950 32563,31950",
+     "walk": "16 tiles west, then 23 tiles south, then 34 tiles west",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 11,
+     "line": "32563,31951 32564,31951 32564,31950",
+     "walk": "1 tile northeast",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 12,
+     "line": "32564,31951 32563,31951 32563,31894",
+     "walk": "57 tiles north"
+    }
+   ],
+   "tools": []
+  },
+  {
+   "title": "Queen Eloise",
+   "position": [
+    32315,
+    31753,
+    7
+   ],
+   "text": "45 tiles west and 29 tiles north of Carlin, on the ground floor",
+   "from": "Carlin",
+   "steps": [
+    {
+     "floor": 7,
+     "line": "32360,31782 32360,31789 32341,31789 32341,31786 32340,31786 32340,31755 32331,31755 32331,31754 32315,31754 32315,31753",
+     "walk": "19 tiles west, then 34 tiles north, then 25 tiles west"
+    }
+   ],
+   "tools": []
+  },
+  {
+   "title": "Noodles",
+   "position": [
+    32315,
+    32178,
+    6
+   ],
+   "text": "54 tiles west and 63 tiles north of Thais, 1 floor up",
+   "from": "Thais",
+   "steps": [
+    {
+     "floor": 7,
+     "line": "32369,32241 32367,32241 32367,32218 32364,32218 32364,32217 32358,32217 32358,32216 32343,32216 32343,32203 32342,32203 32342,32195 32331,32195 32331,32191 32330,32191 32330,32190 32315,32190 32315,32183 32313,32183 32313,32179 32312,32179 32312,32177",
+     "walk": "23 tiles north, then 24 tiles west, then 21 tiles north, then 30 tiles northwest",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "32312,32176 32313,32176 32313,32178 32315,32178",
+     "walk": "3 tiles southeast"
+    }
+   ],
+   "tools": []
+  },
+  {
+   "title": "Benjamin",
+   "position": [
+    32350,
+    32219,
+    7
+   ],
+   "text": "19 tiles west and 22 tiles north of Thais, on the ground floor",
+   "from": "Thais",
+   "steps": [
+    {
+     "floor": 7,
+     "line": "32369,32241 32367,32241 32367,32218 32364,32218 32364,32217 32358,32217 32358,32216 32354,32216 32354,32217 32352,32217",
+     "walk": "23 tiles north, then 15 tiles west"
+    }
+   ],
+   "tools": []
+  },
+  {
+   "title": "Lokur",
+   "position": [
+    32647,
+    31904,
+    8
+   ],
+   "text": "2 tiles west and 21 tiles north of Kazordoon, 1 floor underground",
+   "from": "Kazordoon",
+   "steps": [
+    {
+     "floor": 11,
+     "line": "32649,31925 32613,31925",
+     "walk": "36 tiles west",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 10,
+     "line": "32613,31924 32605,31924 32605,31920",
+     "walk": "8 tiles northwest",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 9,
+     "line": "32605,31919 32606,31919 32606,31921 32613,31921",
+     "walk": "8 tiles east",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 8,
+     "line": "32613,31920 32612,31920 32612,31922 32642,31922 32642,31921 32643,31921 32643,31917 32650,31917 32650,31907",
+     "walk": "29 tiles east, then 15 tiles northeast"
+    }
+   ],
+   "tools": []
+  },
+  {
+   "title": "Kroox",
+   "position": [
+    32650,
+    31887,
+    9
+   ],
+   "text": "1 tile east and 38 tiles north of Kazordoon, 2 floors underground",
+   "from": "Kazordoon",
+   "steps": [
+    {
+     "floor": 11,
+     "line": "32649,31925 32613,31925",
+     "walk": "36 tiles west",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 10,
+     "line": "32613,31924 32605,31924 32605,31920",
+     "walk": "8 tiles northwest",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 9,
+     "line": "32605,31919 32611,31919 32611,31902 32654,31902 32654,31891 32653,31891 32653,31890",
+     "walk": "17 tiles north, then 43 tiles east, then 12 tiles north"
+    }
+   ],
+   "tools": []
+  },
+  {
+   "title": "Dove",
+   "position": [
+    32919,
+    32075,
+    7
+   ],
+   "text": "38 tiles west and 1 tile north of Venore, on the ground floor",
+   "from": "Venore",
+   "steps": [
+    {
+     "floor": 7,
+     "line": "32957,32076 32957,32077 32953,32077",
+     "walk": "4 tiles west",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "32953,32076 32954,32076 32954,32074 32953,32074 32953,32071 32936,32071 32936,32075 32935,32075",
+     "walk": "18 tiles west",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "32935,32076 32921,32076",
+     "walk": "14 tiles west"
+    }
+   ],
+   "tools": []
+  },
+  {
+   "title": "Liane",
+   "position": [
+    32332,
+    31784,
+    7
+   ],
+   "text": "28 tiles west and 2 tiles south of Carlin, on the ground floor",
+   "from": "Carlin",
+   "steps": [
+    {
+     "floor": 7,
+     "line": "32360,31782 32360,31789 32335,31789 32335,31782 32334,31782",
+     "walk": "26 tiles west"
+    }
+   ],
+   "tools": []
+  },
+  {
+   "title": "Chrystal",
+   "position": [
+    33174,
+    31811,
+    7
+   ],
+   "text": "43 tiles west and 3 tiles north of Edron, on the ground floor",
+   "from": "Edron",
+   "steps": [
+    {
+     "floor": 8,
+     "line": "33217,31814 33217,31815 33210,31815 33210,31814",
+     "walk": "7 tiles west",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "33210,31813 33209,31813 33209,31815 33205,31815 33205,31820 33174,31820 33174,31816 33172,31816 33172,31813",
+     "walk": "38 tiles west"
+    }
+   ],
+   "tools": []
+  },
+  {
+   "title": "Olrik",
+   "position": [
+    32675,
+    31698,
+    7
+   ],
+   "text": "57 tiles west and 64 tiles south of Ab'Dendriel, on the ground floor",
+   "from": "Ab'Dendriel",
+   "steps": [
+    {
+     "floor": 7,
+     "line": "32732,31634 32732,31635 32730,31635 32730,31636 32725,31636 32725,31635 32722,31635 32722,31634 32715,31634 32715,31643 32707,31643 32707,31646 32702,31646 32702,31650 32699,31650 32699,31652 32696,31652 32696,31663 32688,31663 32688,31680 32675,31680 32675,31681 32669,31681 32669,31695 32668,31695 32668,31696 32669,31697 32669,31700 32675,31700 32675,31698",
+     "walk": "63 tiles southwest, then 17 tiles south"
     }
    ],
    "tools": []
@@ -172,7 +1045,7 @@
      "walk": "4 tiles west",
      "needs": [
       {
-       "text": "Quest door: it only opens for players who have done what it asks for",
+       "text": "Quest door: it opens after Kevin has asked you to find Waldo",
        "position": [
         32515,
         32248,
@@ -184,6 +1057,253 @@
    ],
    "tools": [
     "shovel"
+   ]
+  },
+  {
+   "title": "Letterbag",
+   "position": [
+    32567,
+    32024,
+    6
+   ],
+   "text": "82 tiles west and 99 tiles south of Kazordoon, 1 floor up",
+   "from": "Thais",
+   "steps": [
+    {
+     "floor": 7,
+     "line": "32369,32241 32369,32179 32370,32179 32370,32164 32378,32164 32378,32163 32403,32163 32403,32162 32407,32162 32407,32161 32409,32161 32409,32159 32411,32159 32411,32158 32412,32158 32412,32156 32413,32156 32413,32154 32414,32154 32414,32152 32415,32152 32415,32151 32416,32151 32416,32150 32419,32150 32419,32148 32422,32148 32422,32147 32423,32147 32423,32146 32424,32146 32424,32145 32432,32145 32432,32137 32447,32137 32447,32132 32448,32132 32448,32127 32449,32127 32449,32125 32468,32125 32468,32124 32497,32124 32497,32119 32498,32119 32498,32118 32499,32118 32499,32114 32500,32114 32500,32113 32501,32113 32501,32106 32503,32106 32503,32105 32504,32105 32504,32103 32507,32103 32507,32102 32508,32102 32508,32097 32509,32097 32509,32093 32511,32093 32511,32092 32515,32092 32515,32090 32519,32090 32519,32089 32520,32089 32520,32087 32523,32087 32523,32082 32541,32082 32541,32081 32544,32081 32544,32080 32545,32080 32545,32079 32547,32079 32547,32078 32548,32078 32548,32077",
+     "walk": "77 tiles north, then 178 tiles northeast",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "32549,32077 32553,32077 32553,32076 32554,32076",
+     "walk": "5 tiles east",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "32555,32076 32559,32076 32559,32071 32560,32071 32560,32069 32563,32069 32563,32066 32564,32066 32564,32060 32565,32060 32565,32052 32566,32052 32566,32043 32567,32043 32567,32033 32568,32033 32568,32031 32569,32031 32569,32030 32570,32030 32570,32028 32571,32028 32571,32022 32567,32022 32567,32021",
+     "walk": "55 tiles north",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "32567,32020 32568,32020 32568,32022 32567,32022 32567,32023",
+     "walk": "3 tiles south",
+     "needs": [
+      {
+       "text": "Quest door: it only opens while you have to bring the letters to Santa, for Kevin",
+       "position": [
+        32567,
+        32023,
+        6
+       ]
+      }
+     ]
+    }
+   ],
+   "tools": []
+  },
+  {
+   "title": "Mailbox on Vega",
+   "position": [
+    31948,
+    31711,
+    6
+   ],
+   "text": "412 tiles west and 71 tiles north of Carlin, 1 floor up",
+   "from": "Carlin",
+   "steps": [
+    {
+     "floor": 7,
+     "line": "32360,31782 32360,31789 32341,31789 32341,31786 32340,31786 32340,31744 32339,31744 32339,31741 32337,31741 32337,31740 32335,31740 32335,31739 32334,31739 32334,31738 32333,31738 32333,31737 32332,31737 32332,31736 32331,31736 32331,31734 32326,31734 32326,31733 32325,31733 32325,31731 32324,31731 32324,31730 32323,31730 32323,31727 32321,31727 32321,31726 32320,31726 32320,31722 32319,31722 32319,31721 32318,31721 32318,31719 32315,31719 32315,31718 32314,31718 32314,31717 32313,31717 32313,31716 32312,31716 32312,31715 32310,31715 32310,31714 32307,31714 32307,31713 32306,31713 32306,31712 32304,31712 32304,31710 32294,31710 32294,31706 32279,31706 32279,31698 32275,31698 32275,31689 32273,31689 32273,31688 32272,31688 32272,31680 32271,31680 32271,31679 32270,31679 32270,31677 32248,31677 32248,31676 32245,31676 32245,31675 32243,31675 32243,31674 32242,31674 32242,31673 32235,31673 32235,31674",
+     "walk": "125 tiles northwest",
+     "how": "Travel with the NPC Nielson",
+     "far": true
+    },
+    {
+     "floor": 7,
+     "line": "32025,31692 32018,31692 32018,31694 32017,31694 32017,31695 32016,31695 32016,31696 32015,31696 32015,31697 32014,31697 32014,31698 32013,31698 32013,31707 32012,31707 32012,31710 32011,31710 32011,31711 31956,31711",
+     "walk": "19 tiles southwest, then 55 tiles west",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "31955,31711 31949,31711",
+     "walk": "6 tiles west"
+    }
+   ],
+   "tools": []
+  },
+  {
+   "title": "Markwin",
+   "position": [
+    32418,
+    32147,
+    15
+   ],
+   "text": "49 tiles east and 94 tiles north of Thais, 8 floors underground",
+   "from": "Thais",
+   "steps": [
+    {
+     "floor": 7,
+     "line": "32369,32241 32369,32180 32367,32180 32367,32175 32366,32175 32366,32173 32365,32173 32365,32172 32356,32172 32356,32170",
+     "walk": "61 tiles north, then 13 tiles northwest",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 8,
+     "line": "32356,32171 32356,32173",
+     "walk": "2 tiles south",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 9,
+     "line": "32356,32174 32357,32174 32357,32162 32363,32162 32363,32146 32355,32146 32355,32141 32354,32141 32354,32138",
+     "walk": "28 tiles north, then 9 tiles northwest",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 10,
+     "line": "32354,32138 32355,32138",
+     "walk": "1 tile east",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 11,
+     "line": "32355,32138 32355,32151 32357,32151 32357,32154 32368,32154 32368,32153 32374,32153 32374,32154 32389,32154 32389,32164 32390,32164 32390,32187 32389,32187 32389,32202 32397,32202 32397,32207 32398,32207 32398,32210 32399,32210 32399,32212 32401,32212 32401,32216 32442,32216 32442,32214 32445,32214 32445,32215 32480,32215 32480,32213 32481,32213 32481,32211 32484,32211 32484,32213 32493,32213 32493,32212 32496,32212 32496,32213 32499,32213 32499,32214 32504,32214 32504,32215 32508,32215 32508,32214 32509,32214 32509,32213 32510,32213 32510,32199 32529,32199 32529,32197 32532,32197 32532,32198 32536,32198 32536,32215 32534,32215",
+     "walk": "78 tiles southeast, then 133 tiles east",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 12,
+     "line": "32534,32216 32521,32216 32521,32212 32520,32212 32520,32211",
+     "walk": "14 tiles west",
+     "how": "Go down the stairs, ramp or hole",
+     "dangers": [
+      {
+       "monster": "dragon",
+       "amount": 1,
+       "position": [
+        32531,
+        32216,
+        12
+       ]
+      }
+     ],
+     "dangerous": [
+      "32531,32216 32521,32216 32521,32212 32520,32212 32520,32211"
+     ]
+    },
+    {
+     "floor": 13,
+     "line": "32520,32211 32520,32217 32516,32217 32516,32210 32504,32210 32504,32201 32508,32201 32508,32200 32512,32200 32512,32201 32534,32201 32534,32200 32544,32200 32544,32199 32551,32199 32551,32198 32553,32198 32553,32197 32554,32197 32554,32195 32555,32195 32555,32191 32556,32191 32556,32187 32559,32187 32559,32184 32561,32184 32561,32183 32565,32183 32565,32182 32575,32182 32575,32181 32576,32181 32576,32180 32577,32180 32577,32179",
+     "walk": "16 tiles northwest, then 47 tiles east, then 26 tiles northeast",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 14,
+     "line": "32577,32179 32582,32179 32582,32170 32581,32170 32581,32165 32577,32165 32577,32164 32575,32164 32575,32156 32574,32156 32574,32149 32573,32149 32573,32130 32569,32130 32569,32110 32570,32110 32570,32078 32569,32078 32569,32077 32568,32077 32568,32075 32567,32075 32567,32074 32565,32074 32565,32075 32549,32075 32549,32089 32560,32089 32560,32093 32562,32093 32562,32150 32558,32150 32558,32151 32553,32151 32553,32153",
+     "walk": "104 tiles north, then 78 tiles south",
+     "how": "Use the ladder",
+     "dangers": [
+      {
+       "monster": "cyclops",
+       "amount": 2,
+       "position": [
+        32577,
+        32179,
+        14
+       ]
+      }
+     ],
+     "dangerous": [
+      "32577,32179 32582,32179 32582,32174"
+     ]
+    },
+    {
+     "floor": 13,
+     "line": "32552,32155",
+     "how": "Use the ladder"
+    },
+    {
+     "floor": 12,
+     "line": "32553,32155 32553,32160 32552,32160 32552,32186 32550,32186",
+     "walk": "31 tiles south",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 13,
+     "line": "32550,32186 32550,32185 32551,32185",
+     "walk": "1 tile northeast",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 14,
+     "line": "32551,32185 32551,32196 32550,32196 32550,32210 32537,32210 32537,32207 32536,32207 32536,32203 32515,32203 32515,32201 32514,32201 32514,32183 32513,32183 32513,32161 32497,32161 32497,32142 32495,32142 32495,32090 32489,32090 32489,32091 32488,32091 32488,32092 32487,32092 32487,32093 32486,32093 32486,32101 32484,32101",
+     "walk": "25 tiles south, then 35 tiles west, then 102 tiles north",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 15,
+     "line": "32484,32101 32458,32101 32458,32102 32437,32102 32437,32103 32436,32103 32436,32104 32428,32104 32428,32109 32427,32109 32427,32133 32428,32133 32428,32138 32420,32138 32420,32142 32417,32142 32417,32147 32418,32147",
+     "walk": "56 tiles west, then 43 tiles south",
+     "dangers": [
+      {
+       "monster": "minotaur-guard",
+       "amount": 5,
+       "position": [
+        32444,
+        32102,
+        15
+       ]
+      },
+      {
+       "monster": "minotaur-mage",
+       "amount": 2,
+       "position": [
+        32440,
+        32102,
+        15
+       ]
+      }
+     ],
+     "dangerous": [
+      "32449,32102 32437,32102 32437,32103 32436,32103 32436,32104 32428,32104 32428,32109 32427,32109 32427,32118",
+      "32420,32140 32420,32142 32417,32142 32417,32147 32418,32147"
+     ]
+    }
+   ],
+   "tools": [],
+   "calls": [
+    {
+     "monster": "minotaur-guard",
+     "amount": 2,
+     "position": [
+      32418,
+      32147,
+      15
+     ]
+    },
+    {
+     "monster": "minotaur-mage",
+     "amount": 2,
+     "position": [
+      32418,
+      32147,
+      15
+     ]
+    },
+    {
+     "monster": "minotaur-archer",
+     "amount": 3,
+     "position": [
+      32418,
+      32147,
+      15
+     ]
+    }
    ]
   }
  ]

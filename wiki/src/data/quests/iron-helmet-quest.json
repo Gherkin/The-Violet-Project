@@ -1,5 +1,6 @@
 {
  "name": "Iron Helmet Quest",
+ "kind": "chest",
  "town": "Venore",
  "chests": [
   {

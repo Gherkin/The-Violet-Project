@@ -1,5 +1,6 @@
 {
  "name": "Fire Axe Quest",
+ "kind": "chest",
  "town": "Edron",
  "chests": [
   {

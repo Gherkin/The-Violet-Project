@@ -1,5 +1,6 @@
 {
  "name": "Book near Ankrahmun",
+ "kind": "puzzle",
  "town": "Ankrahmun",
  "chests": [
   {

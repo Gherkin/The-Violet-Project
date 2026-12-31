@@ -1,5 +1,6 @@
 {
  "name": "Ornamented Shield Quest",
+ "kind": "puzzle",
  "town": "Venore",
  "chests": [
   {

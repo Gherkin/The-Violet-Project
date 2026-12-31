@@ -1,5 +1,6 @@
 {
  "name": "White Raven Monastery Quest",
+ "kind": "missions",
  "town": "Carlin",
  "npc": "Costello",
  "text": "Bring the monks diary to Costello.",
@@ -168,6 +169,30 @@
     8
    ],
    "dangerous": false
+  }
+ ],
+ "missions": [
+  {
+   "title": "Get permission",
+   "text": "Ask Costello about Fugio, and offer to look at the crypts. This opens a quest door in the monastery.",
+   "places": [
+    0
+   ]
+  },
+  {
+   "title": "Find the diary",
+   "text": "Take the monks diary and bring it to Costello.",
+   "places": [
+    1
+   ]
+  },
+  {
+   "title": "Other chests",
+   "text": "These are not needed for the ankh.",
+   "places": [
+    2,
+    3
+   ]
   }
  ],
  "places": [

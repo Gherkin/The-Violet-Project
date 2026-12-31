@@ -1,5 +1,6 @@
 {
  "name": "Behemoth Quest",
+ "kind": "puzzle",
  "town": "Edron",
  "chests": [
   {

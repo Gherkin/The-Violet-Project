@@ -1,5 +1,6 @@
 {
  "name": "Present Quest",
+ "kind": "missions",
  "town": "Rookgaard",
  "npc": "Seymour",
  "text": "Bring a present to Seymour.",
@@ -84,25 +85,21 @@
    "dangerous": false
   }
  ],
- "places": [
+ "missions": [
   {
-   "title": "Seymour",
-   "position": [
-    32103,
-    32195,
-    7
-   ],
-   "text": "6 tiles east and 24 tiles north of Rookgaard, on the ground floor",
-   "from": "Rookgaard",
-   "steps": [
-    {
-     "floor": 7,
-     "line": "32097,32219 32098,32219 32098,32198 32099,32198 32099,32197 32103,32197 32103,32195",
-     "walk": "24 tiles north"
-    }
-   ],
-   "tools": []
+   "title": "Take the present",
+   "places": [
+    0
+   ]
   },
+  {
+   "title": "Bring it to Seymour",
+   "places": [
+    1
+   ]
+  }
+ ],
+ "places": [
   {
    "title": "Plate, cup, present, jug",
    "position": [
@@ -228,6 +225,24 @@
      "dangerous": [
       "32126,32104 32126,32103 32130,32103 32130,32104 32140,32104 32140,32105 32141,32105 32141,32106 32143,32106 32143,32107 32147,32107 32147,32106 32149,32106 32149,32105"
      ]
+    }
+   ],
+   "tools": []
+  },
+  {
+   "title": "Seymour",
+   "position": [
+    32103,
+    32195,
+    7
+   ],
+   "text": "6 tiles east and 24 tiles north of Rookgaard, on the ground floor",
+   "from": "Rookgaard",
+   "steps": [
+    {
+     "floor": 7,
+     "line": "32097,32219 32098,32219 32098,32198 32099,32198 32099,32197 32103,32197 32103,32195",
+     "walk": "24 tiles north"
     }
    ],
    "tools": []

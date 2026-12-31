@@ -1,5 +1,6 @@
 {
  "name": "Voodoo Doll Quest",
+ "kind": "chest",
  "town": "Venore",
  "chests": [
   {

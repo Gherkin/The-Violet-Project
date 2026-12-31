@@ -1,5 +1,6 @@
 {
  "name": "Barbarian Axe Quest",
+ "kind": "puzzle",
  "town": "Edron",
  "chests": [
   {

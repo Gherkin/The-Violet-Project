@@ -1,5 +1,6 @@
 {
  "name": "Deeper Fibula Quest",
+ "kind": "chest",
  "town": "Thais",
  "chests": [
   {
@@ -176,7 +177,7 @@
      "how": "Go down the stairs, ramp or hole",
      "needs": [
       {
-       "text": "Locked door: you need key 3940, from the NPC Dermot or Simon The Beggar",
+       "text": "Locked door: you need key 3940, from the NPC Dermot or Simon the Beggar",
        "position": [
         32190,
         32432,
@@ -347,7 +348,7 @@
      "how": "Go down the stairs, ramp or hole",
      "needs": [
       {
-       "text": "Locked door: you need key 3940, from the NPC Dermot or Simon The Beggar",
+       "text": "Locked door: you need key 3940, from the NPC Dermot or Simon the Beggar",
        "position": [
         32190,
         32432,

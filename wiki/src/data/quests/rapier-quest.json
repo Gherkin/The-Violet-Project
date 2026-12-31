@@ -1,5 +1,6 @@
 {
  "name": "Rapier Quest",
+ "kind": "chest",
  "town": "Rookgaard",
  "chests": [
   {

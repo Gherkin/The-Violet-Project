@@ -1,6 +1,6 @@
 import unittest
 
-from quests import at_once, groups, line, near_parts, rewards, ways
+from quests import at_once, groups, kind, line, near_parts, rewards, summons, ways
 
 LUA = '''local chests = {
 	[1100] = {
@@ -51,6 +51,16 @@ class Quests(unittest.TestCase):
     def test_line(self):
         self.assertEqual(line([(1, 1, 7), (2, 1, 7), (3, 1, 7), (4, 2, 7), (5, 3, 7)]), '1,1 3,1 5,3')
         self.assertEqual(line([(1, 1, 7)]), '1,1')
+
+    def test_kind(self):
+        place = lambda **step: dict(steps=[dict(line='1,1', **step)])
+        self.assertEqual(kind([place(how='Go up the stairs'), place(needs=[dict(text='Level door: you need level 30')])]), 'chest')
+        self.assertEqual(kind([place(), place(needs=[dict(text='Quest door: it is open')])]), 'puzzle')
+        self.assertEqual(kind([place(how='Use a lever or switch (goblin cave)')]), 'puzzle')
+        self.assertEqual(kind([place(), {}]), 'puzzle')  # no route
+
+    def test_summons(self):
+        self.assertEqual(summons(['"hi" -> Summon("Orc"),Summon("Orc"),Summon("Slime")', '"yes" -> Summon("Orc")']), {'orc': 2, 'slime': 1})
 
     def test_near_parts(self):
         leg = [(x, 100, 7) for x in range(100, 141)]

@@ -1,5 +1,6 @@
 {
  "name": "Medusa Shield Quest",
+ "kind": "chest",
  "town": "Darashia",
  "chests": [
   {

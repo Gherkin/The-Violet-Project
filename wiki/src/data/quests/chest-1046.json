@@ -1,5 +1,6 @@
 {
  "name": "Book near Ab'Dendriel",
+ "kind": "chest",
  "town": "Ab'Dendriel",
  "chests": [
   {

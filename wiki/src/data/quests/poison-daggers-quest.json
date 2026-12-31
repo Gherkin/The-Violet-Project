@@ -1,5 +1,6 @@
 {
  "name": "Poison Daggers Quest",
+ "kind": "puzzle",
  "town": "Edron",
  "chests": [
   {

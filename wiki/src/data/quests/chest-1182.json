@@ -1,5 +1,6 @@
 {
  "name": "Vial near Edron",
+ "kind": "chest",
  "town": "Edron",
  "chests": [
   {

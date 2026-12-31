@@ -1,5 +1,6 @@
 {
  "name": "Life ring near Thais",
+ "kind": "missions",
  "town": "Thais",
  "npc": "Chester Kahs",
  "text": "Tell Chester Kahs about the plans of Gamel the rebel, and give up the magic crystal.",
@@ -22,7 +23,52 @@
    "dangerous": false
   }
  ],
+ "missions": [
+  {
+   "title": "Get a magic crystal",
+   "text": "The item is called life crystal. Monks and dark monks drop it, for example.",
+   "places": []
+  },
+  {
+   "title": "Hear the plan of Gamel",
+   "text": "Ask Gamel in Thais about the magic crystal, and say yes. You need the crystal with you: without it he poisons you. He keeps none of it, and tells you to bring it to the priest Lugri for a deathcurse on the king.",
+   "places": [
+    0
+   ]
+  },
+  {
+   "title": "Tell Chester Kahs",
+   "text": "Tell him that Gamel is a rebel. When he asks about the plans, use the words magic crystal, Lugri and deathcurse in one sentence. Then give him the crystal. If you refuse, he burns you.",
+   "places": [
+    1
+   ]
+  }
+ ],
  "places": [
+  {
+   "title": "Gamel",
+   "position": [
+    32337,
+    32207,
+    8
+   ],
+   "text": "32 tiles west and 34 tiles north of Thais, 1 floor underground",
+   "from": "Thais",
+   "steps": [
+    {
+     "floor": 7,
+     "line": "32369,32241 32367,32241 32367,32218 32364,32218 32364,32217 32358,32217 32358,32216 32336,32216 32336,32205",
+     "walk": "23 tiles north, then 31 tiles west, then 11 tiles north",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 8,
+     "line": "32336,32205 32336,32207 32337,32207",
+     "walk": "2 tiles southeast"
+    }
+   ],
+   "tools": []
+  },
   {
    "title": "Chester Kahs",
    "position": [
@@ -41,18 +87,8 @@
     },
     {
      "floor": 6,
-     "line": "32350,32180 32349,32180 32349,32181 32347,32181 32347,32184 32348,32184",
-     "walk": "4 tiles southwest",
-     "needs": [
-      {
-       "text": "Locked door: you need key 30",
-       "position": [
-        32348,
-        32181,
-        6
-       ]
-      }
-     ]
+     "line": "32350,32180 32349,32180 32349,32182",
+     "walk": "2 tiles southwest"
     }
    ],
    "tools": []

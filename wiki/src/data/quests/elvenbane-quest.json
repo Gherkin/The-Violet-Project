@@ -1,5 +1,6 @@
 {
  "name": "Elvenbane Quest",
+ "kind": "chest",
  "town": "Ab'Dendriel",
  "chests": [
   {

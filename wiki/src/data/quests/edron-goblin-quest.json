@@ -1,5 +1,6 @@
 {
  "name": "Edron Goblin Quest",
+ "kind": "chest",
  "town": "Edron",
  "chests": [
   {

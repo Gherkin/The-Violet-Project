@@ -1,5 +1,6 @@
 {
  "name": "Power Bolts Quest",
+ "kind": "chest",
  "town": "Venore",
  "chests": [
   {

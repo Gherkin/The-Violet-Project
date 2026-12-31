@@ -1,5 +1,6 @@
 {
  "name": "Longsword Quest",
+ "kind": "chest",
  "town": "Venore",
  "chests": [
   {

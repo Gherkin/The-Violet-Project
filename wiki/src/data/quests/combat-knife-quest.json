@@ -1,5 +1,6 @@
 {
  "name": "Combat Knife Quest",
+ "kind": "chest",
  "town": "Rookgaard",
  "chests": [
   {

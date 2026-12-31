@@ -215,6 +215,8 @@ const quests = defineCollection({
 	loader: glob({ pattern: '*.json', base: './src/data/quests' }),
 	schema: z.strictObject({
 		name: z.string(), // the name that players use, or made from the reward if there is none
+		// chest: the route is the whole quest. puzzle: there are levers, magic tiles or quest doors on the way. missions: for an NPC.
+		kind: z.enum(['chest', 'puzzle', 'missions']),
 		town: z.string(), // the closest
 		npc: z.string().optional(), // where the quest starts
 		text: z.string().optional(), // what the NPC wants
@@ -224,6 +226,8 @@ const quests = defineCollection({
 		note: z.string().optional(), // about the chests
 		// Monsters near the routes, the strongest first. The amount is how many can be on one screen, most of them near the position.
 		dangers: z.array(z.strictObject({ monster: z.string(), amount: z.number(), position: tile, dangerous: z.boolean() })),
+		// What to do, in this order, with numbers of the places.
+		missions: z.array(z.strictObject({ title: z.string(), text: z.string().optional(), places: z.array(z.number()) })).optional(),
 		// Chests that are close together are one place. Without a route there are no steps.
 		places: z.array(
 			z.strictObject({
@@ -231,6 +235,7 @@ const quests = defineCollection({
 				position: tile,
 				text: z.string(),
 				from: z.string().optional(), // the town where the route starts
+				calls: z.array(z.strictObject({ monster: z.string(), amount: z.number(), position: tile })).optional(), // monsters that the NPC calls
 				steps: z
 					.array(
 						z.strictObject({

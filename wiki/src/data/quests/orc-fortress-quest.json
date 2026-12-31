@@ -1,5 +1,6 @@
 {
  "name": "Orc Fortress Quest",
+ "kind": "chest",
  "town": "Venore",
  "chests": [
   {

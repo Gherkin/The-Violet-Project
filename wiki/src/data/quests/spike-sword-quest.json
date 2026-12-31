@@ -1,5 +1,6 @@
 {
  "name": "Spike Sword Quest",
+ "kind": "chest",
  "town": "Thais",
  "chests": [
   {

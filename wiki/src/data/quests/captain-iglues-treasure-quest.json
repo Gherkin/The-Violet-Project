@@ -1,5 +1,6 @@
 {
  "name": "Captain Iglues Treasure Quest",
+ "kind": "chest",
  "town": "Rookgaard",
  "chests": [
   {

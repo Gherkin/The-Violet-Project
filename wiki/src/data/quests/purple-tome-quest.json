@@ -1,5 +1,6 @@
 {
  "name": "Purple Tome Quest",
+ "kind": "puzzle",
  "town": "Carlin",
  "chests": [
   {

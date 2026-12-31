@@ -9,6 +9,7 @@ and what the NPC with the same quest name wants.
 Run monsters.py and spells.py first. It needs numpy and scipy, for the routes.
 """
 import json, re, sys
+from collections import namedtuple
 from functools import cached_property
 
 import numpy as np
@@ -18,6 +19,7 @@ from monsters import DATA, OUT as MONSTERS, WIKI, load_items, main, slug, xml
 from items import QUEST_NAMES, find_all_on_map, nearest_town, parse_quests, place
 from spells import OUT as SPELLS
 from loot_value import load_npcs
+from missions import DJINNS, DOORS, MISSIONS, SIDES
 
 sys.path.insert(0, str(WIKI.parent / 'utils/pathfinder'))
 import pathfinder  # noqa: E402
@@ -26,12 +28,15 @@ OUT = WIKI / 'src/data/quests'
 ANNIHILATOR = 1203
 # Chests on the same floor at most this many tiles apart are one quest.
 NEAR = 12
+Npc = namedtuple('Npc', 'position lines name')
 # A high level, so that level doors do not change the route. They are listed on the page.
 LEVEL = 200
 # The part of the map that a player sees: Map::maxClientViewportX and Y.
 SCREEN = 8, 6
 # Monsters that can come to the route in this many seconds of walking count.
 REACH = 8
+# You can talk to an NPC from this many tiles away.
+TALK = 3
 # Monsters with at least this experience are listed as dangerous. On Rookgaard players are at a low level.
 DANGEROUS, DANGEROUS_ROOKGAARD = 150, 20
 # paradox_tower_reward_*.lua: each of the six ways to the chests closes two of them.
@@ -41,15 +46,15 @@ NOTES = {'Paradox Tower Quest': 'You can take only two of the four rewards in th
 # The texts are from the NPC files. The generator stops if the NPC does not give the items.
 NPC_QUESTS = [
     ('Postman Quest', 'kevin', {2665: 1, 2078: 1}, 'Cheaper letters, parcels and boat trips, and the use of special mailboxes.',
-     'Ask for a mission to join the post guild, and report after each one. Ask for advancement to get a higher rank.'),
+     'Kevin has ten missions. Report to him after each one, and ask for advancement after every second one, to get a higher rank.'),
     ('Explorer Society Quest', 'angus', {5022: 6}, 'You can travel between the bases in Port Hope and Northport, if you have an orichalcum pearl and premium.',
-     'Ask to join, and bring the dwarven pickaxe of Uzgod in Kazordoon. Then ask for missions to get a higher rank. Mortimer in Northport has the same missions.'),
+     'Report after each mission, to Angus in Port Hope or to Mortimer in Northport.'),
     ('Blue Djinn Quest', 'gabel', {}, "You can trade with Nah'bob and Haroun.",
-     "Learn the djinn greeting from Melchior and choose the side of the Marid at Umar. Do the missions of Bo'ques, Fa'hradin and Gabel, in this order. After this choice you cannot do the Green Djinn Quest."),
+     'You help the Marid against the Efreet. After you have chosen a side you cannot do the Green Djinn Quest.'),
     ('Green Djinn Quest', 'malor', {}, 'You can trade with Alesar and Yaman.',
-     "Learn the djinn greeting from Melchior and choose the side of the Efreet at Ubaid. Do the missions of Baa'leal, Alesar and Malor, in this order. After this choice you cannot do the Blue Djinn Quest."),
+     'You help the Efreet against the Marid. After you have chosen a side you cannot do the Blue Djinn Quest.'),
     ('Ape City Quest', 'hairycles', {}, 'He heals you, and sells bananas and ape statues.',
-     'Ask for a mission to help the ape people, and come back after each one.'),
+     'Hairycles has nine missions. Come back to him after each one.'),
     ("Sam's Old Backpack Quest", 'sam', {}, 'Kroox in Kazordoon lets you take a dwarven armor from the mines.',
      'Bring the old and used backpack to Sam, and then tell Kroox that Sam sent you.'),
     ('White Raven Monastery Quest', 'costello', {2327: 1}, '', 'Bring the monks diary to Costello.'),
@@ -154,10 +159,15 @@ def near_parts(leg, spawns):
 
 class Guide:
     """Routes and dangers."""
-    def __init__(self, keys):
+    def __init__(self, keys, side=None):
+        """side: only use quest doors for this side of the djinn war, the value of storage number DJINNS."""
         self.keys = keys  # key number -> where it comes from
         world = pathfinder.load_map()
-        self.router = pathfinder.Router(world, LEVEL, pathfinder.load_extras(world))
+        costs = {}
+        for tile, note in world['notes'].items():
+            if re.match(r'LOCKED DOOR, needs key (\?|0)$', str(note)): costs[tile] = 7200  # rather a door that you know how to open
+            if side and (m := re.match(rf'QUEST DOOR \(quest number {DJINNS}, value (\d+)\)', str(note))) and int(m[1]) != side: costs[tile] = None
+        self.router = pathfinder.Router(world, LEVEL, pathfinder.load_extras(world), costs)
         towns = {n: p for n, p in world['towns'].items() if n != 'Isle of Solitude'}
         self.towns = {True: {'Rookgaard': towns.pop('Rookgaard')}, False: towns}
         self.found, self.checked = {}, {}
@@ -184,7 +194,10 @@ class Guide:
             source = self.keys.get(int(m[1]))
             return f'Locked door: you need key {m[1]}' + (f', from {source}' if source else '') if int(m[1]) else 'Locked door'
         if text.startswith('LOCKED'): return 'Locked door'
-        if text.startswith('QUEST'): return 'Quest door: it only opens for players who have done what it asks for'
+        if m := re.match(r'QUEST DOOR \(quest number (\d+), value (-?\d+)\)', text):
+            door = int(m[1]), int(m[2])
+            if door not in DOORS: sys.exit(f'a route goes through quest door {door}, add it to DOORS in missions.py')
+            return DOORS[door] and f'Quest door: {DOORS[door]}'
         if m := re.match(r'level door, level (\d+)', text): return f'Level door: you need level {m[1]}' if int(m[1]) else None
         return {'tile with a script': None}.get(text.split(' (')[0], text[0].upper() + text[1:])
 
@@ -193,6 +206,11 @@ class Guide:
         r = self.router
         starts, distance, before = self.distances(on_rookgaard(position))
         goal = r.closest(position, np.isfinite(distance) & r.walk, reach)
+        if reach == TALK:  # you can talk over a counter: do not open a locked door only to stand next to the NPC
+            x, y, z = position
+            near = [(distance[i] + 60*max(abs(dx), abs(dy)), i) for dx in range(-reach, reach + 1) for dy in range(-reach, reach + 1)
+                    if (i := r.find(pathfinder.key(x + dx, y + dy, z))) >= 0 and r.walk[i] and np.isfinite(distance[i])]
+            goal = min(near)[1] if near else -1
         if goal < 0: return None
         path = r.path(before, goal)
         legs, warnings = r.legs(path)
@@ -246,6 +264,11 @@ class Guide:
             rows.append(dict(monster=page, amount=amount, position=list(position), dangerous=experience >= limit))
         return self.strongest(rows), near_parts(leg, [s for s in spawns if self.experience[s[0]][1] >= limit])
 
+    def called(self, monsters, position):
+        """The monsters that an NPC calls, without harmless ones."""
+        rows = [dict(monster=self.experience[m][0], amount=n, position=list(position)) for m, n in (monsters or {}).items() if self.experience[m][1]]
+        return self.strongest(rows)
+
     def strongest(self, rows):
         """Each monster once, with its highest amount. The strongest first."""
         experience = dict(self.experience.values())
@@ -286,7 +309,8 @@ def chest_quests(items):
         # Chests with the same storage number: after one of them the others are empty.
         if len(different) > 1 and len({c['storage'] for c in different.values()}) == 1: note = 'You can take only one of the rewards.'
         title = lambda g: ', '.join(dict.fromkeys(r['name'] + (f" {r['key']}" if 'key' in r else '') for c in g for r in c['rewards']))
-        out[key] = dict(name=here[0]['name'], note=note, chests=[r for c in different.values() for r in c['rewards']],
+        out[key] = dict(name=here[0]['name'], note=note, actions={c['action']: [d['position'] for d in here if d['action'] == c['action']] for c in here},
+                        titles={c['action']: title([c]) for c in here}, chests=[r for c in different.values() for r in c['rewards']],
                         places=[(title(g)[:1].upper() + title(g)[1:], g[0]['position']) for g in spots])
     return out
 
@@ -296,20 +320,57 @@ def npc_quests(items, npcs):
     out = {}
     for name, npc, given, other, text in NPC_QUESTS:
         if npc not in npcs: sys.exit(f'the NPC {npc} is not on the map')
-        position, lines = npcs[npc]
+        position, lines, title = npcs[npc]
         for i in given:
             if not re.search(rf'Create\({i}\)|\bType={i}\b', lines): sys.exit(f'{npc} does not give item {i}')
         out[slug(name) if name else f'npc-{slug(npc)}'] = dict(
-            name=name, npc=npc.title(), position=position, text=text, other=other,
+            name=name, npc=title, position=position, text=text, other=other,
             rewards=[dict(id=i, name=items[i]['name'], amount=n) for i, n in given.items()])
     return out
+
+
+def summons(lines):
+    """monster -> how many of them an NPC calls at the same time."""
+    out = {}
+    for text in lines:
+        for name in set(found := re.findall(r'\bSummon\("([^"]+)"\)', text)): out[name.lower()] = max(out.get(name.lower(), 0), found.count(name))
+    return out
+
+
+def mission_places(name, chest, npcs):
+    """([(title, position, reach, npc or None)], [{title, text, places: [index]}]) of a quest in MISSIONS."""
+    spots, rows, used = [], [], set()
+    for title, text, targets in MISSIONS[name]:
+        found = []
+        for t in targets:
+            if isinstance(t, str):
+                if t not in npcs: sys.exit(f'{name}: the NPC {t} is not on the map')
+                found.append((npcs[t].name, npcs[t].position, TALK, t))
+            elif isinstance(t, int):
+                if not chest or t not in chest['actions']: sys.exit(f'{name}: there is no chest {t}')
+                used.add(t)
+                label = chest['titles'][t]
+                found += [(label[:1].upper() + label[1:], p, 2, None) for p in chest['actions'][t]]
+            else: found.append((*t, 2, None))
+        spots += [s for s in found if s not in spots]
+        rows.append(dict(title=title, **({'text': text} if text else {}), places=[spots.index(s) for s in found]))
+    if chest and (missing := chest['actions'].keys() - used): sys.exit(f'{name}: these chests are in no mission: {sorted(missing)}')
+    return spots, rows
+
+
+def kind(places):
+    """'chest' if the route is the whole quest, 'puzzle' if there is something on the way that a route cannot explain."""
+    steps = [s for p in places for s in p.get('steps', [])]
+    texts = [s.get('how', '') for s in steps] + [n['text'] for s in steps for n in s.get('needs', [])]
+    known = all('steps' in p for p in places)
+    return 'chest' if known and not any(re.match('Use a lever|A script|Step on the magic|Quest door', t) for t in texts) else 'puzzle'
 
 
 def key_sources(chests, npcs):
     """key number -> a text"""
     sellers = {}
-    for name, (_, lines) in sorted(npcs.items()):
-        for number in set(re.findall(r'\bData=(\d{4})\b', lines)): sellers.setdefault(int(number), []).append(name.title())
+    for _, npc in sorted(npcs.items()):
+        for number in set(re.findall(r'\bData=(\d{4})\b', npc.lines)): sellers.setdefault(int(number), []).append(npc.name)
     out = {number: f"the NPC {' or '.join(names)}" for number, names in sellers.items()}
     for q in chests.values():
         for r in q['chests']:
@@ -324,15 +385,21 @@ def build():
     # The server calls all runes "spell rune".
     for f in SPELLS.glob('*.json'):
         if rune := json.loads(f.read_text('utf-8')).get('rune'): items[rune['id']]['name'] = rune['name']
-    npcs = {name: (position, ' '.join(line for _, line in lines)) for name, _, position, _, lines in load_npcs()}
+    loaded = list(load_npcs())
+    npcs = {name: Npc(position, ' '.join(line for _, line in lines), xml(f).get('name')) for name, f, position, _, lines in loaded}
+    calls = {name: summons([line for _, line in lines]) for name, *_, lines in loaded}
+    if unknown := MISSIONS.keys() - {q[0] or npcs[q[1]].name for q in NPC_QUESTS}: sys.exit(f'MISSIONS has quests that are not in NPC_QUESTS: {unknown}')
     from_chests, from_npcs = chest_quests(items), npc_quests(items, npcs)
-    guide = Guide(key_sources(from_chests, npcs))
+    sources = key_sources(from_chests, npcs)
+    usual, sides = Guide(sources), {name: Guide(sources, side) for name, side in SIDES.items()}
     out, titles = {}, set()
     for key in sorted(from_chests.keys() | from_npcs.keys()):
         c, n = from_chests.get(key), from_npcs.get(key)
-        spots = ([(n['npc'], n['position'], 3)] if n else []) + ([(title, position, 2) for title, position in c['places']] if c else [])
+        missions, guide = None, sides.get(n and n['name'], usual)
+        if n and (known := n['name'] or n['npc']) in MISSIONS: spots, missions = mission_places(known, c, npcs)
+        else: spots = ([(n['npc'], n['position'], TALK, None)] if n else []) + ([(title, position, 2, None) for title, position in c['places']] if c else [])
         places, dangers, town = [], [], None
-        for title, position, reach in spots:
+        for title, position, reach, npc in spots:
             found = guide.route(position, reach)
             row = dict(title=title, position=list(position), text=place(*position))
             if found:
@@ -341,8 +408,12 @@ def build():
                 town = town or start
                 row.update({'from': start}, **route)
             elif (i := guide.router.closest(position, guide.router.walk, 2)) >= 0: dangers += guide.dangers([pathfinder.pos(guide.router.keys[i])])[0]
+            if called := guide.called(calls.get(npc), position):
+                row['calls'] = called
+                dangers += [dict(d, dangerous=True) for d in called]
             places.append(row)
-        first = spots[0][1]
+        first = n['position'] if n else spots[0][1]
+        if n and (found := guide.route(n['position'], TALK)): town = found[0]
         town = town or nearest_town(*first[:2])
         name = (c or n)['name']
         if not name:
@@ -351,10 +422,10 @@ def build():
             if name in titles: name += f' ({first[0]}, {first[1]})'
         titles.add(name)
         out[key] = dict(
-            name=name, town=town, **({'npc': n['npc'], 'text': n['text'], 'rewards': n['rewards']} if n else {}),
+            name=name, kind='missions' if n else kind(places), town=town, **({'npc': n['npc'], 'text': n['text'], 'rewards': n['rewards']} if n else {}),
             **({'other': n['other']} if n and n['other'] else {}), **({'chests': c['chests']} if c else {}),
             **({'note': c['note']} if c and c['note'] else {}),
-            dangers=guide.strongest(dangers), places=places)
+            dangers=guide.strongest(dangers), **({'missions': missions} if missions else {}), places=places)
     return {k + '.json': json.dumps(q, indent=1, ensure_ascii=False) + '\n' for k, q in out.items()}
 
 

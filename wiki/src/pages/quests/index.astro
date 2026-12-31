@@ -3,6 +3,7 @@ import { existsSync } from 'node:fs';
 import { getCollection } from 'astro:content';
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 import Rewards from '../../components/Rewards.astro';
+import { questKinds } from '../../lib/quests';
 import { itemPicture } from '../../lib/pictures';
 
 const quests = (await getCollection('quests')).sort((a, b) => a.data.name.localeCompare(b.data.name));
@@ -10,10 +11,10 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 
 // Not every reward has a picture.
 const pictureOf = (rewards: { id: number }[]) => rewards.find((r) => existsSync(`public/img/items/${r.id}.png`))?.id;
-const columns = ['Quest', 'Reward', 'Closest town'];
+const columns = ['Quest', 'Type', 'Reward', 'Closest town'];
 ---
 <StarlightPage frontmatter={{ title: 'Quests', description: 'All quests, with a page for each: dangers, location and reward.', tableOfContents: false }}>
-	<p><label>Filter by quest, reward or town: <input id="filter" type="search" autocomplete="off" /></label></p>
+	<p><label>Filter by quest, type, reward or town: <input id="filter" type="search" autocomplete="off" /></label></p>
 	<table class="sortable">
 		<thead>
 			<tr><td></td>{columns.map((c, i) => <th aria-sort={i === 0 ? 'ascending' : 'none'}><button type="button">{c}</button></th>)}</tr>
@@ -24,9 +25,10 @@ const columns = ['Quest', 'Reward', 'Closest town'];
 				const picture = pictureOf(rewards);
 				const names = [...rewards.map((r) => r.name), q.other].filter(Boolean).join(', ');
 				return (
-					<tr data-search={`${names} ${q.town}`}>
+					<tr data-search={`${names} ${q.town} ${questKinds[q.kind].name}`}>
 						<td class="picture">{picture && <img class="sprite" {...itemPicture(picture)} alt="" loading="lazy" />}</td>
 						<td data-value={q.name}><a href={`${base}/quests/${id}/`}>{q.name}</a></td>
+						<td data-value={questKinds[q.kind].name}>{questKinds[q.kind].name}</td>
 						<td class="long" data-value={names}><Rewards rewards={rewards} note={q.other} /></td>
 						<td data-value={q.town}>{q.town}</td>
 					</tr>
@@ -34,6 +36,7 @@ const columns = ['Quest', 'Reward', 'Closest town'];
 			})}
 		</tbody>
 	</table>
+	<ul class="small">{Object.values(questKinds).map((k) => <li><strong>{k.name}</strong>: {k.text}</li>)}</ul>
 	<p class="small">The names are the ones that players use. A few quests have no known name and are listed by their reward.</p>
 </StarlightPage>
 

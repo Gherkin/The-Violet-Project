@@ -1,5 +1,6 @@
 {
  "name": "Orc Shaman Quest",
+ "kind": "chest",
  "town": "Venore",
  "chests": [
   {

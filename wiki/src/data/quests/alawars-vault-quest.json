@@ -1,5 +1,6 @@
 {
  "name": "Alawar's Vault Quest",
+ "kind": "puzzle",
  "town": "Carlin",
  "chests": [
   {

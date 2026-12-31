@@ -1,5 +1,6 @@
 {
  "name": "Book near Ab'Dendriel (32644, 31614)",
+ "kind": "puzzle",
  "town": "Ab'Dendriel",
  "chests": [
   {
@@ -73,7 +74,7 @@
      "walk": "3 tiles north",
      "needs": [
       {
-       "text": "Quest door: it only opens for players who have done what it asks for",
+       "text": "Quest door: nothing in the server files opens this door",
        "position": [
         32644,
         31615,

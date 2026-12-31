@@ -1,5 +1,6 @@
 {
  "name": "Thais Lighthouse Quest",
+ "kind": "puzzle",
  "town": "Thais",
  "chests": [
   {

@@ -1,5 +1,6 @@
 {
  "name": "Geomancer Quest",
+ "kind": "chest",
  "town": "Thais",
  "chests": [
   {

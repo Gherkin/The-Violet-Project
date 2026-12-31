@@ -1,5 +1,6 @@
 {
  "name": "Goblin Temple Quest",
+ "kind": "missions",
  "town": "Rookgaard",
  "npc": "Billy",
  "text": "Bring a pan to Billy.",
@@ -87,7 +88,7 @@
    "monster": "wasp",
    "amount": 1,
    "position": [
-    31974,
+    31976,
     32216,
     12
    ],
@@ -134,27 +135,245 @@
    "dangerous": false
   }
  ],
+ "missions": [
+  {
+   "title": "Take the pan",
+   "text": "It is in a chest in the goblin temple. The other chest there is also yours.",
+   "places": [
+    0,
+    1
+   ]
+  },
+  {
+   "title": "Bring it to Billy",
+   "places": [
+    2
+   ]
+  }
+ ],
  "places": [
   {
-   "title": "Billy",
+   "title": "Vial, snowball, pan",
    "position": [
-    32037,
-    32205,
-    7
+    31977,
+    32209,
+    12
    ],
-   "text": "60 tiles west and 14 tiles north of Rookgaard, on the ground floor",
+   "text": "120 tiles west and 10 tiles north of Rookgaard, 5 floors underground",
    "from": "Rookgaard",
    "steps": [
     {
      "floor": 7,
-     "line": "32097,32219 32096,32219 32096,32214 32095,32214 32095,32205 32082,32205 32082,32195 32081,32195 32081,32193 32051,32193 32051,32194 32049,32194 32049,32195 32047,32195 32047,32196 32041,32196 32041,32197 32040,32197 32040,32198 32034,32198 32034,32204 32037,32204 32037,32205",
-     "walk": "26 tiles northwest, then 44 tiles west"
+     "line": "32097,32219 32096,32219 32096,32214 32095,32214 32095,32205 32082,32205 32082,32195 32081,32195 32081,32193 32051,32193 32051,32194 32049,32194 32049,32195 32047,32195 32047,32196 32041,32196 32041,32197 32040,32197 32040,32198 32034,32198 32034,32202 32031,32202 32031,32203 32025,32203",
+     "walk": "26 tiles northwest, then 56 tiles west",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "32025,32202 32024,32202 32024,32203 32019,32203",
+     "walk": "6 tiles west",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "32019,32204 32019,32207 32018,32207 32018,32208 32017,32208 32017,32220 32015,32220 32015,32221 32010,32221 32010,32220 32009,32220 32009,32219 32006,32219 32006,32217 32004,32217 32004,32216 32003,32216 32003,32213",
+     "walk": "16 tiles south, then 14 tiles northwest",
+     "how": "Open the hole with a shovel"
+    },
+    {
+     "floor": 8,
+     "line": "32002,32212 32003,32212 32003,32209 32004,32209",
+     "walk": "3 tiles northeast",
+     "how": "Go down the stairs, ramp or hole",
+     "dangers": [
+      {
+       "monster": "troll",
+       "amount": 1,
+       "position": [
+        32002,
+        32212,
+        8
+       ]
+      }
+     ],
+     "dangerous": [
+      "32002,32212 32003,32212 32003,32209 32004,32209"
+     ]
+    },
+    {
+     "floor": 9,
+     "line": "32004,32209 32003,32209 32003,32198 32002,32198 32002,32194",
+     "walk": "15 tiles north",
+     "how": "Go down the stairs, ramp or hole",
+     "dangers": [
+      {
+       "monster": "troll",
+       "amount": 2,
+       "position": [
+        32004,
+        32209,
+        9
+       ]
+      }
+     ],
+     "dangerous": [
+      "32004,32209 32003,32209 32003,32205",
+      "32003,32201 32003,32198 32002,32198 32002,32194"
+     ]
+    },
+    {
+     "floor": 10,
+     "line": "32002,32194 32002,32196 31999,32196",
+     "walk": "3 tiles southwest",
+     "how": "Go down the stairs, ramp or hole",
+     "dangers": [
+      {
+       "monster": "troll",
+       "amount": 3,
+       "position": [
+        32002,
+        32194,
+        10
+       ]
+      }
+     ],
+     "dangerous": [
+      "32002,32194 32002,32196 31999,32196"
+     ]
+    },
+    {
+     "floor": 11,
+     "line": "31999,32196 31999,32199 31998,32199 31998,32206 31997,32206 31997,32217 31996,32217 31996,32218 31995,32218 31995,32220 31994,32220 31994,32223 31993,32224 31993,32236",
+     "walk": "40 tiles south",
+     "how": "Go down the stairs, ramp or hole",
+     "dangers": [
+      {
+       "monster": "orc",
+       "amount": 1,
+       "position": [
+        31999,
+        32197,
+        11
+       ]
+      },
+      {
+       "monster": "troll",
+       "amount": 2,
+       "position": [
+        31997,
+        32214,
+        11
+       ]
+      }
+     ],
+     "dangerous": [
+      "31999,32197 31999,32199 31998,32199 31998,32206 31997,32206 31997,32209",
+      "31997,32214 31997,32217 31996,32217 31996,32218 31995,32218 31995,32220 31994,32220 31994,32223 31993,32224 31993,32226"
+     ]
+    },
+    {
+     "floor": 12,
+     "line": "31993,32236 31993,32239 31992,32239 31992,32240 31991,32240 31991,32242 31984,32242 31984,32241 31982,32241 31982,32239 31978,32239 31978,32235",
+     "walk": "15 tiles west",
+     "how": "Go down the stairs, ramp or hole",
+     "dangers": [
+      {
+       "monster": "goblin",
+       "amount": 2,
+       "position": [
+        31988,
+        32242,
+        12
+       ]
+      }
+     ],
+     "dangerous": [
+      "31993,32236 31993,32239 31992,32239 31992,32240 31991,32240 31991,32242 31984,32242 31984,32241 31982,32241 31982,32239 31978,32239 31978,32235"
+     ]
+    },
+    {
+     "floor": 13,
+     "line": "31977,32235 31977,32228 31975,32228 31975,32218",
+     "walk": "17 tiles north",
+     "how": "Go up the stairs, ramp or hole",
+     "dangers": [
+      {
+       "monster": "goblin",
+       "amount": 2,
+       "position": [
+        31977,
+        32229,
+        13
+       ]
+      }
+     ],
+     "dangerous": [
+      "31977,32235 31977,32228 31975,32228 31975,32218"
+     ]
+    },
+    {
+     "floor": 12,
+     "line": "31975,32217 31976,32217 31976,32215 31977,32215 31977,32209",
+     "walk": "8 tiles north",
+     "needs": [
+      {
+       "text": "Push an object away",
+       "position": [
+        31977,
+        32209,
+        12
+       ]
+      }
+     ],
+     "dangers": [
+      {
+       "monster": "minotaur",
+       "amount": 1,
+       "position": [
+        31975,
+        32217,
+        12
+       ]
+      },
+      {
+       "monster": "orc-spearman",
+       "amount": 1,
+       "position": [
+        31975,
+        32217,
+        12
+       ]
+      },
+      {
+       "monster": "goblin",
+       "amount": 3,
+       "position": [
+        31975,
+        32217,
+        12
+       ]
+      },
+      {
+       "monster": "wasp",
+       "amount": 1,
+       "position": [
+        31976,
+        32216,
+        12
+       ]
+      }
+     ],
+     "dangerous": [
+      "31975,32217 31976,32217 31976,32215 31977,32215 31977,32209"
+     ]
     }
    ],
-   "tools": []
+   "tools": [
+    "shovel"
+   ]
   },
   {
-   "title": "Gold coin, small stone, sandals, vial, snowball, pan",
+   "title": "Gold coin, small stone, sandals",
    "position": [
     31973,
     32209,
@@ -372,6 +591,24 @@
    "tools": [
     "shovel"
    ]
+  },
+  {
+   "title": "Billy",
+   "position": [
+    32037,
+    32205,
+    7
+   ],
+   "text": "60 tiles west and 14 tiles north of Rookgaard, on the ground floor",
+   "from": "Rookgaard",
+   "steps": [
+    {
+     "floor": 7,
+     "line": "32097,32219 32096,32219 32096,32214 32095,32214 32095,32205 32082,32205 32082,32195 32081,32195 32081,32193 32051,32193 32051,32194 32049,32194 32049,32195 32047,32195 32047,32196 32041,32196 32041,32197 32040,32197 32040,32198 32034,32198 32034,32204 32037,32204 32037,32205",
+     "walk": "26 tiles northwest, then 44 tiles west"
+    }
+   ],
+   "tools": []
   }
  ]
 }

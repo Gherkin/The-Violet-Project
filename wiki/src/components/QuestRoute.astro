@@ -1,0 +1,30 @@
+---
+// The way to one place of a quest.
+import { cap } from '../lib/monsters';
+import type { Quest } from '../lib/quests';
+import Dangers from './Dangers.astro';
+import MapLink from './MapLink.astro';
+const { place: p, quest, index } = Astro.props as { place: Quest['places'][number]; quest: string; index: number };
+const [x, y, z] = p.position;
+// [x, y] of the first or last tile of a step.
+const end = (line: string, last = true) => line.split(' ').at(last ? -1 : 0)!.split(',').map(Number) as [number, number];
+---
+<p>{cap(p.text)}. <MapLink x={x} y={y} z={z} quest={quest} place={index}>Show {p.steps ? 'the route' : 'it'} on the map</MapLink>.</p>
+{p.steps ? (<>
+	<p>From {p.from}{p.tools!.length > 0 && <>. Bring: <strong>{p.tools!.join(', ')}</strong></>}:</p>
+	<ol>{p.steps.map((s, step) => {
+		const [ax, ay] = end(s.line);
+		const next = p.steps![step + 1];
+		const [bx, by] = next ? end(next.line, false) : [0, 0];
+		return (
+			<li>
+				{s.walk && `Go ${s.walk}. `}
+				{s.how ? <>{s.how} at <MapLink x={ax} y={ay} z={s.floor} quest={quest} place={index}>{ax}, {ay}</MapLink>.</> : 'You are there.'}
+				{s.far && next && <> You arrive at <MapLink x={bx} y={by} z={next.floor} quest={quest} place={index}>{bx}, {by}</MapLink>.</>}
+				<Dangers dangers={s.dangers ?? []} quest={quest} place={index} />
+				{s.needs && <ul>{s.needs.map(({ text, position: [nx, ny, nz] }) => <li>{text} (<MapLink x={nx} y={ny} z={nz} quest={quest} place={index}>{nx}, {ny}</MapLink>).</li>)}</ul>}
+			</li>
+		);
+	})}</ol>
+</>) : <p>No route from a town was found automatically.</p>}
+<Dangers dangers={p.calls ?? []} quest={quest} place={index} label={`${p.title} calls`} />

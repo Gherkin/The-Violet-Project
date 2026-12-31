@@ -1,5 +1,6 @@
 {
  "name": "Demon Helmet Quest",
+ "kind": "puzzle",
  "town": "Edron",
  "chests": [
   {

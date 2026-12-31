@@ -1,5 +1,6 @@
 {
  "name": "Sam's Old Backpack Quest",
+ "kind": "missions",
  "town": "Thais",
  "npc": "Sam",
  "text": "Bring the old and used backpack to Sam, and then tell Kroox that Sam sent you.",
@@ -114,6 +115,29 @@
    "dangerous": false
   }
  ],
+ "missions": [
+  {
+   "title": "Bring the backpack",
+   "text": "Bring the old and used backpack to Sam in Thais. Where to find the backpack is not known here.",
+   "places": [
+    0
+   ]
+  },
+  {
+   "title": "Tell Kroox",
+   "text": "Tell Kroox in Kazordoon that Sam sent you. After that the quest door in the mines opens for you.",
+   "places": [
+    1
+   ]
+  },
+  {
+   "title": "Take the armor",
+   "text": "Take the dwarven armor from the mines.",
+   "places": [
+    2
+   ]
+  }
+ ],
  "places": [
   {
    "title": "Sam",
@@ -129,6 +153,36 @@
      "floor": 7,
      "line": "32369,32241 32367,32241 32367,32205 32366,32205 32366,32199 32360,32199",
      "walk": "42 tiles north"
+    }
+   ],
+   "tools": []
+  },
+  {
+   "title": "Kroox",
+   "position": [
+    32650,
+    31887,
+    9
+   ],
+   "text": "1 tile east and 38 tiles north of Kazordoon, 2 floors underground",
+   "from": "Kazordoon",
+   "steps": [
+    {
+     "floor": 11,
+     "line": "32649,31925 32613,31925",
+     "walk": "36 tiles west",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 10,
+     "line": "32613,31924 32605,31924 32605,31920",
+     "walk": "8 tiles northwest",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 9,
+     "line": "32605,31919 32611,31919 32611,31902 32654,31902 32654,31891 32653,31891 32653,31890",
+     "walk": "17 tiles north, then 43 tiles east, then 12 tiles north"
     }
    ],
    "tools": []
@@ -278,7 +332,7 @@
      "walk": "20 tiles north, then 16 tiles southwest, then 38 tiles south",
      "needs": [
       {
-       "text": "Quest door: it only opens for players who have done what it asks for",
+       "text": "Quest door: it opens after Sam has sent you to Kroox, and Kroox has given permission",
        "position": [
         32455,
         31967,

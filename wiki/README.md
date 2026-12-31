@@ -67,6 +67,8 @@ that players use, from TibiaWiki. Only names come from there: the rewards and pl
 from the server files, because other versions of the game differ. Quests that
 start at an NPC are in `NPC_QUESTS` in `generate/quests.py`, with texts written by hand.
 If such a quest has the same name as a quest with chests, they share one page.
+`generate/missions.py` has the missions of those quests, and what each quest door asks for, also written by
+hand from the NPC files. The generator stops if a route goes through a quest door that is not in `DOORS`.
 
 Each quest has a page with dangers, location and reward. To add your own text to
 `/quests/annihilator-quest/`, write `src/content/notes/quests/annihilator-quest.mdx`.

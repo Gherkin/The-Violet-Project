@@ -1,0 +1,12 @@
+---
+// A red line with dangerous monsters. The amounts are links to the map.
+import type { Danger } from '../lib/quests';
+import MapLink from './MapLink.astro';
+import Monster from './Monster.astro';
+const { dangers, quest, place, label = 'Danger' } = Astro.props as { dangers: Danger[]; quest: string; place?: number; label?: string };
+---
+{dangers.length > 0 && (
+	<p class="danger">
+		<strong>{label}:</strong> {dangers.map((d, i) => <>{i > 0 && ', '}<MapLink x={d.position[0]} y={d.position[1]} z={d.position[2]} zoom={16} monster={d.monster} quest={quest} place={place} title="Show it on the map">{d.amount > 1 && 'up to '}{d.amount}</MapLink> <Monster name={d.monster} /></>)}
+	</p>
+)}

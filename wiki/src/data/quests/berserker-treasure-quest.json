@@ -1,5 +1,6 @@
 {
  "name": "Berserker Treasure Quest",
+ "kind": "puzzle",
  "town": "Edron",
  "chests": [
   {

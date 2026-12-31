@@ -1,5 +1,6 @@
 {
  "name": "Dragon Tower Quest",
+ "kind": "chest",
  "town": "Venore",
  "chests": [
   {

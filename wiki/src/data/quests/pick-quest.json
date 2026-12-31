@@ -1,5 +1,6 @@
 {
  "name": "Pick Quest",
+ "kind": "missions",
  "town": "Rookgaard",
  "npc": "Al Dee",
  "text": "Bring a small axe to Al Dee and ask for a pick.",
@@ -69,25 +70,22 @@
    "dangerous": false
   }
  ],
- "places": [
+ "missions": [
   {
-   "title": "Al Dee",
-   "position": [
-    32063,
-    32180,
-    7
-   ],
-   "text": "34 tiles west and 39 tiles north of Rookgaard, on the ground floor",
-   "from": "Rookgaard",
-   "steps": [
-    {
-     "floor": 7,
-     "line": "32097,32219 32096,32219 32096,32214 32095,32214 32095,32205 32082,32205 32082,32195 32081,32195 32081,32193 32061,32193 32061,32178",
-     "walk": "26 tiles northwest, then 20 tiles west, then 15 tiles north"
-    }
-   ],
-   "tools": []
+   "title": "Take the small axe",
+   "places": [
+    0
+   ]
   },
+  {
+   "title": "Trade it with Al Dee",
+   "text": "Ask him for a pick.",
+   "places": [
+    1
+   ]
+  }
+ ],
+ "places": [
   {
    "title": "Small axe",
    "position": [
@@ -165,6 +163,24 @@
    "tools": [
     "shovel"
    ]
+  },
+  {
+   "title": "Al Dee",
+   "position": [
+    32063,
+    32180,
+    7
+   ],
+   "text": "34 tiles west and 39 tiles north of Rookgaard, on the ground floor",
+   "from": "Rookgaard",
+   "steps": [
+    {
+     "floor": 7,
+     "line": "32097,32219 32096,32219 32096,32214 32095,32214 32095,32205 32082,32205 32082,32195 32081,32195 32081,32193 32061,32193 32061,32182",
+     "walk": "14 tiles north, then 34 tiles west, then 11 tiles north"
+    }
+   ],
+   "tools": []
   }
  ]
 }

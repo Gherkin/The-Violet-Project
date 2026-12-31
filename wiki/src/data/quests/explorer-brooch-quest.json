@@ -1,5 +1,6 @@
 {
  "name": "Explorer Brooch Quest",
+ "kind": "chest",
  "town": "Kazordoon",
  "chests": [
   {

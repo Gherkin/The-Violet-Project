@@ -191,7 +191,7 @@ def load_map():
                 else: kind, notes[k] = SCRIPT, f'tile with a script ({name})'
             if i in CLOSED: kind = max(kind, DOOR)
             elif i in LOCKED: kind, notes[k] = KEY, f"LOCKED DOOR, needs key {at.get(24, '?')}"
-            elif i in QUEST: kind, notes[k] = QDOOR, f"QUEST DOOR (quest number {at.get(25, '?')})"
+            elif i in QUEST: kind, notes[k] = QDOOR, f"QUEST DOOR (quest number {at.get(25, 0)}, value {at.get(26, 0) or -1})"
             elif i in LEVEL or i in LEVEL_OPEN: kind, notes[k] = LDOOR, at.get(27, 0)
             elif i in MACHETE: kind = CUT
             elif i in FALSE_WALL and aid == 4001: pass
@@ -241,9 +241,13 @@ def load_map():
 
 
 class Router:
-    def __init__(self, world, level, extras=None):
+    def __init__(self, world, level, extras=None, costs=None):
+        """costs: position as a key -> extra seconds for that tile, instead of the usual ones. None: it is closed."""
         self.w, self.level, self.extras = world, level, extras or dict(opens={}, ways=[])
         self.keys, self.walk = world['keys'], world['walk'].copy()
+        self.costs = {self.find(k): cost for k, cost in (costs or {}).items()}
+        for i, cost in self.costs.items():
+            if cost is None: self.walk[i] = False
         self.opened = {}  # tile number -> what opens it
         for k, text in self.extras['opens'].items():
             i = self.find(k)
@@ -281,6 +285,7 @@ class Router:
         for k, note in w['notes'].items():
             i = self.find(k)
             if w['kind'][i] == LDOOR and note > self.level: extra[i] = 3600
+        for i, cost in self.costs.items(): extra[i] = cost or 0
         for i in self.opened: extra[i] = LAST_RESORT
         steptime = lambda f: .05 * ((50 + 1000 * w['speed'] * f // speed - 1) // 50)  # Creature::onCreatureMove
         straight, diagonal = steptime(1) + extra, steptime(3) + extra

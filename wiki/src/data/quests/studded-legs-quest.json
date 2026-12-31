@@ -1,5 +1,6 @@
 {
  "name": "Studded Legs Quest",
+ "kind": "missions",
  "town": "Rookgaard",
  "npc": "Lee'Delle",
  "text": "Bring a honey flower to Lee'Delle.",
@@ -69,25 +70,21 @@
    "dangerous": false
   }
  ],
- "places": [
+ "missions": [
   {
-   "title": "Lee'Delle",
-   "position": [
-    32024,
-    32196,
-    7
-   ],
-   "text": "73 tiles west and 23 tiles north of Rookgaard, on the ground floor",
-   "from": "Rookgaard",
-   "steps": [
-    {
-     "floor": 7,
-     "line": "32097,32219 32096,32219 32096,32214 32095,32214 32095,32205 32082,32205 32082,32195 32081,32195 32081,32193 32051,32193 32051,32194 32049,32194 32049,32195 32026,32195 32026,32194",
-     "walk": "26 tiles northwest, then 55 tiles west"
-    }
-   ],
-   "tools": []
+   "title": "Take the honey flower",
+   "places": [
+    0
+   ]
   },
+  {
+   "title": "Bring it to Lee'Delle",
+   "places": [
+    1
+   ]
+  }
+ ],
+ "places": [
   {
    "title": "Honey flower",
    "position": [
@@ -225,6 +222,24 @@
    "tools": [
     "rope"
    ]
+  },
+  {
+   "title": "Lee'Delle",
+   "position": [
+    32024,
+    32196,
+    7
+   ],
+   "text": "73 tiles west and 23 tiles north of Rookgaard, on the ground floor",
+   "from": "Rookgaard",
+   "steps": [
+    {
+     "floor": 7,
+     "line": "32097,32219 32096,32219 32096,32214 32095,32214 32095,32205 32082,32205 32082,32195 32081,32195 32081,32193 32051,32193 32051,32194 32049,32194 32049,32195 32026,32195",
+     "walk": "26 tiles northwest, then 55 tiles west"
+    }
+   ],
+   "tools": []
   }
  ]
 }

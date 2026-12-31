@@ -1,5 +1,6 @@
 {
  "name": "Ghoul Room Quest",
+ "kind": "chest",
  "town": "Thais",
  "chests": [
   {

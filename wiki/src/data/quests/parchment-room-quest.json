@@ -1,5 +1,6 @@
 {
  "name": "Parchment Room Quest",
+ "kind": "chest",
  "town": "Edron",
  "chests": [
   {

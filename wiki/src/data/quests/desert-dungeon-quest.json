@@ -1,5 +1,6 @@
 {
  "name": "Desert Dungeon Quest",
+ "kind": "puzzle",
  "town": "Venore",
  "chests": [
   {

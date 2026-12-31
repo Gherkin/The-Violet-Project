@@ -1,5 +1,6 @@
 {
  "name": "Emperor's Cookies Quest",
+ "kind": "chest",
  "town": "Kazordoon",
  "chests": [
   {

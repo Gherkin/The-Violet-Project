@@ -1,5 +1,6 @@
 {
  "name": "Crystal Wand Quest",
+ "kind": "puzzle",
  "town": "Carlin",
  "chests": [
   {

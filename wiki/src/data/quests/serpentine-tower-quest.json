@@ -1,5 +1,6 @@
 {
  "name": "Serpentine Tower Quest",
+ "kind": "puzzle",
  "town": "Ankrahmun",
  "chests": [
   {

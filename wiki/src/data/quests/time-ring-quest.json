@@ -1,5 +1,6 @@
 {
  "name": "Time Ring Quest",
+ "kind": "chest",
  "town": "Venore",
  "chests": [
   {

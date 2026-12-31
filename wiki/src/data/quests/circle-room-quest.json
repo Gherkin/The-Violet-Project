@@ -1,5 +1,6 @@
 {
  "name": "Circle Room Quest",
+ "kind": "chest",
  "town": "Carlin",
  "chests": [
   {

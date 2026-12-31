@@ -1,5 +1,6 @@
 {
  "name": "Banshee Quest",
+ "kind": "puzzle",
  "town": "Carlin",
  "chests": [
   {
@@ -176,7 +177,7 @@
      "how": "Go down the stairs, ramp or hole",
      "needs": [
       {
-       "text": "Quest door: it only opens for players who have done what it asks for",
+       "text": "Quest door: it opens after Costello has asked you to look at the crypts",
        "position": [
         32171,
         31936,
@@ -343,18 +344,66 @@
      "how": "Go down the stairs, ramp or hole",
      "needs": [
       {
-       "text": "Quest door: it only opens for players who have done what it asks for",
-       "position": [
-        32246,
-        31862,
-        14
-       ]
-      },
-      {
        "text": "Level door: you need level 60",
        "position": [
         32223,
         31869,
+        14
+       ]
+      },
+      {
+       "text": "Quest door: it opens after the seal of sacrifice of the Banshee Quest",
+       "position": [
+        32223,
+        31872,
+        14
+       ]
+      },
+      {
+       "text": "Quest door: it opens after the hidden seal of the Banshee Quest",
+       "position": [
+        32223,
+        31875,
+        14
+       ]
+      },
+      {
+       "text": "Quest door: it opens after the plague seal of the Banshee Quest",
+       "position": [
+        32223,
+        31878,
+        14
+       ]
+      },
+      {
+       "text": "Quest door: it opens after the seal of demonrage of the Banshee Quest",
+       "position": [
+        32223,
+        31881,
+        14
+       ]
+      },
+      {
+       "text": "Quest door: it opens after the seal of the true path of the Banshee Quest",
+       "position": [
+        32223,
+        31884,
+        14
+       ]
+      },
+      {
+       "text": "Quest door: it opens after the seal of logic of the Banshee Quest",
+       "position": [
+        32223,
+        31887,
+        14
+       ]
+      },
+      {
+       "text": "Quest door: it opens after the kiss of the Queen of the Banshees. She gives it after the six seals",
+       "position": [
+        32223,
+        31890,
         14
        ]
       }

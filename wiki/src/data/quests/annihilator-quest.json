@@ -1,5 +1,6 @@
 {
  "name": "Annihilator Quest",
+ "kind": "puzzle",
  "town": "Edron",
  "chests": [
   {
@@ -364,7 +365,7 @@
        ]
       },
       {
-       "text": "Quest door: it only opens for players who have done what it asks for",
+       "text": "Quest door: it only opens if you have not finished this quest yet",
        "position": [
         33216,
         31671,

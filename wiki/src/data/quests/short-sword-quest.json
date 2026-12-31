@@ -1,5 +1,6 @@
 {
  "name": "Short Sword Quest",
+ "kind": "missions",
  "town": "Rookgaard",
  "npc": "Amber",
  "text": "Bring the lost notebook to Amber.",
@@ -69,31 +70,23 @@
    "dangerous": false
   }
  ],
- "places": [
+ "missions": [
   {
-   "title": "Amber",
-   "position": [
-    32103,
-    32182,
-    8
-   ],
-   "text": "6 tiles east and 37 tiles north of Rookgaard, 1 floor underground",
-   "from": "Rookgaard",
-   "steps": [
-    {
-     "floor": 7,
-     "line": "32097,32219 32097,32192 32096,32192 32096,32190",
-     "walk": "29 tiles north",
-     "how": "Go down the stairs, ramp or hole"
-    },
-    {
-     "floor": 8,
-     "line": "32096,32191 32097,32191 32097,32188 32103,32188 32103,32182",
-     "walk": "9 tiles northeast"
-    }
-   ],
-   "tools": []
+   "title": "Take the book",
+   "text": "It is the notebook that Amber lost.",
+   "places": [
+    0
+   ]
   },
+  {
+   "title": "Bring it to Amber",
+   "text": "Ask her about the notebook.",
+   "places": [
+    1
+   ]
+  }
+ ],
+ "places": [
   {
    "title": "Book",
    "position": [
@@ -144,6 +137,30 @@
      "dangerous": [
       "32169,32190 32169,32191 32171,32191"
      ]
+    }
+   ],
+   "tools": []
+  },
+  {
+   "title": "Amber",
+   "position": [
+    32103,
+    32182,
+    8
+   ],
+   "text": "6 tiles east and 37 tiles north of Rookgaard, 1 floor underground",
+   "from": "Rookgaard",
+   "steps": [
+    {
+     "floor": 7,
+     "line": "32097,32219 32097,32192 32096,32192 32096,32190",
+     "walk": "29 tiles north",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 8,
+     "line": "32096,32191 32097,32191 32097,32188 32103,32188 32103,32182",
+     "walk": "9 tiles northeast"
     }
    ],
    "tools": []

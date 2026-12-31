@@ -1,5 +1,6 @@
 {
  "name": "Battle Axe Quest",
+ "kind": "chest",
  "town": "Thais",
  "chests": [
   {

@@ -1,5 +1,6 @@
 {
  "name": "Helmet of the Ancients Quest",
+ "kind": "puzzle",
  "town": "Ankrahmun",
  "chests": [
   {
@@ -1478,7 +1479,7 @@
        ]
       },
       {
-       "text": "Quest door: it only opens for players who have done what it asks for",
+       "text": "Quest door: it opens after you have played the instruments in the right order: drum, panpipe, mandolin, lyre, horn",
        "position": [
         33184,
         32665,
@@ -2011,7 +2012,7 @@
        ]
       },
       {
-       "text": "Quest door: it only opens for players who have done what it asks for",
+       "text": "Quest door: it opens after you use the lever with the magician hats. It works by chance. Most tries fail, and each of those burns you for 200 health",
        "position": [
         33122,
         32765,

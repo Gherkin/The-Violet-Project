@@ -1,5 +1,6 @@
 {
  "name": "Griffin Shield Quest",
+ "kind": "puzzle",
  "town": "Carlin",
  "chests": [
   {

@@ -1,5 +1,6 @@
 {
  "name": "Dragon Corpse Quest",
+ "kind": "puzzle",
  "town": "Rookgaard",
  "chests": [
   {

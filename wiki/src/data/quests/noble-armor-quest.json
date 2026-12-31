@@ -1,5 +1,6 @@
 {
  "name": "Noble Armor Quest",
+ "kind": "chest",
  "town": "Thais",
  "chests": [
   {

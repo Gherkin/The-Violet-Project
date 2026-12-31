@@ -1,5 +1,6 @@
 {
  "name": "Silver Brooch Quest",
+ "kind": "chest",
  "town": "Venore",
  "chests": [
   {

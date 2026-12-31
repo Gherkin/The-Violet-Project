@@ -1,5 +1,6 @@
 {
  "name": "Steel Helmet Quest",
+ "kind": "chest",
  "town": "Carlin",
  "chests": [
   {

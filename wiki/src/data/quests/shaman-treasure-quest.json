@@ -1,5 +1,6 @@
 {
  "name": "Shaman Treasure Quest",
+ "kind": "puzzle",
  "town": "Edron",
  "chests": [
   {

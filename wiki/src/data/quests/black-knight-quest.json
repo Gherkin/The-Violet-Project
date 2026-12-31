@@ -1,5 +1,6 @@
 {
  "name": "Black Knight Quest",
+ "kind": "chest",
  "town": "Venore",
  "chests": [
   {

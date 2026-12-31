@@ -1,5 +1,6 @@
 {
  "name": "Doublet Quest",
+ "kind": "chest",
  "town": "Rookgaard",
  "chests": [
   {

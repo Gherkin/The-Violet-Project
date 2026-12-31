@@ -1,5 +1,6 @@
 {
  "name": "Mintwallin Cyclops Quest",
+ "kind": "puzzle",
  "town": "Thais",
  "chests": [
   {

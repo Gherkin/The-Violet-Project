@@ -1,5 +1,6 @@
 {
  "name": "Throwing Star Quest",
+ "kind": "chest",
  "town": "Thais",
  "chests": [
   {

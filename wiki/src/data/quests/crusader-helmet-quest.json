@@ -1,5 +1,6 @@
 {
  "name": "Crusader Helmet Quest",
+ "kind": "chest",
  "town": "Kazordoon",
  "chests": [
   {

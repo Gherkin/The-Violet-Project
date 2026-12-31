@@ -1,5 +1,6 @@
 {
  "name": "Giant Smithhammer Quest",
+ "kind": "chest",
  "town": "Venore",
  "chests": [
   {

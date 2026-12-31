@@ -1,11 +1,232 @@
 {
  "name": "Blue Djinn Quest",
+ "kind": "missions",
  "town": "Ankrahmun",
  "npc": "Gabel",
- "text": "Learn the djinn greeting from Melchior and choose the side of the Marid at Umar. Do the missions of Bo'ques, Fa'hradin and Gabel, in this order. After this choice you cannot do the Green Djinn Quest.",
+ "text": "You help the Marid against the Efreet. After you have chosen a side you cannot do the Green Djinn Quest.",
  "rewards": [],
  "other": "You can trade with Nah'bob and Haroun.",
  "dangers": [
+  {
+   "monster": "dragon",
+   "amount": 1,
+   "position": [
+    32957,
+    31768,
+    9
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "orc-warlord",
+   "amount": 4,
+   "position": [
+    32983,
+    31737,
+    9
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "efreet",
+   "amount": 5,
+   "position": [
+    33036,
+    32625,
+    1
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "orc-leader",
+   "amount": 4,
+   "position": [
+    32957,
+    31768,
+    9
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "orc-berserker",
+   "amount": 3,
+   "position": [
+    32896,
+    31772,
+    7
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "green-djinn",
+   "amount": 3,
+   "position": [
+    33035,
+    32622,
+    3
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "beholder",
+   "amount": 1,
+   "position": [
+    32920,
+    31771,
+    8
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "slime",
+   "amount": 6,
+   "position": [
+    32983,
+    31737,
+    9
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "gargoyle",
+   "amount": 4,
+   "position": [
+    33039,
+    32625,
+    3
+   ],
+   "dangerous": true
+  },
+  {
+   "monster": "orc-rider",
+   "amount": 4,
+   "position": [
+    32983,
+    31744,
+    9
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "orc-shaman",
+   "amount": 6,
+   "position": [
+    32920,
+    31771,
+    8
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "stalker",
+   "amount": 2,
+   "position": [
+    33044,
+    32628,
+    4
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "amazon",
+   "amount": 2,
+   "position": [
+    32811,
+    31939,
+    7
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "orc-warrior",
+   "amount": 5,
+   "position": [
+    32825,
+    31770,
+    7
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "scorpion",
+   "amount": 4,
+   "position": [
+    33042,
+    32633,
+    7
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "orc-spearman",
+   "amount": 10,
+   "position": [
+    32896,
+    31772,
+    7
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "cobra",
+   "amount": 6,
+   "position": [
+    33060,
+    32606,
+    6
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "lion",
+   "amount": 3,
+   "position": [
+    33051,
+    32580,
+    6
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "orc",
+   "amount": 2,
+   "position": [
+    32875,
+    31772,
+    6
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "bear",
+   "amount": 1,
+   "position": [
+    32834,
+    31993,
+    7
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "hyaena",
+   "amount": 4,
+   "position": [
+    33101,
+    32655,
+    6
+   ],
+   "dangerous": false
+  },
+  {
+   "monster": "bug",
+   "amount": 6,
+   "position": [
+    32858,
+    32030,
+    7
+   ],
+   "dangerous": false
+  },
   {
    "monster": "deer",
    "amount": 5,
@@ -15,9 +236,406 @@
     7
    ],
    "dangerous": false
+  },
+  {
+   "monster": "rabbit",
+   "amount": 3,
+   "position": [
+    32813,
+    31904,
+    7
+   ],
+   "dangerous": false
+  }
+ ],
+ "missions": [
+  {
+   "title": "Learn the greeting",
+   "text": "Ask Melchior in Ankrahmun for the word of greeting. It is DJANNI'HAH.",
+   "places": [
+    0
+   ]
+  },
+  {
+   "title": "Choose the side of the Marid",
+   "text": "Greet Umar with DJANNI'HAH and promise to be loyal to Gabel. After this the quest door behind him opens for you.",
+   "places": [
+    1
+   ]
+  },
+  {
+   "title": "Bo'ques: the cookbook",
+   "text": "Ask Bo'ques about a recipe. He wants a cookbook of the dwarven kitchen. Maryza in Kazordoon sells it for 150 gp. You get 3 small sapphires for it.",
+   "places": [
+    2,
+    3
+   ]
+  },
+  {
+   "title": "Fa'hradin: the spy report",
+   "text": "Ask Fa'hradin for work. His spy Rata'mari is a rat in Mal'ouquah, the fortress of the Efreet. Greet him with PIEDPIPER and ask for the report. He wants cheese for it. There is a side entrance that only opens for followers of the Marid. Bring the spyreport to Fa'hradin.",
+   "places": [
+    4,
+    5
+   ]
+  },
+  {
+   "title": "Gabel: the lamp",
+   "text": "Ask Gabel for a mission. Greet the Orc King in Ulderek's Rock, ask him about the lamp, and answer that it is for Malor. He calls his guards when you greet him for the first time. Then use the lamp in the bedroom of Malor, on top of Mal'ouquah, and report to Gabel.",
+   "places": [
+    6,
+    7,
+    8
+   ]
   }
  ],
  "places": [
+  {
+   "title": "Melchior",
+   "position": [
+    33143,
+    32828,
+    7
+   ],
+   "text": "52 tiles west and 25 tiles north of Ankrahmun, on the ground floor",
+   "from": "Ankrahmun",
+   "steps": [
+    {
+     "floor": 8,
+     "line": "33195,32853 33195,32850",
+     "walk": "3 tiles north",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "33195,32849 33196,32849 33196,32858 33185,32858 33185,32848 33182,32848 33182,32847 33163,32847 33163,32831 33143,32831 33143,32828",
+     "walk": "10 tiles southwest, then 10 tiles north, then 22 tiles west, then 16 tiles north, then 20 tiles west"
+    }
+   ],
+   "tools": []
+  },
+  {
+   "title": "Umar",
+   "position": [
+    33102,
+    32531,
+    6
+   ],
+   "text": "111 tiles west and 77 tiles south of Darashia, 1 floor up",
+   "from": "Ankrahmun",
+   "steps": [
+    {
+     "floor": 8,
+     "line": "33195,32853 33195,32850",
+     "walk": "3 tiles north",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "33195,32849 33196,32849 33196,32858 33185,32858 33185,32848 33182,32848 33182,32829 33175,32829 33175,32806 33174,32806 33174,32805 33160,32805 33160,32785 33159,32785 33159,32782 33152,32782 33152,32766",
+     "walk": "10 tiles southwest, then 92 tiles north",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33152,32765 33152,32762",
+     "walk": "3 tiles north",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "33152,32761 33152,32760 33141,32760 33141,32659 33140,32659 33140,32655 33139,32655 33139,32654 33136,32654 33136,32652 33135,32652 33135,32651 33133,32651 33133,32650 33132,32650 33132,32648 33130,32648 33130,32647 33126,32647 33126,32629 33125,32629 33125,32607 33123,32607 33123,32597 33122,32597 33122,32595 33121,32595 33121,32589 33120,32589 33120,32577",
+     "walk": "184 tiles north",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33120,32576 33120,32572 33121,32572 33121,32571 33122,32571 33122,32567 33120,32567 33120,32565 33118,32565 33118,32564 33117,32564 33117,32563 33116,32563 33116,32562 33115,32562 33115,32560 33114,32560 33114,32559 33113,32559 33113,32557 33112,32557 33112,32556 33111,32556 33111,32554 33110,32554 33110,32552 33108,32552 33108,32551 33107,32551 33107,32550 33106,32550 33106,32548 33104,32548 33104,32546 33103,32546 33103,32537 33102,32537 33102,32531",
+     "walk": "45 tiles northwest",
+     "needs": [
+      {
+       "text": "Level door: you need level 30",
+       "position": [
+        33103,
+        32537,
+        6
+       ]
+      }
+     ]
+    }
+   ],
+   "tools": []
+  },
+  {
+   "title": "Bo'ques",
+   "position": [
+    33101,
+    32520,
+    5
+   ],
+   "text": "112 tiles west and 66 tiles south of Darashia, 2 floors up",
+   "from": "Ankrahmun",
+   "steps": [
+    {
+     "floor": 8,
+     "line": "33195,32853 33195,32850",
+     "walk": "3 tiles north",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "33195,32849 33196,32849 33196,32858 33185,32858 33185,32848 33182,32848 33182,32829 33175,32829 33175,32806 33174,32806 33174,32805 33160,32805 33160,32785 33159,32785 33159,32782 33152,32782 33152,32766",
+     "walk": "10 tiles southwest, then 92 tiles north",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33152,32765 33152,32762",
+     "walk": "3 tiles north",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "33152,32761 33152,32760 33141,32760 33141,32659 33140,32659 33140,32655 33139,32655 33139,32654 33136,32654 33136,32652 33135,32652 33135,32651 33133,32651 33133,32650 33132,32650 33132,32648 33130,32648 33130,32647 33126,32647 33126,32629 33125,32629 33125,32607 33123,32607 33123,32597 33122,32597 33122,32595 33121,32595 33121,32589 33120,32589 33120,32577",
+     "walk": "184 tiles north",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33120,32576 33120,32572 33121,32572 33121,32571 33122,32571 33122,32567 33120,32567 33120,32565 33118,32565 33118,32564 33117,32564 33117,32563 33116,32563 33116,32562 33115,32562 33115,32560 33114,32560 33114,32559 33113,32559 33113,32557 33112,32557 33112,32556 33111,32556 33111,32554 33110,32554 33110,32552 33108,32552 33108,32551 33107,32551 33107,32550 33106,32550 33106,32548 33104,32548 33104,32546 33103,32546 33103,32533 33105,32533 33105,32532 33108,32532 33108,32531 33109,32531 33109,32528 33110,32528 33110,32526",
+     "walk": "30 tiles northwest, then 20 tiles north",
+     "how": "Go up the stairs, ramp or hole",
+     "needs": [
+      {
+       "text": "Level door: you need level 30",
+       "position": [
+        33103,
+        32537,
+        6
+       ]
+      },
+      {
+       "text": "Quest door: it only opens for followers of the Marid. Choose their side at Umar",
+       "position": [
+        33106,
+        32532,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "floor": 5,
+     "line": "33110,32525 33107,32525 33107,32522 33105,32522 33105,32521 33101,32521 33101,32520",
+     "walk": "9 tiles northwest"
+    }
+   ],
+   "tools": []
+  },
+  {
+   "title": "Maryza",
+   "position": [
+    32634,
+    31889,
+    9
+   ],
+   "text": "15 tiles west and 36 tiles north of Kazordoon, 2 floors underground",
+   "from": "Kazordoon",
+   "steps": [
+    {
+     "floor": 11,
+     "line": "32649,31925 32613,31925",
+     "walk": "36 tiles west",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 10,
+     "line": "32613,31924 32605,31924 32605,31920",
+     "walk": "8 tiles northwest",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 9,
+     "line": "32605,31919 32611,31919 32611,31902 32638,31902 32638,31898 32637,31898 32637,31897 32636,31897 32636,31896 32632,31896 32632,31891",
+     "walk": "17 tiles north, then 27 tiles east, then 11 tiles northwest"
+    }
+   ],
+   "tools": []
+  },
+  {
+   "title": "Fa'hradin",
+   "position": [
+    33106,
+    32541,
+    5
+   ],
+   "text": "107 tiles west and 87 tiles south of Darashia, 2 floors up",
+   "from": "Ankrahmun",
+   "steps": [
+    {
+     "floor": 8,
+     "line": "33195,32853 33195,32850",
+     "walk": "3 tiles north",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "33195,32849 33196,32849 33196,32858 33185,32858 33185,32848 33182,32848 33182,32829 33175,32829 33175,32806 33174,32806 33174,32805 33160,32805 33160,32785 33159,32785 33159,32782 33152,32782 33152,32766",
+     "walk": "10 tiles southwest, then 92 tiles north",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33152,32765 33152,32762",
+     "walk": "3 tiles north",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "33152,32761 33152,32760 33141,32760 33141,32659 33140,32659 33140,32655 33139,32655 33139,32654 33136,32654 33136,32652 33135,32652 33135,32651 33133,32651 33133,32650 33132,32650 33132,32648 33130,32648 33130,32647 33126,32647 33126,32629 33125,32629 33125,32607 33123,32607 33123,32597 33122,32597 33122,32595 33121,32595 33121,32589 33120,32589 33120,32577",
+     "walk": "184 tiles north",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33120,32576 33120,32572 33121,32572 33121,32571 33122,32571 33122,32567 33120,32567 33120,32565 33118,32565 33118,32564 33117,32564 33117,32563 33116,32563 33116,32562 33115,32562 33115,32560 33114,32560 33114,32559 33113,32559 33113,32557 33112,32557 33112,32556 33111,32556 33111,32554 33110,32554 33110,32552 33108,32552 33108,32551 33107,32551 33107,32550 33106,32550 33106,32548 33104,32548 33104,32546 33103,32546 33103,32533 33105,32533 33105,32532 33108,32532 33108,32531 33109,32531 33109,32528 33110,32528 33110,32526",
+     "walk": "30 tiles northwest, then 20 tiles north",
+     "how": "Go up the stairs, ramp or hole",
+     "needs": [
+      {
+       "text": "Level door: you need level 30",
+       "position": [
+        33103,
+        32537,
+        6
+       ]
+      },
+      {
+       "text": "Quest door: it only opens for followers of the Marid. Choose their side at Umar",
+       "position": [
+        33106,
+        32532,
+        6
+       ]
+      }
+     ]
+    },
+    {
+     "floor": 5,
+     "line": "33110,32525 33109,32525 33109,32531 33106,32531 33106,32534 33105,32534 33105,32535 33104,32535 33104,32540 33105,32540 33105,32541 33106,32541",
+     "walk": "16 tiles south"
+    }
+   ],
+   "tools": []
+  },
+  {
+   "title": "Rata'mari",
+   "position": [
+    33036,
+    32625,
+    7
+   ],
+   "text": "177 tiles west and 171 tiles south of Darashia, on the ground floor",
+   "from": "Ankrahmun",
+   "steps": [
+    {
+     "floor": 8,
+     "line": "33195,32853 33195,32850",
+     "walk": "3 tiles north",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "33195,32849 33196,32849 33196,32858 33185,32858 33185,32848 33182,32848 33182,32829 33175,32829 33175,32806 33174,32806 33174,32805 33160,32805 33160,32785 33159,32785 33159,32782 33152,32782 33152,32766",
+     "walk": "10 tiles southwest, then 92 tiles north",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33152,32765 33152,32762",
+     "walk": "3 tiles north",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "33152,32761 33152,32760 33102,32760 33102,32752 33101,32752 33101,32656",
+     "walk": "50 tiles west, then 104 tiles north",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33101,32655 33099,32655 33099,32649 33094,32649 33094,32648 33092,32648",
+     "walk": "9 tiles northwest",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 5,
+     "line": "33091,32648 33083,32648 33083,32647 33078,32647 33078,32646 33077,32646 33077,32640",
+     "walk": "14 tiles northwest",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33077,32639 33075,32639 33075,32638 33074,32638 33074,32637 33073,32637 33073,32636 33072,32636 33072,32634 33071,32634 33071,32630 33069,32630 33069,32628 33068,32628 33068,32626 33064,32626 33064,32625 33063,32625 33063,32624 33062,32624 33062,32622 33061,32622 33061,32608 33060,32608 33060,32593",
+     "walk": "17 tiles northwest, then 29 tiles north",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 5,
+     "line": "33060,32592 33060,32590 33059,32590 33059,32588 33058,32588 33058,32587 33057,32587 33057,32586 33056,32586 33056,32584",
+     "walk": "8 tiles northwest",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 4,
+     "line": "33056,32583 33055,32583 33055,32574",
+     "walk": "9 tiles north",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 5,
+     "line": "33055,32575 33055,32580 33052,32580",
+     "walk": "5 tiles southwest",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33051,32580 33037,32580 33037,32583 33035,32583 33035,32584 33034,32584 33034,32594 33033,32594 33033,32603 33031,32603 33031,32609 33030,32609 33030,32617 33031,32617 33031,32619 33032,32619 33032,32620 33035,32620 33035,32621 33037,32621 33037,32627 33038,32627 33038,32632 33042,32632",
+     "walk": "17 tiles west, then 33 tiles south, then 15 tiles southeast",
+     "how": "Go down the stairs, ramp or hole",
+     "needs": [
+      {
+       "text": "Quest door: it only opens for followers of the Marid. Choose their side at Umar",
+       "position": [
+        33034,
+        32620,
+        6
+       ]
+      }
+     ],
+     "dangers": [
+      {
+       "monster": "green-djinn",
+       "amount": 1,
+       "position": [
+        33037,
+        32625,
+        6
+       ]
+      }
+     ],
+     "dangerous": [
+      "33037,32625 33037,32627 33038,32627 33038,32632 33042,32632"
+     ]
+    },
+    {
+     "floor": 7,
+     "line": "33042,32633 33036,32633 33036,32625",
+     "walk": "8 tiles northwest"
+    }
+   ],
+   "tools": []
+  },
   {
    "title": "Gabel",
    "position": [
@@ -67,7 +685,7 @@
        ]
       },
       {
-       "text": "Quest door: it only opens for players who have done what it asks for",
+       "text": "Quest door: it only opens for followers of the Marid. Choose their side at Umar",
        "position": [
         33106,
         32532,
@@ -104,6 +722,518 @@
      "floor": 1,
      "line": "33110,32526 33108,32526 33108,32527 33103,32527 33103,32523 33102,32523 33102,32520",
      "walk": "8 tiles northwest"
+    }
+   ],
+   "tools": []
+  },
+  {
+   "title": "The Orc King",
+   "position": [
+    32983,
+    31728,
+    9
+   ],
+   "text": "234 tiles west and 86 tiles north of Edron, 2 floors underground",
+   "from": "Venore",
+   "steps": [
+    {
+     "floor": 7,
+     "line": "32957,32076 32957,32077 32953,32077",
+     "walk": "4 tiles west",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "32953,32076 32954,32076 32954,32074 32953,32074 32953,32071 32920,32071 32920,32070 32918,32070 32918,32056 32897,32056 32897,32032 32867,32032",
+     "walk": "56 tiles west, then 24 tiles north, then 30 tiles west",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "32867,32033 32866,32033 32866,32032 32860,32032 32860,32030 32858,32030 32858,32028 32854,32028 32854,32027 32840,32027 32840,32026 32839,32026 32839,32023 32837,32023 32837,32018 32836,32018 32836,32017 32835,32017 32835,31999 32836,31999 32836,31997 32837,31997 32837,31995 32836,31994 32836,31993 32834,31993 32834,31987 32829,31987 32829,31985 32828,31985 32828,31983 32827,31982 32828,31981 32828,31978 32825,31978 32825,31979 32822,31979 32822,31978 32821,31978 32821,31973 32822,31973 32822,31971 32823,31971 32823,31970 32825,31970 32825,31969 32826,31969 32826,31961 32825,31961 32825,31959 32824,31959 32824,31958 32823,31958 32823,31957 32821,31957 32821,31958 32818,31958 32818,31959 32817,31959 32817,31960 32813,31960 32813,31959 32812,31959 32812,31958 32808,31958 32808,31954 32809,31954 32809,31953 32810,31953 32810,31952 32812,31952 32812,31951 32813,31951 32813,31949 32814,31948 32814,31946 32806,31946 32806,31943 32807,31943 32807,31942 32809,31942 32809,31940 32810,31940 32810,31939 32811,31939 32813,31937 32813,31936 32814,31935 32815,31935 32815,31934 32814,31933 32814,31931 32815,31931 32815,31930 32820,31930 32820,31923 32819,31923 32819,31922 32818,31922 32818,31920 32816,31920 32816,31911 32817,31911 32817,31908 32818,31908 32818,31907 32819,31907 32819,31905 32818,31905 32818,31904 32805,31904 32805,31902 32802,31902 32802,31901 32800,31901 32800,31899 32799,31898 32797,31898 32797,31895 32791,31895 32791,31884 32790,31884 32790,31881 32780,31881 32780,31847 32778,31847 32778,31846 32777,31846 32777,31838 32783,31838 32783,31837 32784,31837 32784,31807 32787,31807 32787,31806 32788,31806 32788,31804 32795,31804 32795,31799 32798,31799 32798,31798 32799,31798 32799,31781 32803,31781 32803,31780 32804,31780 32804,31779 32812,31779 32812,31778 32821,31778 32821,31775 32825,31775 32825,31769 32834,31769 32834,31768 32835,31768 32835,31767 32857,31767 32857,31771 32872,31771 32872,31772 32874,31772",
+     "walk": "195 tiles northwest, then 97 tiles northeast",
+     "how": "Go up the stairs, ramp or hole",
+     "dangers": [
+      {
+       "monster": "orc-leader",
+       "amount": 1,
+       "position": [
+        32825,
+        31773,
+        7
+       ]
+      },
+      {
+       "monster": "orc-berserker",
+       "amount": 2,
+       "position": [
+        32821,
+        31776,
+        7
+       ]
+      }
+     ],
+     "dangerous": [
+      "32821,31776 32821,31775 32825,31775 32825,31769 32834,31769 32834,31768 32835,31768 32835,31767 32838,31767"
+     ]
+    },
+    {
+     "floor": 6,
+     "line": "32875,31772 32895,31772",
+     "walk": "20 tiles east",
+     "how": "Go down the stairs, ramp or hole",
+     "dangers": [
+      {
+       "monster": "orc-berserker",
+       "amount": 1,
+       "position": [
+        32884,
+        31772,
+        6
+       ]
+      }
+     ],
+     "dangerous": [
+      "32884,31772 32895,31772"
+     ]
+    },
+    {
+     "floor": 7,
+     "line": "32896,31772 32896,31771 32889,31771 32889,31770",
+     "walk": "7 tiles west",
+     "how": "Go down the stairs, ramp or hole",
+     "dangers": [
+      {
+       "monster": "orc-berserker",
+       "amount": 3,
+       "position": [
+        32896,
+        31772,
+        7
+       ]
+      }
+     ],
+     "dangerous": [
+      "32896,31772 32896,31771 32889,31771 32889,31770"
+     ]
+    },
+    {
+     "floor": 8,
+     "line": "32889,31770 32889,31771 32923,31771 32923,31770 32924,31770 32924,31769 32957,31769 32957,31767",
+     "walk": "68 tiles east",
+     "how": "Go down the stairs, ramp or hole",
+     "dangers": [
+      {
+       "monster": "orc-warlord",
+       "amount": 1,
+       "position": [
+        32950,
+        31769,
+        8
+       ]
+      },
+      {
+       "monster": "orc-leader",
+       "amount": 2,
+       "position": [
+        32947,
+        31769,
+        8
+       ]
+      },
+      {
+       "monster": "orc-berserker",
+       "amount": 3,
+       "position": [
+        32947,
+        31769,
+        8
+       ]
+      },
+      {
+       "monster": "beholder",
+       "amount": 1,
+       "position": [
+        32920,
+        31771,
+        8
+       ]
+      }
+     ],
+     "dangerous": [
+      "32920,31771 32923,31771 32923,31770 32924,31770 32924,31769 32939,31769",
+      "32947,31769 32957,31769 32957,31767"
+     ]
+    },
+    {
+     "floor": 9,
+     "line": "32957,31768 32981,31768 32981,31759 32982,31759 32982,31745 32983,31745 32983,31728",
+     "walk": "24 tiles east, then 40 tiles north",
+     "needs": [
+      {
+       "text": "Level door: you need level 40",
+       "position": [
+        32981,
+        31760,
+        9
+       ]
+      }
+     ],
+     "dangers": [
+      {
+       "monster": "dragon",
+       "amount": 1,
+       "position": [
+        32957,
+        31768,
+        9
+       ]
+      },
+      {
+       "monster": "orc-warlord",
+       "amount": 4,
+       "position": [
+        32983,
+        31737,
+        9
+       ]
+      },
+      {
+       "monster": "orc-leader",
+       "amount": 4,
+       "position": [
+        32957,
+        31768,
+        9
+       ]
+      },
+      {
+       "monster": "orc-berserker",
+       "amount": 3,
+       "position": [
+        32983,
+        31745,
+        9
+       ]
+      },
+      {
+       "monster": "slime",
+       "amount": 6,
+       "position": [
+        32983,
+        31737,
+        9
+       ]
+      }
+     ],
+     "dangerous": [
+      "32957,31768 32969,31768",
+      "32973,31768 32981,31768 32981,31763",
+      "32983,31745 32983,31728"
+     ]
+    }
+   ],
+   "tools": [],
+   "calls": [
+    {
+     "monster": "orc-warlord",
+     "amount": 2,
+     "position": [
+      32983,
+      31728,
+      9
+     ]
+    },
+    {
+     "monster": "orc-leader",
+     "amount": 3,
+     "position": [
+      32983,
+      31728,
+      9
+     ]
+    },
+    {
+     "monster": "slime",
+     "amount": 3,
+     "position": [
+      32983,
+      31728,
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Malor's lamp",
+   "position": [
+    33048,
+    32630,
+    1
+   ],
+   "text": "165 tiles west and 176 tiles south of Darashia, 6 floors up",
+   "from": "Ankrahmun",
+   "steps": [
+    {
+     "floor": 8,
+     "line": "33195,32853 33195,32850",
+     "walk": "3 tiles north",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "33195,32849 33196,32849 33196,32858 33185,32858 33185,32848 33182,32848 33182,32829 33175,32829 33175,32806 33174,32806 33174,32805 33160,32805 33160,32785 33159,32785 33159,32782 33152,32782 33152,32766",
+     "walk": "10 tiles southwest, then 92 tiles north",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33152,32765 33152,32762",
+     "walk": "3 tiles north",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 7,
+     "line": "33152,32761 33152,32760 33102,32760 33102,32752 33101,32752 33101,32656",
+     "walk": "50 tiles west, then 104 tiles north",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33101,32655 33099,32655 33099,32649 33094,32649 33094,32648 33092,32648",
+     "walk": "9 tiles northwest",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 5,
+     "line": "33091,32648 33083,32648 33083,32647 33078,32647 33078,32646 33077,32646 33077,32640",
+     "walk": "14 tiles northwest",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33077,32639 33075,32639 33075,32638 33074,32638 33074,32637 33073,32637 33073,32636 33072,32636 33072,32634 33071,32634 33071,32630 33069,32630 33069,32628 33068,32628 33068,32626 33064,32626 33064,32625 33063,32625 33063,32624 33062,32624 33062,32622 33061,32622 33061,32608 33060,32608 33060,32593",
+     "walk": "17 tiles northwest, then 29 tiles north",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 5,
+     "line": "33060,32592 33060,32590 33059,32590 33059,32588 33058,32588 33058,32587 33057,32587 33057,32586 33056,32586 33056,32584",
+     "walk": "8 tiles northwest",
+     "how": "Go up the stairs, ramp or hole"
+    },
+    {
+     "floor": 4,
+     "line": "33056,32583 33055,32583 33055,32574",
+     "walk": "9 tiles north",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 5,
+     "line": "33055,32575 33055,32580 33052,32580",
+     "walk": "5 tiles southwest",
+     "how": "Go down the stairs, ramp or hole"
+    },
+    {
+     "floor": 6,
+     "line": "33051,32580 33037,32580 33037,32583 33035,32583 33035,32584 33034,32584 33034,32594 33033,32594 33033,32603 33031,32603 33031,32609 33030,32609 33030,32617 33031,32617 33031,32619 33032,32619 33032,32620 33035,32620 33035,32621 33037,32621 33037,32627 33036,32627 33036,32632 33035,32632",
+     "walk": "17 tiles west, then 48 tiles south",
+     "how": "Go up the stairs, ramp or hole",
+     "needs": [
+      {
+       "text": "Quest door: it only opens for followers of the Marid. Choose their side at Umar",
+       "position": [
+        33034,
+        32620,
+        6
+       ]
+      }
+     ],
+     "dangers": [
+      {
+       "monster": "green-djinn",
+       "amount": 1,
+       "position": [
+        33037,
+        32625,
+        6
+       ]
+      }
+     ],
+     "dangerous": [
+      "33037,32625 33037,32627 33036,32627 33036,32632 33035,32632"
+     ]
+    },
+    {
+     "floor": 5,
+     "line": "33035,32631 33044,32631 33044,32629",
+     "walk": "9 tiles east",
+     "how": "Go up the stairs, ramp or hole",
+     "dangers": [
+      {
+       "monster": "green-djinn",
+       "amount": 2,
+       "position": [
+        33035,
+        32631,
+        5
+       ]
+      },
+      {
+       "monster": "gargoyle",
+       "amount": 3,
+       "position": [
+        33035,
+        32631,
+        5
+       ]
+      }
+     ],
+     "dangerous": [
+      "33035,32631 33044,32631 33044,32629"
+     ]
+    },
+    {
+     "floor": 4,
+     "line": "33044,32628 33035,32628 33035,32623",
+     "walk": "9 tiles northwest",
+     "how": "Go up the stairs, ramp or hole",
+     "dangers": [
+      {
+       "monster": "efreet",
+       "amount": 1,
+       "position": [
+        33044,
+        32628,
+        4
+       ]
+      },
+      {
+       "monster": "green-djinn",
+       "amount": 2,
+       "position": [
+        33044,
+        32628,
+        4
+       ]
+      },
+      {
+       "monster": "gargoyle",
+       "amount": 3,
+       "position": [
+        33044,
+        32628,
+        4
+       ]
+      }
+     ],
+     "dangerous": [
+      "33044,32628 33035,32628 33035,32623"
+     ]
+    },
+    {
+     "floor": 3,
+     "line": "33035,32622 33036,32622 33036,32625 33039,32625 33039,32626 33040,32626 33040,32631 33045,32631",
+     "walk": "10 tiles southeast",
+     "how": "Go up the stairs, ramp or hole",
+     "dangers": [
+      {
+       "monster": "efreet",
+       "amount": 1,
+       "position": [
+        33036,
+        32622,
+        3
+       ]
+      },
+      {
+       "monster": "green-djinn",
+       "amount": 3,
+       "position": [
+        33035,
+        32622,
+        3
+       ]
+      },
+      {
+       "monster": "gargoyle",
+       "amount": 4,
+       "position": [
+        33039,
+        32625,
+        3
+       ]
+      }
+     ],
+     "dangerous": [
+      "33035,32622 33036,32622 33036,32625 33039,32625 33039,32626 33040,32626 33040,32631 33045,32631"
+     ]
+    },
+    {
+     "floor": 2,
+     "line": "33045,32630 33037,32630 33037,32623 33035,32623 33035,32621",
+     "walk": "10 tiles northwest",
+     "how": "Go up the stairs, ramp or hole",
+     "dangers": [
+      {
+       "monster": "efreet",
+       "amount": 3,
+       "position": [
+        33045,
+        32630,
+        2
+       ]
+      },
+      {
+       "monster": "gargoyle",
+       "amount": 3,
+       "position": [
+        33037,
+        32628,
+        2
+       ]
+      }
+     ],
+     "dangerous": [
+      "33045,32630 33037,32630 33037,32623 33035,32623 33035,32621"
+     ]
+    },
+    {
+     "floor": 1,
+     "line": "33035,32620 33036,32620 33036,32632 33047,32632 33047,32630",
+     "walk": "12 tiles south, then 11 tiles east",
+     "needs": [
+      {
+       "text": "Quest door: it opens after the Orc King has given you the lamp",
+       "position": [
+        33038,
+        32632,
+        1
+       ]
+      },
+      {
+       "text": "Magic field",
+       "position": [
+        33047,
+        32630,
+        1
+       ]
+      }
+     ],
+     "dangers": [
+      {
+       "monster": "efreet",
+       "amount": 5,
+       "position": [
+        33036,
+        32625,
+        1
+       ]
+      }
+     ],
+     "dangerous": [
+      "33036,32622 33036,32632 33047,32632 33047,32630"
+     ]
     }
    ],
    "tools": []

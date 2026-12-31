@@ -1,5 +1,6 @@
 {
  "name": "Fanfare Quest",
+ "kind": "chest",
  "town": "Carlin",
  "chests": [
   {

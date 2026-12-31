@@ -1,5 +1,6 @@
 {
  "name": "Bright Sword Quest",
+ "kind": "puzzle",
  "town": "Venore",
  "chests": [
   {

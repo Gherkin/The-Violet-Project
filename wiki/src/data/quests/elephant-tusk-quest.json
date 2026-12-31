@@ -1,5 +1,6 @@
 {
  "name": "Elephant Tusk Quest",
+ "kind": "chest",
  "town": "Port Hope",
  "chests": [
   {

@@ -1,5 +1,6 @@
 {
  "name": "Plate Armor Quest",
+ "kind": "chest",
  "town": "Venore",
  "chests": [
   {
