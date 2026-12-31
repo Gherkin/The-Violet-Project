@@ -1,0 +1,40 @@
+{
+ "name": "Dagomir",
+ "look": {
+  "type": 130,
+  "head": 0,
+  "body": 2,
+  "legs": 41,
+  "feet": 76
+ },
+ "town": "Venore",
+ "place": "61 tiles east and 29 tiles north of Venore, 2 floors up",
+ "x": 33018,
+ "y": 32047,
+ "z": 5,
+ "job": "",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Wha... what?? HOW DARE YOU!!?? LEAVE ME ALONE ON MY TOILET AT ONCE!"
+      ],
+      "ends": true
+     }
+    ]
+   }
+  ]
+ }
+}

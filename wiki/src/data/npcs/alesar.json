@@ -1,0 +1,1011 @@
+{
+ "name": "Alesar",
+ "look": {
+  "type": 80,
+  "head": 0,
+  "body": 0,
+  "legs": 0,
+  "feet": 0
+ },
+ "town": "Darashia",
+ "place": "165 tiles west and 167 tiles south of Darashia, 2 floors up",
+ "x": 33048,
+ "y": 32621,
+ "z": 5,
+ "job": "What does it look like, fool? I'm a smith! But I won't sell you anything until Malor orders me otherwise.",
+ "services": [],
+ "sells": [
+  {
+   "id": 2396,
+   "name": "ice rapier",
+   "price": 5000
+  },
+  {
+   "id": 2409,
+   "name": "serpent sword",
+   "price": 6000
+  },
+  {
+   "id": 2532,
+   "name": "ancient shield",
+   "price": 5000
+  },
+  {
+   "id": 2489,
+   "name": "dark armor",
+   "price": 1500
+  },
+  {
+   "id": 2490,
+   "name": "dark helmet",
+   "price": 1000
+  }
+ ],
+ "buys": [
+  {
+   "id": 2409,
+   "name": "serpent sword",
+   "price": 900
+  },
+  {
+   "id": 2434,
+   "name": "dragon hammer",
+   "price": 2000
+  },
+  {
+   "id": 2393,
+   "name": "giant sword",
+   "price": 17000
+  },
+  {
+   "id": 2411,
+   "name": "poison dagger",
+   "price": 50
+  },
+  {
+   "id": 2419,
+   "name": "scimitar",
+   "price": 150
+  },
+  {
+   "id": 2436,
+   "name": "skull staff",
+   "price": 6000
+  },
+  {
+   "id": 2430,
+   "name": "knight axe",
+   "price": 2000
+  },
+  {
+   "id": 2528,
+   "name": "tower shield",
+   "price": 8000
+  },
+  {
+   "id": 2529,
+   "name": "black shield",
+   "price": 800
+  },
+  {
+   "id": 2532,
+   "name": "ancient shield",
+   "price": 900
+  },
+  {
+   "id": 2534,
+   "name": "vampire shield",
+   "price": 15000
+  },
+  {
+   "id": 2475,
+   "name": "warrior helmet",
+   "price": 5000
+  },
+  {
+   "id": 2476,
+   "name": "knight armor",
+   "price": 5000
+  },
+  {
+   "id": 2477,
+   "name": "knight legs",
+   "price": 5000
+  },
+  {
+   "id": 2479,
+   "name": "strange helmet",
+   "price": 500
+  },
+  {
+   "id": 2489,
+   "name": "dark armor",
+   "price": 400
+  },
+  {
+   "id": 2490,
+   "name": "dark helmet",
+   "price": 250
+  },
+  {
+   "id": 2663,
+   "name": "mystic turban",
+   "price": 150
+  }
+ ],
+ "spells": [],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Green Djinn Quest",
+   "about": "Help the Efreet, the green djinns, in their war. Then you can trade with Alesar and Yaman. You cannot join the Marid after this.",
+   "text": "Sends you to steal a Tear of Daraman from the Marid. This is the second mission. He trades with you after the last one.",
+   "others": [
+    "Melchior",
+    "Ubaid",
+    "Baa'leal",
+    "Partos",
+    "Malor",
+    "The Orc King",
+    "Yaman"
+   ],
+   "page": "green-djinn-quest"
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "greetings",
+     "djanni'hah"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have joined the Efreet"
+      ],
+      "text": [
+       "What do you want from me, [your name]?"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Finally."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My name is none of your business."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "alesar"
+    ],
+    "answers": [
+     {
+      "text": [
+       "That is my name. So what!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "What does it look like, fool? I'm a smith! But I won't sell you anything until Malor orders me otherwise."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "trade",
+     "permission"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I won't sell you anything, human. Malor doesn't want me to trade with strangers."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "daraman"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Don't you dare mention Daraman in my presence, human. I am through with his insidious lies and through with your accursed race!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "haroun"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Haroun? What? You know ... where do you know that name from? Did he send you?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Treacherous liar! You would not be here if you had really talked to him. Get out of my sight or I will test my latest sabre on you!"
+          ],
+          "ends": true
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "<sighs> Of course not. How could you ... Well, at least you are honest, human. I appreciate that."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "human"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I used to have illusions about you humans. I thought humans were good, noble creatures. ...",
+       "I thought djinns and humans shared a destiny, and that we could live side by side peacefully. ...",
+       "But now I have learnt my lesson. I have had the privilege to look deep into the human mind, much deeper than most of my brothers. ...",
+       "And guess what! I did not like what I see. You are nothing but a race of cruel, perfidious bloodsuckers who hide their wickedness behind a thin layer of civilisation and so-called humanity. ...",
+       "Your race is a blemish on the face of Tibia. The sooner it is gone the better!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "djinn"
+    ],
+    "answers": [
+     {
+      "text": [
+       "One day we will teach your race a lesson it will never forget."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "efreet"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The efreet are those djinn who never fell for Daraman's insidious propaganda. I wish I would have been as smart from the start. ...",
+       "But errors can be corrected!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "marid"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Those among my brothers and sisters who still do not see the truth call themselves the Marid. I used to be one of them, but I left them when the truth dawned upon me. ...",
+       "Now I follow Malor, although I would never fight against my kind."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gabel"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Gabel is a kind-hearted, honest djinn. I would hate to see him die just because he believes in Daraman's lies. ...",
+       "After all, I believed them myself."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We need a strong king to unite us in our struggle against the humans."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "malor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Malor is overambitious and unnecessarily cruel, but he is the only djinn who could unite our race, so I follow him. ...",
+       "The truth is I despise him, but that is of no importance as long as you humans will be exterminated."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "mal'ouquah"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I do not like this place. But then it does not really matter where I am. I have a forge and I don't see any humans. That's all I need. ...",
+       "Of course, now you are here. Doesn't help me to feel myself at home here."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ashta'daramai"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have not started “the Tear of Daraman”"
+      ],
+      "text": [
+       "I used to live in Ashta'daramai. That was before I realised the extent of my blindness."
+      ]
+     },
+     {
+      "if": [
+       "you have started “the Tear of Daraman”"
+      ],
+      "text": [
+       "Ashta'daramai is Gabel's fortress which lies to the north. ...",
+       "Of course you cannot enter it through the front door. ...",
+       "But from my time there, I know that there is also an unguarded back door in the north of the fortress."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "zathroth"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Legend has it that Zathroth was trying to make us beings of unalloyed evil, but he found us to be impure, so he abandoned us and started over. ...",
+       "It is not flattering to think we are nothing but examples of bad workmanship, but I see it from a different perspective: Since our god left us on our own it is up to ourselves to forge our destiny. ...",
+       "One day Zathroth will look at us in amazement."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "One day we djinn will rid this world of evil."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "darashia",
+     "edron",
+     "thais",
+     "venore",
+     "kazordoon",
+     "carlin",
+     "ab'dendriel",
+     "ankrahmun"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't care about human cities. If I had my way, they would all be burnt to down today."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "pharaoh"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The pharaoh in Ankrahmun is a dangerous fool. Just your typical human, in other words."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "palace"
+    ],
+    "answers": [
+     {
+      "text": [
+       "So?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ascension",
+     "rah",
+     "uthun",
+     "akh"
+    ],
+    "answers": [
+     {
+      "text": [
+       "What are you talking about? More human pseudo-philosophical flapdoodle?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "scarab"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I like them. They are peaceful, but if they are provoked they fight ferociously. And they are know to eat humans!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kha'zeel"
+    ],
+    "answers": [
+     {
+      "text": [
+       "These mountains are our refuge from those pesky humans. Too bad there are always some who come up here anyway. You, for example."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kha'labal"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The desert Kha'labal was once a beautiful land, but it was devastated in the course of the war. Damn humans! This is all your fault!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "melchior"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I remember him. He was a greedy, double-dealing hyena. As far as I know his bleached bones are now lying somewhere in the Kha'labal."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "djema"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Djema? Well - I suppose she is the only human I still like. But she has been brought up by djinns. Who knows - perhaps humans can learn."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "baa'leal"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are at step 3 of “the thief of the supplies”",
+       "you have not started “the Tear of Daraman”"
+      ],
+      "text": [
+       "So Baa'leal thinks you are up to do a mission for us? ...",
+       "I think he is getting old, entrusting human scum such as you are with an important mission like that. ...",
+       "Personally, I don't understand why you haven't been slaughtered right at the gates. ...",
+       "Anyway. Are you prepared to embark on a dangerous mission for us?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "All right then, human. Have you ever heard of the 'Tears of Daraman'? ...",
+           "They are precious gemstones made of some unknown blue mineral and possess enormous magical power. ...",
+           "If you want to learn more about these gemstones don't forget to visit our library. ...",
+           "Anyway, one of them is enough to create thousands of our mighty djinn blades. ...",
+           "Unfortunately my last gemstone broke and therefore I'm not able to create new blades anymore. ...",
+           "To my knowledge there is only one place where you can find these gemstones - I know for a fact that the Marid have at least one of them. ...",
+           "Well... to cut a long story short, your mission is to sneak into Ashta'daramai and to steal it. ...",
+           "Needless to say, the Marid won't be too eager to part with it. Try not to get killed until you have delivered the stone to me."
+          ],
+          "does": [
+           {
+            "text": "You are now at step 1 of “the Tear of Daraman”"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Then not."
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": [
+       "Baa'leal is Malor's lieutenant. Unflinchingly loyal, but not quite as clever as he thinks he is."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bo'ques"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I miss Bo'ques' cooking, but not his pompous airs and graces."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fa'hradin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Fa'hradin, that old cynic is way too smart to believe in Daraman's lies. He should reconsider his loyalties."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "wares",
+     "offer",
+     "goods",
+     "smith",
+     "equipment",
+     "do you sell",
+     "do you have"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell and buy weapons, armors, helmets, legs, and shields."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "weapon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "At this time I'm only selling ice rapiers and serpent swords. But I would buy scimitars, giant swords, serpent swords, poison daggers, knight axes, dragon hammers and skull staffs from you."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "shield"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am selling only ancient shields. But I buy tower shields, black shields, ancient shields and vampire shields."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "armor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am buying and selling dark armors. But I would also buy a knight armor from you."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "helmet"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am buying and selling dark helmets. Furthermore I'm buying warrior helmets, strange helmets and mystic turbans."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "trousers",
+     "legs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "At this time I'm only buying knight legs."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "mission"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are at step 3 of “the thief of the supplies”",
+       "you have not started “the Tear of Daraman”"
+      ],
+      "text": [
+       "So Baa'leal thinks you are up to do a mission for us? ...",
+       "I think he is getting old, entrusting human scum such as you are with an important mission like that. ...",
+       "Personally, I don't understand why you haven't been slaughtered right at the gates. ...",
+       "Anyway. Are you prepared to embark on a dangerous mission for us?"
+      ],
+      "like": "baa'leal"
+     },
+     {
+      "if": [
+       "you have started “the Tear of Daraman”",
+       "you are before step 3 of “the Tear of Daraman”"
+      ],
+      "text": [
+       "Did you find the tear of Daraman?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you are at step 2 of “the Tear of Daraman”",
+           "you have a tear of daraman"
+          ],
+          "text": [
+           "So you have made it? You have really managed to steal a Tear of Daraman? ...",
+           "Amazing how you humans are just impossible to get rid of. Incidentally, you have this character trait in common with many insects and with other vermin. ...",
+           "Nevermind. I hate to say it, but it you have done us a favour, human. That gemstone will serve us well. ...",
+           "Baa'leal, wants you to talk to Malor concerning some new mission. ...",
+           "Looks like you have managed to extended your life expectancy - for just a bit longer."
+          ],
+          "does": [
+           {
+            "text": "Takes a tear of daraman"
+           },
+           {
+            "text": "You are now at step 3 of “the Tear of Daraman”"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "As I expected. You haven't got the stone. Shall I explain your mission again?"
+          ],
+          "like": "baa'leal"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 3 of “the Tear of Daraman”"
+      ],
+      "text": [
+       "Don't forget to talk to Malor concerning your next mission."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gem",
+     "tear"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have started “the Tear of Daraman”",
+       "you are before step 3 of “the Tear of Daraman”"
+      ],
+      "text": [
+       "Did you find the tear of Daraman?"
+      ],
+      "like": "mission"
+     }
+    ]
+   },
+   {
+    "say": [
+     "work"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are at step 3 of “the Tear of Daraman”"
+      ],
+      "text": [
+       "Don't forget to talk to Malor concerning your next mission."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "greetings",
+     "djanni'hah"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have joined the Efreet"
+      ],
+      "text": [
+       "I am already talking to one of you creeps. So shut up until it is your turn, [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Humans..."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy an ice rapier for 5000 gold?",
+    "replies": [
+     {
+      "say": [
+       "anything"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you are before step 3 of “the lamp in Gabel's chambers”"
+        ],
+        "text": [
+         "No chance, human. Malor doesn't want me to trade with strangers."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Thank you. Here you are."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "You do not have enough gold."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Well, obviously not."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "sell",
+    "question": "Do you want to sell a serpent sword for 900 gold?",
+    "replies": [
+     {
+      "say": [
+       "anything"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you are before step 3 of “the lamp in Gabel's chambers”"
+        ],
+        "text": [
+         "No chance, human. Malor doesn't want me to trade with strangers."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have it"
+        ],
+        "text": [
+         "Ok. Here is your gold."
+        ],
+        "does": [
+         {
+          "text": "Takes it"
+         },
+         {
+          "text": "You get the money"
+         }
+        ]
+       },
+       {
+        "if": [
+         "it is more than one"
+        ],
+        "text": [
+         "You don't have that many."
+        ]
+       },
+       {
+        "text": [
+         "You don't have one."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Well, obviously not."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,340 @@
+{
+ "name": "Loui",
+ "look": {
+  "type": 57,
+  "head": 0,
+  "body": 0,
+  "legs": 0,
+  "feet": 0
+ },
+ "town": "Rookgaard",
+ "place": "83 tiles west and 29 tiles north of Rookgaard, on the ground floor",
+ "x": 32014,
+ "y": 32190,
+ "z": 7,
+ "job": "I am a monk, collecting healing herbs.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "BEWARE! Beware of that hole!"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "May the gods protect you! And stay away from that hole!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am a monk, collecting healing herbs."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My name is Loui."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "monk"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am a humble servant of the gods."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Everything around us, that is Tibia."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "rookgaard"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This is the place where everything starts."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "god"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They created Tibia and all lifeforms. Talk to other monks and priests to learn more about them."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "life"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The gods blessed Tibia with abundant forms of life."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "herb"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I was looking for some herbs as I foolishly entered this unholy hole."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "obi",
+     "al dee"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He owns a shop in the town."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "seymour"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Seymour is the headmaster of the local academy."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "academy"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Most adventurers take their first steps there."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "willie"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The gods may protect me from his foul language."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "monster"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There must be an army of them, just down this hole."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "rabbit"
+    ],
+    "answers": [
+     {
+      "text": [
+       "So it must have been some magic wielding beasts using creature illusion. Good thing you escaped."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "quest",
+     "task"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have no quests but to stay away from that hole and I'd recomend you to do the same."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gold",
+     "money"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am pennyless and poor as it is fit for a humble monk like me."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "rat"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The good thing is, those horrible rats stay in the town mostly. The bad thing is, they do so because outside the bigger Monsters devour them."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "hole",
+     "story"
+    ],
+    "answers": [
+     {
+      "text": [
+       "While looking for herbs I found that hole. I went down though I had no torch. And then I heard THEM! There must be dozens!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "them"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They were so many, EVERYWHERE! I could barely escape alive. I have no clue what THEY were but one more second down there and I'd be dead!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "heal"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sorry I am out of mana and ingredients, please visit Cipfried in the town."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Now, it is [time], my child."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Please wait, you may listen to the frightening story I am telling!"
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "STAY AWAY FROM THAT HOLE!"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

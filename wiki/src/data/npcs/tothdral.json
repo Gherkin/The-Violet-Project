@@ -1,0 +1,1328 @@
+{
+ "name": "Tothdral",
+ "look": {
+  "type": 65,
+  "head": 0,
+  "body": 0,
+  "legs": 0,
+  "feet": 0
+ },
+ "town": "Ankrahmun",
+ "place": "47 tiles west and 14 tiles south of Ankrahmun, 1 floor up",
+ "x": 33148,
+ "y": 32867,
+ "z": 6,
+ "job": "I am the foremost astrologer and supreme magus of this city.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [
+  {
+   "name": "Find Person",
+   "price": 80,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "name": "Light",
+   "price": 100,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "name": "Light Healing",
+   "price": 170,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "name": "Light Magic Missile",
+   "price": 500,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "name": "Antidote",
+   "price": 150,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "name": "Intense Healing",
+   "price": 350,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "name": "Poison Field",
+   "price": 300,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "name": "Great Light",
+   "price": 500,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "name": "Fire Field",
+   "price": 500,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "name": "Heavy Magic Missile",
+   "price": 1500,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "name": "Magic Shield",
+   "price": 450,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "name": "Fireball",
+   "price": 800,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "name": "Energy Field",
+   "price": 700,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "name": "Destroy Field",
+   "price": 700,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "name": "Fire Wave",
+   "price": 850,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "name": "Ultimate Healing",
+   "price": 1000,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "name": "Great Fireball",
+   "price": 1200,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "name": "Firebomb",
+   "price": 1500,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "name": "Energy Beam",
+   "price": 1000,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "name": "Creature Illusion",
+   "price": 1000,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "name": "Poison Wall",
+   "price": 1600,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "name": "Explosion",
+   "price": 1800,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "name": "Fire Wall",
+   "price": 2000,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "name": "Great Energy Beam",
+   "price": 1800,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "name": "Invisibility",
+   "price": 2000,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "name": "Summon Creature",
+   "price": 2000,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "name": "Energy Wall",
+   "price": 2500,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "name": "Energy Wave",
+   "price": 2500,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "name": "Sudden Death",
+   "price": 3000,
+   "vocations": [
+    "Sorcerer"
+   ]
+  }
+ ],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Free wand or rod",
+   "about": "Each sorcerer gets one wand of vortex for free, and each druid one snakebite rod.",
+   "text": "Gives you the free one. You get it only once, from one NPC.",
+   "others": []
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Be mourned, pilgrim in flesh."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "be mourned pilgrim flesh"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Be mourned pilgrim in flesh."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Strive for enlightenment, mourned mortal."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am the foremost astrologer and supreme magus of this city."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My name is Tothdral. They call me 'The Seeker Beyond the Grave'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Time is your problem. It is no longer mine."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "temple"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our temple is a centre of spirituality and learning. The temple and the serpentine tower work hand in hand for the good of all people, whether they are alive or undead."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "pharaoh"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The immortal pharaoh is our god and our example. He alone holds the secrets that will save us all from the greedy grasp of the false gods."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "oldpharaoh"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He has been given a chance to ascend. I am sure he will feel nothing but thankfulness for this divine son, our revered pharaoh."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "scarab"
+    ],
+    "answers": [
+     {
+      "text": [
+       "If you know how to listen to them they will reveal ancient secrets to you."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This world is only a shadow of the worlds that have been. That was long ago, before the true gods fought each other in the godwars and the false gods rose to claim their heritage."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin",
+     "thais",
+     "edron",
+     "venore"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Those cities that bow to the false gods will fall prey to their treacherous greed sooner or later."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kazordoon",
+     "dwarves",
+     "dwarfes"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The dwarves should have learned their lessons, but these boneheaded fools still don't see there is only one way to escape the false gods' grasp."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ab'dendriel",
+     "elves",
+     "elfes"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Elves are nothing but idle riff-raff. They embrace the vain amusements of physical pleasure. Eternal damnation will be their lot."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "darama"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This continent is mostly free from the servants of the false gods. Those who live here may hope to become worthy one day of the first steps towards ascension."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "darashia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Their foolishness is great, but perhaps they still can be saved. If only they listened and accepted the next step to ascension."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "next step"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Undeath alone will rid you of the temptations that blur your vision of the true path."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "daraman"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He was so close. ... and still he failed to draw the right conclusions."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ankrahmun"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This city is as old as the sands that surround it, and it is built on previous settlements that date back even further in time. Perhaps only the wise scarabs know the full story of this place."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "mortality"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Mortality is your curse. When you are worthy the burden of mortality will be taken from your shoulders."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "false gods"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The self-styled gods were nothing but minor servants of the true gods. They steal the soul of any mortal foolish enough to believe in them. They plan to use the stolen souls to ascend to true godhood."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "godswar"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This war brought about the end of the true universe. That which is left now is but a shadow of former glories, a bleak remainder of what once was. The true gods perished and their essence was dispersed throughout the remaining universe."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "great suffering"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The great suffering is a phase of steady decline that will end eventually in void and emptiness unless some divine power such as our pharaoh will reverse it. Mend your ways and follow him! Perhaps you will be chosen to join him in his noble struggle."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ascension"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The essence of the true gods is omnipresent in the universe. We all share this divine heritage, for every single one of us carries the divine spark inside him. This is the reason we all have a chance to ascend to godhood, too."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "akh'rah uthun"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The Akh'rah Uthun is the trinity of existence, the three that are one. The Akh, the shell, the Rah, the source of power, and the Uthun, our consciousness, form this union."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "steal souls"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The false gods harvest the souls of the dead to secure their stolen powers and status."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "akh"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The Akh is a tool. As long as it is alive it is a burden and source of weakness, but if you ascend to undeath it becomes a useful tool that can be used to work towards greater ends."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "undead",
+     "undeath"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Undeath is an improvement. It is the gateway to goals that are nobler than eating, drinking or other fulfilments of trivial physical needs.."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "rah"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The Rah is what the ignorant might call the soul. But it's more than that. It is the divine spark in all of us, the source of energy that keeps us alive."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "uthun"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The Uthun is the part of the trinity that is easiest to form. It consists of our recollections of the past and of our thoughts. It is that which determines who we are in this world and it gives us guidance throughout our existence."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "mourn"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The dead mourn the living because they are weak and excluded from ascension."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "arena"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The arena is a suitable distraction for the Uthun of the mortals. It might even serve as a place for them to prove their worth. If they pass the test they may be freed of their mortal shells."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "palace"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The residence of the pharaoh should be worshipped just as the pharaoh is worshipped. Don't enter until you have business there."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "wand"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a sorcerer",
+       "you have not had the free wand or rod"
+      ],
+      "text": [
+       "Oh, you did not purchase your first magical wand yet? Please take this little present from me as your magic teacher!"
+      ],
+      "does": [
+       {
+        "text": "Now you have had the free wand or rod"
+       },
+       {
+        "text": "You get a wand of vortex"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a sorcerer"
+      ],
+      "text": [
+       "I can teach you rune spells and instant spells. What kind of spell do you wish to learn? You can also tell me for which level you would like to learn a spell, if you prefer that."
+      ],
+      "replies": [
+       {
+        "say": [
+         "rune spell"
+        ],
+        "answers": [
+         {
+          "text": [
+           "I sell attack rune spells and support rune spells. Which of these interests you most?"
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "instant spell"
+        ],
+        "answers": [
+         {
+          "text": [
+           "I sell attack spells, healing spells, support spells and summon spells. Which of these interests you most?"
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "level"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For which level would you like to learn a spell?"
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "bye"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Strive for enlightenment, mourned mortal."
+          ],
+          "ends": true
+         }
+        ]
+       },
+       {
+        "say": [
+         "8"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 8 I have 'Find Person' and 'Light'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "9"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 9 I have 'Light Healing'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "10"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 10 I have 'Antidote'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "11"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 11 I have 'Intense Healing'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "13"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 13 I have 'Great Light'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "14"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 14 I have 'Poison Field' and 'Magic Shield'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "15"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 15 I have 'Fire Field' and 'Light Magic Missile'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "17"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 17 I have 'Fireball' and 'Destroy Field'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "18"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 18 I have 'Energy Field' and 'Fire Wave'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "20"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 20 I have 'Ultimate Healing'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "23"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 23 I have 'Great Fireball', 'Energy Beam' and 'Creature Illusion'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "25"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 25 I have 'Summon Creature' and 'Heavy Magic Missile'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "27"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 27 I have 'Firebomb'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "29"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 29 I have 'Poison Wall' and 'Great Energy Beam'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "31"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 31 I have 'Explosion'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "33"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 33 I have 'Fire Wall'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "35"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 35 I have 'Invisible'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "38"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 38 I have 'Energy Wave'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "41"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 41 I have 'Energy Wall'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "45"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 45 I have 'Sudden Death'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Hmm, I have no spells for this level, but for many levels from 8 to 45."
+          ],
+          "like": "spell"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": [
+       "Sorry, I only sell spells to Sorcerers."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "level"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a sorcerer"
+      ],
+      "text": [
+       "For which level would you like to learn a spell?"
+      ],
+      "like": "spell"
+     }
+    ]
+   },
+   {
+    "say": [
+     "rune spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a sorcerer"
+      ],
+      "text": [
+       "I sell attack rune spells and support rune spells. Which of these interests you most?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "instant spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a sorcerer"
+      ],
+      "text": [
+       "I sell attack spells, healing spells, support spells and summon spells. Which of these interests you most?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "attack rune spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a sorcerer"
+      ],
+      "text": [
+       "I sell missile rune spells, explosive rune spells, field rune spells, wall rune spells and bomb rune spells."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "support rune spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a sorcerer"
+      ],
+      "text": [
+       "In this category I have 'Destroy Field'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "missile rune spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a sorcerer"
+      ],
+      "text": [
+       "In this category I have 'Light Magic Missile', 'Heavy Magic Missile' and 'Sudden Death'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "explosive rune spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a sorcerer"
+      ],
+      "text": [
+       "In this category I have 'Fireball', 'Great Fireball' and 'Explosion'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "field rune spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a sorcerer"
+      ],
+      "text": [
+       "In this category I have 'Poison Field', 'Fire Field' and 'Energy Field'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "wall rune spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a sorcerer"
+      ],
+      "text": [
+       "In this category I have 'Fire Wall', 'Poison Wall' and 'Energy Wall'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bomb rune spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a sorcerer"
+      ],
+      "text": [
+       "In this category I have 'Firebomb'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "attack spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a sorcerer"
+      ],
+      "text": [
+       "In this category I have 'Fire Wave', 'Energy Wave', 'Energy Beam' and 'Great Energy Beam'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "healing spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a sorcerer"
+      ],
+      "text": [
+       "In this category I have 'Light Healing', 'Intense Healing', 'Ultimate Healing' and 'Antidote'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "support spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a sorcerer"
+      ],
+      "text": [
+       "In this category I have 'Find Person', 'Light', 'Great Light', 'Magic Shield', 'Creature Illusion' and 'Invisible'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "summon spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a sorcerer"
+      ],
+      "text": [
+       "In this category I have 'Summon Creature'."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "be mourned pilgrim flesh"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Mourned [your name], know that I am busy."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Your incivility will not be tolerated much longer."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "spell",
+    "question": "Do you want to buy the spell 'Find Person' for 80 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you know the spell"
+        ],
+        "text": [
+         "You already know how to cast this spell."
+        ]
+       },
+       {
+        "if": [
+         "your level is too low"
+        ],
+        "text": [
+         "You have to be level [number] to learn this spell."
+        ]
+       },
+       {
+        "if": [
+         "your magic level is too low"
+        ],
+        "text": [
+         "You have to be magic level [number] to learn this spell."
+        ]
+       },
+       {
+        "if": [
+         "you do not have the money"
+        ],
+        "text": [
+         "You need more money."
+        ]
+       },
+       {
+        "text": [
+         "Here you are. Look in your spellbook for the pronunciation of this spell."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You learn the spell"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Then not."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

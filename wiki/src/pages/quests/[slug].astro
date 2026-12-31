@@ -7,8 +7,10 @@ import Dangers from '../../components/Dangers.astro';
 import LootTable from '../../components/LootTable.astro';
 import MapLink from '../../components/MapLink.astro';
 import Monster from '../../components/Monster.astro';
+import Npc from '../../components/Npc.astro';
 import Rewards from '../../components/Rewards.astro';
 import QuestRoute from '../../components/QuestRoute.astro';
+import { allNpcs } from '../../lib/npcs';
 import { dangersOf } from '../../lib/quests';
 
 export const getStaticPaths = async () => (await getCollection('quests')).map((quest) => ({ params: { slug: quest.id }, props: { quest } }));
@@ -18,6 +20,7 @@ const q = quest.data;
 const note = await getEntry('notes', `quests/${quest.id}`);
 const written = note?.body?.trim() ? await render(note) : undefined;
 
+const npcs = allNpcs.filter((npc) => npc.data.quests.some((other) => other.page === quest.id)).map((npc) => npc.data.name);
 const dangerous = q.dangers.filter((d) => d.dangerous);
 const others = q.dangers.filter((d) => !d.dangerous);
 const noRoute = q.places.some((p) => !p.steps);
@@ -39,6 +42,8 @@ const headings = [
 			{noRoute ? 'For a part of this quest no route is known. ' : 'There are levers, magic tiles or quest doors on the way. '}What you have to do for them, and other dangers there, can be missing on this page.
 		</Aside>
 	)}
+
+	{npcs.length > 0 && <p>NPCs: {npcs.map((name, i) => <>{i > 0 && ', '}<Npc name={name} /></>)}.</p>}
 
 	<h2 id="dangers">Dangers</h2>
 	{dangerous.length > 0 && (
@@ -88,7 +93,7 @@ const headings = [
 
 	{written && (<>
 		<h2 id="notes">Notes</h2>
-		<div class="notes"><written.Content components={{ ...starlight, Monster, LootTable, MapLink }} /></div>
+		<div class="notes"><written.Content components={{ ...starlight, Monster, Npc, LootTable, MapLink }} /></div>
 	</>)}
 	{import.meta.env.DEV && !written && (
 		<p class="small">No notes yet. Write them in <code>src/content/notes/quests/{quest.id}.mdx</code>. This line is only shown in dev mode.</p>

@@ -1,0 +1,469 @@
+{
+ "name": "Clyde",
+ "look": {
+  "type": 128,
+  "head": 98,
+  "body": 40,
+  "legs": 48,
+  "feet": 95
+ },
+ "town": "Port Hope",
+ "place": "22 tiles west and 8 tiles south of Port Hope, on the ground floor",
+ "x": 32573,
+ "y": 32753,
+ "z": 7,
+ "job": "I am your host. I run this tavern.",
+ "services": [],
+ "sells": [
+  {
+   "id": 2689,
+   "name": "bread",
+   "price": 4
+  },
+  {
+   "id": 2696,
+   "name": "cheese",
+   "price": 6
+  },
+  {
+   "id": 2666,
+   "name": "meat",
+   "price": 5
+  },
+  {
+   "id": 2671,
+   "name": "ham",
+   "price": 8
+  },
+  {
+   "id": 2012,
+   "name": "mug of lemonade",
+   "price": 2
+  },
+  {
+   "id": 2012,
+   "name": "mug of beer",
+   "price": 2
+  },
+  {
+   "id": 2012,
+   "name": "mug of wine",
+   "price": 3
+  },
+  {
+   "id": 2012,
+   "name": "mug of water",
+   "price": 1
+  }
+ ],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "hiho"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Greetings, dear customer."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye, visit us again."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am your host. I run this tavern."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am Clyde, your host."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Don't worry about the time. Take a seat, have a drink. Time runs differently in Port Hope."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I wish the king would be a bit more concerned about this colony. I am convinced with a few more resources, we could improve Port Hope a lot."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "venore"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's not always easy to deal with those Venoran tradesmen. I must admit they don't show any interest in my area of business. Just between you and me, my friend, sometimes they give me shivers."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sadly, Thais is far away and you will notice that in many places. You'll find out about this yourself, so lets talk about something else please."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I know only little about Carlin and here nobody cares about it for sure."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "edron"
+    ],
+    "answers": [
+     {
+      "text": [
+       "As I started business here, I was hoping for a second Edron. I have not abandoned my hope though. Afer all, this place is called Port Hope, isn't it?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "jungle"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This forest is not an ordinary forest. It's more like a force of nature, like a river or even a storm."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have seen only little of this world. Probably it should be you telling me about the world, and not the other way around."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kazordoon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "If you want to learn something about Kazordoon you should talk to our local dwarves."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dwarves",
+     "dwarfs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There was a handful of dwarves that came here when the colony was founded. They were looking for treasures and gold as far as I know. After some argument a bunch of them left, they headed into the jungle and were never seen again."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ab'dendriel",
+     "elves",
+     "elfs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sadly it is next to nothing that I know about the elves and their city."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "darama"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's a continent full of extremes. The jungle in the humid east, the desert in the dry west."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "darashia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I was there quite often, using the flying carpet. It's quite different from the other towns I have seen, but surely worth a trip."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ankrahmun"
+    ],
+    "answers": [
+     {
+      "text": [
+       "If I were you I'd stay as far away from this town as I could. It is ruled by an undead abomination and its inhabitants worship death."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This incarnation of evil seems to concentrate his efforts on Thais and its surroundings, but who knows what comes next into the mind of this madman?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The rumours I overheard did not mention this continent as one of its hiding places."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "apes"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They seem to live in the depth of the jungle in ruins that show the markings of the lizard folk. I wonder if they now try to conquer our city too."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "lizard"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The lizards are hostile to us. They probably see no big difference between us and the ape people."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dworcs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The dworcs live in the south in an underground network consisting of caves. They use poisoned weapons and love to build all kind of traps. You don't want to know the fate of those that have been trapped, believe me."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "buy",
+     "offer",
+     "do you sell",
+     "do you have"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can offer you bread, cheese, ham, or meat as well as several drinks."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "food"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Are you looking for food? I have bread, cheese, ham, and meat."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "drink"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can offer you beer, wine, lemonade, and water."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "hiho"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Please wait a moment."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy a bread for 4 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Here it is."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "I am sorry, but you do not have enough gold."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Maybe later."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,295 @@
+{
+ "name": "A Strange Fellow",
+ "look": {
+  "type": 128,
+  "head": 76,
+  "body": 43,
+  "legs": 38,
+  "feet": 76
+ },
+ "town": "Venore",
+ "place": "47 tiles west and 1 tile south of Venore, 2 floors underground",
+ "x": 32910,
+ "y": 32077,
+ "z": 9,
+ "job": "That's only my business, not yours.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Postman Quest",
+   "about": "Missions for the post guild. Members pay less for letters and parcels, and grand postmen pay less for most ships and carpets.",
+   "text": "He is the magician David Brassacres, and you have to give him the bill. Ask about his hat.",
+   "others": [
+    "Kevin",
+    "Captain Bluebear",
+    "Uzon",
+    "Captain Seahorse",
+    "Brodrosch",
+    "Wally",
+    "Dermot",
+    "Hugo",
+    "Talphion",
+    "Queen Eloise",
+    "Noodles",
+    "Benjamin",
+    "Lokur",
+    "Kroox",
+    "Dove",
+    "Liane",
+    "Chrystal",
+    "Olrik",
+    "Markwin"
+   ],
+   "page": "postman-quest"
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Uh? What do you want?!"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good riddance."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My name is not of your concern."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "That's only my business, not yours."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "david",
+     "brassacres"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are past step 1 of “the bill for David Brassacres”"
+      ],
+      "text": [
+       "Yes, yes... Its me .. you exposed me! Stop nagging me with that."
+      ]
+     },
+     {
+      "text": [
+       "I never heard that name and now get lost."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bill"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are at step 2 of “the bill for David Brassacres”"
+      ],
+      "text": [
+       "A bill? Oh boy so you are delivering another bill to poor me?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have a bill"
+          ],
+          "text": [
+           "Ok, ok, I'll take it. I guess I have no other choice anyways. And now leave me alone in my misery please."
+          ],
+          "does": [
+           {
+            "text": "Takes a bill"
+           },
+           {
+            "text": "You are now at step 3 of “the bill for David Brassacres”"
+           }
+          ]
+         },
+         {
+          "if": [
+           "you do not have a bill"
+          ],
+          "text": [
+           "Ha Ha! You have none!! Naanaanaanaaanaaaa!"
+          ],
+          "ends": true
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Hoooraaaay! Uhm... I mean, thats fine..."
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": [
+       "Thats not my concern, you are probably looking for someone else and now get lost!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "hat"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are at step 1 of “the bill for David Brassacres”"
+      ],
+      "text": [
+       "What? My hat?? Theres... nothing special about it!"
+      ],
+      "replies": [
+       {
+        "say": [
+         "hat"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Stop bugging me about that hat, do you listen?"
+          ],
+          "replies": [
+           {
+            "say": [
+             "hat"
+            ],
+            "answers": [
+             {
+              "text": [
+               "Hey! Don't touch that hat! Leave it alone!!! Don't do this!!!!"
+              ],
+              "replies": [
+               {
+                "say": [
+                 "hat"
+                ],
+                "answers": [
+                 {
+                  "text": [
+                   "Noooooo! Argh, ok, ok, I guess I can't deny it anymore, I am David Brassacres, the magnificent, so what do you want?"
+                  ],
+                  "does": [
+                   {
+                    "text": "Summons a rabbit (4×)"
+                   },
+                   {
+                    "text": "You are now at step 2 of “the bill for David Brassacres”"
+                   }
+                  ]
+                 }
+                ]
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": [
+       "Get lost!"
+      ],
+      "ends": true
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Just wait a minute!"
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Still I am better in vanishing!"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

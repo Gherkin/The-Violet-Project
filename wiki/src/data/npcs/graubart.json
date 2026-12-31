@@ -1,0 +1,242 @@
+{
+ "name": "Graubart",
+ "look": {
+  "type": 128,
+  "head": 98,
+  "body": 87,
+  "legs": 12,
+  "feet": 114
+ },
+ "town": "Carlin",
+ "place": "129 tiles east and 160 tiles north of Carlin, on the ground floor",
+ "x": 32489,
+ "y": 31622,
+ "z": 7,
+ "job": "I'm a merchant. I sail all over the world with my ship and trade with many different races!",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are male"
+      ],
+      "text": [
+       "Ahoi, young man [your name]. Looking for work on my ship?"
+      ]
+     },
+     {
+      "if": [
+       "you are female"
+      ],
+      "text": [
+       "Ahoi, young lady [your name]. Looking for work on my ship?"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye and don't forget me!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "work"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I'm sorry, but it is too dangerous nowadays. Too many storms out there. Come back in some months and we will see."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My name is Graubart, captain of the great Seahawk!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I'm a merchant. I sail all over the world with my ship and trade with many different races!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "races"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You know; elves, dwarfs, lizardmen, minotaurs and many others."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ship",
+     "seahawk"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ah, my whole proud: My ship named Seahawk. We rode out so many stormy nights together. I think I couldn't live without it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "trade"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I trade nearly everything, for example weapons, food, water, and even magic runes."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "merchant"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A merchant is someone who trades goods with other people and tries to make a little profit. *laughs*"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "weapons",
+     "water",
+     "magic runes"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sorry, sold out."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "food"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sorry, sold out. Ask Bruno."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bruno"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Bruno is one of the best sailors I know. He is nearly as good as me. *laughs loudly*"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "aneus"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hmm, I don't know him very well. But he has a very nice story to tell."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "marlene"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Pssst. Marlene is not near right now...? You know... she is a lovely woman, but she talks too much! So I always try to keep distance from her because she can't stop talking."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "One moment please, [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye and don't forget me!"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

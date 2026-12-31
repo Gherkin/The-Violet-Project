@@ -1,0 +1,401 @@
+{
+ "name": "Captain Jack",
+ "look": {
+  "type": 132,
+  "head": 19,
+  "body": 70,
+  "legs": 95,
+  "feet": 115
+ },
+ "town": "Carlin",
+ "place": "171 tiles west and 175 tiles south of Carlin, 1 floor up",
+ "x": 32189,
+ "y": 31957,
+ "z": 6,
+ "job": "I work as a kind of ferryman. I transport wares and travellers for the monks.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [
+  {
+   "to": "Tibia, the continent",
+   "price": 20,
+   "premium": false,
+   "x": 32205,
+   "y": 31756,
+   "z": 6,
+   "if": [
+    "you are at step 2 of “the passage to the Isle of the Kings”"
+   ]
+  },
+  {
+   "to": "Tibia, the continent",
+   "price": 20,
+   "premium": false,
+   "x": 32205,
+   "y": 31756,
+   "z": 6,
+   "if": [
+    "you are at step 1 of “the passage to the Isle of the Kings”"
+   ]
+  }
+ ],
+ "quests": [
+  {
+   "name": "White Raven Monastery Quest",
+   "about": "Get the permission to visit the isle, and find out what is wrong in the catacombs under the abbey.",
+   "text": "Sails you back from the isle.",
+   "others": [
+    "Costello",
+    "Dalbrect"
+   ],
+   "page": "white-raven-monastery-quest"
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have trespassed in the abbey"
+      ],
+      "text": [
+       "By the gods! You must be that intruder the good brothers were talking about! Begone!"
+      ],
+      "ends": true
+     },
+     {
+      "text": [
+       "Ahoy, matey. You are lucky to catch me here. I was preparing to set sail."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye. You are welcome."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I'm m ol' Captain Jack."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job",
+     "sail",
+     "captain"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I work as a kind of ferryman. I transport wares and travellers for the monks."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ship",
+     "ferry"
+    ],
+    "answers": [
+     {
+      "text": [
+       "All right she's small. But she's a real beauty, don't you think?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "wares"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They always need provisions from the cities, and they sell their wine there."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "traveller"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sometimes pilgrims come to this place. And now and then a monk leaves the monastery for some time."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "trip"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Where do you want to go today?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "passage"
+    ],
+    "answers": [
+     {
+      "text": [
+       "If you have the abbot's permission, I can take you to the home of a local fisherman on the continent Tibia. We can't sail to Carlin though."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "For some obscure political reason the monks never sail to Carlin or Thais directly."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "island"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This is the isle of the kings. All the great Tibian leaders have found their final rest here under the monastery."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "monastery"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The white raven monastery is a place of wisdom and contemplation, or so the monks say. Sounds like a pretty boring place to me! HAR HAR!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "monk"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The order of the white raven."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "white raven"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I prefer parrots. And monkeys! And snakes! HAR! HAR!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "continent"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are at step 2 of “the passage to the Isle of the Kings”"
+      ],
+      "text": [
+       "Friends of Dalbrect are my friends too! So you are looking for a passage to the continent for 20 gold?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have recently attacked a player"
+          ],
+          "text": [
+           "First get rid of those blood stains! You are not going to ruin my vehicle!"
+          ]
+         },
+         {
+          "if": [
+           "you have the money"
+          ],
+          "text": [
+           "Have a nice trip!"
+          ],
+          "does": [
+           {
+            "text": "You pay 20 gold"
+           },
+           {
+            "text": "Takes you to another place",
+            "x": 32205,
+            "y": 31756,
+            "z": 6
+           }
+          ],
+          "ends": true
+         },
+         {
+          "text": [
+           "You don't have enough money."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Well, I'll be here if you change your mind."
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 1 of “the passage to the Isle of the Kings”"
+      ],
+      "text": [
+       "Do you want a passage to the continent for 20 gold?"
+      ]
+     },
+     {
+      "if": [
+       "you have not started “the passage to the Isle of the Kings”"
+      ],
+      "text": [
+       "Without the abbots permission I won't take sail you anywhere! Go and ask him for a passage first."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are at step 2 of “the passage to the Isle of the Kings”"
+      ],
+      "text": [
+       "Friends of Dalbrect are my friends too! So you are looking for a passage to the continent for 20 gold?"
+      ],
+      "like": "continent"
+     },
+     {
+      "if": [
+       "you are at step 1 of “the passage to the Isle of the Kings”"
+      ],
+      "text": [
+       "Tibia is the main continent. Do you want a passage to the continent for 20 gold?"
+      ],
+      "like": "continent"
+     },
+     {
+      "if": [
+       "you have not started “the passage to the Isle of the Kings”"
+      ],
+      "text": [
+       "Without the abbots permission I won't take you anywhere! Go and ask him for a passage first."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have trespassed in the abbey"
+      ],
+      "text": [
+       "By the gods! You must be that intruder the good brothers were talking about! Begone!"
+      ],
+      "ends": true
+     },
+     {
+      "text": [
+       "One moment please, [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye. You are welcome."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

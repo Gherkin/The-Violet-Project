@@ -1,0 +1,346 @@
+{
+ "name": "Albert",
+ "look": {
+  "type": 130,
+  "head": 78,
+  "body": 0,
+  "legs": 49,
+  "feet": 95
+ },
+ "town": "Edron",
+ "place": "95 tiles east and 52 tiles north of Edron, on the ground floor",
+ "x": 33312,
+ "y": 31762,
+ "z": 7,
+ "job": "I am a healer.",
+ "services": [
+  "Heals you if you are badly hurt"
+ ],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Welcome in my humble hut, [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye, [your name]!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am a healer."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My Name is Albert Fibulanian."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Tibia is a world big enough for everyone. I wish people would realize that."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais",
+     "edron"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The sinful city of Thais is a monument of corruption and murder. I am glad I left for Edron and thank the gods every day for this isle."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "god"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The gods of good take care of us."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king",
+     "tibianus"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The king does much to enhance the life of his people, but he could do more."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "army",
+     "banor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I dream of times which see no need for armies or warriors."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The fallen one is a perfect example where evil leads us to."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's only another instrument of pain and destruction."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "news"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have only news about weather, taxes, and harvests. I heared nothing that might interest a traveller like you."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "daniel"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I healed his wounds, but nothing can heal his soul after the betrayal of some of his knightly brethren."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kaine"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Another victim of his own ambitions. I mourn for his soul."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "heal"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are burning"
+      ],
+      "text": [
+       "You are burning. I will help you."
+      ],
+      "does": [
+       {
+        "text": "You stop burning"
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are poisoned"
+      ],
+      "text": [
+       "You are poisoned. I will help you."
+      ],
+      "does": [
+       {
+        "text": "Cures your poison"
+       }
+      ]
+     },
+     {
+      "if": [
+       "you have less than 40 health"
+      ],
+      "text": [
+       "You are looking really bad. Let me heal your wounds."
+      ],
+      "does": [
+       {
+        "text": "Heals you to 40 health"
+       }
+      ]
+     },
+     {
+      "text": [
+       "You aren't looking really bad. Sorry, I can't help you."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Now, it is [time]."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Please wait a moment, [your name]."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "heal"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are burning"
+      ],
+      "text": [
+       "You are burning. I will help you."
+      ],
+      "does": [
+       {
+        "text": "You stop burning"
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are poisoned"
+      ],
+      "text": [
+       "You are poisoned. I will help you."
+      ],
+      "does": [
+       {
+        "text": "Cures your poison"
+       }
+      ]
+     },
+     {
+      "if": [
+       "you have less than 40 health"
+      ],
+      "text": [
+       "You are looking really bad. Let me heal your wounds."
+      ],
+      "does": [
+       {
+        "text": "Heals you to 40 health"
+       }
+      ]
+     },
+     {
+      "text": [
+       "You aren't looking really bad. Sorry, I can't help you."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "If you are heavily wounded or poisoned, feel free to return for a healing."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,326 @@
+{
+ "name": "Abran Ironeye",
+ "look": {
+  "type": 73,
+  "head": 0,
+  "body": 0,
+  "legs": 0,
+  "feet": 0
+ },
+ "town": "Venore",
+ "place": "50 tiles west and 40 tiles south of Venore, 2 floors up",
+ "x": 32907,
+ "y": 32116,
+ "z": 5,
+ "job": "I am a busy man. I run the Ironhouse.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "hail"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hail, [your name]!"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You are dismissed."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am Abran Ironeye."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am a busy man. I run the Ironhouse."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ironhouse"
+    ],
+    "answers": [
+     {
+      "text": [
+       "What do you think? Here weapons and armor are forged, repaired, and sold."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You should know that on your own!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king",
+     "tibianus"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I would like to see a true warrior-king in Thais... like in the old days. But who knows, perhaps one day the tides of fate will bring such a man to power. Who knows..."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "army"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Such a great tool wasted for garrison duties, a shame."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Quite a challenge, but his bets for power were made without the finesse of a true warrior."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "finesse"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I won't give away my tricks, learn your own."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "If someone would bring me that weapon I could reshape the realm... and reward this hero beyond his dreams."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ironeye"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't care if you like it or not. Stop staring at it!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "teddy"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't know anything about a teddy... and if you are smart you shouldn't either..."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Thais has outlived its usefulness since years. Its star is sinking."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The world is ready for a significant change."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "warehouse"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My Ironhouse is more than a warehouse."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Their independence is a proof for the weakness of Thais."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "news"
+    ],
+    "answers": [
+     {
+      "text": [
+       "In Venore nothing comes for free and you could not afford my 'news'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tax"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The taxing keeps the Thaian kingdom alive, but it also might break its neck one day."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "banor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "As a man that grows up needs no mommy, a warrior has to outgrow his need for gods."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "privilege"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Venore's privileges are hard earned."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gambling"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I trust only in skill, not luck."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "hail"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Stand still and wait!"
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "HEY! I did not dismiss you!"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

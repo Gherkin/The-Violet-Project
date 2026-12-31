@@ -1,0 +1,642 @@
+{
+ "name": "Harkath Bloodblade",
+ "look": {
+  "type": 131,
+  "head": 76,
+  "body": 38,
+  "legs": 38,
+  "feet": 76
+ },
+ "town": "Thais",
+ "place": "27 tiles west and 57 tiles north of Thais, on the ground floor",
+ "x": 32342,
+ "y": 32184,
+ "z": 7,
+ "job": "I am the general of the king's army.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hail general"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Salutations, commoner [your name]!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "salutations general"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Salutations, commoner [your name]!!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Address me properly [your name]!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "hail",
+     "salutations"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Address me with my title, commoner [your name]!"
+      ],
+      "ends": true
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "LONG LIVE THE KING!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "news"
+    ],
+    "answers": [
+     {
+      "text": [
+       "No news are good news."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king"
+    ],
+    "answers": [
+     {
+      "text": [
+       "HAIL TO KING TIBIANUS, OUR WISE LEADER!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "leader"
+    ],
+    "answers": [
+     {
+      "text": [
+       "King Tibianus III is our wise and just leader."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are female"
+      ],
+      "text": [
+       "My Lady, I am the general of the king's army."
+      ]
+     },
+     {
+      "if": [
+       "you are male"
+      ],
+      "text": [
+       "I am the general of the king's army."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "how are you"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am in perfect condition, commoner."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Are you suggesting I am corruptible?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Take this!"
+          ],
+          "does": [
+           {
+            "text": "Burns you"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "You should be careful with your words!"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "army",
+     "guard"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The army protects our city. I divided it into three battlegroups."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "general"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It is my duty to lead the armed forces of our beloved city into battle against our enemies."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "enemies",
+     "enemy"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Evil has many faces. The servants of evil cannot always be recognized as easily as Ferumbras, for instance."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "battlegroup"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The battlegroups are the 'dogs of war', the 'red guards', and the 'silver guards'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "castle"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The castle is prepared to withstand any direct assault."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "subject"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We all live under the rule of our beloved king."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dogs of war"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They are our main army."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "red guard"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They are our special forces. Some serve as city guards, others as secret police."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "secret police"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The branch of the red guard that serves as secret police is known as the TBI."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tbi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The Tibian Bureau of Investigation. Kind of secret police. I don't bother much about such things, I prefer my fights eye to eye."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "chester"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't know much about him. He is a very secretive person."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "silver guard"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The best sorcerers, paladins, knights, and druids of our forces are chosen to serve as silver guards. They are the bodyguards of the king."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "city"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The rapid growth of the city makes it hard to patrol and vulnerable to attacks."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "scum"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We will eliminate all resistance against law and order!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "stutch",
+     "harsky"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He is one of our best men and serves in the silver guard."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bozo"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I hardly know him."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sam",
+     "weapon",
+     "armor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sam is responsible to supply our troops with weapons and armor."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "elane"
+    ],
+    "answers": [
+     {
+      "text": [
+       "AH! WHAT A WOMAN!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gorn"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He was an adventurer once. He was a fine fighter but lacked the discipline to serve in our army."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "benjamin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He was the king's general before I was promoted. Poor guy, lost his mind in a battle against the evil Ferumbras."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He is allied with evil itself! Each time we kill him he returns to take revenge."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "join"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Join what?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "join army"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sorry, we don't recruit today. Perhaps you can join by doing a quest for the king."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "quest",
+     "mission"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sometimes the king calls for heroes. Keep eyes and ears open! I also heared Baxter has some work for young adventurers."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "god"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I whorship Banor, the first warrior!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "banor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He is the idol of all knights and paladins."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "zathroth"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Don't mention the dark one!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "brog"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The orcs, trolls, and cyclopses sacrificed more than one of my men to Brog, the raging one."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "monster"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They seldom dare to attack the city itself."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "In the legends it is told, that this weapon made its wielder able to fight the mightiest demons hand to hand."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "rebellion"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ask Chester of the T.B.I. about that."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fuck",
+     "idiot",
+     "asshole",
+     "ass",
+     "fag",
+     "stupid",
+     "tyrant",
+     "shit",
+     "lunatic"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Take this!"
+      ],
+      "does": [
+       {
+        "text": "Burns you"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "hail",
+     "salutations"
+    ],
+    "answers": [
+     {
+      "text": [
+       "SILENCE! I am busy!"
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "LONG LIVE THE KING!"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

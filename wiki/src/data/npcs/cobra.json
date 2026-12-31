@@ -1,0 +1,92 @@
+{
+ "name": "Cobra",
+ "look": {
+  "item": 1468
+ },
+ "town": "Ankrahmun",
+ "place": "171 tiles east and 2 tiles south of Ankrahmun, 7 floors underground",
+ "x": 33366,
+ "y": 32855,
+ "z": 14,
+ "job": "",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Cobra of Ankrahmun",
+   "about": "A cobra guards the way to a tomb.",
+   "text": "Takes you into the tomb if you have its mark and are very badly poisoned.",
+   "others": []
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have the mark of the cobra",
+       "your poison is at more than 500"
+      ],
+      "text": [
+       "Venture the path of decay!"
+      ],
+      "does": [
+       {
+        "text": "Takes you to another place",
+        "x": 33397,
+        "y": 32836,
+        "z": 14
+       },
+       {
+        "text": "Now you no longer have the mark of the cobra"
+       }
+      ]
+     },
+     {
+      "text": [
+       "Begone! Hissssss! You bear not the mark of the cobra!"
+      ],
+      "ends": true
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sssssilence!"
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hissssssssss."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "name": "Barbara",
+ "look": {
+  "type": 139,
+  "head": 78,
+  "body": 52,
+  "legs": 64,
+  "feet": 115
+ },
+ "town": "Carlin",
+ "place": "40 tiles west and 30 tiles north of Carlin, on the ground floor",
+ "x": 32320,
+ "y": 31752,
+ "z": 7,
+ "job": "",
+ "services": [
+  "Heals you if you are badly hurt"
+ ],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello queen",
+     "hail queen",
+     "salutations queen"
+    ],
+    "answers": [
+     {
+      "text": [
+       "HAIL TO THE QUEEN!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "hi",
+     "hello"
+    ],
+    "answers": [
+     {
+      "text": [
+       "MIND YOUR MANNERS COMMONER! To address the queen greet with her title!"
+      ],
+      "ends": true
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "LONG LIVE THE QUEEN! You may leave now!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "fuck",
+     "idiot",
+     "asshole",
+     "ass",
+     "fag",
+     "stupid",
+     "tyrant",
+     "shit",
+     "lunatic"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Take this!"
+      ],
+      "does": [
+       {
+        "text": "Heals you to 1 health"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello queen",
+     "hail queen",
+     "salutations queen",
+     "hi queen"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Wait for your audience [your name]!"
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "LONG LIVE THE QUEEN!"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

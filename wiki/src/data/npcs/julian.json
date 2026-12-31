@@ -1,0 +1,319 @@
+{
+ "name": "Julian",
+ "look": {
+  "type": 128,
+  "head": 55,
+  "body": 30,
+  "legs": 23,
+  "feet": 115
+ },
+ "town": "Venore",
+ "place": "74 tiles west of Venore, 1 floor up",
+ "x": 32883,
+ "y": 32076,
+ "z": 6,
+ "job": "I make instruments and sometimes I'm wandering through the lands of Tibia as a bard.",
+ "services": [],
+ "sells": [
+  {
+   "id": 2071,
+   "name": "lyre",
+   "price": 120
+  },
+  {
+   "id": 2072,
+   "name": "lute",
+   "price": 195
+  },
+  {
+   "id": 2073,
+   "name": "drum",
+   "price": 140
+  },
+  {
+   "id": 2075,
+   "name": "simple fanfare",
+   "price": 150
+  },
+  {
+   "id": 3933,
+   "name": "furniture package",
+   "price": 200,
+   "say": "piano"
+  },
+  {
+   "id": 3934,
+   "name": "furniture package",
+   "price": 50,
+   "say": "harp"
+  }
+ ],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Be greeted, [your name]! May I help you?"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I make instruments and sometimes I'm wandering through the lands of Tibia as a bard."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are male"
+      ],
+      "text": [
+       "My name is Julian, sire."
+      ]
+     },
+     {
+      "if": [
+       "you are female"
+      ],
+      "text": [
+       "My name is Julian, my lady."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sorry, I don't know what time it is."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "music"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Music is the food of love."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bard"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Bards from all over the world come here to buy their instruments."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "offer",
+     "goods",
+     "do you sell",
+     "do you have",
+     "instrument"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Here you can buy lyres, lutes, drums, and simple fanfares. I also have a piano and a harp."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "instruments"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can offer you a piano or a harp. What would you like?"
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sorry, I am busy right now, [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy a lyre for 120 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Here you are."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "You need some more money."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Oh well, next time perhaps."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "buy",
+    "question": "You want to buy a piano for 200 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have a premium account",
+         "you have the money"
+        ],
+        "text": [
+         "Here you are."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "I'm sorry, but you need a premium account if you want to buy furniture."
+        ]
+       },
+       {
+        "text": [
+         "Come back, when you have enough money."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Hmm, but I'm sure, it would fit nicely into your house."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

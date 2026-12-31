@@ -1,0 +1,465 @@
+{
+ "name": "Hagor",
+ "look": {
+  "type": 129,
+  "head": 19,
+  "body": 58,
+  "legs": 105,
+  "feet": 94
+ },
+ "town": "Kazordoon",
+ "place": "5 tiles east and 226 tiles south of Kazordoon, 3 floors underground",
+ "x": 32654,
+ "y": 32151,
+ "z": 10,
+ "job": "I travel through the lands of Tibia and now Jakundaf Desert since years.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Deal with Morrin",
+   "about": "Hagor once made a deal with a man called Morrin.",
+   "text": "Gives you key 4022 for a roll. Ask about Morrin.",
+   "others": []
+  },
+  {
+   "name": "Desert Dungeon Quest",
+   "about": "You need key 4022 on the way.",
+   "text": "Has key 4022.",
+   "page": "desert-dungeon-quest",
+   "others": []
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Greetings, adventurer [your name]. What leads you to me?"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My name is Hagor, the old hunter."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I travel through the lands of Tibia and now Jakundaf Desert since years."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The gods made this world full of fascinating secrets and I will search them till my end."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Thais... It's a big city in Middle-Tibia. Lots of people live there."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Is this the city to the north? I heard rumours about it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Tibianus is our king. To be honest, I didn't hear much of him till now."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "weapon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Weapons? Do you have some? You better know how to use them!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "help"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I'd really like to help you. Could you specify your request?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Time has no meaning to me."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sword"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Do you mean any sword in particular? Or just any sword?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "desert"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Yes, it's big, isn't it?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I heared rumours that there is a sword called so. I don't know if it exists."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fight"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Fighting is an art. Know it and you will be strong, ignore it and you will die soon!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "guild"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There are many different guilds in Tibia. They come and go, come and go..."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "god"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There are a lot of gods we believe in. Maybe you should check out different books to find out something about them."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "way"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Which way are you looking for in particular?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "door"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Which door are you talking about? If it is locked, maybe you should try to find a key for it!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "secret"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There are many secrets. But I fear, I can't tell you much about them. They are also secret to me..."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "treasure"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Someone told me - I can't remember who it was - that there was a treasure hidden nearby."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "book"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Yes, I really can recommend reading books. It might help you find what you are looking for!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gharonk"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Gharonk is a very old language, only spoken by a few people. It's not a very complex language, but that does not mean that it is easy to understand!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "offer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Go ahead. I don't sell or buy anything!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "exit"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Yes, there is an exit for these dungeons. Just find the teleporter."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "library"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There is a library in here, right. I assume you are talking about this library. It's locked, as far as I know. But somewhere there has to be a key... maybe the librarian knows more?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "roll"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Oh, yes, I love them!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "morrin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ah, I remember that man. We made a deal, guess about what."
+      ],
+      "replies": [
+       {
+        "say": [
+         "key"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Right! We can make the same deal if you give a fresh delicious roll. Do you have any?"
+          ],
+          "replies": [
+           {
+            "say": [
+             "yes"
+            ],
+            "answers": [
+             {
+              "if": [
+               "you have a roll"
+              ],
+              "text": [
+               "Oh, fine! Here you are."
+              ],
+              "does": [
+               {
+                "text": "Takes a roll"
+               },
+               {
+                "text": "You get a silver key (number 4022)"
+               }
+              ]
+             },
+             {
+              "text": [
+               "Hey, you do not have one!"
+              ]
+             }
+            ]
+           },
+           {
+            "say": [
+             "anything else"
+            ],
+            "answers": [
+             {
+              "text": [
+               "Maybe next time."
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "One moment please, [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

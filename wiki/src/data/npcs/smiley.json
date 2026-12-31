@@ -1,0 +1,1143 @@
+{
+ "name": "Smiley",
+ "look": {
+  "type": 37,
+  "head": 0,
+  "body": 0,
+  "legs": 0,
+  "feet": 0
+ },
+ "town": "Venore",
+ "place": "22 tiles east and 11 tiles south of Venore, 1 floor up",
+ "x": 32979,
+ "y": 32087,
+ "z": 6,
+ "job": "... Selling Spells",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [
+  {
+   "name": "Find Person",
+   "price": 80,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Light",
+   "price": 100,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Food",
+   "price": 300,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Light Healing",
+   "price": 170,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Light Magic Missile",
+   "price": 500,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Antidote",
+   "price": 150,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Intense Healing",
+   "price": 350,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Poison Field",
+   "price": 300,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Great Light",
+   "price": 500,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Fire Field",
+   "price": 500,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Heavy Magic Missile",
+   "price": 1500,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Magic Shield",
+   "price": 450,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Intense Healing Rune",
+   "price": 600,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Antidote Rune",
+   "price": 600,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Fireball",
+   "price": 800,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Energy Field",
+   "price": 700,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Destroy Field",
+   "price": 700,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Ultimate Healing",
+   "price": 1000,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Great Fireball",
+   "price": 1200,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Firebomb",
+   "price": 1500,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Creature Illusion",
+   "price": 1000,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Convince Creature",
+   "price": 800,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Ultimate Healing Rune",
+   "price": 1500,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Chameleon",
+   "price": 1300,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Poison Wall",
+   "price": 1600,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Explosion",
+   "price": 1800,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Fire Wall",
+   "price": 2000,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Invisibility",
+   "price": 2000,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Summon Creature",
+   "price": 2000,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Energy Wall",
+   "price": 2500,
+   "vocations": [
+    "Druid"
+   ]
+  }
+ ],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Free wand or rod",
+   "about": "Each sorcerer gets one wand of vortex for free, and each druid one snakebite rod.",
+   "text": "Gives you the free one. You get it only once, from one NPC.",
+   "others": []
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "... Greeeeeetiiiingssss..."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "... Good... Bye"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "... Selling Spells"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "... Smiley"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "... Time?... Not important... anymore."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king",
+     "tibianus"
+    ],
+    "answers": [
+     {
+      "text": [
+       "..."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "vladruc",
+     "urghain"
+    ],
+    "answers": [
+     {
+      "text": [
+       "... Maaaaassssterrrrr"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "... un...important"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "market"
+    ],
+    "answers": [
+     {
+      "text": [
+       "... You buy?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "... only sell spells..."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "news"
+    ],
+    "answers": [
+     {
+      "text": [
+       "... more spells..."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sorcerer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "... Ask Chatterbone?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "druid",
+     "power"
+    ],
+    "answers": [
+     {
+      "text": [
+       "... You... buy spells?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "spellbook"
+    ],
+    "answers": [
+     {
+      "text": [
+       "... You buy book... store spells... other counter..."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "rune"
+    ],
+    "answers": [
+     {
+      "text": [
+       "... Runes... mighty stones... other counter..."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a druid"
+      ],
+      "text": [
+       "... Spells... rune spells... instant spells... what you want? ... Or for which level?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "rune spell"
+        ],
+        "answers": [
+         {
+          "text": [
+           "... Attack rune spells ... healing rune spells ... support rune spells ... summon rune spells. Which...?"
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "instant spell"
+        ],
+        "answers": [
+         {
+          "text": [
+           "... Healing spells ... supply spells ... support spells ... summon spells. Which...?"
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "level"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Which level...?"
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "bye"
+        ],
+        "answers": [
+         {
+          "text": [
+           "... Good... Bye"
+          ],
+          "ends": true
+         }
+        ]
+       },
+       {
+        "say": [
+         "8"
+        ],
+        "answers": [
+         {
+          "text": [
+           "... For level 8 ... 'Find Person' and 'Light'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "9"
+        ],
+        "answers": [
+         {
+          "text": [
+           "... For level 9 ... 'Light Healing'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "10"
+        ],
+        "answers": [
+         {
+          "text": [
+           "... For level 10 ... 'Antidote'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "11"
+        ],
+        "answers": [
+         {
+          "text": [
+           "... For level 11 ... 'Intense Healing'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "13"
+        ],
+        "answers": [
+         {
+          "text": [
+           "... For level 13 ... 'Great Light'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "14"
+        ],
+        "answers": [
+         {
+          "text": [
+           "... For level 14 ... 'Food', 'Poison Field' and 'Magic Shield'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "15"
+        ],
+        "answers": [
+         {
+          "text": [
+           "... For level 15 ... 'Fire Field', 'Intense Healing Rune', 'Antidote Rune' and 'Light Magic Missile'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "16"
+        ],
+        "answers": [
+         {
+          "text": [
+           "... For level 16 ... 'Convince Creature'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "17"
+        ],
+        "answers": [
+         {
+          "text": [
+           "... For level 17 ... 'Fireball' and 'Destroy Field'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "18"
+        ],
+        "answers": [
+         {
+          "text": [
+           "... For level 18 ... 'Energy Field'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "20"
+        ],
+        "answers": [
+         {
+          "text": [
+           "... For level 20 ... 'Ultimate Healing'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "23"
+        ],
+        "answers": [
+         {
+          "text": [
+           "... For level 23 ... 'Great Fireball' and 'Creature Illusion'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "24"
+        ],
+        "answers": [
+         {
+          "text": [
+           "... For level 24 ... 'Ultimate Healing Rune'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "25"
+        ],
+        "answers": [
+         {
+          "text": [
+           "... For level 25 ... 'Summon Creature' and 'Heavy Magic Missile'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "27"
+        ],
+        "answers": [
+         {
+          "text": [
+           "... For level 27 ... 'Firebomb' and 'Chameleon'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "29"
+        ],
+        "answers": [
+         {
+          "text": [
+           "... For level 29 ... 'Poison Wall'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "31"
+        ],
+        "answers": [
+         {
+          "text": [
+           "... For level 31 ... 'Explosion'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "33"
+        ],
+        "answers": [
+         {
+          "text": [
+           "... For level 33 ... 'Fire Wall'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "35"
+        ],
+        "answers": [
+         {
+          "text": [
+           "... For level 35 ... 'Invisible'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "41"
+        ],
+        "answers": [
+         {
+          "text": [
+           "... For level 41 ... 'Energy Wall'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "... Only spells for level 8 to 11 ... 13 to 18 ... 20 ... 23 to 25 ... 27 ... 29 ... 31 ... 33 ... 35 and 41..."
+          ],
+          "like": "spell"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": [
+       "... Only druids..."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "rod"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a druid",
+       "you have not had the free wand or rod"
+      ],
+      "text": [
+       "Oooh... present from meee... take it... goooood start for youuuung druuuids..."
+      ],
+      "does": [
+       {
+        "text": "Now you have had the free wand or rod"
+       },
+       {
+        "text": "You get a snakebite rod"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "level"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a druid"
+      ],
+      "text": [
+       "... Spell... which level...?"
+      ],
+      "like": "spell"
+     }
+    ]
+   },
+   {
+    "say": [
+     "rune spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a druid"
+      ],
+      "text": [
+       "... Attack rune spells ... healing rune spells ... support rune spells ... summon rune spells. Which...?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "instant spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a druid"
+      ],
+      "text": [
+       "... Healing spells ... supply spells ... support spells ... summon spells. Which...?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "attack rune spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a druid"
+      ],
+      "text": [
+       "... Missile rune spells ... explosive rune spells ... field rune spells ... wall rune spells ... bomb rune spells."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "healing rune spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a druid"
+      ],
+      "text": [
+       "In this category ... 'Intense Healing Rune', 'Antidote Rune' and 'Ultimate Healing Rune'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "support rune spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a druid"
+      ],
+      "text": [
+       "In this category ... 'Destroy Field' and 'Chameleon'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "summon rune spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a druid"
+      ],
+      "text": [
+       "In this category ... 'Convince Creature'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "missile rune spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a druid"
+      ],
+      "text": [
+       "In this category ... 'Light Magic Missile' and 'Heavy Magic Missile'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "explosive rune spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a druid"
+      ],
+      "text": [
+       "In this category ... 'Fireball', 'Great Fireball' and 'Explosion'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "field rune spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a druid"
+      ],
+      "text": [
+       "In this category ... 'Poison Field', 'Fire Field' and 'Energy Field'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "wall rune spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a druid"
+      ],
+      "text": [
+       "In this category ... 'Fire Wall', 'Poison Wall' and 'Energy Wall'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bomb rune spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a druid"
+      ],
+      "text": [
+       "In this category ... 'Firebomb'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "healing spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a druid"
+      ],
+      "text": [
+       "In this category ... 'Light Healing', 'Intense Healing', 'Ultimate Healing' and 'Antidote'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "supply spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a druid"
+      ],
+      "text": [
+       "In this category ... 'Food'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "support spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a druid"
+      ],
+      "text": [
+       "In this category ... 'Find Person', 'Light', 'Great Light', 'Magic Shield', 'Creature Illusion' and 'Invisible'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "summon spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a druid"
+      ],
+      "text": [
+       "In this category ... 'Summon Creature'."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "... Wait... [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "... Good... Bye"
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "spell",
+    "question": "... You want 'Find Person' for 80 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you know the spell"
+        ],
+        "text": [
+         "... You already know..."
+        ]
+       },
+       {
+        "if": [
+         "your level is too low"
+        ],
+        "text": [
+         "... not level [number]..."
+        ]
+       },
+       {
+        "if": [
+         "your magic level is too low"
+        ],
+        "text": [
+         "... not magic level [number]..."
+        ]
+       },
+       {
+        "if": [
+         "you do not have the money"
+        ],
+        "text": [
+         "... More money."
+        ]
+       },
+       {
+        "text": [
+         "... Here..."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You learn the spell"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "... Then not."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

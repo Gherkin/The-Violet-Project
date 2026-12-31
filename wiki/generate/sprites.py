@@ -3,8 +3,8 @@
 
   sprites.py CLIENT_FOLDER     the folder with Tibia.dat and Tibia.spr
 
-Writes a walking animation for each monster and an icon for each dropped item,
-rune, and item with a page. Also writes minimap-colours.json for worldmap.py. Run monsters.py, items.py and spells.py first. Needs Pillow. The client must be 8.00, because the item
+Writes a walking animation for each monster, a picture of each NPC, and an icon for each dropped
+or traded item, rune, and item with a page. Also writes minimap-colours.json for worldmap.py. Run "npm run generate" first. Needs Pillow. The client must be 8.00, because the item
 numbers in items.otb are for that version.
 """
 import argparse, colorsys, json, struct, sys
@@ -150,7 +150,7 @@ def main():
     looks = {r.get('name'): xml(DATA / 'monster' / r.get('file')).find('look') for r in xml(DATA / 'monster/monsters.xml')}
 
     keep = set()
-    for kind in ('monsters', 'items'): (OUT / kind).mkdir(parents=True, exist_ok=True)
+    for kind in ('monsters', 'npcs', 'items'): (OUT / kind).mkdir(parents=True, exist_ok=True)
     for name, m in monsters.items():
         if not m['look']: continue
         thing, path = things.outfits[m['look']], OUT / f'monsters/{name}.gif'
@@ -158,14 +158,21 @@ def main():
         first = 1 if thing['frames'] > 2 and ANIMATE_ALWAYS not in thing['flags'] else 0
         save_gif([draw_outfit(spr, thing, f, looks[m['name']]) for f in range(first, thing['frames'])], path)
         keep.add(path)
+    npcs = {f.stem: json.loads(f.read_text('utf-8')) for f in (WIKI / 'src/data/npcs').glob('*.json')}
+    for name, npc in npcs.items():
+        if 'item' in npc['look']: continue
+        im, path = draw_outfit(spr, things.outfits[npc['look']['type']], 0, npc['look']), OUT / f'npcs/{name}.png'
+        im.crop(im.getbbox()).save(path, optimize=True)
+        keep.add(path)
+    traded = {g['id'] for n in npcs.values() for g in n['sells'] + n['buys']} | {n['look']['item'] for n in npcs.values() if 'item' in n['look']}
     armors = {json.loads(f.read_text('utf-8'))['id'] for f in (WIKI / 'src/data/items').rglob('*.json')}
     spells = [json.loads(f.read_text('utf-8')) for f in (WIKI / 'src/data/spells').glob('*.json')]
     made = {s[k]['id'] for s in spells for k in ('rune', 'makes') if k in s}
-    for i in sorted(armors | made | {l['id'] for m in monsters.values() for l in m['loot']}):
+    for i in sorted(armors | made | traded | {l['id'] for m in monsters.values() for l in m['loot']}):
         path = OUT / f'items/{i}.png'
         draw(spr, things.items[ids[i]]).save(path, optimize=True)
         keep.add(path)
-    for old in {*OUT.glob('monsters/*.gif'), *OUT.glob('items/*.png')} - keep: old.unlink()
+    for old in {*OUT.glob('monsters/*.gif'), *OUT.glob('npcs/*.png'), *OUT.glob('items/*.png')} - keep: old.unlink()
     print(f'{len(keep)} pictures, {sum(p.stat().st_size for p in keep)//1024} KB')
 
 

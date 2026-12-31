@@ -1,0 +1,944 @@
+{
+ "name": "Nah'bob",
+ "look": {
+  "type": 80,
+  "head": 0,
+  "body": 0,
+  "legs": 0,
+  "feet": 0
+ },
+ "town": "Darashia",
+ "place": "109 tiles west and 66 tiles south of Darashia, 5 floors up",
+ "x": 33104,
+ "y": 32520,
+ "z": 2,
+ "job": "I'm a trader, lady. You know... selling stuff, buying stuff... that kind of thing. Quite a hassle, actually. If you have the permission to trade with us, check out my latest offers.",
+ "services": [],
+ "sells": [
+  {
+   "id": 2383,
+   "name": "spike sword",
+   "price": 8000
+  },
+  {
+   "id": 2391,
+   "name": "war hammer",
+   "price": 10000
+  },
+  {
+   "id": 2425,
+   "name": "obsidian lance",
+   "price": 3000
+  },
+  {
+   "id": 2518,
+   "name": "beholder shield",
+   "price": 7000
+  },
+  {
+   "id": 2486,
+   "name": "noble armor",
+   "price": 8000
+  }
+ ],
+ "buys": [
+  {
+   "id": 2383,
+   "name": "spike sword",
+   "price": 1000
+  },
+  {
+   "id": 2392,
+   "name": "fire sword",
+   "price": 4000
+  },
+  {
+   "id": 2391,
+   "name": "war hammer",
+   "price": 1200
+  },
+  {
+   "id": 2396,
+   "name": "ice rapier",
+   "price": 1000
+  },
+  {
+   "id": 2413,
+   "name": "broadsword",
+   "price": 500
+  },
+  {
+   "id": 2414,
+   "name": "dragon lance",
+   "price": 9000
+  },
+  {
+   "id": 2425,
+   "name": "obsidian lance",
+   "price": 500
+  },
+  {
+   "id": 2432,
+   "name": "fire axe",
+   "price": 8000
+  },
+  {
+   "id": 2515,
+   "name": "guardian shield",
+   "price": 2000
+  },
+  {
+   "id": 2516,
+   "name": "dragon shield",
+   "price": 4000
+  },
+  {
+   "id": 2518,
+   "name": "beholder shield",
+   "price": 1200
+  },
+  {
+   "id": 2519,
+   "name": "crown shield",
+   "price": 8000
+  },
+  {
+   "id": 2539,
+   "name": "phoenix shield",
+   "price": 16000
+  },
+  {
+   "id": 2486,
+   "name": "noble armor",
+   "price": 900
+  },
+  {
+   "id": 2487,
+   "name": "crown armor",
+   "price": 12000
+  },
+  {
+   "id": 2488,
+   "name": "crown legs",
+   "price": 12000
+  },
+  {
+   "id": 2491,
+   "name": "crown helmet",
+   "price": 2500
+  },
+  {
+   "id": 2497,
+   "name": "crusader helmet",
+   "price": 6000
+  },
+  {
+   "id": 2498,
+   "name": "royal helmet",
+   "price": 30000
+  },
+  {
+   "id": 2656,
+   "name": "blue robe",
+   "price": 10000
+  },
+  {
+   "id": 2195,
+   "name": "boots of haste",
+   "price": 30000
+  }
+ ],
+ "spells": [],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Blue Djinn Quest",
+   "about": "Help the Marid, the blue djinns, in their war. Then you can trade with Haroun and Nah'bob. You cannot join the Efreet after this.",
+   "text": "Trades with you after the last mission.",
+   "others": [
+    "Melchior",
+    "Umar",
+    "Bo'ques",
+    "Maryza",
+    "Fa'hradin",
+    "Rata'mari",
+    "Gabel",
+    "The Orc King",
+    "Haroun",
+    "Djema"
+   ],
+   "page": "blue-djinn-quest"
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "greetings",
+     "djanni'hah"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have joined the Marid"
+      ],
+      "text": [
+       "<Sighs> Another customer! I've only just sat down! What is it, [your name]?"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Bye now. Visit old Bob again one day!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, my name is Nah'bob, but I don't like it. Just call me Bob."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bob"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Yep, that's me."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "nah'bob"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't like that name. Call me Bob."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are male"
+      ],
+      "text": [
+       "I'm a trader, mate. You know... selling stuff, buying stuff... that kind of thing. Quite a hassle, actually. ...",
+       "If you have the permission to trade with us, check out my latest offers."
+      ]
+     },
+     {
+      "if": [
+       "you are female"
+      ],
+      "text": [
+       "I'm a trader, lady. You know... selling stuff, buying stuff... that kind of thing. Quite a hassle, actually. ...",
+       "If you have the permission to trade with us, check out my latest offers."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "trade"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are male"
+      ],
+      "text": [
+       "You want to buy something? Well, be my guest, Mister. Just ask me for my offers!"
+      ]
+     },
+     {
+      "if": [
+       "you are female"
+      ],
+      "text": [
+       "You want to buy something? Well, be my guest, Lady. Just ask me for my offers!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "permission"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am not allowed to trade with you unless Gabel gave you the permission to trade with us."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gabel"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He's the boss around here. You know - the big djinn. He's all right."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king"
+    ],
+    "answers": [
+     {
+      "text": [
+       "King? We do not have kings. Not anymore."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "djinn"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Yes, I am a djinn. How long did it take you to notice?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "efreet"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The Efreet are a bunch of freaked out loonies, believe me. Nothing but 'war!' and 'domination!' and 'world rule!' all day long. Those people shoud chill out a bit."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "marid"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I guess I am one. I don't know why because I'm not really into all that Daraman stuff about ascetism, you know. ...",
+       "But then, I don't like the Efreets' gibberish about war and world domination, either. ...",
+       "In the end I chose the side which seemed more tolerant towards attitudes that are a bit... different. And that was clearly the Marid. ...",
+       "Besides, Bo'ques chose to side with Gabel. And I would have hated never to eat his cooking again. Did you ever try his Chat d'Aramignon?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "malor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Now THAT djnn really means stress. Too bad that doofus of an orc king freed him from his prison in the lamp. Gabel should have gotten rid of Malor for good when had the chance to do so."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "mal'ouquah"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Mal'ouquah the Efreet's fortress. I have never seen it, and I don't feel any particular desire to do so."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ashta'daramai"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ashta'daramai is the name of this place - 'Daraman's gift'. It's actually a bit misleading, because it was not Daraman who built it. The name refer's to Daraman's teachings, you know."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "human"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have nothing against humans. ...",
+       "Sure, there are always those who want to steal from you. ...",
+       "Or blackmail you. ...",
+       "Or torture you. ...",
+       "Or just kill you for no reason. ...",
+       "But all in all I think humans are amusing little people."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "zathroth"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They say Zathroth created us because he wanted us to be mindless, greedy killing machines. Well, I'm not so sure about some of the Efreet, but as for me I think he's done a lousy job."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's a mad, mad world."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "daraman"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ah yes. Daraman. The old prophet. Well - he was all right, I guess. But I am not sure I agree with him on all matters. I mean - that thing about asceticism... I think he was a bit extreme there."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "darashia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They say Darashia is full of relaxed people. To me that sounds like a good place to be."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "scarab"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Yuk! I wouldn't eat that!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "edron",
+     "thais",
+     "venore",
+     "kazordoon",
+     "carlin",
+     "ab'dendriel"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You are talking about some human place, aren't you?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ankrahmun"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I know Ankrahmun - I've been there before. Lots of pyramids and stuff. Wicked."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "pharaoh"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The pharaoh? I have heard about that guy. That man is as mad as a march hare."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "palace"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The palace in Ankrahmun used to be a place of orgies and of all kinds of debauchery. Aah - those were the days...!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ascension"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Yeah right. I don't know what it is about you humans. I have rarely met a human who did not have his head filled with some crazy religious idea."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kha'zeel"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I like the Kha'zeel mountains. It is true they are boring as hell, but personally I don't mind boredom. I hate excitement. Whenever somebody said 'Oh-that's-gonna-be-so-exciting' some really, really bad thing happened."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kha'labal"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Did you know that desert used to be fertile land? You should have seen it. It was all lush and verdant - a veritable paradise. ...",
+       "There were flowers and birds everywhere, and more delicious food anybody could ever eat. ...",
+       "But then that blockhead Baa'leal decided it was a good idea to burn it all down. Damn those stupid Efreet!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "melchior"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Of course I remember old Melchior. He used to come up here regularly. Is he dead?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Oh. Well, I suppose that is bad. For him, anyway."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "So the old skinflint is still alive? Amazing! I could have sworn the Efreet knocked the stuffing out of him. No human can fool a djinn for long, you know."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "alesar"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I know Alesar. Ran off to the Efreet, didn't he? Weird story. Always used to be such fanatic followers of Daraman, he and his brother. ...",
+       "I guess that happens when you get all freaky about some silly idea. I'm sure that wouldn't have happened if he had taken a more relaxed approach to things. ...",
+       "I remember how I always told him to chill out. But he was stubborn as a headstrong donkey. Just like his brother."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "brother"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Haroun is Alesar's brother. Don't talk to him about it, though. Haroun may be a zealous fool, but he's all right. He has suffered enough."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fa'hradin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I think Fa'hradin has stopped taking things too seriously long time ago. You just got to love the old cynic."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bo'ques"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Honestly, if I did not have any other reason for hanging out here Bo'ques's cooking would make me stay."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "djem"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The little girl djema is bored out of her mind here so she often comes round. We've always had a barrel of laughs together, she and me - playing chess, telling stories, playing tricks on Haroun. ...",
+       "I really like her. I will miss her lots when she's gone. <clears his throat> Hey! Don't tell her I have said that, ok?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "haroun"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ah yes - Haroun. My esteemed fellow trader. Stiff like a butler and boring like a tax collector. He is a devout follower of Daraman, but I think he seriously misunderstood his teachings. ...",
+       "I don't think it was the old prophet's intention to rid this world of laughter and of smiles."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "baa'leal"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Baa'leal? Of course I remember old bulldog face. I wasn't surprised at all when I heard that he sided with Malor. Wasn't a great loss anyway. ...",
+       "He may be one mean djinn, but he is thicker than a senile ox. To think Malor made him his lieutenant <laughs>!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "wares",
+     "offer",
+     "goods",
+     "equipment",
+     "do you sell",
+     "do you have"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My job around here is to buy and sell weapons, armors, helmets, legs, and shields."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "weapon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I'm selling and buying spike swords, war hammers and obsidian lances. Furthermore I would buy fire swords, ice rapiers, dragon lances, fire axes and broadswords from you, if you have any."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "shield"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I'm just selling beholder shields. But I'm buying guardian shields, dragon shields, beholder shields, crown shields and phoenix shields."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "armor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I'm selling and buying noble armors. Furthermore I'm buying crown armors and blue robes."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "helmet"
+    ],
+    "answers": [
+     {
+      "text": [
+       "At this time I'm not selling any helmets. I'm only buying crown helmets, crusader helmets and royal helmets."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "trousers",
+     "legs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "At this time I'm only buying crown legs. Oh, and I'm also looking for boots of haste!"
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "djanni'hah"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have joined the Marid"
+      ],
+      "text": [
+       "Whoa, [your name]! Easy! Old Bob is busy right now!"
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Bye then."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy a spike sword for 8000 gold?",
+    "replies": [
+     {
+      "say": [
+       "anything"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you are before step 3 of “the lamp in Malor's chambers”"
+        ],
+        "text": [
+         "I'm sorry, pal. But you need Gabel's permission to trade with me."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Ok. Here you are!"
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "Well, come back if you have enough gold."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Well, obviously not."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "sell",
+    "question": "Do you want to sell a spike sword for 1000 gold?",
+    "replies": [
+     {
+      "say": [
+       "anything"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you are before step 3 of “the lamp in Malor's chambers”"
+        ],
+        "text": [
+         "I'm sorry, pal. You don't have Gabel's permission to trade with me."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have it"
+        ],
+        "text": [
+         "Ok. Here is your gold."
+        ],
+        "does": [
+         {
+          "text": "Takes it"
+         },
+         {
+          "text": "You get the money"
+         }
+        ]
+       },
+       {
+        "if": [
+         "it is more than one"
+        ],
+        "text": [
+         "You do not have that many!"
+        ]
+       },
+       {
+        "text": [
+         "You do not have one!"
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Well, obviously not."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

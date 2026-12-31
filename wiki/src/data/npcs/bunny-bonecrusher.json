@@ -1,0 +1,611 @@
+{
+ "name": "Bunny Bonecrusher",
+ "look": {
+  "type": 139,
+  "head": 96,
+  "body": 3,
+  "legs": 79,
+  "feet": 115
+ },
+ "town": "Carlin",
+ "place": "45 tiles west and 26 tiles north of Carlin, 1 floor up",
+ "x": 32315,
+ "y": 31756,
+ "z": 6,
+ "job": "I am the general of the queen's army and have not the time to explain this concept to you.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hail general",
+     "salutations general"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Salutations, commoner [your name]!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Address me properly [your name]!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "hail",
+     "salutations"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Address me with my title, commoner [your name]!"
+      ],
+      "ends": true
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "LONG LIVE THE QUEEN!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "news",
+     "report"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our reports are only for internal use."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "queen"
+    ],
+    "answers": [
+     {
+      "text": [
+       "HAIL TO QUEEN ELOISE, OUR NOBLE LEADER!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "leader"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Queen Eloise is a fine leader for our fair town, indeed!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are female"
+      ],
+      "text": [
+       "I am the general of the queen's army! You really should consider to join, sister."
+      ]
+     },
+     {
+      "if": [
+       "you are male"
+      ],
+      "text": [
+       "I am the general of the queen's army and have not the time to explain this concept to you."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "how are you"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We are in constant training and in perfect health."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Are you suggesting I am corruptible?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Take this!"
+          ],
+          "does": [
+           {
+            "text": "Burns you"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "You should be careful with your words!"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "army",
+     "guard"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The army protects the defenceless males of our city. Our elite forces are the Green Ferrets."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "green ferrets"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our elite forces are trained by rangers and druids. In the woods they are only second to some elves."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "castle"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The castle is not meant for defence but as a residence for the royal family."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "subject"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our citizens have the luck to live under the wise rule of our beloved queen!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dogs of war"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They are a men's club, mainly concerned about bragging and drinking alcohol."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "knights of noodles"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They are rumoured to be skilled fighters. Then again, in the land of the blind..."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "druid"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They are our main magic support and play a major role in our battletactics."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "battletactics",
+     "tactics"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our tactic is to kiss."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kiss"
+    ],
+    "answers": [
+     {
+      "text": [
+       "K.I.S.S.! Keep It Simple, Stupid! Complicated tactics are to easy to be crushed by a twist of fate."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bloodblade"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Old man. I can't tell what's worse for the shape of Thais' army."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's just a rotten hideout for drunks and men too lazy to do some serious work."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "city"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our city blends in with the nature surrounding it. Our druids take care of that."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bonecrusher",
+     "sister"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our family serves in the Carlin army since uncounted generations!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bambi",
+     "blossom",
+     "busty",
+     "family"
+    ],
+    "answers": [
+     {
+      "text": [
+       "She is one of my beloved sisters and serves Carlin as a town guard."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fenbala",
+     "barbara"
+    ],
+    "answers": [
+     {
+      "text": [
+       "She is one of our Green Ferrets and one of the queen's bodyguards."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "cornelia",
+     "armor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Cornelia forges the armor necessary for our troops."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "rowenna",
+     "weapon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Rowenna is responsible for our troops' supply with weapons."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "legola"
+    ],
+    "answers": [
+     {
+      "text": [
+       "She is a distant cousin of mine and my sisters."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Believe it or not. I killed him two times with my own bow, but some unholy forces rise him again and again."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "join"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Join what?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "join army"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sorry, we dont recruit foreigners. Perhaps you can join by doing a quest for the queen."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "quest",
+     "mission"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are female"
+      ],
+      "text": [
+       "Sometimes the queen calls for heroines. Keep eyes and ears open!"
+      ]
+     },
+     {
+      "if": [
+       "you are male"
+      ],
+      "text": [
+       "Yeah. Entrusting a male with an important quest. Get serious!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "god"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I whorship Banor, the first warrior!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "banor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He is the idol for all fighting women and a reminder of what a man could become, if he could jump over his own shadow!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "zathroth"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Don't mention the dark one in the city of life!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "monster"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We cleared the woods around Carlin from most of them. But lately more and more showed up again."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am sure only a woman could muster the courage and strength to wield this weapon of myth."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "graveyard",
+     "cemetary",
+     "crypt"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Bah! Just men's tales! Who believes in such bullshit? Perhaps we should put some men there over night and see what happens. Hehehe!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fuck",
+     "idiot",
+     "asshole",
+     "ass",
+     "fag",
+     "stupid",
+     "tyrant",
+     "shit",
+     "lunatic"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Take this!"
+      ],
+      "does": [
+       {
+        "text": "Burns you"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "anything else"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Your words don't make any sense to me."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "hail",
+     "salutations"
+    ],
+    "answers": [
+     {
+      "text": [
+       "SILENCE! I am busy!"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,495 @@
+{
+ "name": "Lokur",
+ "look": {
+  "type": 160,
+  "head": 57,
+  "body": 79,
+  "legs": 98,
+  "feet": 95
+ },
+ "town": "Kazordoon",
+ "place": "2 tiles west and 21 tiles north of Kazordoon, 1 floor underground",
+ "x": 32647,
+ "y": 31904,
+ "z": 8,
+ "job": "I am the royal postdwarf and damned proud of it.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Postman Quest",
+   "about": "Missions for the post guild. Members pay less for letters and parcels, and grand postmen pay less for most ships and carpets.",
+   "text": "You need his measurements, but only Kroox knows them.",
+   "others": [
+    "Kevin",
+    "Captain Bluebear",
+    "Uzon",
+    "Captain Seahorse",
+    "Brodrosch",
+    "A Strange Fellow",
+    "Wally",
+    "Dermot",
+    "Hugo",
+    "Talphion",
+    "Queen Eloise",
+    "Noodles",
+    "Benjamin",
+    "Kroox",
+    "Dove",
+    "Liane",
+    "Chrystal",
+    "Olrik",
+    "Markwin"
+   ],
+   "page": "postman-quest"
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hiho [your name]. May I help you?"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Come back if you need my services."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am the royal postdwarf and damned proud of it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "office"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's not big but I like the company."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My name is Lokur Stampsmasher, son of Earth of the Dragoneaters."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Too bad, I forgot my watch at home."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "mail"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The mail system was invented by dwarfs! Do you want me to tell you about it?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "The mail system enables you to send and receive letters and parcels. You can buy them here if you want."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Is there anything else, I can do for you?"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our king has a treasure room and does not need a depot."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin",
+     "thais"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Imagine, they have a postoffice their too, jawoll."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kevin",
+     "postner"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ah, this human is persistant as a dwarf. A worthy leader indeed, jawoll."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "postmasters guild"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The guild keeps things running. Organized and reliable. I appreciate that, jawoll."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "join"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our members are handpicked by Kevin postner in our headquarter."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "headquarter"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Its south of kazordoon. Just follow that road, can't miss it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "measurements"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have started “Lokur's measurements”"
+      ],
+      "text": [
+       "Ask Kroox about that stuff."
+      ]
+     },
+     {
+      "if": [
+       "you have started “the measurements”"
+      ],
+      "text": [
+       "Come on, I have no clue what they are. Better ask my armorer Kroox for such nonsense. Go and ask him for good ol' Lokurs measurements, he'll know."
+      ],
+      "does": [
+       {
+        "text": "You are now at step 1 of “Lokur's measurements”"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "depot"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The depots are very easy to use. Just step in front of them and you will find your items in them. They are free for all tibian citizens."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "offer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I'm selling letters and parcels."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "letter"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a member of the post guild"
+      ],
+      "text": [
+       "Do you want to buy a letter for 5 gold?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have the money"
+          ],
+          "text": [
+           "Here it is. Don't forget to write the name of the receiver in the first line and the address in the second one before you put the letter in a mailbox."
+          ],
+          "does": [
+           {
+            "text": "You pay the money"
+           },
+           {
+            "text": "You get a letter"
+           }
+          ]
+         },
+         {
+          "text": [
+           "Oh, you have not enough gold to buy a letter."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Ok."
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": [
+       "Do you want to buy a letter for 8 gold?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "parcel"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a member of the post guild"
+      ],
+      "text": [
+       "Do you want to buy a parcel for 10 gold?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have the money"
+          ],
+          "text": [
+           "Here you are. Don't forget to write the name and the address of the receiver on the label. The label has to be in the parcel before you put the parcel in a mailbox."
+          ],
+          "does": [
+           {
+            "text": "You pay the money"
+           },
+           {
+            "text": "You get a parcel"
+           },
+           {
+            "text": "You get a label"
+           }
+          ]
+         },
+         {
+          "text": [
+           "I am sorry, you have not enough gold to buy a parcel."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Ok."
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": [
+       "Do you want to buy a parcel for 15 gold?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "[number] letter"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a member of the post guild"
+      ],
+      "text": [
+       "Do you want to buy [number] letters for [price] gold?"
+      ],
+      "like": "letter"
+     },
+     {
+      "text": [
+       "Do you want to buy [number] letters for [price] gold?"
+      ],
+      "like": "letter"
+     }
+    ]
+   },
+   {
+    "say": [
+     "[number] parcel"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a member of the post guild"
+      ],
+      "text": [
+       "Do you want to buy [number] parcels for [price] gold?"
+      ],
+      "like": "parcel"
+     },
+     {
+      "text": [
+       "Do you want to buy [number] parcels for [price] gold?"
+      ],
+      "like": "parcel"
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sorry [your name], I am busy right now. One moment please."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Come back if you need my services."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

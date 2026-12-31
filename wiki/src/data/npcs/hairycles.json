@@ -1,0 +1,1540 @@
+{
+ "name": "Hairycles",
+ "look": {
+  "type": 117,
+  "head": 0,
+  "body": 0,
+  "legs": 0,
+  "feet": 0
+ },
+ "town": "Port Hope",
+ "place": "231 tiles east and 171 tiles north of Port Hope, 1 floor up",
+ "x": 32826,
+ "y": 32574,
+ "z": 6,
+ "job": "Me great wizard. Me great doctor. Me know many plants. Me old and me have seen many things.",
+ "services": [
+  "Heals you if you are badly hurt"
+ ],
+ "sells": [
+  {
+   "id": 5088,
+   "name": "furniture package",
+   "price": 65,
+   "if": [
+    "you are past step 17 of “helping the apes”"
+   ],
+   "say": "speaking"
+  },
+  {
+   "id": 5086,
+   "name": "furniture package",
+   "price": 65,
+   "if": [
+    "you are past step 17 of “helping the apes”"
+   ],
+   "say": "seeing"
+  },
+  {
+   "id": 5087,
+   "name": "furniture package",
+   "price": 65,
+   "if": [
+    "you are past step 17 of “helping the apes”"
+   ],
+   "say": "hearing"
+  },
+  {
+   "id": 2676,
+   "name": "banana",
+   "price": 2,
+   "if": [
+    "you are past step 11 of “helping the apes”"
+   ]
+  }
+ ],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Ape City Quest",
+   "about": "Missions for the apes of Banuta. After some of them, Hairycles trades with you and heals you.",
+   "text": "Gives you all of the missions.",
+   "others": [
+    "Padreia",
+    "Ustan",
+    "Brewster",
+    "The Blind Prophet"
+   ],
+   "page": "ape-city-quest"
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are past step 11 of “helping the apes”"
+      ],
+      "text": [
+       "Be greeted, friend of the ape people. If you want to trade, just ask for my offers. If you are injured, ask for healing."
+      ]
+     },
+     {
+      "text": [
+       "Oh! Hello! Hello! Did not notice!"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Bye, bye."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "how are you"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Me fine, me fine."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "advice"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You stay away from other apes. We not like foreigners. Especially with so little hair."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Me great wizard. Me great doctor. Me know many plants. Me old and me have seen many things."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Me is Hairycles."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You look to suns or moon and time you know."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "help"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Me not help you can. Other apes would get mad at me."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "jungle"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Jungle is dangerous. Jungle also provides us food. Take care when in jungle and safe you be."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "city"
+    ],
+    "answers": [
+     {
+      "text": [
+       "City now our is. Chasing away evil snakemen."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "snakemen"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Evil snakemen mean to apes and making them work and holding them captive since apes can think. But then Spartaky came."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "spartaky"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He great ape was. He fled to jungle, taught other apes of snakemen secrets. Came back with other apes and together we chased snake people away. Made city our home."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "port hope"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Strange hairless ape people there live. We go and get funny things from strange people."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ape people"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We be kongra, sibang and merlkin. Strange hairless ape people live in city called Port Hope."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kongra"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Kongra verry strong. Kongra verry angry verry fast. Take care when kongra comes. Better climb on highest tree."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sibang"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sibang verry fast and funny. Sibang good gather food. Sibang know jungle well."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "merlkin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Merlkin we are. Merlkin verry wise, merlkin learn many things quick. Teach other apes things a lot. Making heal and making magic."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "magic"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We see many things and learning quick. Merlkin magic learn quick, quick. We just watch and learn. Sometimes we try and learn."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "weapon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We weapons not need much. Take what is around we do. Tools we more need."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tools"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Lot of tools snakemen left when run away. But tools go break. New tools we get where we find. Like taking banana."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Me know Tibia is all we see."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "heal"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You look for food and rest."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "heal"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are past step 11 of “helping the apes”",
+       "you are burning"
+      ],
+      "text": [
+       "You are burning. Me will help you."
+      ],
+      "does": [
+       {
+        "text": "You stop burning"
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are past step 11 of “helping the apes”",
+       "you are poisoned"
+      ],
+      "text": [
+       "You are poisoned. Me will help you."
+      ],
+      "does": [
+       {
+        "text": "Cures your poison"
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are past step 11 of “helping the apes”",
+       "you have less than 50 health"
+      ],
+      "text": [
+       "You are looking really bad. Let Hairycles heal wounds."
+      ],
+      "does": [
+       {
+        "text": "Heals you to 50 health"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "offers"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are before step 11 of “helping the apes”"
+      ],
+      "text": [
+       "Me nothing have to offer you now. Perhaps ask later, when we know better."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "banana"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are past step 11 of “helping the apes”"
+      ],
+      "text": [
+       "You want buy this banana for 2 gold?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have the money"
+          ],
+          "text": [
+           "Here is what you want."
+          ],
+          "does": [
+           {
+            "text": "You pay the money"
+           },
+           {
+            "text": "You get it"
+           }
+          ]
+         },
+         {
+          "text": [
+           "Me sorry, you no money."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "As you whish, but no better in whole jungle you will find."
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": [
+       "Banana is good. Is magic fruit. Banana makes happy. Banana means life. Banana is everything."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "language"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Strange hairless ape in loincloth came here. Zantar his name was. Brought many banana. We him liked. He here lived. Taught Hairycles funny language."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "mission"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are at step 1 of “helping the apes”",
+       "you have not started “the whisper moss”"
+      ],
+      "text": [
+       "Please hurry. Bring me whisper moss from dworc lair. Make sure it is from dworc lair! Take it yourself only! If you need to hear background of all again, ask Hairycles for background."
+      ]
+     },
+     {
+      "if": [
+       "you are at step 1 of “helping the apes”",
+       "you are at step 1 of “the whisper moss”"
+      ],
+      "text": [
+       "Oh, you brought me whisper moss? Good hairless ape you are! Can me take it?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Strange being you are! Our people need help!"
+          ],
+          "ends": true
+         }
+        ]
+       },
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you do not have a whisper moss"
+          ],
+          "text": [
+           "Stupid, you no have the moss me need. Go get it. It's somewhere in dworc lair. If you lost it, they might restocked it meanwhile. If you need to hear background of all again, ask Hairycles for background."
+          ],
+          "does": [
+           {
+            "text": "“the whisper moss” starts again"
+           }
+          ]
+         },
+         {
+          "if": [
+           "you have a whisper moss"
+          ],
+          "text": [
+           "Ah yes! That's it. Thank you for bringing mighty whisper moss to Hairycles. It will help but still much is to be done. Just ask for other mission if you ready."
+          ],
+          "does": [
+           {
+            "text": "Takes a whisper moss"
+           },
+           {
+            "text": "You are now at step 2 of “helping the apes”"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 7 of “helping the apes”",
+       "you have not started “the signs in the tomb”"
+      ],
+      "text": [
+       "You still don't know signs on stone, go and look for it in tomb east in desert."
+      ]
+     },
+     {
+      "if": [
+       "you are at step 7 of “helping the apes”",
+       "you are at step 1 of “the signs in the tomb”"
+      ],
+      "text": [
+       "Ah yes, you read the signs in tomb? Good! May me look into your mind to see what you saw?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Me need to see it in your mind, other there is no way to proceed."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Oh, so clear is all now! Easy it will be to read the signs now! Soon we will know what to do! Thank you again! Ask for mission if you feel ready."
+          ],
+          "does": [
+           {
+            "text": "You are now at step 8 of “helping the apes”"
+           }
+          ],
+          "ends": true
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 13 of “helping the apes”",
+       "you are before step 3 of “the casks”"
+      ],
+      "text": [
+       "Please destroy three casks in the complex beneath Banuta, so my people will come to senses again."
+      ]
+     },
+     {
+      "if": [
+       "you are at step 13 of “helping the apes”",
+       "you are past step 2 of “the casks”"
+      ],
+      "text": [
+       "You do please Hairycles again, friend. Me hope madness will not spread further now. Perhaps you are ready for other mission."
+      ],
+      "does": [
+       {
+        "text": "You are now at step 14 of “helping the apes”"
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 15 of “helping the apes”",
+       "you have not started “the hair of the holy ape”"
+      ],
+      "text": [
+       "Get a hair of holy ape from forbidden land in east. Speak with blind prophet in cave."
+      ]
+     },
+     {
+      "if": [
+       "you are at step 15 of “helping the apes”",
+       "you are at step 1 of “the hair of the holy ape”"
+      ],
+      "text": [
+       "You brought hair of holy ape?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Go to forbidden land in east to find hair."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you do not have a giant ape's hair"
+          ],
+          "text": [
+           "You no have hair. You lost it? Go and look again."
+          ],
+          "does": [
+           {
+            "text": "“the hair of the holy ape” starts again"
+           }
+          ]
+         },
+         {
+          "if": [
+           "you have a giant ape's hair"
+          ],
+          "text": [
+           "Incredible! You got a hair of holy Bong! This will raise the spirit of my people. You are truly a friend. But one last mission awaits you."
+          ],
+          "does": [
+           {
+            "text": "You are now at step 16 of “helping the apes”"
+           },
+           {
+            "text": "Takes a giant ape's hair"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 17 of “helping the apes”",
+       "you have not started “the monument of the serpent god”"
+      ],
+      "text": [
+       "Me know its much me asked for but go into the deepest catacombs under Banuta and destroy the monument of the serpent god."
+      ]
+     },
+     {
+      "if": [
+       "you are at step 17 of “helping the apes”",
+       "you are at step 1 of “the monument of the serpent god”"
+      ],
+      "text": [
+       "Finally my people are safe! You have done incredible good for ape people and one day even me brethren will recognise that ...",
+       "I wish I could speak for all when me call you true friend but my people need time to get accustomed to change ...",
+       "Let us hope one day whole Banuta will greet you as a friend. Perhaps you want to check me offers for special friends."
+      ],
+      "does": [
+       {
+        "text": "You are now at step 18 of “helping the apes”"
+       }
+      ]
+     },
+     {
+      "if": [
+       "you have not started “helping the apes”"
+      ],
+      "text": [
+       "These are dire times for our people. Problems plenty are in this times. But me people not grant trust easy. Are you willing to prove you friend of ape people?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Hairycles sad is now. But perhaps you will change mind one day."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "To become friend of ape people a long and difficult way is. We do not trust easy but help is needed. Will you listen to story of Hairycles?"
+          ],
+          "replies": [
+           {
+            "say": [
+             "no"
+            ],
+            "answers": [
+             {
+              "text": [
+               "Hairycles thought better of you."
+              ]
+             }
+            ]
+           },
+           {
+            "say": [
+             "yes"
+            ],
+            "answers": [
+             {
+              "text": [
+               "So listen, little ape was struck by plague. Hairycles not does know what plague it is. That is strange. Hairycles should know. But Hairycles learnt lots and lots ...",
+               "Me sure to make cure so strong to drive away all plague. But to create great cure me need powerful components ...",
+               "Me need whisper moss. Whisper moss growing south of human settlement is. Problem is, evil little dworcs harvest all whisper moss immediately ...",
+               "Me know they hoard some in their underground lair. My people raided dworcs often before humans came. So we know the moss is hidden in east of upper level of dworc lair ...",
+               "You go there and take good moss from evil dworcs. Talk with me about mission when having moss."
+              ],
+              "does": [
+               {
+                "text": "You are now at step 1 of “helping the apes”"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "say": [
+             "anything else"
+            ],
+            "answers": [
+             {
+              "text": [
+               "Uh?"
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 2 of “helping the apes”"
+      ],
+      "text": [
+       "Whisper moss strong is, but me need liquid that humans have to make it work ...",
+       "Our raiders brought it from human settlement, it's called cough syrup. Go ask healer there for it."
+      ],
+      "does": [
+       {
+        "text": "You are now at step 3 of “helping the apes”"
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 3 of “helping the apes”"
+      ],
+      "text": [
+       "You brought me that cough syrup from human healer me asked for?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Please hurry, urgent it is!"
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you do not have a flask of cough syrup"
+          ],
+          "text": [
+           "No no, not right syrup you have. Go get other, get right health syrup."
+          ]
+         },
+         {
+          "if": [
+           "you have a flask of cough syrup"
+          ],
+          "text": [
+           "You so good! Brought syrup to me! Thank you, will prepare cure now. Just ask for mission if you want help again."
+          ],
+          "does": [
+           {
+            "text": "Takes a flask of cough syrup"
+           },
+           {
+            "text": "You are now at step 4 of “helping the apes”"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 4 of “helping the apes”"
+      ],
+      "text": [
+       "Little ape should be healthy soon. Me so happy is. Thank you again! But me suspect we in more trouble than we thought. Will you help us again?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Me sad. Me expected better from you!"
+          ],
+          "ends": true
+         }
+        ]
+       },
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "So listen, please. Plague was not ordinary plague. That's why Hairycles could not heal at first. It is new curse of evil lizard people ...",
+           "I think curse on little one was only a try. We have to be prepared for big strike ...",
+           "Me need papers of lizard magician! For sure you find it in his hut in their dwelling. It's south east of jungle. Go look there please! Are you willing to go?"
+          ],
+          "replies": [
+           {
+            "say": [
+             "no"
+            ],
+            "answers": [
+             {
+              "text": [
+               "Me sad. Me expected better from you!"
+              ],
+              "ends": true
+             }
+            ]
+           },
+           {
+            "say": [
+             "yes"
+            ],
+            "answers": [
+             {
+              "text": [
+               "Good thing that is! Report about your mission when have scroll."
+              ],
+              "does": [
+               {
+                "text": "You are now at step 5 of “helping the apes”"
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 5 of “helping the apes”"
+      ],
+      "text": [
+       "You got scroll from lizard village in south east?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "That's bad news. If you lost it, only way to get other is to kill holy serpents. But you can't go there so you must ask adventurers who can."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have not started “the lizard scroll”",
+           "you do not have an old parchment"
+          ],
+          "text": [
+           "No! That not scroll me looking for. Silly hairless ape you are. Go to village of lizards and get it there on your own!"
+          ]
+         },
+         {
+          "if": [
+           "you are at step 1 of “the lizard scroll”",
+           "you do not have an old parchment"
+          ],
+          "text": [
+           "Oh, you seem to have lost scroll? That's bad news. If you lost it, only way to get other is to kill holy serpents. But you can't go there so you must ask adventurers who can."
+          ]
+         },
+         {
+          "if": [
+           "you are at step 1 of “the lizard scroll”",
+           "you have an old parchment"
+          ],
+          "text": [
+           "You brought scroll with lizard text? Good! I will see what text tells me! Come back when ready for other mission."
+          ],
+          "does": [
+           {
+            "text": "Takes an old parchment"
+           },
+           {
+            "text": "You are now at step 6 of “helping the apes”"
+           }
+          ],
+          "ends": true
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 6 of “helping the apes”"
+      ],
+      "text": [
+       "Ah yes that scroll. Sadly me not could read it yet. But the holy banana me insight gave! In dreams Hairycles saw where to find solution ...",
+       "Me saw a stone with lizard signs and other signs at once. If you read signs and tell Hairycles, me will know how to read signs ...",
+       "You go east to big desert. In desert there city. East of city under sand hidden tomb is. You will have to dig until you find it, so take shovel ...",
+       "Go down in tomb until come to big level and then go down another. There you find a stone with signs between two huge red stones ...",
+       "Read it and return to me. Are you up to that challenge?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Me sad. Me expected better from you!"
+          ],
+          "ends": true
+         }
+        ]
+       },
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Good thing that is! Report about mission when you have read those signs."
+          ],
+          "does": [
+           {
+            "text": "You are now at step 7 of “helping the apes”"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 8 of “helping the apes”"
+      ],
+      "text": [
+       "So much there is to do for Hairycles to prepare charm that will protect all ape people ...",
+       "You can help more. To create charm of life me need mighty token of life! Best is egg of a regenerating beast as a hydra is ...",
+       "Bring me egg of hydra please. You may fight it in lair of Hydra at little lake south east of our lovely city Banuta! You think you can do?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Me sad. Me expected better from you!"
+          ],
+          "ends": true
+         }
+        ]
+       },
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "You brave hairless ape! Get me hydra egg. If you lose egg, you probably have to fight many, many hydras to get another."
+          ],
+          "does": [
+           {
+            "text": "You are now at step 9 of “helping the apes”"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 9 of “helping the apes”"
+      ],
+      "text": [
+       "You bring Hairycles egg of hydra?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Please hurry. Hairycles not knows when evil lizards strike again."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you do not have a hydra egg"
+          ],
+          "text": [
+           "You not have egg of hydra. Please get one!"
+          ]
+         },
+         {
+          "if": [
+           "you have a hydra egg"
+          ],
+          "text": [
+           "Ah, the egg! Mighty warrior you be! Thank you. Hairycles will put it at safe place immediately."
+          ],
+          "does": [
+           {
+            "text": "Takes a hydra egg"
+           },
+           {
+            "text": "You are now at step 10 of “helping the apes”"
+           }
+          ],
+          "ends": true
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 10 of “helping the apes”"
+      ],
+      "text": [
+       "Last ingredient for charm of life is thing to lure magic. Only thing me know like that is mushroom called witches' cap. Me was told it be found in isle called Fibula, where humans live ...",
+       "Hidden under Fibula is a secret dungeon. There you will find witches' cap. Are you willing to go there for good ape people?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Me sad. Me expected better from you!"
+          ],
+          "ends": true
+         }
+        ]
+       },
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Long journey it will take, good luck to you."
+          ],
+          "does": [
+           {
+            "text": "You are now at step 11 of “helping the apes”"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 11 of “helping the apes”"
+      ],
+      "text": [
+       "You brought Hairycles witches' cap from Fibula?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Please try to find me a witches' cap on Fibula."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you do not have a witches cap mushroom"
+          ],
+          "text": [
+           "Not right mushroom you have. Find me a witches' cap on Fibula!"
+          ]
+         },
+         {
+          "if": [
+           "you have a witches cap mushroom"
+          ],
+          "text": [
+           "Incredible, you brought a witches' cap! Now me can prepare mighty charm of life. Yet still other missions will await you, friend."
+          ],
+          "does": [
+           {
+            "text": "You are now at step 12 of “helping the apes”"
+           },
+           {
+            "text": "Takes a witches cap mushroom"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 12 of “helping the apes”"
+      ],
+      "text": [
+       "Mighty life charm is protecting us now! But my people are still in danger. Danger from within ...",
+       "Some of my people try to mimic lizards to become strong. Like lizards did before, this cult drinks strange fluid that lizards left when fled ...",
+       "Under the city still the underground temple of lizards is. There you find casks with red fluid. Take crowbar and destroy three of them to stop this madness. Are you willing to do that?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Me sad. Please reconsider."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Hairycles sure you will make it. Good luck, friend."
+          ],
+          "does": [
+           {
+            "text": "You are now at step 13 of “helping the apes”"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 14 of “helping the apes”"
+      ],
+      "text": [
+       "Now that the false cult was stopped, we need to strengthen the spirit of my people. We need a symbol of our faith that ape people can see and touch ...",
+       "Since you have proven a friend of the ape people I will grant you permission to enter the forbidden land ...",
+       "To enter the forbidden land in the north-east of the jungle, look for a cave in the mountains east of it. There you will find the blind prophet ...",
+       "Tell him Hairycles you sent and he will grant you entrance ...",
+       "Forbidden land is home of Bong. Holy giant ape big as mountain. Don't annoy him in any way but look for a hair of holy ape ...",
+       "You might find at places he has been, should be easy to see them since Bong is big ...",
+       "Return a hair of the holy ape to me. Will you do this for Hairycles?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Me sad. Please reconsider."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Hairycles proud of you. Go and find holy hair. Good luck, friend."
+          ],
+          "does": [
+           {
+            "text": "You are now at step 15 of “helping the apes”"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 16 of “helping the apes”"
+      ],
+      "text": [
+       "You have proven yourself a friend, me will grant you permission to enter the deepest catacombs under Banuta which we have sealed in the past ...",
+       "Me still can sense the evil presence there. We did not dare to go deeper and fight creatures of evil there ...",
+       "You may go there, fight the evil and find the monument of the serpent god and destroy it with hammer me give to you ...",
+       "Only then my people will be safe. Please tell Hairycles, will you go there?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Me sad. Please reconsider."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Hairycles sure you will make it. Just use hammer on all that looks like snake or lizard. Tell Hairycles if you succeed with mission."
+          ],
+          "does": [
+           {
+            "text": "You get a snake destroyer"
+           },
+           {
+            "text": "You are now at step 17 of “helping the apes”"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 18 of “helping the apes”"
+      ],
+      "text": [
+       "No more missions await you right now, friend. Perhaps you want to check me offers for special friends."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "background"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are at step 1 of “helping the apes”"
+      ],
+      "text": [
+       "So listen, little ape was struck by plague. Hairycles not does know what plague it is. That is strange. Hairycles should know. But Hairycles learnt lots and lots ...",
+       "Me sure to make cure so strong to drive away all plague. But to create great cure me need powerful components ...",
+       "Me need whisper moss. Whisper moss growing south of human settlement is. Problem is, evil little dworcs harvest all whisper moss immediately ...",
+       "Me know they hoard some in their underground lair. My people raided dworcs often before humans came. So we know the moss is hidden in east of upper level of dworc lair ...",
+       "You go there and take good moss from evil dworcs. Talk with me about mission when having moss."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "holy serpent"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ugly beasts that are holy to lizard people. Only found in ancient temple under Banuta. But me can not allow you to go there."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "offer"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are past step 11 of “helping the apes”",
+       "you are before step 17 of “helping the apes”"
+      ],
+      "text": [
+       "Me offer tasty bananas."
+      ]
+     },
+     {
+      "if": [
+       "you are past step 17 of “helping the apes”"
+      ],
+      "text": [
+       "Me offer tasty bananas. Me also sell statues of holy apes of wisdom. Statue of no talking, statue of no hearing, statue of no seeing."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "furniture",
+     "goods",
+     "do you sell",
+     "do you have"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are past step 17 of “helping the apes”"
+      ],
+      "text": [
+       "Me offer tasty bananas. Me also sell statues of holy apes of wisdom. Statue of no talking, statue of no hearing, statue of no seeing."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "statue"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are past step 17 of “helping the apes”"
+      ],
+      "text": [
+       "Me sell statues of holy apes of wisdom. Statue of no speaking, statue of no hearing, statue of no seeing."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "speaking",
+     "seeing",
+     "hearing"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are past step 17 of “helping the apes”"
+      ],
+      "text": [
+       "You want buy this holy statue for 65 gold?"
+      ],
+      "like": "banana"
+     }
+    ]
+   },
+   {
+    "say": [
+     "[number] banana"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are past step 11 of “helping the apes”"
+      ],
+      "text": [
+       "You want buy [number] bananas for [price] gold?"
+      ],
+      "like": "banana"
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Wait! Wait! Time I no have!"
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Bye, bye."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

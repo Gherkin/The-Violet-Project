@@ -1,0 +1,408 @@
+{
+ "name": "The Gatekeeper",
+ "look": {
+  "item": 1448
+ },
+ "town": "Rookgaard",
+ "place": "62 tiles west and 36 tiles north of Rookgaard, 1 floor up",
+ "x": 32035,
+ "y": 32183,
+ "z": 6,
+ "job": "",
+ "services": [
+  "Gives you a vocation and a home town"
+ ],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "greet"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are level 8 or higher",
+       "you have a premium account"
+      ],
+      "text": [
+       "[your name], ARE YOU PREPARED TO FACE YOUR DESTINY?"
+      ]
+     },
+     {
+      "text": [
+       "CHILD! COME BACK WHEN YOU HAVE GROWN UP!"
+      ],
+      "ends": true
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "yes"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have a premium account"
+      ],
+      "text": [
+       "IN WHICH TOWN DO YOU WANT TO LIVE: AB'DENDRIEL, KAZORDOON, ANKRAHMUN, PORT HOPE OR DARASHIA?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "ab'dendriel"
+        ],
+        "answers": [
+         {
+          "text": [
+           "IN AB'DENDRIEL! AND WHAT PROFESSION HAVE YOU CHOSEN: KNIGHT, PALADIN, SORCERER, OR DRUID?"
+          ],
+          "replies": [
+           {
+            "say": [
+             "knight"
+            ],
+            "answers": [
+             {
+              "text": [
+               "A KNIGHT! ARE YOU SURE? THIS DECISION IS IRREVERSIBLE!"
+              ],
+              "replies": [
+               {
+                "say": [
+                 "yes"
+                ],
+                "answers": [
+                 {
+                  "if": [
+                   "you chose place 1"
+                  ],
+                  "text": [
+                   "SO BE IT!"
+                  ],
+                  "does": [
+                   {
+                    "text": "You get the vocation"
+                   },
+                   {
+                    "text": "You get a new home town"
+                   },
+                   {
+                    "text": "Takes you to another place",
+                    "x": 32732,
+                    "y": 31634,
+                    "z": 7
+                   }
+                  ],
+                  "ends": true
+                 },
+                 {
+                  "if": [
+                   "you chose place 2"
+                  ],
+                  "text": [
+                   "SO BE IT!"
+                  ],
+                  "does": [
+                   {
+                    "text": "You get the vocation"
+                   },
+                   {
+                    "text": "You get a new home town"
+                   },
+                   {
+                    "text": "Takes you to another place",
+                    "x": 32649,
+                    "y": 31925,
+                    "z": 11
+                   }
+                  ],
+                  "ends": true
+                 },
+                 {
+                  "if": [
+                   "you chose place 3"
+                  ],
+                  "text": [
+                   "SO BE IT!"
+                  ],
+                  "does": [
+                   {
+                    "text": "You get the vocation"
+                   },
+                   {
+                    "text": "You get a new home town"
+                   },
+                   {
+                    "text": "Takes you to another place",
+                    "x": 33213,
+                    "y": 32454,
+                    "z": 1
+                   }
+                  ],
+                  "ends": true
+                 },
+                 {
+                  "if": [
+                   "you chose place 4"
+                  ],
+                  "text": [
+                   "SO BE IT!"
+                  ],
+                  "does": [
+                   {
+                    "text": "You get the vocation"
+                   },
+                   {
+                    "text": "You get a new home town"
+                   },
+                   {
+                    "text": "Takes you to another place",
+                    "x": 33194,
+                    "y": 32853,
+                    "z": 8
+                   }
+                  ],
+                  "ends": true
+                 },
+                 {
+                  "if": [
+                   "you chose place 5"
+                  ],
+                  "text": [
+                   "SO BE IT!"
+                  ],
+                  "does": [
+                   {
+                    "text": "You get the vocation"
+                   },
+                   {
+                    "text": "You get a new home town"
+                   },
+                   {
+                    "text": "Takes you to another place",
+                    "x": 32595,
+                    "y": 32744,
+                    "z": 6
+                   }
+                  ],
+                  "ends": true
+                 }
+                ]
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "say": [
+             "paladin"
+            ],
+            "answers": [
+             {
+              "text": [
+               "A PALADIN! ARE YOU SURE? THIS DECISION IS IRREVERSIBLE!"
+              ],
+              "like": "knight"
+             }
+            ]
+           },
+           {
+            "say": [
+             "sorcerer"
+            ],
+            "answers": [
+             {
+              "text": [
+               "A SORCERER! ARE YOU SURE? THIS DECISION IS IRREVERSIBLE!"
+              ],
+              "like": "knight"
+             }
+            ]
+           },
+           {
+            "say": [
+             "druid"
+            ],
+            "answers": [
+             {
+              "text": [
+               "A DRUID! ARE YOU SURE? THIS DECISION IS IRREVERSIBLE!"
+              ],
+              "like": "knight"
+             }
+            ]
+           },
+           {
+            "say": [
+             "anything else"
+            ],
+            "answers": [
+             {
+              "text": [
+               "KNIGHT, PALADIN, SORCERER, OR DRUID?"
+              ],
+              "like": "ab'dendriel"
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "kazordoon"
+        ],
+        "answers": [
+         {
+          "text": [
+           "IN KAZORDOON! AND WHAT PROFESSION HAVE YOU CHOSEN: KNIGHT, PALADIN, SORCERER, OR DRUID?"
+          ],
+          "like": "ab'dendriel"
+         }
+        ]
+       },
+       {
+        "say": [
+         "darashia"
+        ],
+        "answers": [
+         {
+          "text": [
+           "IN DARASHIA! AND WHAT PROFESSION HAVE YOU CHOSEN: KNIGHT, PALADIN, SORCERER, OR DRUID?"
+          ],
+          "like": "ab'dendriel"
+         }
+        ]
+       },
+       {
+        "say": [
+         "ankrahmun"
+        ],
+        "answers": [
+         {
+          "text": [
+           "IN ANKRAHMUN! AND WHAT PROFESSION HAVE YOU CHOSEN: KNIGHT, PALADIN, SORCERER, OR DRUID?"
+          ],
+          "like": "ab'dendriel"
+         }
+        ]
+       },
+       {
+        "say": [
+         "port hope"
+        ],
+        "answers": [
+         {
+          "text": [
+           "IN PORT HOPE! AND WHAT PROFESSION HAVE YOU CHOSEN: KNIGHT, PALADIN, SORCERER, OR DRUID?"
+          ],
+          "like": "ab'dendriel"
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have a premium account"
+          ],
+          "text": [
+           "AB'DENDRIEL, KAZORDOON, ANKRAHMUN, PORT HOPE OR DARASHIA?"
+          ],
+          "like": "yes"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": [
+       "YOU ARE NOT WORTHY!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "bye"
+    ],
+    "answers": [
+     {
+      "text": [
+       "COME BACK WHEN YOU ARE PREPARED TO FACE YOUR DESTINY!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "anything else"
+    ],
+    "answers": [
+     {
+      "text": [
+       "COME BACK WHEN YOU ARE PREPARED TO FACE YOUR DESTINY!"
+      ],
+      "ends": true
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "greet"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are level 8 or higher",
+       "you have a premium account"
+      ],
+      "text": [
+       "WAIT UNTIL IT IS YOUR TURN!"
+      ]
+     },
+     {
+      "text": [
+       "CHILD! COME BACK WHEN YOU HAVE GROWN UP!"
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "COME BACK WHEN YOU ARE PREPARED TO FACE YOUR DESTINY!"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

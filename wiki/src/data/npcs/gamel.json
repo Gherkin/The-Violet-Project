@@ -1,0 +1,303 @@
+{
+ "name": "Gamel",
+ "look": {
+  "type": 129,
+  "head": 79,
+  "body": 132,
+  "legs": 115,
+  "feet": 116
+ },
+ "town": "Thais",
+ "place": "32 tiles west and 34 tiles north of Thais, 1 floor underground",
+ "x": 32337,
+ "y": 32207,
+ "z": 8,
+ "job": "I am selling some... things.",
+ "services": [],
+ "sells": [
+  {
+   "id": 2401,
+   "name": "staff",
+   "price": 40
+  },
+  {
+   "id": 2379,
+   "name": "dagger",
+   "price": 5
+  },
+  {
+   "id": 2398,
+   "name": "mace",
+   "price": 90
+  },
+  {
+   "id": 2460,
+   "name": "brass helmet",
+   "price": 120
+  },
+  {
+   "id": 2410,
+   "name": "throwing knife",
+   "price": 25
+  }
+ ],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Rebellion against the king",
+   "about": "Gamel plans to curse the king. You can help him, or tell Chester Kahs about it.",
+   "text": "Wants you to bring a magic crystal to Lugri, for a curse on the king. He only trusts you if you know who sent you: Berfasmur.",
+   "others": [
+    "Lugri",
+    "Chester Kahs",
+    "Frodo"
+   ],
+   "page": "npc-chester-kahs"
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Pssst! Be silent. Do you wish to buy something?"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Bye. Tell others about... my little shop here."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am selling some... things."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Names don't matter."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gamel"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Oh, you know my name. Please don't tell it to the others."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "rebellion"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Uhm... who sent you?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "berfasmur"
+        ],
+        "answers": [
+         {
+          "text": [
+           "So, you are a new recruit in the ranks of the rebellion! To proof your worthyness, go and get us a magic crystal."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "berfasmur"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Never heard that name!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "offer",
+     "goods",
+     "do you sell",
+     "do you have",
+     "things",
+     "help"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell maces, staffs, daggers and brass helmets."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "magic crystal"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Did you bring me a magic crystal?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have a life crystal"
+          ],
+          "text": [
+           "Brilliant! Bring it to the priest Lugri so that he can cast a deathcurse on the king. The password is 'death to noodles'."
+          ]
+         },
+         {
+          "if": [
+           "you do not have a life crystal"
+          ],
+          "text": [
+           "Idiot! You don't have the crystal!"
+          ],
+          "does": [
+           {
+            "text": "Poisons you"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Not right now."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Bye. Tell others about... my little shop here."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy it for 40 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "And here it is."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "Hey, you do not have enough gold."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Maybe we will make the deal another time."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

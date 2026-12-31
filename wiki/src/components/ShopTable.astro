@@ -1,4 +1,5 @@
 ---
+import Npc from './Npc.astro';
 import { n } from '../lib/monsters';
 
 type Offer = { npc: string; town: string; price: number; quest?: string };
@@ -8,7 +9,7 @@ const { offers } = Astro.props as { offers: Offer[] };
 	<thead><tr><th>Shop</th><th>Nearest town</th><th>Price</th></tr></thead>
 	<tbody>
 		{offers.map((o) => (
-			<tr><td>{o.npc}{o.quest && ` (only after the ${o.quest})`}</td><td>{o.town}</td><td>{n(o.price)} gp</td></tr>
+			<tr><td><Npc name={o.npc} />{o.quest && ` (only after the ${o.quest})`}</td><td>{o.town}</td><td>{n(o.price)} gp</td></tr>
 		))}
 	</tbody>
 </table>

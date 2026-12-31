@@ -1,0 +1,1369 @@
+{
+ "name": "H.L.",
+ "look": {
+  "type": 131,
+  "head": 12,
+  "body": 76,
+  "legs": 0,
+  "feet": 95
+ },
+ "town": "Thais",
+ "place": "274 tiles east and 29 tiles north of Thais, on the ground floor",
+ "x": 32643,
+ "y": 32212,
+ "z": 7,
+ "job": "I buy all kinds of armory and weapons.",
+ "services": [],
+ "sells": [],
+ "buys": [
+  {
+   "id": 2376,
+   "name": "sword",
+   "price": 7
+  },
+  {
+   "id": 2377,
+   "name": "two handed sword",
+   "price": 60
+  },
+  {
+   "id": 2378,
+   "name": "battle axe",
+   "price": 40
+  },
+  {
+   "id": 2379,
+   "name": "dagger",
+   "price": 1
+  },
+  {
+   "id": 2380,
+   "name": "hand axe",
+   "price": 5
+  },
+  {
+   "id": 2381,
+   "name": "halberd",
+   "price": 50
+  },
+  {
+   "id": 2382,
+   "name": "club",
+   "price": 1
+  },
+  {
+   "id": 2383,
+   "name": "spike sword",
+   "price": 25
+  },
+  {
+   "id": 2384,
+   "name": "rapier",
+   "price": 5
+  },
+  {
+   "id": 2385,
+   "name": "sabre",
+   "price": 6
+  },
+  {
+   "id": 2386,
+   "name": "axe",
+   "price": 6
+  },
+  {
+   "id": 2387,
+   "name": "double axe",
+   "price": 70
+  },
+  {
+   "id": 2388,
+   "name": "hatchet",
+   "price": 7
+  },
+  {
+   "id": 2389,
+   "name": "spear",
+   "price": 2
+  },
+  {
+   "id": 2390,
+   "name": "magic longsword",
+   "price": 460
+  },
+  {
+   "id": 2391,
+   "name": "war hammer",
+   "price": 90
+  },
+  {
+   "id": 2392,
+   "name": "fire sword",
+   "price": 335
+  },
+  {
+   "id": 2393,
+   "name": "giant sword",
+   "price": 100
+  },
+  {
+   "id": 2394,
+   "name": "morning star",
+   "price": 50
+  },
+  {
+   "id": 2395,
+   "name": "carlin sword",
+   "price": 5
+  },
+  {
+   "id": 2396,
+   "name": "ice rapier",
+   "price": 250
+  },
+  {
+   "id": 2397,
+   "name": "longsword",
+   "price": 8
+  },
+  {
+   "id": 2398,
+   "name": "mace",
+   "price": 8
+  },
+  {
+   "id": 2399,
+   "name": "throwing star",
+   "price": 2
+  },
+  {
+   "id": 2400,
+   "name": "magic sword",
+   "price": 350
+  },
+  {
+   "id": 2401,
+   "name": "staff",
+   "price": 1
+  },
+  {
+   "id": 2402,
+   "name": "silver dagger",
+   "price": 1
+  },
+  {
+   "id": 2403,
+   "name": "knife",
+   "price": 1
+  },
+  {
+   "id": 2404,
+   "name": "combat knife",
+   "price": 1
+  },
+  {
+   "id": 2405,
+   "name": "sickle",
+   "price": 1
+  },
+  {
+   "id": 2406,
+   "name": "short sword",
+   "price": 3
+  },
+  {
+   "id": 2407,
+   "name": "bright sword",
+   "price": 280
+  },
+  {
+   "id": 2408,
+   "name": "warlord sword",
+   "price": 360
+  },
+  {
+   "id": 2409,
+   "name": "serpent sword",
+   "price": 15
+  },
+  {
+   "id": 2410,
+   "name": "throwing knife",
+   "price": 2
+  },
+  {
+   "id": 2411,
+   "name": "poison dagger",
+   "price": 5
+  },
+  {
+   "id": 2412,
+   "name": "katana",
+   "price": 8
+  },
+  {
+   "id": 2413,
+   "name": "broadsword",
+   "price": 10
+  },
+  {
+   "id": 2414,
+   "name": "dragon lance",
+   "price": 90
+  },
+  {
+   "id": 2415,
+   "name": "great axe",
+   "price": 300
+  },
+  {
+   "id": 2416,
+   "name": "crowbar",
+   "price": 1
+  },
+  {
+   "id": 2417,
+   "name": "battle hammer",
+   "price": 40
+  },
+  {
+   "id": 2418,
+   "name": "golden sickle",
+   "price": 10
+  },
+  {
+   "id": 2419,
+   "name": "scimitar",
+   "price": 10
+  },
+  {
+   "id": 2420,
+   "name": "machete",
+   "price": 6
+  },
+  {
+   "id": 2421,
+   "name": "thunder hammer",
+   "price": 450
+  },
+  {
+   "id": 2422,
+   "name": "iron hammer",
+   "price": 9
+  },
+  {
+   "id": 2423,
+   "name": "clerical mace",
+   "price": 30
+  },
+  {
+   "id": 2424,
+   "name": "silver mace",
+   "price": 270
+  },
+  {
+   "id": 2425,
+   "name": "obsidian lance",
+   "price": 50
+  },
+  {
+   "id": 2426,
+   "name": "naginata",
+   "price": 80
+  },
+  {
+   "id": 2427,
+   "name": "guardian halberd",
+   "price": 120
+  },
+  {
+   "id": 2428,
+   "name": "orcish axe",
+   "price": 12
+  },
+  {
+   "id": 2429,
+   "name": "barbarian axe",
+   "price": 30
+  },
+  {
+   "id": 2430,
+   "name": "knight axe",
+   "price": 50
+  },
+  {
+   "id": 2431,
+   "name": "stonecutter axe",
+   "price": 320
+  },
+  {
+   "id": 2432,
+   "name": "fire axe",
+   "price": 280
+  },
+  {
+   "id": 2455,
+   "name": "crossbow",
+   "price": 20
+  },
+  {
+   "id": 2456,
+   "name": "bow",
+   "price": 15
+  },
+  {
+   "id": 2457,
+   "name": "steel helmet",
+   "price": 60
+  },
+  {
+   "id": 2458,
+   "name": "chain helmet",
+   "price": 4
+  },
+  {
+   "id": 2459,
+   "name": "iron helmet",
+   "price": 30
+  },
+  {
+   "id": 2460,
+   "name": "brass helmet",
+   "price": 8
+  },
+  {
+   "id": 2461,
+   "name": "leather helmet",
+   "price": 1
+  },
+  {
+   "id": 2462,
+   "name": "devil helmet",
+   "price": 80
+  },
+  {
+   "id": 2463,
+   "name": "plate armor",
+   "price": 110
+  },
+  {
+   "id": 2464,
+   "name": "chain armor",
+   "price": 30
+  },
+  {
+   "id": 2465,
+   "name": "brass armor",
+   "price": 50
+  },
+  {
+   "id": 2466,
+   "name": "golden armor",
+   "price": 580
+  },
+  {
+   "id": 2467,
+   "name": "leather armor",
+   "price": 2
+  },
+  {
+   "id": 2468,
+   "name": "studded legs",
+   "price": 15
+  },
+  {
+   "id": 2469,
+   "name": "dragon scale legs",
+   "price": 180
+  },
+  {
+   "id": 2470,
+   "name": "golden legs",
+   "price": 120
+  },
+  {
+   "id": 2471,
+   "name": "golden helmet",
+   "price": 420
+  },
+  {
+   "id": 2472,
+   "name": "magic plate armor",
+   "price": 720
+  },
+  {
+   "id": 2473,
+   "name": "viking helmet",
+   "price": 12
+  },
+  {
+   "id": 2474,
+   "name": "winged helmet",
+   "price": 320
+  },
+  {
+   "id": 2475,
+   "name": "warrior helmet",
+   "price": 75
+  },
+  {
+   "id": 2476,
+   "name": "knight armor",
+   "price": 140
+  },
+  {
+   "id": 2477,
+   "name": "knight legs",
+   "price": 130
+  },
+  {
+   "id": 2478,
+   "name": "brass legs",
+   "price": 15
+  },
+  {
+   "id": 2479,
+   "name": "strange helmet",
+   "price": 55
+  },
+  {
+   "id": 2480,
+   "name": "legion helmet",
+   "price": 8
+  },
+  {
+   "id": 2481,
+   "name": "soldier helmet",
+   "price": 16
+  },
+  {
+   "id": 2482,
+   "name": "studded helmet",
+   "price": 2
+  },
+  {
+   "id": 2483,
+   "name": "scale armor",
+   "price": 75
+  },
+  {
+   "id": 2484,
+   "name": "studded armor",
+   "price": 18
+  },
+  {
+   "id": 2485,
+   "name": "doublet",
+   "price": 1
+  },
+  {
+   "id": 2486,
+   "name": "noble armor",
+   "price": 140
+  },
+  {
+   "id": 2487,
+   "name": "crown armor",
+   "price": 210
+  },
+  {
+   "id": 2488,
+   "name": "crown legs",
+   "price": 60
+  },
+  {
+   "id": 2489,
+   "name": "dark armor",
+   "price": 130
+  },
+  {
+   "id": 2490,
+   "name": "dark helmet",
+   "price": 40
+  },
+  {
+   "id": 2491,
+   "name": "crown helmet",
+   "price": 70
+  },
+  {
+   "id": 2492,
+   "name": "dragon scale mail",
+   "price": 280
+  },
+  {
+   "id": 2493,
+   "name": "demon helmet",
+   "price": 95
+  },
+  {
+   "id": 2494,
+   "name": "demon armor",
+   "price": 195
+  },
+  {
+   "id": 2495,
+   "name": "demon legs",
+   "price": 84
+  },
+  {
+   "id": 2496,
+   "name": "horned helmet",
+   "price": 155
+  },
+  {
+   "id": 2509,
+   "name": "steel shield",
+   "price": 30
+  },
+  {
+   "id": 2510,
+   "name": "plate shield",
+   "price": 25
+  },
+  {
+   "id": 2511,
+   "name": "brass shield",
+   "price": 15
+  },
+  {
+   "id": 2512,
+   "name": "wooden shield",
+   "price": 1
+  },
+  {
+   "id": 2513,
+   "name": "battle shield",
+   "price": 50
+  },
+  {
+   "id": 2514,
+   "name": "mastermind shield",
+   "price": 550
+  },
+  {
+   "id": 2515,
+   "name": "guardian shield",
+   "price": 150
+  },
+  {
+   "id": 2516,
+   "name": "dragon shield",
+   "price": 115
+  },
+  {
+   "id": 2517,
+   "name": "shield of honour",
+   "price": 520
+  },
+  {
+   "id": 2518,
+   "name": "beholder shield",
+   "price": 79
+  },
+  {
+   "id": 2519,
+   "name": "crown shield",
+   "price": 109
+  },
+  {
+   "id": 2520,
+   "name": "demon shield",
+   "price": 130
+  },
+  {
+   "id": 2521,
+   "name": "dark shield",
+   "price": 60
+  },
+  {
+   "id": 2522,
+   "name": "great shield",
+   "price": 480
+  },
+  {
+   "id": 2523,
+   "name": "blessed shield",
+   "price": 650
+  },
+  {
+   "id": 2524,
+   "name": "ornamented shield",
+   "price": 45
+  },
+  {
+   "id": 2525,
+   "name": "dwarven shield",
+   "price": 55
+  },
+  {
+   "id": 2526,
+   "name": "studded shield",
+   "price": 2
+  },
+  {
+   "id": 2527,
+   "name": "rose shield",
+   "price": 49
+  },
+  {
+   "id": 2528,
+   "name": "tower shield",
+   "price": 90
+  },
+  {
+   "id": 2529,
+   "name": "black shield",
+   "price": 5
+  },
+  {
+   "id": 2530,
+   "name": "copper shield",
+   "price": 10
+  },
+  {
+   "id": 2531,
+   "name": "viking shield",
+   "price": 35
+  },
+  {
+   "id": 2532,
+   "name": "ancient shield",
+   "price": 49
+  },
+  {
+   "id": 2533,
+   "name": "griffin shield",
+   "price": 59
+  },
+  {
+   "id": 2534,
+   "name": "vampire shield",
+   "price": 119
+  }
+ ],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are male"
+      ],
+      "text": [
+       "Hmmm. I buy weapons, armor, and other stuff. What do you want, [your name]?"
+      ]
+     },
+     {
+      "if": [
+       "you are female"
+      ],
+      "text": [
+       "I don't serve brats. Sod off!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "hi"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are male"
+      ],
+      "text": [
+       "Hmmm. I buy weapons, armor, and other stuff. What do you want, [your name]?"
+      ]
+     },
+     {
+      "text": [
+       "I don't serve brats. Sod off!"
+      ],
+      "ends": true
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are female"
+      ],
+      "text": [
+       "Get lost, stinky dragon."
+      ],
+      "ends": true
+     },
+     {
+      "if": [
+       "you are male"
+      ],
+      "text": [
+       "Bye."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I buy all kinds of armory and weapons."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Won't tell you."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "h.l."
+    ],
+    "answers": [
+     {
+      "text": [
+       "That's me."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "snake eye"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Boss of the tavern. He's alright."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "boss"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Snake Eye isn't my boss."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tavern"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Drink and eat there. What else do you do in a tavern!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "brat",
+     "women",
+     "woman"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Bah. Women are not good for fighting. I don't need them. And I don't like them."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "god",
+     "gods"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Forget the gods"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "durin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Forget Durin. He's the worst anyway."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "steve"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Forget Steve."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "guido"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Forget Guido."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "stephan"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Forget Stephan."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "cip"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Forget about Cip."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Tibia. At least there's one good place in Tibia. Here!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ha! Thais. I lived there. You know, I was in the royal army. But it's all wrong. I deserted."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "royal army"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good fighter training. But for the wrong cause."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "training"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Yes. Good training."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "cause"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Don't want to talk about it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "talk"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I said, I do not want to talk about it"
+      ],
+      "replies": [
+       {
+        "say": [
+         "talk"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Ok. Get lost!"
+          ],
+          "ends": true
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kazordoon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Dwarfs are good people. I like them."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dwarfs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I like them."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ab'dendriel"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Elves. Hate them."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "edron"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Might be a good place to live. But I'm afraid that the people are Thais friendly."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The king should be dead."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ruler"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Tibia doesn't need a ruler."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibianus"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hang him."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "wild warrior"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Yeah. I'm a wild warrior. Well, to be honest, I left them. They became too aggressive. Attacking everyone is not good."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "camp"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Most people in the camp are no wild warriors."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "hid"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Wild warriors have always something to hide."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "key"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have a copper key"
+      ],
+      "text": [
+       "Oh. that's a new key. Hmmm. Must be for the new hideout."
+      ]
+     },
+     {
+      "text": [
+       "What key? Show me!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "hideout"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I left the wild warriors, while we - well - they planned a new hideout."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "new"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's somewhere in the woods, of course. I don't know where."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "woods"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The woods are good to hide."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "building"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You mean our old building in the southwest?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "That's the old hideout. It's interesting down there. Lots of security mechanics and traps. But it collapsed partly."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Sorry."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "mechanics",
+     "machines"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Yes. Security doors driven by POWERFUL machines. But I have no idea how it works."
+      ],
+      "replies": [
+       {
+        "say": [
+         "broken",
+         "damaged",
+         "repair"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Hmmm. Let me think. I think, you need something big. And steel reinforced. A barrel, maybe."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "traps"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Be careful out there."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "collapsed"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Yes. That's why we - well - they planned a new hideout. But I think they left the vault in the old hideout."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "vault"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good stuff in there, I think."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "stuff"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ahm. I don't know what it is. Sorry."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I buy nearly everything. Just ask."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are male"
+      ],
+      "text": [
+       "HEY! Wait in the queue, [your name]."
+      ]
+     },
+     {
+      "if": [
+       "you are female"
+      ],
+      "text": [
+       "I don't serve brats. Sod off!"
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Bye"
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "sell",
+    "question": "I buy this for 7 gold. Is that ok?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have it"
+        ],
+        "text": [
+         "Ok. Your money."
+        ],
+        "does": [
+         {
+          "text": "Takes it"
+         },
+         {
+          "text": "You get the money"
+         }
+        ]
+       },
+       {
+        "if": [
+         "it is more than one"
+        ],
+        "text": [
+         "Sorry, you do not have so many."
+        ]
+       },
+       {
+        "text": [
+         "Sorry, you don't have one."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Ok, then not."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,813 @@
+{
+ "name": "Charles",
+ "look": {
+  "type": 134,
+  "head": 57,
+  "body": 29,
+  "legs": 95,
+  "feet": 98
+ },
+ "town": "Port Hope",
+ "place": "66 tiles west and 40 tiles south of Port Hope, 1 floor up",
+ "x": 32529,
+ "y": 32785,
+ "z": 6,
+ "job": "I am the captain of the Poodle, the proudest ship on all oceans.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [
+  {
+   "to": "Thais",
+   "price": 160,
+   "premium": true,
+   "x": 32312,
+   "y": 32211,
+   "z": 6
+  },
+  {
+   "to": "Darashia",
+   "price": 180,
+   "premium": true,
+   "x": 33290,
+   "y": 32481,
+   "z": 6
+  },
+  {
+   "to": "Edron",
+   "price": 150,
+   "premium": true,
+   "x": 33175,
+   "y": 31764,
+   "z": 6
+  },
+  {
+   "to": "Venore",
+   "price": 160,
+   "premium": true,
+   "x": 32954,
+   "y": 32023,
+   "z": 6
+  },
+  {
+   "to": "Ankrahmun",
+   "price": 110,
+   "premium": true,
+   "x": 33091,
+   "y": 32883,
+   "z": 6
+  },
+  {
+   "to": "Thais",
+   "price": 150,
+   "premium": true,
+   "x": 32312,
+   "y": 32211,
+   "z": 6,
+   "if": [
+    "you are grand postman or higher in the post guild"
+   ]
+  },
+  {
+   "to": "Darashia",
+   "price": 170,
+   "premium": true,
+   "x": 33290,
+   "y": 32481,
+   "z": 6,
+   "if": [
+    "you are grand postman or higher in the post guild"
+   ]
+  },
+  {
+   "to": "Edron",
+   "price": 140,
+   "premium": true,
+   "x": 33175,
+   "y": 31764,
+   "z": 6,
+   "if": [
+    "you are grand postman or higher in the post guild"
+   ]
+  },
+  {
+   "to": "Venore",
+   "price": 150,
+   "premium": true,
+   "x": 32954,
+   "y": 32023,
+   "z": 6,
+   "if": [
+    "you are grand postman or higher in the post guild"
+   ]
+  },
+  {
+   "to": "Ankrahmun",
+   "price": 100,
+   "premium": true,
+   "x": 33091,
+   "y": 32883,
+   "z": 6,
+   "if": [
+    "you are grand postman or higher in the post guild"
+   ]
+  }
+ ],
+ "quests": [
+  {
+   "name": "Postman Quest",
+   "about": "Missions for the post guild. Members pay less for letters and parcels, and grand postmen pay less for most ships and carpets.",
+   "text": "Asks for less money if your rank in the guild is high enough.",
+   "others": [
+    "Kevin",
+    "Captain Bluebear",
+    "Uzon",
+    "Captain Seahorse",
+    "Brodrosch",
+    "A Strange Fellow",
+    "Wally",
+    "Dermot",
+    "Hugo",
+    "Talphion",
+    "Queen Eloise",
+    "Noodles",
+    "Benjamin",
+    "Lokur",
+    "Kroox",
+    "Dove",
+    "Liane",
+    "Chrystal",
+    "Olrik",
+    "Markwin"
+   ],
+   "page": "postman-quest"
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "hiho"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ahoi."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Bye."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am the captain of the Poodle, the proudest ship on all oceans."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's Charles."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It is precisely [time]."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king"
+    ],
+    "answers": [
+     {
+      "text": [
+       "His majesty himself was present at the day the Poodle was launched."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "jungle"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's a fascinating forest, full of exotic life. If it weren't for my duties, I would spend some time just exploring this jungle."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We live in a fascinating world with even more fascinating oceans. And all its major harbours are known to me."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "major harbour"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well the harbours of thais, venore, carlin, edron, darashia and ankrahmun. Do you have any questions about one of those harbours?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "venore"
+        ],
+        "answers": [
+         {
+          "text": [
+           "The Venorans build fine ships. Enough said about them."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "thais"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Thais is the proud capital of the largest kingdom in the known world."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "carlin"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Rebellious women might be amusing for a while, but it is time for them to stop this nonsense and return to the kingdom."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "edron"
+        ],
+        "answers": [
+         {
+          "text": [
+           "The coastline of Edron is treacherous and it takes some skills to sail a ship safely into the harbour."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "darashia"
+        ],
+        "answers": [
+         {
+          "text": [
+           "An unremarkable little town with a small harbour and quiet people."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "ankrahmun"
+        ],
+        "answers": [
+         {
+          "text": [
+           "The city is surely worth a look although its inhabitants are somewhat strange and their customs oddish."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kazordoon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "An inland town of dwarves, somewhere in the middle of nowhere."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dwarves",
+     "dwarfs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's fun to see a seasoned dwarven fighter turnining into a shivering green something as soon as we get a mild breeze on sea."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ab'dendriel"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My visits there were interesting and I learnt a lot about the elves and their city. I can only recommend a visit there and if it is only to admire the amazing architectural style in which the city was built."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "elves",
+     "elfs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Elves are very special creatures. They keep in touch with nature almost like druids. Although I don't really understand their way of life, I think we could learn one or two things of them."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "darama"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sailed around the whole continent once and I have seen many of its wonders. For sure there are more waiting to be discovered."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He is that for the land what giant sea serpents are for the sea."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You better ask some knight about it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "apes"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I would love to catch a living exemplar and bring it to Thais so the king could see it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "lizard"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They have a small settlement in the southeast of the jungle next to the coast. It looks somewhat primitive but there is evidence it was erected only recently."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dworcs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They attacked us when we set our feet on the south shore of the continent. They are poison using savages, nothing more."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are grand postman or higher in the post guild"
+      ],
+      "text": [
+       "Do you seek a passage to Thais for 150 gold?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have a premium account",
+           "you have the money"
+          ],
+          "text": [
+           "Set the sails!"
+          ],
+          "does": [
+           {
+            "text": "You pay the money"
+           },
+           {
+            "text": "Takes you to another place",
+            "x": 32312,
+            "y": 32211,
+            "z": 6
+           }
+          ],
+          "ends": true
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": [
+       "Do you seek a passage to Thais for 160 gold?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "darashia"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are grand postman or higher in the post guild"
+      ],
+      "text": [
+       "Do you seek a passage to Darashia for 170 gold?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have a premium account",
+           "you have the money"
+          ],
+          "text": [
+           "Set the sails!"
+          ],
+          "does": [
+           {
+            "text": "You pay the money"
+           },
+           {
+            "text": "Takes you to another place",
+            "x": 33290,
+            "y": 32481,
+            "z": 6
+           }
+          ],
+          "ends": true
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": [
+       "Do you seek a passage to Darashia for 180 gold?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "edron"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are grand postman or higher in the post guild"
+      ],
+      "text": [
+       "Do you seek a passage to Edron for 140 gold?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have a premium account",
+           "you have the money"
+          ],
+          "text": [
+           "Set the sails!"
+          ],
+          "does": [
+           {
+            "text": "You pay the money"
+           },
+           {
+            "text": "Takes you to another place",
+            "x": 33175,
+            "y": 31764,
+            "z": 6
+           }
+          ],
+          "ends": true
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": [
+       "Do you seek a passage to Edron for 150 gold?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "venore"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are grand postman or higher in the post guild"
+      ],
+      "text": [
+       "Do you seek a passage to Venore for 150 gold?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have a premium account",
+           "you have the money"
+          ],
+          "text": [
+           "Set the sails!"
+          ],
+          "does": [
+           {
+            "text": "You pay the money"
+           },
+           {
+            "text": "Takes you to another place",
+            "x": 32954,
+            "y": 32023,
+            "z": 6
+           }
+          ],
+          "ends": true
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": [
+       "Do you seek a passage to Venore for 160 gold?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ankrahmun"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are grand postman or higher in the post guild"
+      ],
+      "text": [
+       "Do you seek a passage to Ankrahmun for 100 gold?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have a premium account",
+           "you have the money"
+          ],
+          "text": [
+           "Set the sails!"
+          ],
+          "does": [
+           {
+            "text": "You pay the money"
+           },
+           {
+            "text": "Takes you to another place",
+            "x": 33091,
+            "y": 32883,
+            "z": 6
+           }
+          ],
+          "ends": true
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": [
+       "Do you seek a passage to Ankrahmun for 110 gold?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "passenger"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We would like to welcome you on board."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "trip",
+     "route",
+     "passage",
+     "town",
+     "destination",
+     "sail",
+     "go"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Where do you want to go? To Thais, Darashia, Venore, Ankrahmun or Edron?"
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "hiho"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Just wait."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Bye."
+      ]
+     }
+    ]
+   }
+  ],
+  "any": [
+   {
+    "say": [
+     "yes"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have recently attacked a player"
+      ],
+      "text": [
+       "First get rid of those blood stains! You are not going to ruin my vehicle!"
+      ]
+     },
+     {
+      "if": [
+       "you have the money"
+      ],
+      "text": [
+       "I'm sorry, but you need a premium account in order to travel on board of our ships."
+      ]
+     },
+     {
+      "text": [
+       "You don't have enough money."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "anything else"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We would like to serve you some time."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

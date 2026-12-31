@@ -1,0 +1,586 @@
+{
+ "name": "Adrenius",
+ "look": {
+  "type": 9,
+  "head": 0,
+  "body": 0,
+  "legs": 0,
+  "feet": 0
+ },
+ "town": "Kazordoon",
+ "place": "11 tiles east and 187 tiles south of Kazordoon, 1 floor underground",
+ "x": 32660,
+ "y": 32112,
+ "z": 8,
+ "job": "I'm a priest of Fafnar.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Five adventurers",
+   "about": "Adrenius does not believe in the book of Netlios about five adventurers.",
+   "text": "Gives you a key if you know the name, age, fate and travel time of all five. He wants 500 gold first.",
+   "others": []
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hello, [your name]! What can I do for you?"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My name is Adrenius."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I'm a priest of Fafnar."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fafnar"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Fafnar is the stronger one of the two suns above our world."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Yyyyess. Yes, it's the capital city of Tibia I think."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Carlin? Don't you mean Thais?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Who needs a king? I don't."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "weapon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Who needs weapons? I never had and i never will have weapons - what for?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "help"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Help? Help? Nothing more? Don't we all demand some help?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Time? What is time? A word? A thing? An object?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sword"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Swords? Don't you have something else to do?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "desert"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sand, sand and again sand. Sand all over. Yes, I'd say: it's truly a desert!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "What's that? You start annoying me."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fight"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Leave me alone. I don't want to fight."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "god"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Fafnar is the greatest among the gods."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "way"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Way? Which way? I forgot where most ways go to... excuse me."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "door"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Who needs doors? Free your mind!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "secret"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Secrets ... What do you mean?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "treasure"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Treasures? What is a treasure for you?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "book"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Read books, it increases your intelligence and, furthermore, it's a great source of inspiration!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gharonk"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hmmmm... I don't know much about it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "offer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can offer you religion and mysticism."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "library"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I heard of the library, but I never was very interested in it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "netlios"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This fool! His book is nothing but a hoax! At least I believe that. Or did you find an answer for my questions?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "By the way, I would like a donation for my temple. Are 500 gold ok?"
+          ],
+          "replies": [
+           {
+            "say": [
+             "yes"
+            ],
+            "answers": [
+             {
+              "if": [
+               "you have the money"
+              ],
+              "text": [
+               "Thank you very much. Now, name me the first person in alphabetical order, his age, his fate, and how long he was on his journeys!"
+              ],
+              "does": [
+               {
+                "text": "You pay 500 gold"
+               }
+              ],
+              "replies": [
+               {
+                "say": [
+                 "anaso 41 mother-bear 117"
+                ],
+                "answers": [
+                 {
+                  "text": [
+                   "Hmmm, maybe. What can you tell me about the second 'adventurer'?"
+                  ],
+                  "replies": [
+                   {
+                    "say": [
+                     "elaeus 39 dragon 100"
+                    ],
+                    "answers": [
+                     {
+                      "text": [
+                       "Yes, that might be true. What did you find out about the third man?"
+                      ],
+                      "replies": [
+                       {
+                        "say": [
+                         "gadinius 42 fire 83"
+                        ],
+                        "answers": [
+                         {
+                          "text": [
+                           "Correct again! Hmmmm... I doubt you know anything about the fourth person!"
+                          ],
+                          "replies": [
+                           {
+                            "say": [
+                             "heso 40 troll 66"
+                            ],
+                            "answers": [
+                             {
+                              "text": [
+                               "Yes! Really, how did you figure that out? I bet, you don't know anything about the last adventurer!"
+                              ],
+                              "replies": [
+                               {
+                                "say": [
+                                 "hestus 38 poison 134"
+                                ],
+                                "answers": [
+                                 {
+                                  "text": [
+                                   "That's right! Why didn't I see it? It's obvious, Netlios was right, and his stories are great! Wait, I'll give you something!"
+                                  ],
+                                  "does": [
+                                   {
+                                    "text": "You get a silver key (number 4023)"
+                                   }
+                                  ]
+                                 }
+                                ]
+                               },
+                               {
+                                "say": [
+                                 "anything else"
+                                ],
+                                "answers": [
+                                 {
+                                  "text": [
+                                   "Well, and again it was shown: I am right and Netlios is wrong!"
+                                  ]
+                                 }
+                                ]
+                               }
+                              ]
+                             }
+                            ]
+                           },
+                           {
+                            "say": [
+                             "anything else"
+                            ],
+                            "answers": [
+                             {
+                              "text": [
+                               "No, sorry. Incorrect..."
+                              ]
+                             }
+                            ]
+                           }
+                          ]
+                         }
+                        ]
+                       },
+                       {
+                        "say": [
+                         "anything else"
+                        ],
+                        "answers": [
+                         {
+                          "text": [
+                           "Hmmmm... well, no. That is not true, it does not fit to the data provided by the books."
+                          ]
+                         }
+                        ]
+                       }
+                      ]
+                     }
+                    ]
+                   },
+                   {
+                    "say": [
+                     "anything else"
+                    ],
+                    "answers": [
+                     {
+                      "text": [
+                       "No, no, no! Think about it, that simply can't be true!"
+                      ]
+                     }
+                    ]
+                   }
+                  ]
+                 }
+                ]
+               },
+               {
+                "say": [
+                 "anything else"
+                ],
+                "answers": [
+                 {
+                  "text": [
+                   "No, sorry, that doesn't sound correct to me. Maybe you should reconsider your words one more time..."
+                  ]
+                 }
+                ]
+               }
+              ]
+             },
+             {
+              "text": [
+               "You want to fool me? May Fafnar burn your soul!"
+              ],
+              "does": [
+               {
+                "text": "Burns you"
+               }
+              ],
+              "ends": true
+             }
+            ]
+           },
+           {
+            "say": [
+             "anything else"
+            ],
+            "answers": [
+             {
+              "text": [
+               "Then I don't want to talk to you."
+              ],
+              "ends": true
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Oh. So once again I am proved right."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "You can't even say 'yes' or 'no'. You are not worth talking to me!"
+          ],
+          "ends": true
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Can't you see, I am talking to someone else!"
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Leave me, I am used to it anyways..."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

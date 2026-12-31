@@ -1,0 +1,439 @@
+{
+ "name": "Alia",
+ "look": {
+  "type": 138,
+  "head": 96,
+  "body": 95,
+  "legs": 0,
+  "feet": 95
+ },
+ "town": "Carlin",
+ "place": "3 tiles south of Carlin, on the ground floor",
+ "x": 32360,
+ "y": 31785,
+ "z": 7,
+ "job": "I'm a nun, serving the gods of Tibia in this temple. I also heal wounded adventurers.",
+ "services": [
+  "Heals you if you are badly hurt"
+ ],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Blessings",
+   "about": "Five blessings from priests in different places. You lose them when you die.",
+   "text": "Tells you about the blessings, and which of them you have.",
+   "others": [
+    "Eremo",
+    "Kawill",
+    "Pydar",
+    "Edala",
+    "Norf",
+    "Humphrey"
+   ]
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Welcome [your name]! Welcome to the temple of Carlin."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "May the gods be with you, [your name]!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I'm a nun, serving the gods of Tibia in this temple. I also heal wounded adventurers."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My name is Alia."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "That's where we are. The world Tibia."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "god"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They created Tibia and all life on it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Don't mention this name here."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sorry, I can't help you with that."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ghostlands"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Uh, don't ask. Thats a place even the brave women of carlin don't dare to explore them!!!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "heal"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are burning"
+      ],
+      "text": [
+       "You are burning. I will help you."
+      ],
+      "does": [
+       {
+        "text": "You stop burning"
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are poisoned"
+      ],
+      "text": [
+       "You are poisoned. I will help you."
+      ],
+      "does": [
+       {
+        "text": "Cures your poison"
+       }
+      ]
+     },
+     {
+      "if": [
+       "you have less than 40 health"
+      ],
+      "text": [
+       "You are looking really bad. Let me heal your wounds."
+      ],
+      "does": [
+       {
+        "text": "Heals you to 40 health"
+       }
+      ]
+     },
+     {
+      "text": [
+       "You aren't looking that bad. Sorry, I can't help you. But if you are looking for additional protection you should go on the pilgrimage of ashes."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "pilgrimage",
+     "ashes"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Whenever you receive a lethal wound your lifeforce is damaged. With every single of the five blessings you have this damage will be reduced."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "blessing"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There are five different blessings available in five sacred places. These blessings are: the spiritual shielding, the spark of the phoenix, the embrace of tibia, the fire of the suns and the wisdom of solitude."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sacred places"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Just ask in which of the five blessings you are interested in."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "spiritual",
+     "shielding"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have the spiritual shielding"
+      ],
+      "text": [
+       "I see you received the spiritual shielding in the whiteflower temple south of Thais."
+      ]
+     },
+     {
+      "text": [
+       "You can receive the spiritual shielding in the whiteflower temple south of Thais."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "spark",
+     "phoenix"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have the spark of the phoenix"
+      ],
+      "text": [
+       "I an sense that the spark of the phoenix already was given to you by the dwarven priests of earth and fire in Kazordoon."
+      ]
+     },
+     {
+      "text": [
+       "The spark of the phoenix is given by the dwarven priests of earth and fire in Kazordoon."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "embrace"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have the embrace of Tibia"
+      ],
+      "text": [
+       "I can sense the druids north of Carlin provided you with the embrace of tibia."
+      ]
+     },
+     {
+      "text": [
+       "The druids north of Carlin can provide you with the embrace of tibia."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fire suns",
+     "suns"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have the fire of the suns"
+      ],
+      "text": [
+       "I can see you recieved the blessing of the two suns in the suntower near Ab'Dendriel ."
+      ]
+     },
+     {
+      "text": [
+       "Ask for the blessing of the two suns in the suntower near Ab'Dendriel ."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "wisdom",
+     "solitude"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have the wisdom of solitude"
+      ],
+      "text": [
+       "I can sense you already talked to the hermit Eremo on the isle of Cormaya and recieved this blessing."
+      ]
+     },
+     {
+      "text": [
+       "Talk to the hermit Eremo on the isle of Cormaya about this blessing."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Now, it is [time]. Ask Gorn for a watch, if you need one."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Please wait a minute, [your name]."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "heal"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are burning"
+      ],
+      "text": [
+       "You are burning, [your name]. I will help you."
+      ],
+      "does": [
+       {
+        "text": "You stop burning"
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are poisoned"
+      ],
+      "text": [
+       "You are poisoned, [your name]. I will help you."
+      ],
+      "does": [
+       {
+        "text": "Cures your poison"
+       }
+      ]
+     },
+     {
+      "if": [
+       "you have less than 40 health"
+      ],
+      "text": [
+       "You are looking really bad, [your name]. Let me heal your wounds."
+      ],
+      "does": [
+       {
+        "text": "Heals you to 40 health"
+       }
+      ]
+     },
+     {
+      "text": [
+       "You aren't looking really bad, [your name]. Sorry, I can't help you."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Please return if you are heavily wounded or poisoned. I can heal you anytime."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

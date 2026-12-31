@@ -1,0 +1,377 @@
+{
+ "name": "Robin",
+ "look": {
+  "type": 129,
+  "head": 77,
+  "body": 118,
+  "legs": 118,
+  "feet": 115
+ },
+ "town": "Thais",
+ "place": "82 tiles west and 11 tiles south of Thais, 1 floor up",
+ "x": 32287,
+ "y": 32252,
+ "z": 6,
+ "job": "I am the Chief Huntsman of Thais.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ah, a visitor. Greetings [your name]!"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Farewell."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am the Chief Huntsman of Thais."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am Robin. Some call me Rob, others Woody."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Time... it's running that fast when you are as old as me."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king",
+     "tibianus"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am his Master of the Hunt as I was his father's Master of the Hunt."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "quentin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My buddy Quentin is getting old, too. Things were different in our youth."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "lynda"
+    ],
+    "answers": [
+     {
+      "text": [
+       "So young and so beautiful! She makes even an old man as me... uhm... feel a bit younger again."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "harkath"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Another one of a few friends of my youth who's still left."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "army",
+     "general"
+    ],
+    "answers": [
+     {
+      "text": [
+       "These kids call themselves an army... In the old times we had a REAL army, I tell ya..."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A misguided follower of evil."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sam"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have not much use for heavy armor."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gorn"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sells a lot of useful stuff that guy. I rember the days when we were so poor that we could not afford anything the former owner offered."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "frodo"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ah, I love that hut. I liked it as it was Iwan's hut, I loved it as it was Pridence's hut, and I think I will never stop to love this place."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "elane"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A master, or better mistress, of the bow. But with her big feet she just chases all game away."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "muriel",
+     "sorcerer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "These mages still give me shivers. I remember the first time this Ferumbras guy showed his ugly face here."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gregor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Can you imagine this youngster handles a guild? Ah, come on."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "marvik",
+     "druid"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Druids have their ways with nature, but they would rather cuddle a bear than hunting it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bozo"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Such guys don't live long. The grandfather of our king had a new jester every season."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "baxter"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I hardly know him."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "oswald"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Oh, what a charming young man. He's often here asking me about my youth and the people I met in my life."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sherry",
+     "donald",
+     "mcronald"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The farmers are fine fellows."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "crunor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Crunor gives and takes. That is his way. As long as we don't hunt more then we need we are at balance with Crunor."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "lugri"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Can you imagine his father was such a fine guy? A shame what his son has become."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't like swords in general."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "news"
+    ],
+    "answers": [
+     {
+      "text": [
+       "News? In the woods I learn nothing of importance to the world."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Learn some patience [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Farewell."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

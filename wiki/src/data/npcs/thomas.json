@@ -1,0 +1,326 @@
+{
+ "name": "Thomas",
+ "look": {
+  "type": 128,
+  "head": 116,
+  "body": 11,
+  "legs": 101,
+  "feet": 76
+ },
+ "town": "Edron",
+ "place": "39 tiles east and 24 tiles south of Edron, 3 floors up",
+ "x": 33256,
+ "y": 31838,
+ "z": 4,
+ "job": "Selling spellbooks, notebooks, scrolls, documents, parchments, inkwells, and the like.",
+ "services": [],
+ "sells": [
+  {
+   "id": 1949,
+   "name": "scroll",
+   "price": 5
+  },
+  {
+   "id": 1968,
+   "name": "document",
+   "price": 12
+  },
+  {
+   "id": 1969,
+   "name": "parchment",
+   "price": 8
+  },
+  {
+   "id": 2175,
+   "name": "spellbook",
+   "price": 150
+  },
+  {
+   "id": 1971,
+   "name": "book",
+   "price": 15,
+   "say": "brown book"
+  },
+  {
+   "id": 1972,
+   "name": "book",
+   "price": 15,
+   "say": "black book"
+  },
+  {
+   "id": 1973,
+   "name": "book",
+   "price": 15,
+   "say": "small book"
+  },
+  {
+   "id": 2600,
+   "name": "inkwell",
+   "price": 8
+  }
+ ],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Feel welcome, [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Bye."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Thomas."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Selling spellbooks, notebooks, scrolls, documents, parchments, inkwells, and the like."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time",
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "No idea."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king",
+     "tibianus"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Know nothing interesting about him."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "army"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ask in the castle."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Only heard of him."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais",
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Never been there."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Like it here best."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "edron"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This town."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "news",
+     "rumors"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Nothing interesting."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "offer",
+     "goods",
+     "do you sell",
+     "do you have"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Selling scrolls, documents, parchments, spellbooks, books, and inkwells."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "book"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I offer different kind of books: brown, black and small books. Which book do you want?"
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Don't be that impatient, [your name]. Wait a moment!"
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Bye."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy a scroll for 5 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Here you are."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "Come back, when you have enough money."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Hmm, but next time."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,808 @@
+{
+ "name": "Captain Seahorse",
+ "look": {
+  "type": 129,
+  "head": 19,
+  "body": 113,
+  "legs": 95,
+  "feet": 115
+ },
+ "town": "Edron",
+ "place": "41 tiles west and 50 tiles north of Edron, 1 floor up",
+ "x": 33176,
+ "y": 31764,
+ "z": 6,
+ "job": "I am the captain of this sailing-ship.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [
+  {
+   "to": "Thais",
+   "price": 160,
+   "premium": true,
+   "x": 32312,
+   "y": 32211,
+   "z": 6
+  },
+  {
+   "to": "Carlin",
+   "price": 110,
+   "premium": true,
+   "x": 32387,
+   "y": 31821,
+   "z": 6
+  },
+  {
+   "to": "Ab'Dendriel",
+   "price": 70,
+   "premium": true,
+   "x": 32733,
+   "y": 31668,
+   "z": 6
+  },
+  {
+   "to": "Cormaya",
+   "price": 20,
+   "premium": true,
+   "x": 33288,
+   "y": 31956,
+   "z": 6
+  },
+  {
+   "to": "Venore",
+   "price": 40,
+   "premium": true,
+   "x": 32954,
+   "y": 32023,
+   "z": 6
+  },
+  {
+   "to": "Ankrahmun",
+   "price": 160,
+   "premium": true,
+   "x": 33091,
+   "y": 32883,
+   "z": 6
+  },
+  {
+   "to": "Port Hope",
+   "price": 150,
+   "premium": true,
+   "x": 32530,
+   "y": 32784,
+   "z": 6
+  },
+  {
+   "to": "Thais",
+   "price": 150,
+   "premium": true,
+   "x": 32312,
+   "y": 32211,
+   "z": 6,
+   "if": [
+    "you are grand postman or higher in the post guild"
+   ]
+  },
+  {
+   "to": "Carlin",
+   "price": 100,
+   "premium": true,
+   "x": 32387,
+   "y": 31821,
+   "z": 6,
+   "if": [
+    "you are grand postman or higher in the post guild"
+   ]
+  },
+  {
+   "to": "Ab'Dendriel",
+   "price": 60,
+   "premium": true,
+   "x": 32733,
+   "y": 31668,
+   "z": 6,
+   "if": [
+    "you are grand postman or higher in the post guild"
+   ]
+  },
+  {
+   "to": "Cormaya",
+   "price": 10,
+   "premium": true,
+   "x": 33288,
+   "y": 31956,
+   "z": 6,
+   "if": [
+    "you are grand postman or higher in the post guild"
+   ]
+  },
+  {
+   "to": "Venore",
+   "price": 30,
+   "premium": true,
+   "x": 32954,
+   "y": 32023,
+   "z": 6,
+   "if": [
+    "you are grand postman or higher in the post guild"
+   ]
+  },
+  {
+   "to": "Ankrahmun",
+   "price": 150,
+   "premium": true,
+   "x": 33091,
+   "y": 32883,
+   "z": 6,
+   "if": [
+    "you are grand postman or higher in the post guild"
+   ]
+  },
+  {
+   "to": "Port Hope",
+   "price": 140,
+   "premium": true,
+   "x": 32530,
+   "y": 32784,
+   "z": 6,
+   "if": [
+    "you are grand postman or higher in the post guild"
+   ]
+  }
+ ],
+ "quests": [
+  {
+   "name": "Postman Quest",
+   "about": "Missions for the post guild. Members pay less for letters and parcels, and grand postmen pay less for most ships and carpets.",
+   "text": "His passage to Venore is the third one that you have to check.",
+   "others": [
+    "Kevin",
+    "Captain Bluebear",
+    "Uzon",
+    "Brodrosch",
+    "A Strange Fellow",
+    "Wally",
+    "Dermot",
+    "Hugo",
+    "Talphion",
+    "Queen Eloise",
+    "Noodles",
+    "Benjamin",
+    "Lokur",
+    "Kroox",
+    "Dove",
+    "Liane",
+    "Chrystal",
+    "Olrik",
+    "Markwin"
+   ],
+   "page": "postman-quest"
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are male"
+      ],
+      "text": [
+       "Welcome on board, Sir [your name]."
+      ]
+     },
+     {
+      "if": [
+       "you are female"
+      ],
+      "text": [
+       "Welcome on board, Madam [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye. Recommend us, if you were satisfied with our service."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My name is Captain Seahorse from the Royal Tibia Line."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job",
+     "captain"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am the captain of this sailing-ship."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ship",
+     "line",
+     "company",
+     "route",
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The Royal Tibia Line connects all seaside towns of Tibia."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "good"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We can transport everything you want."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "passenger"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We would like to welcome you on board."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "trip",
+     "passage",
+     "town",
+     "destination",
+     "sail",
+     "go"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Where do you want to go? To Thais, Carlin, Ab'Dendriel, Venore, Port Hope, Ankrahmun or the isle Cormaya?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ice",
+     "senja",
+     "folda",
+     "vega"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I'm sorry, but we don't serve the routes to the Ice Islands."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "darashia",
+     "darama"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I'm not sailing there. This route is afflicted by a ghost ship! However I've heard that Captain Fearless from Venore sails there."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ghost"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Many people who sailed to Darashia never returned because they were attacked by a ghostship! I'll never sail there!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are grand postman or higher in the post guild"
+      ],
+      "text": [
+       "Do you seek a passage to Thais for 150 gold?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have a premium account",
+           "you have the money"
+          ],
+          "text": [
+           "Set the sails!"
+          ],
+          "does": [
+           {
+            "text": "You pay the money"
+           },
+           {
+            "text": "Takes you to another place",
+            "x": 32312,
+            "y": 32211,
+            "z": 6
+           }
+          ],
+          "ends": true
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": [
+       "Do you seek a passage to Thais for 160 gold?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are grand postman or higher in the post guild"
+      ],
+      "text": [
+       "Do you seek a passage to Carlin for 100 gold?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have a premium account",
+           "you have the money"
+          ],
+          "text": [
+           "Set the sails!"
+          ],
+          "does": [
+           {
+            "text": "You pay the money"
+           },
+           {
+            "text": "Takes you to another place",
+            "x": 32387,
+            "y": 31821,
+            "z": 6
+           }
+          ],
+          "ends": true
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": [
+       "Do you seek a passage to Carlin for 110 gold?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ab'dendriel"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are grand postman or higher in the post guild"
+      ],
+      "text": [
+       "Do you seek a passage to Ab'Dendriel for 60 gold?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have a premium account",
+           "you have the money"
+          ],
+          "text": [
+           "Set the sails!"
+          ],
+          "does": [
+           {
+            "text": "You pay the money"
+           },
+           {
+            "text": "Takes you to another place",
+            "x": 32733,
+            "y": 31668,
+            "z": 6
+           }
+          ],
+          "ends": true
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": [
+       "Do you seek a passage to Ab'Dendriel for 70 gold?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "cormaya"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are grand postman or higher in the post guild"
+      ],
+      "text": [
+       "Do you seek a passage to Cormaya for 10 gold?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have a premium account",
+           "you have the money"
+          ],
+          "text": [
+           "Set the sails!"
+          ],
+          "does": [
+           {
+            "text": "You pay the money"
+           },
+           {
+            "text": "Takes you to another place",
+            "x": 33288,
+            "y": 31956,
+            "z": 6
+           }
+          ],
+          "ends": true
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": [
+       "Do you seek a passage to Cormaya for 20 gold?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "edron"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This is Edron. Where do you want to go?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "venore"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are grand postman or higher in the post guild"
+      ],
+      "text": [
+       "Do you seek a passage to Venore for 30 gold?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have a premium account",
+           "you are at step 3 of “checking the passages”",
+           "you have the money"
+          ],
+          "text": [
+           "Set the sails!"
+          ],
+          "does": [
+           {
+            "text": "You pay the money"
+           },
+           {
+            "text": "Takes you to another place",
+            "x": 32954,
+            "y": 32023,
+            "z": 6
+           },
+           {
+            "text": "You are now at step 4 of “checking the passages”"
+           }
+          ],
+          "ends": true
+         },
+         {
+          "if": [
+           "you have a premium account",
+           "you have the money"
+          ],
+          "text": [
+           "Set the sails!"
+          ],
+          "does": [
+           {
+            "text": "You pay the money"
+           },
+           {
+            "text": "Takes you to another place",
+            "x": 32954,
+            "y": 32023,
+            "z": 6
+           }
+          ],
+          "ends": true
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": [
+       "Do you seek a passage to Venore for 40 gold?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ankrahmun"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are grand postman or higher in the post guild"
+      ],
+      "text": [
+       "Do you seek a passage to Ankrahmun for 150 gold?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have a premium account",
+           "you have the money"
+          ],
+          "text": [
+           "Set the sails!"
+          ],
+          "does": [
+           {
+            "text": "You pay the money"
+           },
+           {
+            "text": "Takes you to another place",
+            "x": 33091,
+            "y": 32883,
+            "z": 6
+           }
+          ],
+          "ends": true
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": [
+       "Do you seek a passage to Ankrahmun for 160 gold?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "port hope"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are grand postman or higher in the post guild"
+      ],
+      "text": [
+       "Do you seek a passage to Port Hope for 140 gold?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have a premium account",
+           "you have the money"
+          ],
+          "text": [
+           "Set the sails!"
+          ],
+          "does": [
+           {
+            "text": "You pay the money"
+           },
+           {
+            "text": "Takes you to another place",
+            "x": 32530,
+            "y": 32784,
+            "z": 6
+           }
+          ],
+          "ends": true
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": [
+       "Do you seek a passage to Port Hope for 150 gold?"
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "One moment please [your name]. You're next in line."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye. Recommend us, if you were satisfied with our service."
+      ]
+     }
+    ]
+   }
+  ],
+  "any": [
+   {
+    "say": [
+     "yes"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have recently attacked a player"
+      ],
+      "text": [
+       "First get rid of those blood stains! You are not going to ruin my vehicle!"
+      ]
+     },
+     {
+      "if": [
+       "you have the money"
+      ],
+      "text": [
+       "I'm sorry, but you need a premium account in order to travel onboard our ships."
+      ]
+     },
+     {
+      "text": [
+       "You don't have enough money."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "anything else"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We would like to serve you some time."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

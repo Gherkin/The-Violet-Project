@@ -1,0 +1,744 @@
+{
+ "name": "Chemar",
+ "look": {
+  "type": 130,
+  "head": 95,
+  "body": 3,
+  "legs": 14,
+  "feet": 76
+ },
+ "town": "Darashia",
+ "place": "57 tiles east and 15 tiles north of Darashia, 1 floor up",
+ "x": 33270,
+ "y": 32439,
+ "z": 6,
+ "job": "I am a licensed carpetpilot and responsible for the Darashian airmail. I can bring you to the Femor Hills, Edron, or you can buy letters and parcels.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [
+  {
+   "to": "Femor Hills",
+   "price": 60,
+   "premium": false,
+   "x": 32535,
+   "y": 31837,
+   "z": 4
+  },
+  {
+   "to": "Edron",
+   "price": 40,
+   "premium": false,
+   "x": 33193,
+   "y": 31784,
+   "z": 3
+  },
+  {
+   "to": "Femor Hills",
+   "price": 50,
+   "premium": false,
+   "x": 32535,
+   "y": 31837,
+   "z": 4,
+   "if": [
+    "you are grand postman or higher in the post guild"
+   ]
+  },
+  {
+   "to": "Edron",
+   "price": 30,
+   "premium": false,
+   "x": 33193,
+   "y": 31784,
+   "z": 3,
+   "if": [
+    "you are grand postman or higher in the post guild"
+   ]
+  }
+ ],
+ "quests": [
+  {
+   "name": "Postman Quest",
+   "about": "Missions for the post guild. Members pay less for letters and parcels, and grand postmen pay less for most ships and carpets.",
+   "text": "Asks for less money if your rank in the guild is high enough.",
+   "others": [
+    "Kevin",
+    "Captain Bluebear",
+    "Uzon",
+    "Captain Seahorse",
+    "Brodrosch",
+    "A Strange Fellow",
+    "Wally",
+    "Dermot",
+    "Hugo",
+    "Talphion",
+    "Queen Eloise",
+    "Noodles",
+    "Benjamin",
+    "Lokur",
+    "Kroox",
+    "Dove",
+    "Liane",
+    "Chrystal",
+    "Olrik",
+    "Markwin"
+   ],
+   "page": "postman-quest"
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ah, the wind brings in another visitor. Feel welcome [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Daraman's blessings!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My name is Chemar Ibn Kalith."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am a licensed carpetpilot and responsible for the Darashian airmail. I can bring you to the Femor Hills, Edron, or you can buy letters and parcels."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's [time], precisely."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "caliph",
+     "kazzan"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The caliph depends heavily on his carpetfleet for commerce and for war alike."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "daraman"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The prophet of our people; praised be his name."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This scourge of the west may have connections to the evil soils in Drefia."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "drefia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "In the west a big city existed. Its people were corrupted and drew the wrath of the djinn upon them and Drefia was destroyed."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have been almost everywhere in the world and think it's only a myth."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I think it's a rolemodel for what befalls people if they forget the teachings of Daraman."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "That city is getting noisier and more crowded each month."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "news",
+     "rumour",
+     "rumor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our carpetpilots bring in too many news to recall them all."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "flying carpet"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Do you want to buy a flying carpet for 5000 platinum coins?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have the money"
+          ],
+          "text": [
+           "Oh, I am sorry, but you have no pilot licence."
+          ]
+         },
+         {
+          "text": [
+           "You don't own enough worldly wealth to afford this item."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Maybe another day then, my friend."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "passage",
+     "fly",
+     "go",
+     "transport",
+     "ride",
+     "trip",
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can fly you to Femor Hills or Edron if you like. Where do you want to go?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "femur"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Are you sure that you are not talking about the FEMOR Hills?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "hill",
+     "femor"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are grand postman or higher in the post guild"
+      ],
+      "text": [
+       "Do you want to get a ride to the Femor Hills for 50 gold?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have recently attacked a player"
+          ],
+          "text": [
+           "First get rid of those blood stains! You are not going to ruin my vehicle!"
+          ]
+         },
+         {
+          "if": [
+           "you have the money"
+          ],
+          "text": [
+           "Hold on!"
+          ],
+          "does": [
+           {
+            "text": "You pay the money"
+           },
+           {
+            "text": "Takes you to another place",
+            "x": 32535,
+            "y": 31837,
+            "z": 4
+           }
+          ],
+          "ends": true
+         },
+         {
+          "text": [
+           "You don't have enough money."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "You shouldn't miss the experience."
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": [
+       "Do you want to get a ride to the Femor Hills for 60 gold?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "edron"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are grand postman or higher in the post guild"
+      ],
+      "text": [
+       "Do you want to get a ride to Edron for 30 gold?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have recently attacked a player"
+          ],
+          "text": [
+           "First get rid of those blood stains! You are not going to ruin my vehicle!"
+          ]
+         },
+         {
+          "if": [
+           "you have the money"
+          ],
+          "text": [
+           "Hold on!"
+          ],
+          "does": [
+           {
+            "text": "You pay the money"
+           },
+           {
+            "text": "Takes you to another place",
+            "x": 33193,
+            "y": 31784,
+            "z": 3
+           }
+          ],
+          "ends": true
+         },
+         {
+          "text": [
+           "You don't have enough money."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "You shouldn't miss the experience."
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": [
+       "Do you want to get a ride to Edron for 40 gold?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "mail"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our mail system is unique! And everyone can use it. Do you want to know more about it?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "The Tibia Mail System enables you to send and receive letters and parcels. You can buy them here if you want."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Is there anything else I can do for you?"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "depot"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The depots are very easy to use. Just step in front of them and you will find your items in them. They are free for all tibian citizens."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "offer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I'm selling letters and parcels."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "letter"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a member of the post guild"
+      ],
+      "text": [
+       "Do you want to buy a letter for 5 gold?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have the money"
+          ],
+          "text": [
+           "Here it is. Don't forget to write the name of the receiver in the first line and the address in the second one before you put the letter in a mailbox."
+          ],
+          "does": [
+           {
+            "text": "You pay the money"
+           },
+           {
+            "text": "You get a letter"
+           }
+          ]
+         },
+         {
+          "text": [
+           "Oh, you have not enough gold to buy a letter."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Ok."
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": [
+       "Do you want to buy a letter for 8 gold?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "parcel"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a member of the post guild"
+      ],
+      "text": [
+       "Do you want to buy a parcel for 10 gold?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have the money"
+          ],
+          "text": [
+           "Here you are. Don't forget to write the name and the address of the receiver on the label. The label has to be in the parcel before you put the parcel in a mailbox."
+          ],
+          "does": [
+           {
+            "text": "You pay the money"
+           },
+           {
+            "text": "You get a parcel"
+           },
+           {
+            "text": "You get a label"
+           }
+          ]
+         },
+         {
+          "text": [
+           "I am sorry, you have not enough gold to buy a parcel."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Ok."
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": [
+       "Do you want to buy a parcel for 15 gold?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "[number] letter"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a member of the post guild"
+      ],
+      "text": [
+       "Do you want to buy [number] letters for [price] gold?"
+      ],
+      "like": "letter"
+     },
+     {
+      "text": [
+       "Do you want to buy [number] letters for [price] gold?"
+      ],
+      "like": "letter"
+     }
+    ]
+   },
+   {
+    "say": [
+     "[number] parcel"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a member of the post guild"
+      ],
+      "text": [
+       "Do you want to buy [number] parcels for [price] gold?"
+      ],
+      "like": "parcel"
+     },
+     {
+      "text": [
+       "Do you want to buy [number] parcels for [price] gold?"
+      ],
+      "like": "parcel"
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "[your name]! Be calm as the eye of the storm, and your patience will be rewarded."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Daraman's blessings!"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

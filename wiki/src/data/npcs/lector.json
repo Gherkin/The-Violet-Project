@@ -1,0 +1,267 @@
+{
+ "name": "Lector",
+ "look": {
+  "type": 128,
+  "head": 79,
+  "body": 38,
+  "legs": 0,
+  "feet": 124
+ },
+ "town": "Carlin",
+ "place": "9 tiles west and 13 tiles south of Carlin, on the ground floor",
+ "x": 32351,
+ "y": 31795,
+ "z": 7,
+ "job": "I am the butcher. I am selling delicious meat.",
+ "services": [],
+ "sells": [
+  {
+   "id": 2666,
+   "name": "meat",
+   "price": 3
+  },
+  {
+   "id": 2671,
+   "name": "ham",
+   "price": 6
+  }
+ ],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Welcome to my humble shop, [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Please come and buy again."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job",
+     "butcher"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am the butcher. I am selling delicious meat."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My father named me Lector."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "father"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My father, Hannibal, was the royal cook. He died some years ago in an attack of the evil Ferumbras."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It is exactly [time]."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "graveyard",
+     "mausoleum"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I heared, the mausoleum is haunted!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dragon steak"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Dragon steak was the favourite meal of Tark Trueblade."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tark trueblade"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Tark Trueblade was the greatest dragonslayer of all. I heared, he died in a battle with an ancient dragon lord."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ghostlands"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A bloody place with a bloody history. I wonder if it realy drove people mad or if it just attracted those already disbalanced in their minds."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "buy",
+     "do you sell",
+     "do you have"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can offer you ham or meat. Dragon steaks are out. <giggle>"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "food"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Are you looking for food? I can offer you ham or meat."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Just a minute, [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Please come and buy again."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy meat for 3 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Here it is."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "I am sorry, but you do not have enough gold."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Maybe later."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,330 @@
+{
+ "name": "Sarina",
+ "look": {
+  "type": 136,
+  "head": 41,
+  "body": 72,
+  "legs": 95,
+  "feet": 96
+ },
+ "town": "Carlin",
+ "place": "26 tiles west and 26 tiles south of Carlin, on the ground floor",
+ "x": 32334,
+ "y": 31808,
+ "z": 7,
+ "job": "I am selling equipment of all kinds. Do you need anything?",
+ "services": [],
+ "sells": [
+  {
+   "id": 1949,
+   "name": "scroll",
+   "price": 5
+  },
+  {
+   "id": 1968,
+   "name": "document",
+   "price": 12
+  },
+  {
+   "id": 1969,
+   "name": "parchment",
+   "price": 8
+  },
+  {
+   "id": 1994,
+   "name": "bag",
+   "price": 5
+  },
+  {
+   "id": 2001,
+   "name": "backpack",
+   "price": 20
+  },
+  {
+   "id": 2013,
+   "name": "cup",
+   "price": 3
+  },
+  {
+   "id": 2035,
+   "name": "plate",
+   "price": 6
+  },
+  {
+   "id": 2036,
+   "name": "watch",
+   "price": 20
+  },
+  {
+   "id": 2109,
+   "name": "football",
+   "price": 111
+  },
+  {
+   "id": 2120,
+   "name": "rope",
+   "price": 50
+  },
+  {
+   "id": 2550,
+   "name": "scythe",
+   "price": 50
+  },
+  {
+   "id": 2553,
+   "name": "pick",
+   "price": 50
+  },
+  {
+   "id": 2554,
+   "name": "shovel",
+   "price": 50
+  },
+  {
+   "id": 2580,
+   "name": "fishing rod",
+   "price": 150
+  },
+  {
+   "id": 2050,
+   "name": "torch",
+   "price": 2
+  },
+  {
+   "id": 2047,
+   "name": "candlestick",
+   "price": 3
+  },
+  {
+   "id": 2041,
+   "name": "candelabrum",
+   "price": 8
+  },
+  {
+   "id": 2006,
+   "name": "vial of oil",
+   "price": 20
+  },
+  {
+   "id": 3976,
+   "name": "worm",
+   "price": 5,
+   "amount": 6
+  }
+ ],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Oh, please come in, [your name]. What can I do for you?"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am selling equipment of all kinds. Do you need anything?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am Sarina. I am selling everything the adventurer needs."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It is exactly [time]. Maybe you want to buy a watch?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "food"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sorry, I don't sell food."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ghostlands"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Since the druids sealed that placed with their magic, rarely anyone was there. Perhaps whatever haunted that place is long gone, who knows."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "equipment",
+     "offer",
+     "goods",
+     "do you sell",
+     "do you have"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell shovels, picks, scythes, fishing rods, sixpacks of worms, bags, ropes, backpacks, plates, cups, scrolls, documents, parchments, footballs, and watches. I also sell means of illumination."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "illumination"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell torches, candlesticks, candelabra, and oil."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "worm",
+     "worms"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell worms only in six-packs for 5 gold each, how many sixpacks of worms do you want to buy?"
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sorry [your name], I am talking to a customer. Please stand in line."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy a scroll for 5 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Here you are."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "Come back, when you have enough money."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Hmm, but next time."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

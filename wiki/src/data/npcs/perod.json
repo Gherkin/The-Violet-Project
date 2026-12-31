@@ -1,0 +1,675 @@
+{
+ "name": "Perod",
+ "look": {
+  "type": 128,
+  "head": 58,
+  "body": 68,
+  "legs": 12,
+  "feet": 114
+ },
+ "town": "Port Hope",
+ "place": "40 tiles east and 6 tiles north of Port Hope, 2 floors up",
+ "x": 32635,
+ "y": 32739,
+ "z": 5,
+ "job": "I sell general goods which are, if I am allowed to say that, crucial when you explore the jungle.",
+ "services": [],
+ "sells": [
+  {
+   "id": 2050,
+   "name": "torch",
+   "price": 2
+  },
+  {
+   "id": 3939,
+   "name": "bag",
+   "price": 5
+  },
+  {
+   "id": 3940,
+   "name": "backpack",
+   "price": 20
+  },
+  {
+   "id": 1990,
+   "name": "present",
+   "price": 10
+  },
+  {
+   "id": 1949,
+   "name": "scroll",
+   "price": 5
+  },
+  {
+   "id": 1968,
+   "name": "document",
+   "price": 12
+  },
+  {
+   "id": 1969,
+   "name": "parchment",
+   "price": 8
+  },
+  {
+   "id": 1971,
+   "name": "book",
+   "price": 15,
+   "say": "brown book"
+  },
+  {
+   "id": 1972,
+   "name": "book",
+   "price": 15,
+   "say": "black book"
+  },
+  {
+   "id": 1973,
+   "name": "book",
+   "price": 15,
+   "say": "small book"
+  },
+  {
+   "id": 2005,
+   "name": "bucket",
+   "price": 4
+  },
+  {
+   "id": 2007,
+   "name": "bottle",
+   "price": 3
+  },
+  {
+   "id": 2012,
+   "name": "mug",
+   "price": 4
+  },
+  {
+   "id": 2013,
+   "name": "cup",
+   "price": 2
+  },
+  {
+   "id": 2014,
+   "name": "jug",
+   "price": 10
+  },
+  {
+   "id": 2035,
+   "name": "plate",
+   "price": 6
+  },
+  {
+   "id": 2036,
+   "name": "watch",
+   "price": 20
+  },
+  {
+   "id": 2109,
+   "name": "football",
+   "price": 111
+  },
+  {
+   "id": 2120,
+   "name": "rope",
+   "price": 50
+  },
+  {
+   "id": 2420,
+   "name": "machete",
+   "price": 40
+  },
+  {
+   "id": 2550,
+   "name": "scythe",
+   "price": 50
+  },
+  {
+   "id": 2553,
+   "name": "pick",
+   "price": 50
+  },
+  {
+   "id": 2554,
+   "name": "shovel",
+   "price": 50
+  },
+  {
+   "id": 2580,
+   "name": "fishing rod",
+   "price": 150
+  },
+  {
+   "id": 3976,
+   "name": "worm",
+   "price": 5,
+   "amount": 6
+  },
+  {
+   "id": 2456,
+   "name": "bow",
+   "price": 400
+  },
+  {
+   "id": 2455,
+   "name": "crossbow",
+   "price": 500
+  },
+  {
+   "id": 2544,
+   "name": "arrow",
+   "price": 2
+  },
+  {
+   "id": 2543,
+   "name": "bolt",
+   "price": 3
+  }
+ ],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Greetings, dear [your name]. What do you need?"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell general goods which are, if I am allowed to say that, crucial when you explore the jungle."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am Perod, how could you forget that, [your name]? We fought back-to-back in those troll caves on Rookgard a long time ago."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I won't tell you, but you can buy one of my quality watches to find out."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The king is far away and yet we are still his subjects. Strange, isn't it?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "venore"
+    ],
+    "answers": [
+     {
+      "text": [
+       "After I had left Thais I found a new home in Venore and I never regreted it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Thais lacked any prospect for a change. I quickly figured out that Venore is the place to be."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Carlin is a dull city with strange habits."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "edron"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I lived in Edron as a treasure hunter for a while, but then the place became too crowded."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "jungle"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The jungle is full of adventures and secrets that wait to be explored. Some years ago I would have surely enjoyed that. ...",
+       "But now that I setteled down here, I don't feel excited anymore by the thought of exploring an inhospitable forest full of animals that want to kill me."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have travelled a lot and still I have not seen everything. So I abandoned my life as an explorer and became an employee of a trading company domiciled in Venore."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kazordoon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The hidden city of the dwarves can be quite confusing for a newcomer. I got lost there a dozen times before I became familiar with that city."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dwarves",
+     "dwarfs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Some dwarves live in the city, you'll find them in the tavern."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ab'dendriel",
+     "elves",
+     "elfs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The elves of Ab'Dendriel built a city seemingly out of trees. I wonder how they can stand the winter in those odd houses."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "darama"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A new continent means new chances. But my days as an adventurer are over. My new chances lie in trade and commerce."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "darashia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My trips there were very short, I don't like the desert and I did not like that town."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ankrahmun"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's one of the few cities I have never visited and no one will ever get me even close to that city of undeads and mummies."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "During my days as an adventurer, I was thrilled by the thought to fight him. Looking back I must say it is better that I have never met him."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Oh boy, how long have we searched for that weapon. I still wonder sometimes where it might be hidden, but I have no clue."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "apes"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Their occasional raids give me a chance to train my fighting skills."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "lizard"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I bet those lizards hide some ancient treasures in their settlements."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dworcs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's the jungle variant of the orcs. I guess no matter where you go, there is always some orc waiting behind some bush, ready to thrust his blade in your body."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "offer",
+     "goods",
+     "do you sell",
+     "do you have",
+     "equipment"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I offer fishing rods, sixpacks of worms, shovels, picks, scythes, bags, ropes, backpacks, plates, jugs, mugs, cups, bottles, buckets, scrolls, documents, parchments, footballs, watches, books, torches, machetes, presents and ammunition."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "magic",
+     "fluid"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ask somwhere else in the market."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "book"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I offer different kind of books: brown, black and small books. Which book do you want?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "worm",
+     "worms"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell worms only in sixpacks for 5 gold each, how many sixpacks of worms would you like to buy?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ammo",
+     "ammunition"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Do you need arrows for a bow, or bolts for a crossbow?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sell bow"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't buy used bows."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sell crossbow"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't buy used crossbows."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Please wait a moment, [your name]. I am already talking to someone."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy a torch for 2 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Here you are."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "Come back, when you have enough money."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Hmm, but next time."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "buy",
+    "question": "Do you want to buy a bow for 400 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Here you are."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "Come back when you have enough money."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Hmm, but next time."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

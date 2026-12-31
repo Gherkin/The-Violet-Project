@@ -1,0 +1,641 @@
+{
+ "name": "Donald McRonald",
+ "look": {
+  "type": 128,
+  "head": 41,
+  "body": 94,
+  "legs": 79,
+  "feet": 76
+ },
+ "town": "Thais",
+ "place": "22 tiles east and 12 tiles north of Thais, on the ground floor",
+ "x": 32391,
+ "y": 32229,
+ "z": 7,
+ "job": "I run a farm, what else?!",
+ "services": [],
+ "sells": [
+  {
+   "id": 2694,
+   "name": "bunch of wheat",
+   "price": 1
+  },
+  {
+   "id": 2696,
+   "name": "cheese",
+   "price": 5
+  },
+  {
+   "id": 2684,
+   "name": "carrot",
+   "price": 3
+  },
+  {
+   "id": 2686,
+   "name": "corncob",
+   "price": 3
+  }
+ ],
+ "buys": [
+  {
+   "id": 2807,
+   "name": "dead spider",
+   "price": 2
+  }
+ ],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a druid"
+      ],
+      "text": [
+       "Hello, Druid [your name]!"
+      ]
+     },
+     {
+      "text": [
+       "Hmmm, well, hello [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a druid"
+      ],
+      "text": [
+       "May Crunor bless you, Druid [your name]!"
+      ],
+      "ends": true
+     },
+     {
+      "text": [
+       "Yes, bye!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "farewell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a druid"
+      ],
+      "text": [
+       "May Crunor bless you, Druid [your name]!"
+      ],
+      "ends": true
+     },
+     {
+      "text": [
+       "Yes, farewell!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a druid"
+      ],
+      "text": [
+       "My wife and I run this farm as good as we can."
+      ]
+     },
+     {
+      "text": [
+       "I run a farm, what else?!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "wife"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a druid"
+      ],
+      "text": [
+       "Sherry is my beloved wife."
+      ]
+     },
+     {
+      "text": [
+       "Sherry is my wife."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "donald"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a druid"
+      ],
+      "text": [
+       "I was named Donald, like my grandfather."
+      ]
+     },
+     {
+      "text": [
+       "I am Donald."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "farm"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a druid"
+      ],
+      "text": [
+       "It's a hard but rewarding task to run this farm."
+      ]
+     },
+     {
+      "text": [
+       "It is my farm, yes."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a druid"
+      ],
+      "text": [
+       "My name is Donald McRonald, noble druid."
+      ]
+     },
+     {
+      "text": [
+       "Donald McRonald."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a druid"
+      ],
+      "text": [
+       "Unfortunately I can't help you with that, noble druid."
+      ]
+     },
+     {
+      "text": [
+       "Who cares?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "weather"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Weather is good enough to work on the fields."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "crops"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It is hard to grow but worth the effort."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "field"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My fields are enchanted by the druids and the wheat grows very quickly."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "city"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The city is to the north."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "mill"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I somtimes have to bring the wheat there."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "spooked"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I dont know."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king"
+    ],
+    "answers": [
+     {
+      "text": [
+       "King Tibianus is our king."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "frodo"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Frodo? He is a friend of mine."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "oswald"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He ignores us and we ignore him."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bloodblade"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A general in the army."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "muriel"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a sorcerer"
+      ],
+      "text": [
+       "I dont trust sorcerers like you."
+      ]
+     },
+     {
+      "text": [
+       "I dont trust sorcerers."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "elane"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Too noble to care about us."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gregor"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a knight"
+      ],
+      "text": [
+       "Knights like you always feel superior to us farmers."
+      ]
+     },
+     {
+      "text": [
+       "Knights always feel superior to us farmers."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "marvik"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a druid"
+      ],
+      "text": [
+       "Druids like you are a great help for us, they know much about nature."
+      ]
+     },
+     {
+      "text": [
+       "Druids are a great help for us, they know much about nature."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gorn"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hardly know him."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sam"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A blacksmith, eh?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "quentin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A generous person."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "lynda"
+    ],
+    "answers": [
+     {
+      "text": [
+       "She has a good soul."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "buy",
+     "do you sell",
+     "do you have"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can offer you wheat, cheese, carrots, and corncobs."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "food"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Are you looking for food? I have wheat, cheese, carrots, and corn to sell. If you want to sell bread, talk to my wife, Sherry."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bread"
+    ],
+    "answers": [
+     {
+      "text": [
+       "If you want to sell bread, talk to my wife, Sherry."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hmm, I'm busy [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "?"
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy wheat for 1 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Here it is."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "I am sorry, but you do not have enough gold."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Maybe later."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "sell",
+    "question": "I will give you 2 gold for every spider you bring me. But not a rotten spider that was already dead for some time. Do you have any with you?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have a dead spider"
+        ],
+        "text": [
+         "Here you are."
+        ],
+        "does": [
+         {
+          "text": "Takes a dead spider"
+         },
+         {
+          "text": "You get 2 gold"
+         }
+        ]
+       },
+       {
+        "text": [
+         "You have no spider that died recently."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Hmpf."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

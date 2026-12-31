@@ -1,0 +1,368 @@
+{
+ "name": "Ashtamor",
+ "look": {
+  "type": 130,
+  "head": 19,
+  "body": 114,
+  "legs": 76,
+  "feet": 114
+ },
+ "town": "Venore",
+ "place": "1 tile east and 12 tiles south of Venore, 1 floor up",
+ "x": 32958,
+ "y": 32088,
+ "z": 6,
+ "job": "I consider myself as a guide, a guardian over the souls who transcend the border to another world.",
+ "services": [],
+ "sells": [
+  {
+   "id": 2008,
+   "name": "vase",
+   "price": 3
+  },
+  {
+   "id": 2023,
+   "name": "amphora",
+   "price": 4
+  }
+ ],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "greetings"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Welcome, [your name], wanderer between the worlds."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye"
+    ],
+    "answers": [
+     {
+      "text": [
+       "See you again ... sooner or later, more or less alive."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I consider myself as a guide, a guardian over the souls who transcend the border to another world."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "crematory"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Such an ugly word for this wonderful place. It is a door, a portal to a better world than this one is."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "What is a name worth in your eyes? And more important: Does the choice of your name decide your further fate? Perhaps we will never know."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's [time] now, but the true question is: How much time is left?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fire"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The purging force of the fire ... after having been purified, the freed souls will depart with the smoke."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "soul"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The essence of life. Source of your very self. While the body is in space and time, the soul exists in time only."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "body"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Is the mind an emination of body, or the body an invention by the mind?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "death"
+    ],
+    "answers": [
+     {
+      "text": [
+       "What else does it mean than the loss of your weak physical shell? And isn't the true power in the universe rather mental than physical?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "venore"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You come to this world naked, and leave it this way, so there's no need to hold back your money, especially not in a place like Venore."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Kings, queens ... I've seen them come and go. Everything fades, even the glory and wealth of the richest."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "monster"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Oh yes, monsters can grant you a passage to the afterlife also, but it's not a comfortable trip. <chuckles>"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thanks",
+     "thank you"
+    ],
+    "answers": [
+     {
+      "text": [
+       "'Thank you' ... Words I rarely here these days. Tell me when I might be of service again, [your name]."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "help"
+    ],
+    "answers": [
+     {
+      "text": [
+       "What help might I offer you except guidance? Would you like me to help you transcend the border to the afterlife?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Are you sure? You might not be able to come back, consider that."
+          ],
+          "replies": [
+           {
+            "say": [
+             "yes"
+            ],
+            "answers": [
+             {
+              "text": [
+               "Hmm... seems you are not ready yet to let go."
+              ]
+             }
+            ]
+           },
+           {
+            "say": [
+             "no"
+            ],
+            "answers": [
+             {
+              "text": [
+               "Come to me when you have changed your mind, wanderer."
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Come to me when you have changed your mind, wanderer."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "buy",
+     "do you sell",
+     "do you have",
+     "offer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am offering vases and amphoras, the perfect vessel for dusty remains of whatever sort."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "greetings"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The time comes for everyone, [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "See you again ... sooner or later, more or less alive."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy a vase for 3 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "May it be of good use to you."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "Sorry, that's not even enough for a shard of my quality wares."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Do you really want to leave the choice of your future vessel to chance?"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

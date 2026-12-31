@@ -1,0 +1,722 @@
+{
+ "name": "Humgolf",
+ "look": {
+  "type": 69,
+  "head": 0,
+  "body": 0,
+  "legs": 0,
+  "feet": 0
+ },
+ "town": "Kazordoon",
+ "place": "51 tiles west and 45 tiles north of Kazordoon, 2 floors underground",
+ "x": 32598,
+ "y": 31880,
+ "z": 9,
+ "job": "I am chief rotwormtamer of Kazordoon. I sell rotworms and buy meat and tasty, fresh rats for my worms.",
+ "services": [],
+ "sells": [],
+ "buys": [
+  {
+   "id": 2666,
+   "name": "meat",
+   "price": 2
+  },
+  {
+   "id": 2671,
+   "name": "ham",
+   "price": 4
+  },
+  {
+   "id": 2813,
+   "name": "dead rat",
+   "price": 2
+  }
+ ],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "[your name], good day .. or night, whatever."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Bye"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am chief rotwormtamer of Kazordoon. I sell rotworms and buy meat and tasty, fresh rats for my worms."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am Humgolf Molesight, Son of Earth, from the Molten Rock."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "More nice beneath this noisy green surface."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kazordoon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I like the mines best."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "big old"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The mountain seems tasty as far as my worms are concerned."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "worms"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They are so cute and so intelligent."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "humans"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They are not cute and not intelligent."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "orcs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They are even more stupid and ugly than minotaurs."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "minotaurs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They are stupid and ugly."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "elves"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They are not worth to be mentioned."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "geomancer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They have an understanding of worms."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "god"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The worm does not care about gods, why should I?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "earth"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Home of the worms, home of my people, too."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fire"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Where earth is giving, fire is taking. That's the way of the elements."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "buy rotworm"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Do you want to buy a rotworm?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Hey, you don't own a drilling licence. No deal!"
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "You will regret that."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "drilling licence",
+     "007"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am not allowed to sell worms to people without a formular 007 licence to drill or a 0815 artist licence."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "0815",
+     "artist licence"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's a special licence for artists. It was only used once as I sold a white worm to Frietsiek and Yor."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "life"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Can't say I like it much."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "plant"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Only a rotting plant is a good plant."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "citizen"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Many noisy pepole down here are scaring my worms."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kroox"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Poor guy, has lost his drilling licence for drinking."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "jimbin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "His tavern is too crowded and too bright for a dwarf with taste like me."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "maryza"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Don't like the way she looks at my worms."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bezil",
+     "nezil"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Always chatting. How can someone talk that much?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "uzgod"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We are trading now and then. Fine dwarf he is."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "etzel"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Does a worm need spells to work his kind of magic? I do neither."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "motos",
+     "general"
+    ],
+    "answers": [
+     {
+      "text": [
+       "That guy is a monster! I despise rotwormkillers."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "durin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "If he'd live today he'd be a rotwormtamer like me."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "duria"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Thinks she's to good to talk to rotwormtamers."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "emperor",
+     "kruzak"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The emperor should spend more money on rotworm husbandry."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "pyromancer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hotheads."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "technomancer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "GO AWAY! I heard they think of replacing worms with machines. That is an OUTRAGE!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "army"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They should remember old dwarfish rotworm tactics. Think like a worm and the battle is almost won."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "colossus"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Never was up there to look at it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A true enemy of the worms."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Silly fairy tale."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "news"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Who needs news if the old things are still good enough?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "monster"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Unwormish creatures they are."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "stone golem"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Too hard to be gnawed away by even the finest worm."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "help"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am here to help the worms, not the fools."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "quest",
+     "task",
+     "what do"
+    ],
+    "answers": [
+     {
+      "text": [
+       "What by the worm are you talking about?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gold",
+     "money"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Gold is one of the things my worms can unearth."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "equipment"
+    ],
+    "answers": [
+     {
+      "text": [
+       "If you own a good worm you need nothing else."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Time does not matter to a dwarf who understands the ways of the worm."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sell fish"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Go away with that waterthing!"
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Wait [your name]. We talk later if you insist."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Bye."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "sell",
+    "question": "So, you want to sell meat? Hmm, I give you 2 gold, ok?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have it"
+        ],
+        "text": [
+         "Here you are."
+        ],
+        "does": [
+         {
+          "text": "Takes it"
+         },
+         {
+          "text": "You get the money"
+         }
+        ]
+       },
+       {
+        "text": [
+         "You don't have one."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "no"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Then not."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,660 @@
+{
+ "name": "Billy",
+ "look": {
+  "type": 128,
+  "head": 58,
+  "body": 63,
+  "legs": 58,
+  "feet": 115
+ },
+ "town": "Rookgaard",
+ "place": "60 tiles west and 14 tiles north of Rookgaard, on the ground floor",
+ "x": 32037,
+ "y": 32205,
+ "z": 7,
+ "job": "I am farmer and a cook.",
+ "services": [],
+ "sells": [
+  {
+   "id": 2689,
+   "name": "bread",
+   "price": 3
+  },
+  {
+   "id": 2696,
+   "name": "cheese",
+   "price": 5
+  },
+  {
+   "id": 2666,
+   "name": "meat",
+   "price": 5
+  },
+  {
+   "id": 2671,
+   "name": "ham",
+   "price": 8
+  }
+ ],
+ "buys": [
+  {
+   "id": 2689,
+   "name": "bread",
+   "price": 1
+  },
+  {
+   "id": 2696,
+   "name": "cheese",
+   "price": 2
+  },
+  {
+   "id": 2666,
+   "name": "meat",
+   "price": 2
+  },
+  {
+   "id": 2671,
+   "name": "ham",
+   "price": 4
+  },
+  {
+   "id": 2668,
+   "name": "salmon",
+   "price": 2
+  },
+  {
+   "id": 2679,
+   "name": "cherry",
+   "price": 1
+  },
+  {
+   "id": 2813,
+   "name": "dead rat",
+   "price": 2
+  }
+ ],
+ "spells": [],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Goblin Temple Quest",
+   "about": "Billy needs a pan.",
+   "text": "Gives you an antidote rune for a pan.",
+   "others": [],
+   "page": "goblin-temple-quest"
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have a premium account"
+      ],
+      "text": [
+       "Howdy [your name]."
+      ]
+     },
+     {
+      "text": [
+       "You did not pay your tax. Get lost!"
+      ],
+      "ends": true
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Bye."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Farewell."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "how are you"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I think, I'm fine."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am farmer and a cook."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "cook"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am the best cook around. You can sell me most types of food."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "willie"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Don't listen to that old wannabe, I'm the best cook around."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "recipe"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I would love to try a pancake. But I lack a decent pan. If you get me one, I will reward you."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Billy."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I came here to have some peace and leisure so leave me alone with 'time'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "help"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Can't help you, sorry. I'm a cook, not a priest."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "monster"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Don't be afraid, in the town you should be save."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dungeon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You'll find a lot of dungeons if you look around."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sewer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The local sewers are invested by rats, fresh rats give a good stew, you can sell them to me."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "god"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am the god of cooking, indeed!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The king and his tax collectors are far away. You'll meet them soon enough."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "obi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I like him, we usualy have a drink or two once a week and share storys about Willie."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "seymour"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't like his headmaster behaviour. Then again, he IS a headmaster after all."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dallheim"
+    ],
+    "answers": [
+     {
+      "text": [
+       "One of the kings best men, here to protect us."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "cipfried"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He never leaves this temple and only has time to care about those new arivals."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "amber"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Shes pretty indeed! I wonder if she likes bearded men."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "weapon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ask one of the shopkeepers. They make a fortune here with all those wannabe heroes."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "magic",
+     "spell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can spell but know no spell."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There is so much to be explored! Better hurry to get to the continent!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "offer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can offer you bread, cheese, ham, or meat."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "food"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Are you looking for food? I have bread, cheese, ham, and meat."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sell fish",
+     "sell [number] fish"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Go away with this stinking &*#@@!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell various kinds of food."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "buy"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I buy food of most kind. Since I am a great cook I need much of it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "pan"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Have you found a pan for me?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have a pan"
+          ],
+          "text": [
+           "A pan! At last! Take this in case you eat something my cousin has cooked."
+          ],
+          "does": [
+           {
+            "text": "Takes a pan"
+           },
+           {
+            "text": "You get a spell rune"
+           }
+          ]
+         },
+         {
+          "text": [
+           "Hey! You don't have it!"
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "$&*@!"
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "$&*@!"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have a premium account"
+      ],
+      "text": [
+       "Can't you see i am talking? Wait!"
+      ]
+     },
+     {
+      "text": [
+       "You did not pay your tax. Get lost!"
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "YOU RUDE $ï¿½&$"
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy a bread for 3 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Here it is."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "I am sorry, but you do not have enough gold."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Maybe later."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "sell",
+    "question": "So, you want to sell a bread? Hmm, I give you 1 gold, ok?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have it"
+        ],
+        "text": [
+         "Here you are."
+        ],
+        "does": [
+         {
+          "text": "Takes it"
+         },
+         {
+          "text": "You get the money"
+         }
+        ]
+       },
+       {
+        "if": [
+         "it is more than one"
+        ],
+        "text": [
+         "Sorry, you do not have so many."
+        ]
+       },
+       {
+        "text": [
+         "You don't have one."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "no"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Then not."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

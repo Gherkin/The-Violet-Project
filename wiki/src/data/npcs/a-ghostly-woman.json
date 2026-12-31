@@ -1,0 +1,23 @@
+{
+ "name": "A Ghostly Woman",
+ "look": {
+  "type": 136,
+  "head": 0,
+  "body": 0,
+  "legs": 0,
+  "feet": 0
+ },
+ "town": "Carlin",
+ "place": "169 tiles west and 29 tiles south of Carlin, 2 floors up",
+ "x": 32191,
+ "y": 31811,
+ "z": 5,
+ "job": "",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {}
+}

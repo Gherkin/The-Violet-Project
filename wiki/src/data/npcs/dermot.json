@@ -1,0 +1,382 @@
+{
+ "name": "Dermot",
+ "look": {
+  "type": 129,
+  "head": 76,
+  "body": 49,
+  "legs": 19,
+  "feet": 95
+ },
+ "town": "Thais",
+ "place": "204 tiles west and 196 tiles south of Thais, on the ground floor",
+ "x": 32165,
+ "y": 32437,
+ "z": 7,
+ "job": "I am the magistrate of this isle.",
+ "services": [],
+ "sells": [
+  {
+   "id": 2087,
+   "name": "wooden key (number 3940)",
+   "price": 2000
+  }
+ ],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Postman Quest",
+   "about": "Missions for the post guild. Members pay less for letters and parcels, and grand postmen pay less for most ships and carpets.",
+   "text": "You bring him the present.",
+   "others": [
+    "Kevin",
+    "Captain Bluebear",
+    "Uzon",
+    "Captain Seahorse",
+    "Brodrosch",
+    "A Strange Fellow",
+    "Wally",
+    "Hugo",
+    "Talphion",
+    "Queen Eloise",
+    "Noodles",
+    "Benjamin",
+    "Lokur",
+    "Kroox",
+    "Dove",
+    "Liane",
+    "Chrystal",
+    "Olrik",
+    "Markwin"
+   ],
+   "page": "postman-quest"
+  },
+  {
+   "name": "Deeper Fibula Quest",
+   "about": "There are two ways to get the key to the dungeon under Fibula.",
+   "text": "Sells the key for 2,000 gold.",
+   "others": [
+    "Simon the Beggar"
+   ],
+   "page": "deeper-fibula-quest"
+  },
+  {
+   "name": "Ape City Quest",
+   "about": "You need key 3940 on the way.",
+   "text": "Has key 3940.",
+   "page": "ape-city-quest",
+   "others": [
+    "Simon the Beggar"
+   ]
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hello, traveller [your name]. How can I help you?"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "See you again."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job",
+     "dermot"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am the magistrate of this isle."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "equipment"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am not selling equipment. You'll have to visit Timur."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "timur"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He is the salesman in this village."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am Dermot, the magistrate of this isle."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Time is not important on Fibula."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "magistrate"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Thats me."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fibula"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You are at Fibula. This isle is not very dangerous. Just the wolves bother outside the village."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "wolf"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There are a lot of wolves outside the townwall. They disturb our farmers."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "farmer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The inhabitants of Fibula live on fishing, farming, and hunting."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "present"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are at step 1 of “the present for Dermot”"
+      ],
+      "text": [
+       "You have a present for me?? Really?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have a present"
+          ],
+          "text": [
+           "Thank you very much!"
+          ],
+          "does": [
+           {
+            "text": "Takes a present"
+           },
+           {
+            "text": "You are now at step 2 of “the present for Dermot”"
+           }
+          ]
+         },
+         {
+          "text": [
+           "What? There is no present, at least none for me! Stop this foolish jokes!"
+          ],
+          "ends": true
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Hmm, maybe next time."
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": [
+       "I don't understand what you are talking about."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dungeon",
+     "sewer",
+     "monster"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Oh, my god. In the dungeon of Fibula are a lot of monsters. That's why we have sealed it with a solid door."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "entrance"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The entrance is near here."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sorry, I cannot talk to two persons at the same time. You'll have to wait, [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "See you again."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy the dungeon key for 2000 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Now you own the key to the dungeon."
+        ],
+        "does": [
+         {
+          "text": "You pay 2,000 gold"
+         },
+         {
+          "text": "You get a wooden key (number 3940)"
+         }
+        ]
+       },
+       {
+        "text": [
+         "You've not enough money to buy the key."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Hmm, maybe next time."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,637 @@
+{
+ "name": "Willie",
+ "look": {
+  "type": 128,
+  "head": 58,
+  "body": 63,
+  "legs": 58,
+  "feet": 115
+ },
+ "town": "Rookgaard",
+ "place": "50 tiles west and 15 tiles north of Rookgaard, on the ground floor",
+ "x": 32047,
+ "y": 32204,
+ "z": 7,
+ "job": "I am a farmer and a cook.",
+ "services": [],
+ "sells": [
+  {
+   "id": 2689,
+   "name": "bread",
+   "price": 3
+  },
+  {
+   "id": 2696,
+   "name": "cheese",
+   "price": 5
+  },
+  {
+   "id": 2666,
+   "name": "meat",
+   "price": 5
+  },
+  {
+   "id": 2671,
+   "name": "ham",
+   "price": 8
+  }
+ ],
+ "buys": [
+  {
+   "id": 2689,
+   "name": "bread",
+   "price": 1
+  },
+  {
+   "id": 2696,
+   "name": "cheese",
+   "price": 2
+  },
+  {
+   "id": 2666,
+   "name": "meat",
+   "price": 2
+  },
+  {
+   "id": 2671,
+   "name": "ham",
+   "price": 4
+  },
+  {
+   "id": 2668,
+   "name": "salmon",
+   "price": 2
+  },
+  {
+   "id": 2679,
+   "name": "cherry",
+   "price": 1
+  }
+ ],
+ "spells": [],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Studded Shield Quest",
+   "about": "Willie wants to bake a banana pie.",
+   "text": "Gives you a studded shield for a banana.",
+   "others": [],
+   "page": "studded-shield-quest"
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hiho [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Yeah, bye."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Yeah, farewell."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "how are you"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Fine enough."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am a farmer and a cook."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "cook"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I try out old and new recipes. You can sell me all food you have."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "recipe"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I would love to try a banana-pie. But I lack the bananas. If you get me one, I will reward you."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Willie."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Am I a clock or what?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "help"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Help yourself, I have not stolen my time."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "monster"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Are you afraid of monsters ... you baby?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dungeon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have no time for your dungeon nonsense."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sewer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "What about them? Do you live there?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "god"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am a farmer, not a preacher."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I'm glad that we don't see many officials here."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "obi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This little $&#@& has only #@$*# in his mind. One day I will put a #@$@ in his *@&&#@!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "seymour"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This joke of a man thinks he is sooo important."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dallheim"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Uhm, fine guy I think."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "cipfried"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our little monkey."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "amber"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Quite a babe."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "weapon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I'm not in the weapon business, but if you don't stop to harass me, I will put my hayfork in your &$&#$ and *$!&&*# it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "magic"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am magician in the kitchen."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "spell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I know how to spell and i know how to spit, you little @!#&&. Wanna see?."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "If I were you, I would stay here."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "offer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can offer you bread, cheese, ham, or meat."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "food"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Are you looking for food? I have bread, cheese, ham, and meat."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sell fish",
+     "sell [number] fish"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Go away with this stinking &*#@@!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell food of many kinds."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "buy"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I buy food of any kind. Since I am a great cook I need much of it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "banana"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Have you found a banana for me?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have a banana"
+          ],
+          "text": [
+           "A banana! Great. Take this shield, so the &#@&* monsters don't beat the &@*&@ out of you."
+          ],
+          "does": [
+           {
+            "text": "Takes a banana"
+           },
+           {
+            "text": "You get a studded shield"
+           }
+          ]
+         },
+         {
+          "if": [
+           "it is more than one"
+          ],
+          "text": [
+           "Sorry, you do not have so many."
+          ]
+         },
+         {
+          "text": [
+           "Hm, you don't have it."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Too bad."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Too bad."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Nah, I am talking. Wait here."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "YOU RUDE $!@##&"
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy a bread for 3 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Here it is."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "I am sorry, but you do not have enough gold."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Maybe later."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "sell",
+    "question": "So, you want to sell a bread? Hmm, I give you 1 gold, ok?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have it"
+        ],
+        "text": [
+         "Here you are."
+        ],
+        "does": [
+         {
+          "text": "Takes it"
+         },
+         {
+          "text": "You get the money"
+         }
+        ]
+       },
+       {
+        "text": [
+         "You don't have one."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "no"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Then not."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

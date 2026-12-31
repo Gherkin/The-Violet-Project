@@ -1,0 +1,1369 @@
+{
+ "name": "Marvik",
+ "look": {
+  "type": 130,
+  "head": 0,
+  "body": 101,
+  "legs": 121,
+  "feet": 95
+ },
+ "town": "Thais",
+ "place": "75 tiles east and 28 tiles north of Thais, 1 floor underground",
+ "x": 32444,
+ "y": 32213,
+ "z": 8,
+ "job": "I am the chief druid. I am responsible for all members.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [
+  {
+   "name": "Find Person",
+   "price": 80,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Light",
+   "price": 100,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Food",
+   "price": 300,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Light Healing",
+   "price": 170,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Light Magic Missile",
+   "price": 500,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Antidote",
+   "price": 150,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Intense Healing",
+   "price": 350,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Poison Field",
+   "price": 300,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Great Light",
+   "price": 500,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Fire Field",
+   "price": 500,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Heavy Magic Missile",
+   "price": 1500,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Magic Shield",
+   "price": 450,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Intense Healing Rune",
+   "price": 600,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Antidote Rune",
+   "price": 600,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Fireball",
+   "price": 800,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Energy Field",
+   "price": 700,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Destroy Field",
+   "price": 700,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Ultimate Healing",
+   "price": 1000,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Great Fireball",
+   "price": 1200,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Firebomb",
+   "price": 1500,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Creature Illusion",
+   "price": 1000,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Convince Creature",
+   "price": 800,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Ultimate Healing Rune",
+   "price": 1500,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Chameleon",
+   "price": 1300,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Poison Wall",
+   "price": 1600,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Explosion",
+   "price": 1800,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Fire Wall",
+   "price": 2000,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Invisibility",
+   "price": 2000,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Summon Creature",
+   "price": 2000,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Energy Wall",
+   "price": 2500,
+   "vocations": [
+    "Druid"
+   ]
+  }
+ ],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Free wand or rod",
+   "about": "Each sorcerer gets one wand of vortex for free, and each druid one snakebite rod.",
+   "text": "Gives you the free one. You get it only once, from one NPC.",
+   "others": []
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a druid"
+      ],
+      "text": [
+       "Nice to see you again, [your name]!"
+      ]
+     },
+     {
+      "text": [
+       "Welcome to my cave, [your name]. How may I help you?"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Farewell."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am the chief druid. I am responsible for all members."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am Marvik. Probably you heard from me."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Eh, I haven't seen daylight for a long time. So, don't ask me, what time it is."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king",
+     "tibianus"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Kings come and go."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "quentin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He is a great healer."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "lynda"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Though she focuses not only on Crunor, she is an enlightened person."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "harkath"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I understand, he's a warrior of some kind."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "army",
+     "general"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't care about armies."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A misguided follower of evil."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sam"
+    ],
+    "answers": [
+     {
+      "text": [
+       "An armourer."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gorn"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A shopkeeper."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "frodo"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A little more seriousity would suite him well."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "elane"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Paladins are quite proud of their magic but lack the understandig of the powers they wield."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "muriel"
+    ],
+    "answers": [
+     {
+      "text": [
+       "So much power and so little philosophy ... a dangerous combination indeed."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gregor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Warriors are the main recipients of our healing powers."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "marvik"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Marvik is my name, so what?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bozo"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't like his kind of humour."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "baxter"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't know him."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "oswald"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He saws the seeds of evil through spreading rumours."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sherry",
+     "donald",
+     "mcronald"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The McRonalds are true believers."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "crunor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Crunor, the eternal tree, is more than nature. Even more as the sum of each part of nature."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "lugri"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A misguided soul who lost the path in the darkness."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Even in my visions, I couldn't get any enlightenment about the whereabouts of this weapon of legend."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "news"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Why are you so concerned with news, if you haven't even understood the old things you know?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "crunor caress"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It was a small order of druids in the past. Their followers wanted the druids to become more involved with daily affairs of men."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "member"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our members use their magic power to protect their life and the life of other creatures."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "magic",
+     "power"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Everyone who joins the Druids has the opportunity to learn many magic spells."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "druid"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am a druid. Druids concentrate their magic on defence, healing, and nature."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sorcerer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sorcerers are very aggressive. They use their power for fighting and killing."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "vocation"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Your vocation is your profession. There are four vocations in Tibia: Druids, paladins, knights, and sorcerers."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "spellbook"
+    ],
+    "answers": [
+     {
+      "text": [
+       "In a spellbook, your spells are listed. There you will find the pronunciation of each spell. If you want to buy one, visit Muriel, the sorcerer."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a druid"
+      ],
+      "text": [
+       "I can teach you rune spells and instant spells. What kind of spell do you wish to learn? You can also tell me for which level you would like to learn a spell, if you prefer that."
+      ],
+      "replies": [
+       {
+        "say": [
+         "rune spell"
+        ],
+        "answers": [
+         {
+          "text": [
+           "I sell attack rune spells, healing rune spells, support rune spells and summon rune spells. Which of these interests you most?"
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "instant spell"
+        ],
+        "answers": [
+         {
+          "text": [
+           "I sell healing spells, supply spells, support spells and summon spells. Which of these interests you most?"
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "level"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For which level would you like to learn a spell?"
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "bye"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Farewell."
+          ],
+          "ends": true
+         }
+        ]
+       },
+       {
+        "say": [
+         "8"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 8 I have 'Find Person' and 'Light'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "9"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 9 I have 'Light Healing'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "10"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 10 I have 'Antidote'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "11"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 11 I have 'Intense Healing'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "13"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 13 I have 'Great Light'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "14"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 14 I have 'Food', 'Poison Field' and 'Magic Shield'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "15"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 15 I have 'Fire Field', 'Intense Healing Rune', 'Antidote Rune' and 'Light Magic Missile'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "16"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 16 I have 'Convince Creature'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "17"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 17 I have 'Fireball' and 'Destroy Field'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "18"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 18 I have 'Energy Field'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "20"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 20 I have 'Ultimate Healing'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "23"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 23 I have 'Great Fireball' and 'Creature Illusion'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "24"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 24 I have 'Ultimate Healing Rune'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "25"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 25 I have 'Summon Creature' and 'Heavy Magic Missile'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "27"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 27 I have 'Firebomb' and 'Chameleon'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "29"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 29 I have 'Poison Wall'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "31"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 31 I have 'Explosion'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "33"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 33 I have 'Fire Wall'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "35"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 35 I have 'Invisible'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "41"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 41 I have 'Energy Wall'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Sorry, I have only spells for level 8 to 11, 13 to 18, 20, 23 to 25 as well as for the levels 27, 29, 31, 33, 35 and 41."
+          ],
+          "like": "spell"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": [
+       "Sorry, I only sell spells to druids."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "rod"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a druid",
+       "you have not had the free wand or rod"
+      ],
+      "text": [
+       "Oh, you did not purchase your first magical rod yet? Please take this little present from me as your magic teacher!"
+      ],
+      "does": [
+       {
+        "text": "Now you have had the free wand or rod"
+       },
+       {
+        "text": "You get a snakebite rod"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "level"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a druid"
+      ],
+      "text": [
+       "For which level would you like to learn a spell?"
+      ],
+      "like": "spell"
+     }
+    ]
+   },
+   {
+    "say": [
+     "rune spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a druid"
+      ],
+      "text": [
+       "I sell attack rune spells, healing rune spells, support rune spells and summon rune spells. Which of these interests you most?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "instant spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a druid"
+      ],
+      "text": [
+       "I sell healing spells, supply spells, support spells and summon spells. Which of these interests you most?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "attack rune spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a druid"
+      ],
+      "text": [
+       "I sell missile rune spells, explosive rune spells, field rune spells, wall rune spells and bomb rune spells."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "healing rune spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a druid"
+      ],
+      "text": [
+       "In this category I have 'Intense Healing Rune', 'Antidote Rune' and 'Ultimate Healing Rune'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "support rune spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a druid"
+      ],
+      "text": [
+       "In this category I have 'Destroy Field' and 'Chameleon'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "summon rune spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a druid"
+      ],
+      "text": [
+       "In this category I have 'Convince Creature'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "missile rune spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a druid"
+      ],
+      "text": [
+       "In this category I have 'Light Magic Missile' and 'Heavy Magic Missile'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "explosive rune spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a druid"
+      ],
+      "text": [
+       "In this category I have 'Fireball', 'Great Fireball' and 'Explosion'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "field rune spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a druid"
+      ],
+      "text": [
+       "In this category I have 'Poison Field', 'Fire Field' and 'Energy Field'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "wall rune spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a druid"
+      ],
+      "text": [
+       "In this category I have 'Fire Wall', 'Poison Wall' and 'Energy Wall'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bomb rune spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a druid"
+      ],
+      "text": [
+       "In this category I have 'Firebomb'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "healing spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a druid"
+      ],
+      "text": [
+       "In this category I have 'Light Healing', 'Intense Healing', 'Ultimate Healing' and 'Antidote'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "supply spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a druid"
+      ],
+      "text": [
+       "In this category I have 'Food'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "support spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a druid"
+      ],
+      "text": [
+       "In this category I have 'Find Person', 'Light', 'Great Light', 'Magic Shield', 'Creature Illusion' and 'Invisible'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "summon spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a druid"
+      ],
+      "text": [
+       "In this category I have 'Summon Creature'."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Please wait a moment, [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Farewell."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "spell",
+    "question": "Do you want to buy the spell 'Find Person' for 80 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you know the spell"
+        ],
+        "text": [
+         "You already know how to cast this spell."
+        ]
+       },
+       {
+        "if": [
+         "your level is too low"
+        ],
+        "text": [
+         "You have to be level [number] to learn this spell."
+        ]
+       },
+       {
+        "if": [
+         "your magic level is too low"
+        ],
+        "text": [
+         "You have to be magic level [number] to learn this spell."
+        ]
+       },
+       {
+        "if": [
+         "you do not have the money"
+        ],
+        "text": [
+         "Sorry, you do not have enough gold."
+        ]
+       },
+       {
+        "text": [
+         "Here you are. Look in your spellbook for the pronunciation of this spell."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You learn the spell"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Maybe next time."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

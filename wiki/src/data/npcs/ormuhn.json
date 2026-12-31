@@ -1,0 +1,695 @@
+{
+ "name": "Ormuhn",
+ "look": {
+  "type": 18,
+  "head": 0,
+  "body": 0,
+  "legs": 0,
+  "feet": 0
+ },
+ "town": "Ankrahmun",
+ "place": "35 tiles west and 43 tiles north of Ankrahmun, 2 floors up",
+ "x": 33160,
+ "y": 32810,
+ "z": 5,
+ "job": "I am the arena master. I supervise all challenges that take place in this arena and train true fighters.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [
+  {
+   "name": "Find Person",
+   "price": 80,
+   "vocations": [
+    "Knight"
+   ]
+  },
+  {
+   "name": "Light",
+   "price": 100,
+   "vocations": [
+    "Knight"
+   ]
+  },
+  {
+   "name": "Light Healing",
+   "price": 170,
+   "vocations": [
+    "Knight"
+   ]
+  },
+  {
+   "name": "Antidote",
+   "price": 150,
+   "vocations": [
+    "Knight"
+   ]
+  },
+  {
+   "name": "Great Light",
+   "price": 500,
+   "vocations": [
+    "Knight"
+   ]
+  }
+ ],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "be mourned pilgrim flesh"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Be mourned pilgrim in flesh."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "May enlightenment be your path."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am the arena master. I supervise all challenges that take place in this arena and train true fighters."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am called Ormuhn."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Time only matters to you while you are mortal. Another instrument in the hands of the false gods to fool us all."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "temple"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The temple takes care of your Uthun. In this arena we challenge your Akh."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "pharaoh"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The pharaoh, our mighty leader, is an unliving god."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "oldpharaoh"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The pharaoh will know why he granted him a chance to ascend."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "scarab"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Scarabs might be sacred, but they are also a challenge. If you are able to overcome one of them, its spirit will forgive you. The everlasting sand will grant him rebirth anyway."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "chosen"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am one of the chosen. To become like me you have to serve the pharaoh and his temple faithfully."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Tibia is a place kept in the thrall of the greedy false gods. One day though our pharaoh will free Tibia and guide all of its people to ascension."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin",
+     "thais",
+     "edron",
+     "venore"
+    ],
+    "answers": [
+     {
+      "text": [
+       "These cities are nests of corruption and lies. For those who know the treason of the false gods is almost tangible there."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kazordoon",
+     "dwarves",
+     "dwarfes"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Dwarves are worthy warriors. Still their mortal Akh makes them prey to true death and so their lives are wasted."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ab'dendriel",
+     "elves",
+     "elfes"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Elves are nothing but feeble treehuggers."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "darama"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This continent will be the first to prosper under the guidance of our pharaoh."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "darashia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The people there are not totally lost to the false gods yet. Who knows? They may be saved yet."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "daraman"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A mere mortal prophet. As was to be expected, his mortality blurred his visions of ascension."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ankrahmun"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This is the shelter of the mortal flock who listens to the teachings of our pharaoh."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "mortality"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Your curse of mortality can be lifted if you only prove youself worthy in the eyes of our pharaoh."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "false gods"
+    ],
+    "answers": [
+     {
+      "text": [
+       "These greedy reapers of souls are the true scourge of poor mortals like you. Your living Akh makes you vulnerable for their attacks. Withstand them and you will get a chance to be raised to the exalted state of undeath."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ascension"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ascension is achieved in many steps. The first and most important step is unquestioning loyal service to our pharaoh."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "akh'rah uthun"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You should discuss such topics with our priests. I don't care too much for these matters."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "akh"
+    ],
+    "answers": [
+     {
+      "text": [
+       "As far as I know this is what you would call your body. Ask a priest for further information."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "undead",
+     "undeath"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We are the chosen ones."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "rah"
+    ],
+    "answers": [
+     {
+      "text": [
+       "That is your so-called soul. Ask a priest for further information."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "uthun"
+    ],
+    "answers": [
+     {
+      "text": [
+       "All the things you remember form your uthun. Ask a priest for further information."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "mourn"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Living flesh is so ... pathetic."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "arena"
+    ],
+    "answers": [
+     {
+      "text": [
+       "If you wish to test your mortal Akh you are at the right place."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "palace"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The palace is guarded by the elite forces of the chosen."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a knight"
+      ],
+      "text": [
+       "I can teach you healing spells and support spells. What kind of spell do you wish to learn? You can also tell me for which level you would like to learn a spell, if you prefer that."
+      ],
+      "replies": [
+       {
+        "say": [
+         "healing spell"
+        ],
+        "answers": [
+         {
+          "text": [
+           "In this category I have 'Light Healing' and 'Antidote'."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "support spell"
+        ],
+        "answers": [
+         {
+          "text": [
+           "In this category I have 'Light', 'Find Person' and 'Great Light'."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "bye"
+        ],
+        "answers": [
+         {
+          "text": [
+           "May enlightenment be your path."
+          ],
+          "ends": true
+         }
+        ]
+       },
+       {
+        "say": [
+         "8"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 8 I have 'Find Person' and 'Light'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "9"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 9 I have 'Light Healing'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "10"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 10 I have 'Antidote'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "13"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 13 I have 'Great Light'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Sorry, I have only spells for level 8, 9, 10 and 13."
+          ],
+          "like": "spell"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": [
+       "Sorry, I only sell spells to knights."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "instant spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a knight"
+      ],
+      "text": [
+       "I can teach you healing spells and support spells. What kind of spell do you wish to learn?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "healing spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a knight"
+      ],
+      "text": [
+       "In this category I have 'Light Healing' and 'Antidote'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "support spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a knight"
+      ],
+      "text": [
+       "In this category I have 'Light', 'Find Person' and 'Great Light'."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "be mourned pilgrim flesh"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Mourned [your name], know that I am busy."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "May enlightenment be your path."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "spell",
+    "question": "Do you want to buy the spell 'Find Person' for 80 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you know the spell"
+        ],
+        "text": [
+         "You already know how to cast this spell."
+        ]
+       },
+       {
+        "if": [
+         "your level is too low"
+        ],
+        "text": [
+         "You have to be level [number] to learn this spell."
+        ]
+       },
+       {
+        "if": [
+         "your magic level is too low"
+        ],
+        "text": [
+         "You have to be magic level [number] to learn this spell."
+        ]
+       },
+       {
+        "if": [
+         "you do not have the money"
+        ],
+        "text": [
+         "Return when you have enough gold."
+        ]
+       },
+       {
+        "text": [
+         "Here you are. Look in your spellbook for the pronunciation of this spell."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You learn the spell"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Maybe next time."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

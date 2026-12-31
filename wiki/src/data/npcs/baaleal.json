@@ -1,0 +1,743 @@
+{
+ "name": "Baa'leal",
+ "look": {
+  "type": 51,
+  "head": 0,
+  "body": 0,
+  "legs": 0,
+  "feet": 0
+ },
+ "town": "Darashia",
+ "place": "165 tiles west and 166 tiles south of Darashia, 3 floors up",
+ "x": 33048,
+ "y": 32620,
+ "z": 4,
+ "job": "I am commander-in-chief of the armed forces of the UDLA, all branches of service. Hence I'm responsible for all operations in the enemy's territory.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Green Djinn Quest",
+   "about": "Help the Efreet, the green djinns, in their war. Then you can trade with Alesar and Yaman. You cannot join the Marid after this.",
+   "text": "Sends you to find the thief of the supplies. This is the first mission. Greet him with the djinn word the first time, or he burns you.",
+   "others": [
+    "Melchior",
+    "Ubaid",
+    "Partos",
+    "Alesar",
+    "Malor",
+    "The Orc King",
+    "Yaman"
+   ],
+   "page": "green-djinn-quest"
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "djanni'hah"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have not started “meeting Baa'leal”"
+      ],
+      "text": [
+       "You know the code human! Very well then... What do you want, [your name]?"
+      ],
+      "does": [
+       {
+        "text": "You are now at step 1 of “meeting Baa'leal”"
+       }
+      ]
+     },
+     {
+      "if": [
+       "you have joined the Efreet"
+      ],
+      "text": [
+       "You are still alive, [your name]? Well, what do you want?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "hello",
+     "hi",
+     "greetings"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have joined the Efreet"
+      ],
+      "text": [
+       "You are still alive, [your name]? Well, what do you want?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "anything else"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have not started “meeting Baa'leal”"
+      ],
+      "text": [
+       "A human! TAKE THIS!"
+      ],
+      "does": [
+       {
+        "text": "You are now at step 1 of “meeting Baa'leal”"
+       },
+       {
+        "text": "Burns you"
+       }
+      ],
+      "ends": true
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Stand down, soldier!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "name",
+     "general"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I'm general Baa'leal. What do you want in Mal'ouquah?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "baa'leal"
+    ],
+    "answers": [
+     {
+      "text": [
+       "That is GENERAL Baa'leal for you, human."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am commander-in-chief of the armed forces of the UDLA, all branches of service. ...",
+       "Hence I'm responsible for all operations in the enemy's territory."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "udla"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Yes. The United Djinn Liberation Army. ...",
+       "The title has been given to our valiant armed forces in order to stress both the revolutionary focus of our agenda and the universalist nature of our political approach. ...",
+       "Don't ask me what that means. Wasn't my idea."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ubaid"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have not started “the thief of the supplies”"
+      ],
+      "text": [
+       "Ubaid told you to speak with me? Hmmm... maybe there is something you could help us with. Are you interested, human?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Well ... All right. You may only be a human, but you do seem to have the right spirit. ...",
+           "Listen! Since our base of operations is set in this isolated spot we depend on supplies from outside. These supplies are crucial for us to win the war. ...",
+           "Unfortunately, it has happened that some of our supplies have disappeared on their way to this fortress. At first we thought it was the Marid, but intelligence reports suggest a different explanation. ...",
+           "We now believe that a human was behind the theft! ...",
+           "His identity is still unknown but we have been told that the thief fled to the human settlement called Carlin. I want you to find him and report back to me. Nobody messes with the Efreet and lives to tell the tale! ...",
+           "Now go! Travel to the northern city Carlin! Keep your eyes open and look around for something that might give you a clue!"
+          ],
+          "does": [
+           {
+            "text": "You are now at step 1 of “the thief of the supplies”"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "After all, you're just a human."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "work"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have not started “the thief of the supplies”"
+      ],
+      "text": [
+       "Ubaid told you to speak with me? Hmmm... maybe there is something you could help us with. Are you interested, human?"
+      ],
+      "like": "ubaid"
+     },
+     {
+      "if": [
+       "you have started “the thief of the supplies”",
+       "you are before step 3 of “the thief of the supplies”"
+      ],
+      "text": [
+       "Did you find the thief of our supplies?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Finally! What is his name then?"
+          ],
+          "replies": [
+           {
+            "say": [
+             "partos"
+            ],
+            "answers": [
+             {
+              "if": [
+               "you are at step 2 of “the thief of the supplies”"
+              ],
+              "text": [
+               "You found the thief! Excellent work, soldier! You are doing well - for a human, that is. Here - take this as a reward. ...",
+               "Since you have proven to be a capable soldier, we have another mission for you. ...",
+               "If you are interested go to Alesar and ask him about it."
+              ],
+              "does": [
+               {
+                "text": "You get 6× platinum coin"
+               },
+               {
+                "text": "You are now at step 3 of “the thief of the supplies”"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "say": [
+             "anything else"
+            ],
+            "answers": [
+             {
+              "text": [
+               "Hmmm... I don't think so. Return to Carlin and continue your search!"
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Then go to Carlin and search for him! Look for something that might give you a clue!"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "operation",
+     "mission"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have not started “the thief of the supplies”"
+      ],
+      "text": [
+       "Each mission and operation is a crucial step towards our victory! ...",
+       "Now that we speak of it ...",
+       "Since you are no djinn, there is something you could help us with. Are you interested, human?"
+      ],
+      "like": "ubaid"
+     },
+     {
+      "if": [
+       "you have started “the thief of the supplies”",
+       "you are before step 3 of “the thief of the supplies”"
+      ],
+      "text": [
+       "Did you find the thief of our supplies?"
+      ],
+      "like": "work"
+     },
+     {
+      "if": [
+       "you are at step 3 of “the thief of the supplies”"
+      ],
+      "text": [
+       "Did you already talk to Alesar? He has another mission for you!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thief"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have started “the thief of the supplies”",
+       "you are before step 3 of “the thief of the supplies”"
+      ],
+      "text": [
+       "Did you find the thief of our supplies?"
+      ],
+      "like": "work"
+     }
+    ]
+   },
+   {
+    "say": [
+     "mal'ouquah"
+    ],
+    "answers": [
+     {
+      "text": [
+       "At the moment Mal'ouquah is our headquarter. However, I am already working on a cunning plan to move our base of operations deep into the enemy's territory."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ashta'daramai"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ashta'daramai is the enemy's base of operations. I am looking forward to the moment when we raise our flag there!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gabel"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He is weak. Much too weak to be our leader."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The UDLA does not serve a king because there isn't any. Of course, that is bound to change."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "djinn"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We are a race of warriors! We Efreets are destined to rule and to conquer."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "efreet"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We are the true djinn! We do not live in denial of our true nature like those damn liberals, the Marid."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "marid"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Nothing but a bunch of mealy-mouthed, mollycoddled wimps and milksops the lot of them. They may be superior in numbers, but we will win anyway because of our superior strategic thinking."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "malor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hail to our great leader!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "human"
+    ],
+    "answers": [
+     {
+      "text": [
+       "No offence, but your race is weak. You lack both the physical strength and the true warrior spirit. And worst of all, you have no strategic thinking."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "zathroth"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I understand he created us. Must have been a great general."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It is our mission to achieve total and decisive dominion of this world within two years. Well perhaps ... three. Always be realistic, that's what I say."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "daraman"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Damn that liberal peacenik, that treacherous mealy-mouthed double-faced good-for-nothing surrender monkey! ...",
+       "He has infected this proud people's minds with his peace-for-all blabber."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "darashia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The humans living in the northern deserts used to be nomads. Even though they are just humans they used to be respectable fighters. ...",
+       "However, now they are living in this city they have grown fat and decadent. They will be easy prey."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "scarab"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Impressive animals. I have this idea of training them as battle steeds. Imagine this: Djinns mounted on scarabs! With a battalion of those I would crush the enemy in the blink of an eye!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "edron",
+     "thais",
+     "venore",
+     "kazordoon",
+     "carlin",
+     "ab'dendriel"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They say the humans have built some big cities over there. I am looking forward to see them burn."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ankrahmun"
+    ],
+    "answers": [
+     {
+      "text": [
+       "That old city has some impressive defensive structures. But I swear I will bring it down one day... I have a cunning plan already! ...",
+       "I am thinking of a huge wooden camel."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "pharaoh"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ankrahmun's pharaoh apparently believes himself to be some sort of god. Ah well. A solid blow with my scimitar will bring him back to earth soon enough!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "palace"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I suppose the palace is where the pharaoh resides. I have a distinct feeling I shall see it burn rather soon."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ascension"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Apparently, ascension is what the followers of the pharaoh are after. No idea what exactly that is, though."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "rah",
+     "uthun",
+     "akh"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Spare me that pseudo-theological hogwash."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kha'zeel"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It was an excellent idea to build our headquarter in the mountains of kha'zeel. Easy to defend, you know. Too bad the enemy had the same idea."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kha'labal"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Kha'labal? Yes, it was me who devastated it. Couldn't leave it to the enemy, you see? We had to destroy it in order to save it!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "war"
+    ],
+    "answers": [
+     {
+      "text": [
+       "War is the father of things, and I live and breathe it. Ok, it's a tad bit silly that we are forced to fight against our own kind, but as a good soldier I will do my duty! <salutes> ...",
+       "And if I hear anybody talking about 'peace' he will be court-martialled and summarily executed! Or vice versa!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "melchior"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Melchior! I remember that greedy little civilian. I would have court-martialled him, but I suppose it is just as well the way it is."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "alesar"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ah yes, Alesar! Excellent smith, that man!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fa'hradin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He is Gabel's lieutenant and confidant. He is a powerful wizard, one has to admit that - and that's the only reason he is still alive. Without all his magical mumbo jumbo we would have long since won this war."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "lamp"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We sleep in those lamps. I like them - they are small and functional. We do not need cozy beds and fluffy duvets like decadent humans."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "greetings",
+     "djanni'hah"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have joined the Efreet"
+      ],
+      "text": [
+       "Can't you see I am already talking to somebody here, [your name]? You civilians don't understand the concept of discipline at all, do you!"
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hail Malor!"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

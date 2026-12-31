@@ -1,0 +1,856 @@
+{
+ "name": "Frodo",
+ "look": {
+  "type": 128,
+  "head": 58,
+  "body": 68,
+  "legs": 109,
+  "feet": 131
+ },
+ "town": "Thais",
+ "place": "13 tiles west and 32 tiles north of Thais, on the ground floor",
+ "x": 32356,
+ "y": 32209,
+ "z": 7,
+ "job": "I am the owner of this saloon. I call it Frodo's Hut. I am also selling food.",
+ "services": [],
+ "sells": [
+  {
+   "id": 2689,
+   "name": "bread",
+   "price": 4
+  },
+  {
+   "id": 2696,
+   "name": "cheese",
+   "price": 6
+  },
+  {
+   "id": 2666,
+   "name": "meat",
+   "price": 5
+  },
+  {
+   "id": 2671,
+   "name": "ham",
+   "price": 8
+  }
+ ],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Rebellion against the king",
+   "about": "Gamel plans to curse the king. You can help him, or tell Chester Kahs about it.",
+   "text": "Knows the name of the one-eyed stranger.",
+   "others": [
+    "Gamel",
+    "Lugri",
+    "Chester Kahs"
+   ],
+   "page": "npc-chester-kahs"
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello frodo",
+     "hi frodo"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hello, hello, [your name]. You heard about the news?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Welcome to Frodo's Hut. You heard about the news?"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Please come back from time to time."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job",
+     "saloon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am the owner of this saloon. I call it Frodo's Hut. I am also selling food."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "hut"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I hope you like it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Just call me Frodo."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It is exactly [time]."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king",
+     "tibianus"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Oh, our beloved king! Thanks to him, alcohol is so cheap."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "quentin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He hardly visits my humble tavern."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "lynda"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are female"
+      ],
+      "text": [
+       "A very noble lady."
+      ]
+     },
+     {
+      "if": [
+       "you are male"
+      ],
+      "text": [
+       "Just between you and me: What a babe!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "harkath"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Too disciplined to enjoy life."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "army"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hehe. Great customers."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Uhm, do not mention him. It may scare customers away."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "general"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Harkath Bloodblade is the royal general."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sam"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A loud neighbour, I get a lot of complaints about him."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "xodet"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't know where he gets these fluids. If I could sell them here, the hut would be crowded."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gorn"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Many of his customers visit my Hut, too."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "elane"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Can you believe that she actually told her guildfellows that alcohol is a bad thing?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "muriel"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Muriel has never visited this place."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "lungelen"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A sorceress, you can find her in their guild sitting befor a book - always!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gregor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The knights have sometimes parties here after some arena fights."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "marvik"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Marvik seldom leaves his guildhall at all."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bozo"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am trying to hire him for an evening or two."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "baxter"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He's able to drink a bottle or two."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "oswald"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I hate him. Each of his visits here ends with a bar brawl."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sherry",
+     "mcronald"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The McRonalds are a nice couple. Donald is a dear friend of mine."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "donald"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He is a little shy. In his youth he dreamed to become a druid."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "lugri"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I overheared some conversations about his evilness. That's enough to hope, that I never ever meet him."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Nothing more than a tale for warriors."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Here in Thais is the center of Tibia."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Come on! You know that our world is called Tibia."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Many travellers tell funny stories about all the emancipated women in this northern town."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "rain castle"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The king's residence has been renovated lately."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "galuna"
+    ],
+    "answers": [
+     {
+      "text": [
+       "She makes excellent arrows and bows."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "hugo"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I think some time ago a stranger from Fibula with that name stayed here for some nights."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "todd"
+    ],
+    "answers": [
+     {
+      "text": [
+       "That fellow is filthy rich. He rented a room upstairs for months in advance and always orders the best beer and wine i serve."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "news",
+     "rumors"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Some travelers from Edron told about a great treasure guarded by cruel demons in the dungeons there."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "buy",
+     "do you sell",
+     "do you have"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can offer you bread, cheese, ham, or meat."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "food"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Are you looking for food? I have bread, cheese, ham, and meat."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "satanic"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hmm, I have heard of a 'satanic influence' theory by someone called Newton or something like that... Maybe there's more in the Royal Archives."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "cropwell",
+     "alistair"
+    ],
+    "answers": [
+     {
+      "text": [
+       "No idea who that is, but maybe you'll find something in the Royal Archives..."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "archives"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Oh, the Royal Archives are in Rain Castle!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dungeon",
+     "graveyard"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ah yes, the graveyard dungeon. All I know is this riddle: His Grave to the south, the tree above, his soul in the shade. No idea what that means, though!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "riddle"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I heard it when I was a child."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sunset homes"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The sunset homes are a block of flats south of the harbour."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "one eyed stranger"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Yes, I remember him. His name was Berfasmur."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "berfasmur"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sorry, he spoke only very little. I know nothing more about him."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "hengis wulfson"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He is a great bard. He often graced my hut with his presence, songs, and rhymes. I wonder what happened to him lately."
+      ],
+      "replies": [
+       {
+        "say": [
+         "died",
+         "killed",
+         "dead",
+         "death",
+         "slain"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Oh, by the gods! What do you say happened to him?"
+          ],
+          "replies": [
+           {
+            "say": [
+             "killed cyclops",
+             "slain cyclops",
+             "cyclops slay",
+             "cyclops kill"
+            ],
+            "answers": [
+             {
+              "text": [
+               "That's horrible! I am in grief. I will never hear his songs again. I will even miss that strange rhyme he was obsessed with."
+              ],
+              "replies": [
+               {
+                "say": [
+                 "rhyme"
+                ],
+                "answers": [
+                 {
+                  "text": [
+                   "He recitated it that often that I learned it by heart myself. I would recitate it, but I am not skilled in that kind of things."
+                  ],
+                  "replies": [
+                   {
+                    "say": [
+                     "recitate"
+                    ],
+                    "answers": [
+                     {
+                      "text": [
+                       "Uhm. If you insist, but I am so awful. I will stop now and then and wait, so you can tell if I should proceed, ok?"
+                      ],
+                      "replies": [
+                       {
+                        "say": [
+                         "yes"
+                        ],
+                        "answers": [
+                         {
+                          "text": [
+                           "Well ok, but don't blame me. Chhrrr... chhrrrr,... it goes like this... chhrrr: and when the dead feast at midnight..."
+                          ],
+                          "replies": [
+                           {
+                            "say": [
+                             "proceed"
+                            ],
+                            "answers": [
+                             {
+                              "text": [
+                               "... the ancient enemy will no longer guard the place of his unlucky heir and the living will walk the paths of the old way..."
+                              ],
+                              "replies": [
+                               {
+                                "say": [
+                                 "proceed"
+                                ],
+                                "answers": [
+                                 {
+                                  "text": [
+                                   "... Death awaits the greedy and the brave alike and many will be mourned until the long lost treasure is unearthed."
+                                  ],
+                                  "replies": [
+                                   {
+                                    "say": [
+                                     "proceed"
+                                    ],
+                                    "answers": [
+                                     {
+                                      "text": [
+                                       "That's all. He recitated it when he was in one of his melancholy moods."
+                                      ]
+                                     }
+                                    ]
+                                   }
+                                  ]
+                                 }
+                                ]
+                               }
+                              ]
+                             }
+                            ]
+                           }
+                          ]
+                         }
+                        ]
+                       }
+                      ]
+                     }
+                    ]
+                   }
+                  ]
+                 }
+                ]
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Just a minute, [your name]. I'll be with you in no time."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Please come back from time to time."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy a bread for 4 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Here it is."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "I am sorry, but you do not have enough gold."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Maybe later."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

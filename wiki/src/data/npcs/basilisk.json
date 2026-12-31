@@ -1,0 +1,23 @@
+{
+ "name": "Basilisk",
+ "look": {
+  "type": 28,
+  "head": 0,
+  "body": 0,
+  "legs": 0,
+  "feet": 0
+ },
+ "town": "Kazordoon",
+ "place": "8 tiles west and 18 tiles south of Kazordoon, 8 floors underground",
+ "x": 32641,
+ "y": 31943,
+ "z": 15,
+ "job": "",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {}
+}

@@ -1,0 +1,694 @@
+{
+ "name": "Aruda",
+ "look": {
+  "type": 140,
+  "head": 77,
+  "body": 83,
+  "legs": 79,
+  "feet": 95
+ },
+ "town": "Thais",
+ "place": "1 tile west and 26 tiles north of Thais, on the ground floor",
+ "x": 32368,
+ "y": 32215,
+ "z": 7,
+ "job": "I do some work now and then. Nothing unusual, though.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are male"
+      ],
+      "text": [
+       "Oh, hello, handsome! It's a pleasure to meet you [your name]."
+      ]
+     },
+     {
+      "if": [
+       "you are female"
+      ],
+      "text": [
+       "Oh, hello [your name], your hair looks great! Who did it for you?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "anything"
+        ],
+        "answers": [
+         {
+          "text": [
+           "I would never have guessed that."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye. I really hope we'll talk again soon."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "how are you"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Thank you very much. How kind of you to care about me. I am fine, thank you."
+      ],
+      "replies": [
+       {
+        "say": [
+         "anything"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have the money"
+          ],
+          "text": [
+           "Oh, sorry, I was distracted, what did you say?"
+          ],
+          "does": [
+           {
+            "text": "You pay the money"
+           }
+          ]
+         },
+         {
+          "if": [
+           "you do not have the money"
+          ],
+          "text": [
+           "Oh, I just remember I have some work to do, sorry. Bye!"
+          ],
+          "ends": true
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sorry, I have nothing to sell."
+      ],
+      "like": "how are you"
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I do some work now and then. Nothing unusual, though."
+      ],
+      "like": "how are you"
+     }
+    ]
+   },
+   {
+    "say": [
+     "news"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You should ask Oswald about news. He loves them."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are male"
+      ],
+      "text": [
+       "I am a little sad, that you seem to have forgotten me, handsome. I am Aruda."
+      ],
+      "like": "how are you"
+     },
+     {
+      "if": [
+       "you are female"
+      ],
+      "text": [
+       "I am Aruda."
+      ],
+      "like": "how are you"
+     }
+    ]
+   },
+   {
+    "say": [
+     "aruda"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are male"
+      ],
+      "text": [
+       "Oh, I like it, how you say my name."
+      ],
+      "like": "how are you"
+     },
+     {
+      "if": [
+       "you are female"
+      ],
+      "text": [
+       "Yes, that's me!"
+      ],
+      "like": "how are you"
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Please don't be so rude to look for the time if you are talking to me."
+      ],
+      "replies": [
+       {
+        "say": [
+         "anything"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have a watch"
+          ],
+          "text": [
+           "Take some time to talk to me!"
+          ],
+          "does": [
+           {
+            "text": "Takes a watch"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "help"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am deeply sorry, I can't help you."
+      ],
+      "like": "how are you"
+     }
+    ]
+   },
+   {
+    "say": [
+     "monster",
+     "dungeon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "UH! What a terrifying topic. Please let us speak about something more pleasant, I am a weak and small woman after all."
+      ],
+      "like": "how are you"
+     }
+    ]
+   },
+   {
+    "say": [
+     "sewer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "What gives you the impression, I am the kind of women, you find in sewers?"
+      ],
+      "like": "how are you"
+     }
+    ]
+   },
+   {
+    "say": [
+     "god"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You should ask about that in one of the temples."
+      ],
+      "like": "how are you"
+     }
+    ]
+   },
+   {
+    "say": [
+     "king"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The king, that lives in this fascinating castle? I think he does look kind of cute in his luxurious robes, doesn't he?"
+      ],
+      "like": "how are you"
+     }
+    ]
+   },
+   {
+    "say": [
+     "sam"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are male"
+      ],
+      "text": [
+       "He is soooo strong! What muscles! What a body! On the other hand, compared to you he looks quite puny."
+      ],
+      "like": "how are you"
+     },
+     {
+      "text": [
+       "He is soooo strong! What muscles! What a body! Did you ask him for a date?"
+      ],
+      "like": "how are you"
+     }
+    ]
+   },
+   {
+    "say": [
+     "benjamin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He is a little simple minded but always nice and well dressed."
+      ],
+      "like": "how are you"
+     }
+    ]
+   },
+   {
+    "say": [
+     "gorn"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He should really sell some stylish gowns or something like that. We Tibians never get some clothing of the latest fashion. It's a shame."
+      ],
+      "like": "how are you"
+     }
+    ]
+   },
+   {
+    "say": [
+     "quentin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't understand this lonely monks. I love company too much to become one. He, he, he!"
+      ],
+      "like": "how are you"
+     }
+    ]
+   },
+   {
+    "say": [
+     "bozo"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Oh, isn't he funny? I could listen to him the whole day."
+      ],
+      "like": "how are you"
+     }
+    ]
+   },
+   {
+    "say": [
+     "oswald"
+    ],
+    "answers": [
+     {
+      "text": [
+       "As far as I know, he is working in the castle."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "rumour",
+     "rumor",
+     "gossip"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am a little shy and so don't hear many rumors"
+      ],
+      "like": "how are you"
+     }
+    ]
+   },
+   {
+    "say": [
+     "fuck"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are male"
+      ],
+      "text": [
+       "Oh, you little devil, stop talking like that! <blush>"
+      ],
+      "like": "how are you"
+     },
+     {
+      "if": [
+       "you are female"
+      ],
+      "text": [
+       "Uhm, let us change the subject, please."
+      ],
+      "like": "how are you"
+     }
+    ]
+   },
+   {
+    "say": [
+     "kiss"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are male"
+      ],
+      "text": [
+       "Oh, you little devil, stop talking like that! <blush>"
+      ],
+      "like": "how are you"
+     }
+    ]
+   },
+   {
+    "say": [
+     "weapon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I know so little about weapons, so tell me something about weapons, please."
+      ],
+      "like": "how are you"
+     }
+    ]
+   },
+   {
+    "say": [
+     "magic"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I believe that love is stronger then all magic, don't you agree?"
+      ],
+      "like": "how are you"
+     }
+    ]
+   },
+   {
+    "say": [
+     "thief",
+     "theft"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Oh, sorry, I have to hurry, bye!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I would like to visit the beach more often, but I guess it's too dangerous."
+      ],
+      "like": "how are you"
+     }
+    ]
+   },
+   {
+    "say": [
+     "castle"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I love this castle! It's so beautiful."
+      ],
+      "like": "how are you"
+     }
+    ]
+   },
+   {
+    "say": [
+     "muriel"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Powerful sorcerers frighten me a little."
+      ],
+      "like": "how are you"
+     }
+    ]
+   },
+   {
+    "say": [
+     "elane"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I personally think it's inappropriate for a woman to become a warrior, what do you think about that?"
+      ],
+      "like": "how are you"
+     }
+    ]
+   },
+   {
+    "say": [
+     "marvik"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Druids seldom visit a town, what do you know about druids?"
+      ],
+      "like": "how are you"
+     }
+    ]
+   },
+   {
+    "say": [
+     "gregor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I like brave fighters like him."
+      ],
+      "like": "how are you"
+     }
+    ]
+   },
+   {
+    "say": [
+     "noodles"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Oh, he is sooooo cute!"
+      ],
+      "like": "how are you"
+     }
+    ]
+   },
+   {
+    "say": [
+     "dog",
+     "poodle"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I like dogs, the little ones at least. Do you like dogs, too?"
+      ],
+      "like": "how are you"
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Oh, I am just a girl and know nothing about magic swords and such things."
+      ],
+      "like": "how are you"
+     }
+    ]
+   },
+   {
+    "say": [
+     "partos"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I ... don't know someone named like that."
+      ],
+      "replies": [
+       {
+        "say": [
+         "spouse",
+         "girlfriend"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Well ... I might have known him a little .. but there was nothing serious."
+          ],
+          "replies": [
+           {
+            "say": [
+             "fruit"
+            ],
+            "answers": [
+             {
+              "text": [
+               "I remember that grapes were his favourites. He was almost addicted to them."
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "yenny"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Yenny? I know no Yenny, nor have I ever used that name! You have mistook me with someone else."
+      ],
+      "ends": true
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hi",
+     "hello"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Please be nice and wait a minute. I'll be right with you [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I hope to see you soon."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

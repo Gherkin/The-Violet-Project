@@ -1,0 +1,421 @@
+{
+ "name": "Noodles",
+ "look": {
+  "type": 32,
+  "head": 0,
+  "body": 0,
+  "legs": 0,
+  "feet": 0
+ },
+ "town": "Thais",
+ "place": "54 tiles west and 63 tiles north of Thais, 1 floor up",
+ "x": 32315,
+ "y": 32178,
+ "z": 6,
+ "job": "",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Postman Quest",
+   "about": "Missions for the post guild. Members pay less for letters and parcels, and grand postmen pay less for most ships and carpets.",
+   "text": "You find out which smell he hates.",
+   "others": [
+    "Kevin",
+    "Captain Bluebear",
+    "Uzon",
+    "Captain Seahorse",
+    "Brodrosch",
+    "A Strange Fellow",
+    "Wally",
+    "Dermot",
+    "Hugo",
+    "Talphion",
+    "Queen Eloise",
+    "Benjamin",
+    "Lokur",
+    "Kroox",
+    "Dove",
+    "Liane",
+    "Chrystal",
+    "Olrik",
+    "Markwin"
+   ],
+   "page": "postman-quest"
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "<sniff> Woof! <sniff>"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "anything else"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Grrrr!"
+      ],
+      "ends": true
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Woof! <wiggle>"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "how are you",
+     "king",
+     "tibianus"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Wooooof! <wiggle> <wiggle> <wiggle>"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "cat",
+     "queen",
+     "eloise"
+    ],
+    "answers": [
+     {
+      "text": [
+       "GRRRRRRR! WOOOOOOF! WOOOOOF! WOOOOOF!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "pork"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have it"
+      ],
+      "text": [
+       "Woof! Woof! <wiggle> <drool> <sniff> <gnaw>"
+      ],
+      "does": [
+       {
+        "text": "Takes it"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sniff banana"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are at step 7 of “the new uniforms”",
+       "you are at step 1 of “the smell that Noodles hates”"
+      ],
+      "text": [
+       "<sniff> <sniff>"
+      ],
+      "replies": [
+       {
+        "say": [
+         "like that"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have it"
+          ],
+          "text": [
+           "Woof!"
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 7 of “the new uniforms”",
+       "you are at step 2 of “the smell that Noodles hates”"
+      ],
+      "text": [
+       "<sniff> <sniff>"
+      ]
+     },
+     {
+      "if": [
+       "you are at step 7 of “the new uniforms”",
+       "you are at step 3 of “the smell that Noodles hates”"
+      ],
+      "text": [
+       "<sniff> <sniff>"
+      ],
+      "replies": [
+       {
+        "say": [
+         "like that"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have it"
+          ],
+          "text": [
+           "Meeep! Grrrrr! <spits>"
+          ],
+          "does": [
+           {
+            "text": "You are now at step 8 of “the new uniforms”"
+           }
+          ],
+          "ends": true
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are not at step 7 of “the new uniforms”"
+      ],
+      "text": [
+       "Woof!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "sniff fur"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are at step 7 of “the new uniforms”",
+       "you are at step 1 of “the smell that Noodles hates”"
+      ],
+      "text": [
+       "<sniff> <sniff>"
+      ],
+      "like": "sniff banana"
+     },
+     {
+      "if": [
+       "you are at step 7 of “the new uniforms”",
+       "you are at step 2 of “the smell that Noodles hates”"
+      ],
+      "text": [
+       "<sniff> <sniff>"
+      ],
+      "like": "sniff banana"
+     },
+     {
+      "if": [
+       "you are at step 7 of “the new uniforms”",
+       "you are at step 3 of “the smell that Noodles hates”"
+      ],
+      "text": [
+       "<sniff> <sniff>"
+      ],
+      "like": "sniff banana"
+     },
+     {
+      "if": [
+       "you are not at step 7 of “the new uniforms”"
+      ],
+      "text": [
+       "Woof!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "sniff cheese"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are at step 7 of “the new uniforms”",
+       "you are at step 1 of “the smell that Noodles hates”"
+      ],
+      "text": [
+       "<sniff> <sniff>"
+      ],
+      "like": "sniff banana"
+     },
+     {
+      "if": [
+       "you are at step 7 of “the new uniforms”",
+       "you are at step 2 of “the smell that Noodles hates”"
+      ],
+      "text": [
+       "<sniff> <sniff>"
+      ],
+      "like": "sniff banana"
+     },
+     {
+      "if": [
+       "you are at step 7 of “the new uniforms”",
+       "you are at step 3 of “the smell that Noodles hates”"
+      ],
+      "text": [
+       "<sniff> <sniff>"
+      ],
+      "like": "sniff banana"
+     },
+     {
+      "if": [
+       "you are not at step 7 of “the new uniforms”"
+      ],
+      "text": [
+       "Woof!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Meeep! Meeep!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "th"
+    ],
+    "answers": [
+     {
+      "text": [
+       "<sniff>"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ar"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Woof!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bo"
+    ],
+    "answers": [
+     {
+      "text": [
+       "<wiggle>"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "an"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Grrrr!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "go"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Woof! Woof!"
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hi",
+     "hello"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Grrr! Woof!"
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Woof?? <sniff> <sniff>"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

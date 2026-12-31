@@ -1,0 +1,856 @@
+{
+ "name": "Olrik",
+ "look": {
+  "type": 128,
+  "head": 115,
+  "body": 79,
+  "legs": 117,
+  "feet": 76
+ },
+ "town": "Ab'Dendriel",
+ "place": "57 tiles west and 64 tiles south of Ab'Dendriel, on the ground floor",
+ "x": 32675,
+ "y": 31698,
+ "z": 7,
+ "job": "I am a servant of the ambassador and running the post office. Ask me if you have questions about the Royal Tibia Mail System.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Postman Quest",
+   "about": "Missions for the post guild. Members pay less for letters and parcels, and grand postmen pay less for most ships and carpets.",
+   "text": "You need his measurements. He tells you if you win a game of dice for 5 gold.",
+   "others": [
+    "Kevin",
+    "Captain Bluebear",
+    "Uzon",
+    "Captain Seahorse",
+    "Brodrosch",
+    "A Strange Fellow",
+    "Wally",
+    "Dermot",
+    "Hugo",
+    "Talphion",
+    "Queen Eloise",
+    "Noodles",
+    "Benjamin",
+    "Lokur",
+    "Kroox",
+    "Dove",
+    "Liane",
+    "Chrystal",
+    "Markwin"
+   ],
+   "page": "postman-quest"
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are male"
+      ],
+      "text": [
+       "Greetings, [your name]."
+      ]
+     },
+     {
+      "if": [
+       "you are female"
+      ],
+      "text": [
+       "Greetings, [your name]. May I help you?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ashari"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Greetings."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell",
+     "asha thrazi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Farewell."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "kevin",
+     "postner"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He is the boss. Ther is allways some boss, so I don't bother about that."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "postmasters guild"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ah, they pay me and I do my work and thats it. Its some nice extra cash but I don't care much about that guild."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "join"
+    ],
+    "answers": [
+     {
+      "text": [
+       "If you realy think you have to join the postmasters guild ask Kevin Postner at the headquarter."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "headquarter"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The postmasters guild headquarter is located south of the mountain known as the big old one, were the city of kazordoon can be found."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "measurements"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have started “the measurements”",
+       "you have not started “Olrik's measurements”"
+      ],
+      "text": [
+       "My measurements? Listen, lets make that a bit more exciting ... No, no, not what you think! I mean let's gamble. I will roll a dice. If I roll a 6 you win and I'll tell you what you need to know, else I win and get 5 gold. Deal?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "This way you'll never get my measurements."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have 5 gold",
+           "the secret number is 6"
+          ],
+          "text": [
+           "Ok, here we go ... 6! You have won! How lucky you are! So listen ...<tells you what you need to know>"
+          ],
+          "does": [
+           {
+            "text": "“the measurements” goes to the next step"
+           },
+           {
+            "text": "You are now at step 1 of “Olrik's measurements”"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have 5 gold"
+          ],
+          "text": [
+           "Ok, and its ... [number]! You have lost. He he. Another game?"
+          ],
+          "does": [
+           {
+            "text": "You pay 5 gold"
+           }
+          ],
+          "replies": [
+           {
+            "say": [
+             "yes"
+            ],
+            "answers": [
+             {
+              "text": [
+               "Ok, no weights in the dice, no dirty tricks, are you ready?"
+              ],
+              "replies": [
+               {
+                "say": [
+                 "yes"
+                ],
+                "answers": [
+                 {
+                  "if": [
+                   "you have 5 gold",
+                   "the secret number is 6"
+                  ],
+                  "text": [
+                   "Ok, here we go ... 6! You have won! How lucky you are! So listen ...<tells you what you need to know>"
+                  ],
+                  "does": [
+                   {
+                    "text": "“the measurements” goes to the next step"
+                   },
+                   {
+                    "text": "You are now at step 1 of “Olrik's measurements”"
+                   }
+                  ]
+                 }
+                ]
+               },
+               {
+                "say": [
+                 "no"
+                ],
+                "answers": [
+                 {
+                  "text": [
+                   "This way you'll never get my measurements."
+                  ]
+                 }
+                ]
+               },
+               {
+                "say": [
+                 "anything else"
+                ],
+                "answers": [
+                 {
+                  "if": [
+                   "you have 5 gold"
+                  ],
+                  "text": [
+                   "Ok, and its ... [number]! You have lost. He he. Another game?"
+                  ],
+                  "does": [
+                   {
+                    "text": "You pay 5 gold"
+                   }
+                  ]
+                 },
+                 {
+                  "if": [
+                   "you do not have 5 gold"
+                  ],
+                  "text": [
+                   "I am sorry, but you don't have so much money."
+                  ]
+                 }
+                ]
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "say": [
+             "anything else"
+            ],
+            "answers": [
+             {
+              "text": [
+               "This way you'll never get my measurements."
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "if": [
+           "you do not have 5 gold"
+          ],
+          "text": [
+           "I am sorry, but you don't have so much money."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am a servant of the ambassador and running the post office. Ask me if you have questions about the Royal Tibia Mail System."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My name is Olrik."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's [time]."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "elves"
+    ],
+    "answers": [
+     {
+      "text": [
+       "What a noble and graceful race."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dwarfs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Uhm, let's say I prefer the company of elves."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A city full of women who surly only see whimps instead of real men like me has some appeal."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "venore"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Those generous merchants are charming people. I am always looking forward their visits."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "humans"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I feel so clumsy around those elves."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "troll"
+    ],
+    "answers": [
+     {
+      "text": [
+       "What nasty creatures."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "cenath"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They are so wise and have an aura of mystic around them."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kuridai"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They are so diligent in the things they do and such awesome fighters."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "deraisim"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They are so familiar with the woods and move with unparalleled grace."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "abdaisim"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I look forward to meet them one day."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "teshial"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I wonder where they have gone."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I heared he is dead, which is a good thing."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "crunor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I honor all gods."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibianus"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He is our beloved ruler."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "roderick"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The ambassador is the best choice for this position of responsibility."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Pardon?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "news"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We learn few important things about the tides of time here."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "magic"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You should talk to the elves about that."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "mail"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our mail system is unique! And everyone can use it. Do you want to know more about it?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "The Tibia Mail System enables you to send and receive letters and parcels. You can buy them here if you want."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Is there anything else I can do for you?"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "depot"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The depots are very easy to use. Just step in front of them and you will find your items in them. They are free for all tibian citizens."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "offer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I'm selling letters and parcels."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "letter"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a member of the post guild"
+      ],
+      "text": [
+       "Do you want to buy a letter for 5 gold?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have the money"
+          ],
+          "text": [
+           "Here it is. Don't forget to write the name of the receiver in the first line and the address in the second one before you put the letter in a mailbox."
+          ],
+          "does": [
+           {
+            "text": "You pay the money"
+           },
+           {
+            "text": "You get a letter"
+           }
+          ]
+         },
+         {
+          "text": [
+           "Oh, you have not enough gold to buy a letter."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Ok."
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": [
+       "Do you want to buy a letter for 8 gold?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "parcel"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a member of the post guild"
+      ],
+      "text": [
+       "Do you want to buy a parcel for 10 gold?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have the money"
+          ],
+          "text": [
+           "Here you are. Don't forget to write the name and the address of the receiver on the label. The label has to be in the parcel before you put the parcel in a mailbox."
+          ],
+          "does": [
+           {
+            "text": "You pay the money"
+           },
+           {
+            "text": "You get a parcel"
+           },
+           {
+            "text": "You get a label"
+           }
+          ]
+         },
+         {
+          "text": [
+           "I am sorry, you have not enough gold to buy a parcel."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Ok."
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": [
+       "Do you want to buy a parcel for 15 gold?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "[number] letter"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a member of the post guild"
+      ],
+      "text": [
+       "Do you want to buy [number] letters for [price] gold?"
+      ],
+      "like": "letter"
+     },
+     {
+      "text": [
+       "Do you want to buy [number] letters for [price] gold?"
+      ],
+      "like": "letter"
+     }
+    ]
+   },
+   {
+    "say": [
+     "[number] parcel"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a member of the post guild"
+      ],
+      "text": [
+       "Do you want to buy [number] parcels for [price] gold?"
+      ],
+      "like": "parcel"
+     },
+     {
+      "text": [
+       "Do you want to buy [number] parcels for [price] gold?"
+      ],
+      "like": "parcel"
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "ashari"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are male"
+      ],
+      "text": [
+       "A moment please, [your name]."
+      ]
+     },
+     {
+      "if": [
+       "you are female"
+      ],
+      "text": [
+       "[your name]! A moment please, my lady. I look forward to talk to you soon."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Farewell."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,475 @@
+{
+ "name": "Dalbrect",
+ "look": {
+  "type": 129,
+  "head": 76,
+  "body": 97,
+  "legs": 105,
+  "feet": 76
+ },
+ "town": "Carlin",
+ "place": "149 tiles west and 26 tiles north of Carlin, on the ground floor",
+ "x": 32211,
+ "y": 31756,
+ "z": 7,
+ "job": "I am merely a humble fisher now that nothing is left of my noble legacy.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [
+  {
+   "to": "Isle of the Kings",
+   "price": 20,
+   "premium": false,
+   "x": 32190,
+   "y": 31957,
+   "z": 6,
+   "if": [
+    "you are at step 1 of “the passage to the Isle of the Kings”"
+   ]
+  },
+  {
+   "to": "Isle of the Kings",
+   "price": 10,
+   "premium": false,
+   "x": 32190,
+   "y": 31957,
+   "z": 6,
+   "if": [
+    "you are at step 2 of “the passage to the Isle of the Kings”"
+   ]
+  }
+ ],
+ "quests": [
+  {
+   "name": "White Raven Monastery Quest",
+   "about": "Get the permission to visit the isle, and find out what is wrong in the catacombs under the abbey.",
+   "text": "Sails you to the isle with the permission of the abbot. It is cheaper if you give him his family brooch.",
+   "others": [
+    "Costello",
+    "Captain Jack"
+   ],
+   "page": "white-raven-monastery-quest"
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have trespassed in the abbey",
+       "you are at step 2 of “the passage to the Isle of the Kings”"
+      ],
+      "text": [
+       "Sorry my friend, the monks don't allow me to talk to you because of your intrusion in their chambers. Unless you plea to the abbot for absolution I can do nothing for you."
+      ],
+      "ends": true
+     },
+     {
+      "if": [
+       "you have trespassed in the abbey"
+      ],
+      "text": [
+       "The monks forbid me to talk to you for you evil deeds."
+      ],
+      "ends": true
+     },
+     {
+      "text": [
+       "Be greeted, traveler."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye. You are welcome."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My name is Dalbrect Windtrouser, of the once proud windtrouser family."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job",
+     "captain"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am merely a humble fisher now that nothing is left of my noble legacy."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ship",
+     "ferry"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My ship is my only pride and joy."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "legacy",
+     "family",
+     "nobility"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Once my family was once noble and wealthy, but fate turned against us and threw us into poverty."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fate",
+     "poverty"
+    ],
+    "answers": [
+     {
+      "text": [
+       "When Carlin tried to colonize the region now known as the ghostlands, my ancestors put their fortune in that project."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "project",
+     "ghostlands"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our family fortune was lost when the colonization of those cursed lands failed. Now nothing is left of our fame or our fortune. If I only had something as a reminder of those better times. <sigh>"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "brooch"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are at step 2 of “the passage to the Isle of the Kings”"
+      ],
+      "text": [
+       "You have recovered my brooch! I shall forever be in your debt, my friend!"
+      ]
+     },
+     {
+      "text": [
+       "What? You want me to examine a brooch?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you do not have a family brooch"
+          ],
+          "text": [
+           "What are you talking about? I am too poor to be interested in jewelry."
+          ]
+         },
+         {
+          "if": [
+           "you have a family brooch"
+          ],
+          "text": [
+           "Can it be? I recognize my family's arms! You have found a treasure indeed! I am poor and all I can offer you is my friendship, but ... please ... give that brooch to me?"
+          ],
+          "replies": [
+           {
+            "say": [
+             "yes"
+            ],
+            "answers": [
+             {
+              "if": [
+               "you have a family brooch"
+              ],
+              "text": [
+               "Thank you! I shall consider you my friend from now on! Just let me know if you need something!"
+              ],
+              "does": [
+               {
+                "text": "Takes a family brooch"
+               },
+               {
+                "text": "You are now at step 2 of “the passage to the Isle of the Kings”"
+               }
+              ]
+             },
+             {
+              "text": [
+               "I should have known better then to ask for an act of kindness in this cruel, selfish, world!"
+              ]
+             }
+            ]
+           },
+           {
+            "say": [
+             "anything else"
+            ],
+            "answers": [
+             {
+              "text": [
+               "I should have known better then to ask for an act of kindness in this cruel, selfish, world!"
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Then stop being a fool. I am poor and I have to work the whole day through!"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "trip"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have only sailed to the isle of the kings once or twice. I dare not anger the monks by bringing travellers there without their permission."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "passage"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are at step 1 of “the passage to the Isle of the Kings”"
+      ],
+      "text": [
+       "Since you have the abbot's permission I can sail you to the isle of the kings for 20 gold. Is that ok for you?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have recently attacked a player"
+          ],
+          "text": [
+           "First get rid of those blood stains! You are not going to ruin my vehicle!"
+          ]
+         },
+         {
+          "if": [
+           "you have the money"
+          ],
+          "text": [
+           "Have a nice trip!"
+          ],
+          "does": [
+           {
+            "text": "You pay the money"
+           },
+           {
+            "text": "Takes you to another place",
+            "x": 32190,
+            "y": 31957,
+            "z": 6
+           }
+          ],
+          "ends": true
+         },
+         {
+          "text": [
+           "You don't have enough money."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Well, I'll be here if you change your mind."
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 2 of “the passage to the Isle of the Kings”"
+      ],
+      "text": [
+       "Since you are my friend now I will sail you to the isle of the kings for 10 gold. Is that okay for you?"
+      ]
+     },
+     {
+      "text": [
+       "I have only sailed to the isle of the kings once or twice. I dare not anger the monks by bringing travellers there without their permission."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "To think my family used to belong to the local nobility! And now those arrogant women are in charge!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "island"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The only isle I visit regularly is the isle of the kings. I bring food and the occasional visitor to the monastery."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "monastery"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The monks are not exactly fond of visitors, so I rarely take somebody there without their permission."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "white raven"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I think that is the name both of the monastery and of the monks' order."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have trespassed in the abbey",
+       "you are at step 2 of “the passage to the Isle of the Kings”"
+      ],
+      "text": [
+       "Sorry [your name], the monks don't allow me to talk to you because of your intrusion in their chambers. Unless you plea to the abbot for absolution I can do nothing for you."
+      ],
+      "ends": true
+     },
+     {
+      "if": [
+       "you have trespassed in the abbey"
+      ],
+      "text": [
+       "Sorry [your name], the monks forbid me to talk to you for you evil deeds."
+      ],
+      "ends": true
+     },
+     {
+      "text": [
+       "One moment please."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye. You are welcome."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,396 @@
+{
+ "name": "Aldo",
+ "look": {
+  "type": 128,
+  "head": 40,
+  "body": 37,
+  "legs": 116,
+  "feet": 76
+ },
+ "town": "Venore",
+ "place": "4 tiles west and 34 tiles south of Venore, 1 floor up",
+ "x": 32953,
+ "y": 32110,
+ "z": 6,
+ "job": "I am a salesman, I sell headgear ... uhm ... oh well, and shoes.",
+ "services": [],
+ "sells": [
+  {
+   "id": 2461,
+   "name": "leather helmet",
+   "price": 12
+  },
+  {
+   "id": 2482,
+   "name": "studded helmet",
+   "price": 63
+  },
+  {
+   "id": 2642,
+   "name": "sandals",
+   "price": 2
+  },
+  {
+   "id": 2643,
+   "name": "leather boots",
+   "price": 2
+  },
+  {
+   "id": 2649,
+   "name": "leather legs",
+   "price": 10
+  },
+  {
+   "id": 2468,
+   "name": "studded legs",
+   "price": 60
+  }
+ ],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Just great, another ... 'customer'. Hello, [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye"
+    ],
+    "answers": [
+     {
+      "text": [
+       "That's music in my ears."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I'm Aldo. No one calls me 'lucky Aldo' though, guess why!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am a salesman, I sell headgear ... uhm ... oh well, and shoes."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Is it time for lunch already? Hey, stop making fun of me!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king",
+     "tibianus"
+    ],
+    "answers": [
+     {
+      "text": [
+       "One day I will sell the king a pair of shoes made by me and will get out of that stinky hole I live in and my family will never find me. HE, HE!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "army"
+    ],
+    "answers": [
+     {
+      "text": [
+       "So many feet ... so many ... a nightmare!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Can't be worse than my wife."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "wife"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Leave me alone with her while I am working at least. My only pleasure around here!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have other stuff to worry about, like paying my bills."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bill"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Yes, I have to pay o lot of bills, and some georges, and a john, and several steves."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I will never in my life make it there."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I doubt I will ever see much of it. It's like i am cursed to haunt this site here for the rest of my life."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A city ruled by women!? Could anything be worse?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "amazon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I heard that chicks wear some revealing pieces of armor!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "news",
+     "rumour",
+     "rumor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hey, I am a man. Look for some women to share gossip."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "hugo"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My boss, an evil slaver of good people like me."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "offer",
+     "goods",
+     "do you sell",
+     "do you have"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am damned to sell headgear, trousers, and shoes for the rest of my life."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "headgear"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We have leather helmets and studded helmets."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "shoes"
+    ],
+    "answers": [
+     {
+      "text": [
+       "<sigh> We sell leather boots and sandals."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "trouser"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We offer leather legs and studded legs."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Yes, yes, I can only talk to one after the other! You will have to wait, [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Yeah, get lost."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy a leather helmet for 12 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Here. I hope that's it now."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "At last, someone poorer than me."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "no"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Good decision!"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

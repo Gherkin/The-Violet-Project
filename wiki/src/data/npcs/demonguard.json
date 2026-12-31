@@ -1,0 +1,44 @@
+{
+ "name": "Demonguard",
+ "look": {
+  "type": 131,
+  "head": 113,
+  "body": 113,
+  "legs": 94,
+  "feet": 113
+ },
+ "town": "Venore",
+ "place": "103 tiles west and 242 tiles south of Venore, 3 floors underground",
+ "x": 32854,
+ "y": 32318,
+ "z": 10,
+ "job": "",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "talk": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Die, intruder!"
+      ],
+      "does": [
+       {
+        "text": "Burns you"
+       }
+      ],
+      "ends": true
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,1103 @@
+{
+ "name": "Lynda",
+ "look": {
+  "type": 138,
+  "head": 79,
+  "body": 83,
+  "legs": 86,
+  "feet": 114
+ },
+ "town": "Thais",
+ "place": "36 tiles west and 41 tiles north of Thais, on the ground floor",
+ "x": 32333,
+ "y": 32200,
+ "z": 7,
+ "job": "I am a priest of the great pantheon.",
+ "services": [
+  "Heals you if you are badly hurt"
+ ],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Blessings",
+   "about": "Five blessings from priests in different places. You lose them when you die.",
+   "text": "Tells you about the blessings, and which of them you have.",
+   "others": [
+    "Eremo",
+    "Kawill",
+    "Pydar",
+    "Edala",
+    "Norf",
+    "Humphrey"
+   ]
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "my heart belongs to"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are male"
+      ],
+      "text": [
+       "I ask thee, [your name], will you honor your bride and stay at her side even in the darkest hours life could bring upon you?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes",
+         "i will"
+        ],
+        "answers": [
+         {
+          "text": [
+           "So by the powers of the gods your souls are now bound together for eternity. May the gods watch with grace over your further life as a married couple. Go now and celebrate your marriage!"
+          ],
+          "ends": true
+         }
+        ]
+       },
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Your neglection of love hurts my heart. Leave now!"
+          ],
+          "ends": true
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are female"
+      ],
+      "text": [
+       "I ask thee, [your name], will you honor your groom and stay at his side even in the darkest hours life could bring upon you?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "hello lynda",
+     "hi lynda",
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Welcome in the name of the gods, pilgrim [your name]!"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye, [your name]. May the gods guard you, my child!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am a priest of the great pantheon."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "news"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sorry, I had no enlightening visions lately."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My name is Lynda. And the spirits tell me that you are [your name]."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The world of Tibia is the creation of the gods."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "how are you"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Thank you, I'm fine, the gods are with me."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The grace of the gods must be earned, not bought!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sin",
+     "sins"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Do you whish to confess your sins?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "So tell me what shadows your soul, my child."
+          ],
+          "replies": [
+           {
+            "say": [
+             "anything"
+            ],
+            "answers": [
+             {
+              "text": [
+               "Meditate on that and pray for your soul."
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "As you wish."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "god",
+     "gods"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The gods of good guard us and guide us, the gods of evil want to destroy us and steal our souls!"
+      ],
+      "replies": [
+       {
+        "say": [
+         "good"
+        ],
+        "answers": [
+         {
+          "text": [
+           "The gods we call the good ones are Fardos, Uman, the Elements, Suon, Crunor, Nornur, Bastesh, Kirok, Toth, and Banor."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "tibia"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Tibia is the essence of the elemental power of earth."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "evil"
+        ],
+        "answers": [
+         {
+          "text": [
+           "The gods we call the evil ones are Zathroth, Fafnar, Brog, Urgith, and the Archdemons!"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "life"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Life is a gift of the gods, honor life and don't destroy it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "citizen"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The things I know about our citizens are confidential."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "lugri"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He is a follower of evil. May the gods punish him."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king"
+    ],
+    "answers": [
+     {
+      "text": [
+       "King Tibianus is our benevolent sovereign."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "monster"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They are creatures of the gods of evil!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "quest",
+     "mission"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It is my mission to spread knowledge about the gods."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gold",
+     "money",
+     "donation"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Do you want to make a donation?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "As you wish."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have the money"
+          ],
+          "text": [
+           "May the gods bless you!"
+          ],
+          "does": [
+           {
+            "text": "You pay 15 gold"
+           }
+          ]
+         },
+         {
+          "if": [
+           "you do not have the money"
+          ],
+          "text": [
+           "Dont be ashamed, but you lack the gold."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fight",
+     "slay"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It is MY mission to teach, it is YOUR mission to fight!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "help"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have less than 40 health"
+      ],
+      "text": [
+       "You are hurt, my child. I will heal your wounds."
+      ],
+      "does": [
+       {
+        "text": "Heals you to 40 health"
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are poisoned"
+      ],
+      "text": [
+       "You are poisoned, my child. I will help you."
+      ],
+      "does": [
+       {
+        "text": "Cures your poison"
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are burning"
+      ],
+      "text": [
+       "You are burning, my child. I will help you."
+      ],
+      "does": [
+       {
+        "text": "You stop burning"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "heal"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are burning"
+      ],
+      "text": [
+       "You are burning, my child. I will help you."
+      ],
+      "does": [
+       {
+        "text": "You stop burning"
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are poisoned"
+      ],
+      "text": [
+       "You are poisoned, my child. I will help you."
+      ],
+      "does": [
+       {
+        "text": "Cures your poison"
+       }
+      ]
+     },
+     {
+      "if": [
+       "you have less than 40 health"
+      ],
+      "text": [
+       "You are hurt, my child. I will heal your wounds."
+      ],
+      "does": [
+       {
+        "text": "Heals you to 40 health"
+       }
+      ]
+     },
+     {
+      "text": [
+       "You aren't looking that bad. Sorry, I can't help you. But if you are looking for additional protection you should go on the pilgrimage of ashes."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "pilgrimage",
+     "ashes"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Whenever you receive a lethal wound your lifeforce is damaged. With every single of the five blessings you have this damage will be reduced."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "blessing"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There are five different blessings available in five sacred places. These blessings are: the spiritual shielding, the spark of the phoenix, the embrace of tibia, the fire of the suns and the wisdom of solitude."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sacred places"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Just ask in which of the five blessings you are interested in."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "spiritual",
+     "shielding"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have the spiritual shielding"
+      ],
+      "text": [
+       "I see you received the spiritual shielding in the whiteflower temple south of Thais."
+      ]
+     },
+     {
+      "text": [
+       "You can receive the spiritual shielding in the whiteflower temple south of Thais."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "spark",
+     "phoenix"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have the spark of the phoenix"
+      ],
+      "text": [
+       "I an sense that the spark of the phoenix already was given to you by the dwarven priests of earth and fire in Kazordoon."
+      ]
+     },
+     {
+      "text": [
+       "The spark of the phoenix is given by the dwarven priests of earth and fire in Kazordoon."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "embrace"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have the embrace of Tibia"
+      ],
+      "text": [
+       "I can sense the druids north of Carlin provided you with the embrace of tibia."
+      ]
+     },
+     {
+      "text": [
+       "The druids north of Carlin can provide you with the embrace of tibia."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fire suns",
+     "suns"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have the fire of the suns"
+      ],
+      "text": [
+       "I can see you recieved the blessing of the two suns in the suntower near Ab'Dendriel ."
+      ]
+     },
+     {
+      "text": [
+       "Ask for the blessing of the two suns in the suntower near Ab'Dendriel ."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "wisdom",
+     "solitude"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have the wisdom of solitude"
+      ],
+      "text": [
+       "I can sense you already talked to the hermit Eremo on the isle of Cormaya and recieved this blessing."
+      ]
+     },
+     {
+      "text": [
+       "Talk to the hermit Eremo on the isle of Cormaya about this blessing."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He is a favourite of the gods of evil and one of the champions of evil."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Now, it is [time]."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This fabled weapon was lost in ancient times. If someone found it, this person would be nearly invincible."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fardos"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Fardos is the creator, the great obsever. He is our caretaker."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "uman"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Uman is the positive aspect of magic. He brings us the secrets of the arcane arts."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "suon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Suon is the lifebringing sun. He observes the creation with love."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "crunor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Crunor, the great tree, is the father of all plantlife. He is a prominent god for many druids."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "nornur"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Nornur is the mysterious god of fate. Who knows if he is its creator or just a chronist?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bastesh"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Bastesh, the deep one, is the goddess of the sea and its creatures."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kirok"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Kirok, the mad one, is the god of scientists and jesters."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "toth"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Toth, lord of death, is the keeper of the souls, the guardian of the afterlife."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "banor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Banor, the heavenly warrior, is the patron of all fighters against evil. He is the gift of the gods to inspire humanity."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibiasula"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Tibiasula lost her life, but out of her essence the world was created."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sula"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sula is the essence of the elemental power of water."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "air"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Air is one of the primal elemental forces, sometimes worshipped by tribal shamans."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fire"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Fire is one of the primal elemental forces, sometimes worshipped by tribal shamans."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "zathroth"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Zathroth is the destructive aspect of magic. He is the deceiver and the thief of souls."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fafnar"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Fafnar is the scorching sun. She observes the creation with hate and jealousy."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "brog"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Brog, the raging one, is the great destroyer. The berserk of darkness."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "urgith"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The bonemaster Urgith is the lord of the undead and keeper of the damned souls."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "archdemons"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The demons are followers of Zathroth. The cruelest are known as the ruthless seven."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ruthless seven"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I dont want to talk about that subject!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "marriage",
+     "ceremony"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You want me to initiate a marriage ceremony?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes",
+         "i will"
+        ],
+        "answers": [
+         {
+          "text": [
+           "In the Name of the Gods of good, I ask thee, if both of you are prepared and ready!"
+          ],
+          "replies": [
+           {
+            "say": [
+             "yes",
+             "i will"
+            ],
+            "answers": [
+             {
+              "text": [
+               "Silence please! I hereby invoke the attention of the eternal powers looking over our souls and lives. May the gods bless us!"
+              ],
+              "replies": [
+               {
+                "say": [
+                 "may gods bless us"
+                ],
+                "answers": [
+                 {
+                  "if": [
+                   "you are male"
+                  ],
+                  "text": [
+                   "I ask thee, [your name], will you honor your bride and stay at her side even in the darkest hours life could bring upon you?"
+                  ],
+                  "replies": [
+                   {
+                    "say": [
+                     "yes"
+                    ],
+                    "answers": [
+                     {
+                      "if": [
+                       "you are male"
+                      ],
+                      "text": [
+                       "So by the powers of the gods your soul is now bound to your bride. Bride, step forward and tell me to whom your heart belongs!"
+                      ],
+                      "ends": true
+                     },
+                     {
+                      "if": [
+                       "you are female"
+                      ],
+                      "text": [
+                       "So by the powers of the gods your soul is now bound to your groom. Groom, step forward and tell me to whom your heart belongs!"
+                      ],
+                      "ends": true
+                     }
+                    ]
+                   },
+                   {
+                    "say": [
+                     "i will"
+                    ],
+                    "answers": [
+                     {
+                      "if": [
+                       "you are male"
+                      ],
+                      "text": [
+                       "So by the powers of the gods your soul is now bound to your bride. Bride, step forward and tell me to whom your heart belongs!"
+                      ],
+                      "ends": true
+                     },
+                     {
+                      "text": [
+                       "So by the powers of the gods your soul is now bound to your groom. Groom, step forward and tell me to whom your heart belongs!"
+                      ],
+                      "ends": true
+                     }
+                    ]
+                   }
+                  ]
+                 },
+                 {
+                  "if": [
+                   "you are female"
+                  ],
+                  "text": [
+                   "I ask thee, [your name], will you honor your groom and stay at his side even in the darkest hours life could bring upon you?"
+                  ]
+                 }
+                ]
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Perhaps another time. Marriage isn't a step one should consider without love in the heart."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "[your name]! Please be patient, my child."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "May the gods be with you!"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

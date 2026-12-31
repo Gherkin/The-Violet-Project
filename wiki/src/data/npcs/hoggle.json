@@ -1,0 +1,288 @@
+{
+ "name": "Hoggle",
+ "look": {
+  "type": 128,
+  "head": 20,
+  "body": 46,
+  "legs": 88,
+  "feet": 94
+ },
+ "town": "Thais",
+ "place": "168 tiles east and 98 tiles north of Thais, 1 floor up",
+ "x": 32537,
+ "y": 32143,
+ "z": 6,
+ "job": "I am just a poor fisherman.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Welcome to my humble home!"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am just a poor fisherman."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am Hoggle. I live in this house."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "No, this is not the time to go fishing."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "mountain"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Yes, there is a mountain to the north, but it's of no interest. There isn't any fish on it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "food"
+    ],
+    "answers": [
+     {
+      "text": [
+       "If you are hungry you can go downstairs, perhaps you will find some fish. You can also take some shoes if you want."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "map"
+    ],
+    "answers": [
+     {
+      "text": [
+       "If you go north-west you will find Lubo and his adventurer shop. I think he sells maps."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fisherman"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's a very hard job, cause without a boat I have to swim and fish at the same time!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "boat"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My boat sunk. I thought it would be more aerodynamic with holes in it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fish"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I think they can talk, but they are wise enough to be silent. Once I saw a mermaid."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "mermaid"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I saw one! She had the body of a fish, and also the head of a fish. Amazing!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "stupid"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My mom always said, stupid is who stupid does."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "secret"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Can you keep a secret? I think fish can't breath on land!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I know this city. Sometimes I sell fish to Frodo."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "frodo"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He buys my fish."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "finger"
+    ],
+    "answers": [
+     {
+      "text": [
+       "No, fish don't have fingers."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "pet name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Once there was a magician who named all his creatures like their species read backward."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There are stories about a city behind the mountain, but why should I go there? There is enough fish here."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Can't you see I'm talking to someone?"
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

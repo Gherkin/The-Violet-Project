@@ -1,0 +1,646 @@
+{
+ "name": "Kroox",
+ "look": {
+  "type": 160,
+  "head": 0,
+  "body": 100,
+  "legs": 105,
+  "feet": 76
+ },
+ "town": "Kazordoon",
+ "place": "1 tile east and 38 tiles north of Kazordoon, 2 floors underground",
+ "x": 32650,
+ "y": 31887,
+ "z": 9,
+ "job": "I sell best armor in land. My armor save you life. Better buy much.",
+ "services": [],
+ "sells": [
+  {
+   "id": 2464,
+   "name": "chain armor",
+   "price": 200
+  },
+  {
+   "id": 2465,
+   "name": "brass armor",
+   "price": 450
+  },
+  {
+   "id": 2463,
+   "name": "plate armor",
+   "price": 1200
+  },
+  {
+   "id": 2458,
+   "name": "chain helmet",
+   "price": 52
+  },
+  {
+   "id": 2460,
+   "name": "brass helmet",
+   "price": 120
+  },
+  {
+   "id": 2459,
+   "name": "iron helmet",
+   "price": 390
+  },
+  {
+   "id": 2457,
+   "name": "steel helmet",
+   "price": 580
+  },
+  {
+   "id": 2509,
+   "name": "steel shield",
+   "price": 240
+  },
+  {
+   "id": 2511,
+   "name": "brass shield",
+   "price": 65
+  },
+  {
+   "id": 2510,
+   "name": "plate shield",
+   "price": 125
+  },
+  {
+   "id": 2525,
+   "name": "dwarven shield",
+   "price": 500
+  },
+  {
+   "id": 2648,
+   "name": "chain legs",
+   "price": 80
+  },
+  {
+   "id": 2478,
+   "name": "brass legs",
+   "price": 195
+  }
+ ],
+ "buys": [
+  {
+   "id": 2464,
+   "name": "chain armor",
+   "price": 40
+  },
+  {
+   "id": 2465,
+   "name": "brass armor",
+   "price": 112
+  },
+  {
+   "id": 2463,
+   "name": "plate armor",
+   "price": 240
+  },
+  {
+   "id": 2457,
+   "name": "steel helmet",
+   "price": 293
+  },
+  {
+   "id": 2458,
+   "name": "chain helmet",
+   "price": 12
+  },
+  {
+   "id": 2460,
+   "name": "brass helmet",
+   "price": 30
+  },
+  {
+   "id": 2473,
+   "name": "viking helmet",
+   "price": 66
+  },
+  {
+   "id": 2459,
+   "name": "iron helmet",
+   "price": 145
+  },
+  {
+   "id": 2462,
+   "name": "devil helmet",
+   "price": 450
+  },
+  {
+   "id": 2475,
+   "name": "warrior helmet",
+   "price": 696
+  },
+  {
+   "id": 2525,
+   "name": "dwarven shield",
+   "price": 100
+  },
+  {
+   "id": 2510,
+   "name": "plate shield",
+   "price": 45
+  },
+  {
+   "id": 2511,
+   "name": "brass shield",
+   "price": 16
+  },
+  {
+   "id": 2512,
+   "name": "wooden shield",
+   "price": 3
+  },
+  {
+   "id": 2513,
+   "name": "battle shield",
+   "price": 60
+  },
+  {
+   "id": 2478,
+   "name": "brass legs",
+   "price": 49
+  },
+  {
+   "id": 2648,
+   "name": "chain legs",
+   "price": 20
+  },
+  {
+   "id": 2647,
+   "name": "plate legs",
+   "price": 115
+  },
+  {
+   "id": 2477,
+   "name": "knight legs",
+   "price": 375
+  }
+ ],
+ "spells": [],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Postman Quest",
+   "about": "Missions for the post guild. Members pay less for letters and parcels, and grand postmen pay less for most ships and carpets.",
+   "text": "Knows Lokur's measurements.",
+   "others": [
+    "Kevin",
+    "Captain Bluebear",
+    "Uzon",
+    "Captain Seahorse",
+    "Brodrosch",
+    "A Strange Fellow",
+    "Wally",
+    "Dermot",
+    "Hugo",
+    "Talphion",
+    "Queen Eloise",
+    "Noodles",
+    "Benjamin",
+    "Lokur",
+    "Dove",
+    "Liane",
+    "Chrystal",
+    "Olrik",
+    "Markwin"
+   ],
+   "page": "postman-quest"
+  },
+  {
+   "name": "Sam's Old Backpack Quest",
+   "about": "Find the backpack that Sam lost, for a dwarven armor.",
+   "text": "Lets you take the dwarven armor from the mines, after you have been to Sam. Tell him that Sam sent you.",
+   "others": [
+    "Sam"
+   ],
+   "page": "sams-old-backpack-quest"
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "hiho"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Welcome to Kroox Quality Armor, [your name]!"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye. Come back soon."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "measurements"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have started “Lokur's measurements”",
+       "you have not started “Kroox's answer”"
+      ],
+      "text": [
+       "Hm, well I guess its ok to tell you ... <tells you about Lokurs measurements>"
+      ],
+      "does": [
+       {
+        "text": "“the measurements” goes to the next step"
+       },
+       {
+        "text": "You are now at step 1 of “Kroox's answer”"
+       }
+      ]
+     },
+     {
+      "text": [
+       "UH? No clue what you are talking about, jawoll."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job",
+     "shop"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell best armor in land. My armor save you life. Better buy much."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My name is Kroox Shieldbearer, son of Earth, from the Molten Rock."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's [time] now."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "help"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell and buy all kinds of armor. Dwarfish are the best, jawoll!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dwarf"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We are proud fellows."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "monster"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You not be afraid, here you be save."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dungeon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Much fun you can have in dungeons. Much battle and much gold, jawoll!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "mines"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Foreigners not welcome in mines. An evil basilisk rob our deeper mines."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thanks",
+     "thank you"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I you thank, too."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "buy",
+     "do you sell",
+     "do you have"
+    ],
+    "answers": [
+     {
+      "text": [
+       "What you need? I sell armor, helmets, shields, and legs."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "offer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I offer armor, helmets, legs, and shields."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "weapon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ask in the shop next tunnel about that."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "helmet"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell chain helmets, brass helmets, iron helmets, and steel helmets. What you want?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "armor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell chain armor, brass armor, and plate armor. What you need?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "shield"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell steel shields, dwarven shields, brass shields, and plate shields. What you want?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "trousers",
+     "legs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am selling chain legs, and brass legs. What you need?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "you buy"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You want sell any armor?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sam sen"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are at step 1 of “Sam's old backpack”"
+      ],
+      "text": [
+       "Oh, so its you, he wrote me about? Sadly I have no dwarven armor in stock. But I give you the permission to retrive one from the mines. ...",
+       "The problem is, some giant spiders made the tunnels where the storage is their new home. Good luck."
+      ],
+      "does": [
+       {
+        "text": "You are now at step 2 of “Sam's old backpack”"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "hiho"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You next [your name], jawoll!"
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye. Come back soon."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "You want buy a chain armor for 200 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Thank you. Here, you take it."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "No, no, you do not hold enough gold."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "I think you will buy it another time."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "sell",
+    "question": "You want sell a chain armor for 40 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have it"
+        ],
+        "text": [
+         "Ok. Here is your money."
+        ],
+        "does": [
+         {
+          "text": "Takes it"
+         },
+         {
+          "text": "You get the money"
+         }
+        ]
+       },
+       {
+        "if": [
+         "it is more than one"
+        ],
+        "text": [
+         "Sorry, you do not have that many."
+        ]
+       },
+       {
+        "text": [
+         "You not have one."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Maybe you sell it next time."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

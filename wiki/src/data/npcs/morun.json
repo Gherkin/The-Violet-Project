@@ -1,0 +1,292 @@
+{
+ "name": "Morun",
+ "look": {
+  "type": 129,
+  "head": 95,
+  "body": 5,
+  "legs": 26,
+  "feet": 76
+ },
+ "town": "Darashia",
+ "place": "27 tiles east and 61 tiles north of Darashia, 1 floor up",
+ "x": 33240,
+ "y": 32393,
+ "z": 6,
+ "job": "I am a protector of the people of Darashia.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Daraman's blessings!"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Daraman's blessings!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "news"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The evil of Drefia is strong in these days."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "how are you"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am on guard and my soul is strong."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sell",
+     "buy"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Go to the bazaar in the middle of the town."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "caliph",
+     "leader"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our leader is enlightened by Daraman, thrice praised be his name!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am a protector of the people of Darashia."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "army",
+     "guard"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This information is confidential."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "daraman"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The ancient prophet brought our people here from a place long forgotten."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "pilgrim"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Darama led his people on a pilgrimage to the holy lands of Darama to escape temptations and distractions."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "necromancer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's said they fled from the corrupted continent of the thaian empire after losing some battles."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "city",
+     "darashia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This city is lovely Darashia, pearl of Darama."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "darama"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Darashia is the heart of Darama. In the northeast, across the Devourer, there is the dark pyramid. In the west, across the Plague Spike, are the cursed ruins of Drefia."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "plague spike"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Mountain of Poison, Scorpions Rock, it's known by many names. It's to the west of Darashia."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "devourer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The great desert devoured many of the first pilgrims. We learned the ways of the devourer and thus conquered it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "pyramid"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The minotaurs took shelter in the ancient pyramid, which our people avoid for the dark powers that might be present there."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "drefia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The ruins of Drefia in the far west are the hideout of the vile necromancer cult that once corrupted this city."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fuck",
+     "idiot",
+     "asshole",
+     "ass",
+     "fag",
+     "stupid",
+     "tyrant",
+     "shit",
+     "lunatic"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Take this!"
+      ],
+      "does": [
+       {
+        "text": "Burns you"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am busy!"
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Daraman's blessings!"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

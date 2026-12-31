@@ -1,0 +1,341 @@
+{
+ "name": "Roderick",
+ "look": {
+  "type": 130,
+  "head": 38,
+  "body": 129,
+  "legs": 129,
+  "feet": 19
+ },
+ "town": "Ab'Dendriel",
+ "place": "60 tiles west and 65 tiles south of Ab'Dendriel, 1 floor up",
+ "x": 32672,
+ "y": 31699,
+ "z": 6,
+ "job": "I am ambassador of our beloved king, Tibianus III.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "ashari"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Salutations [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Farewell."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am ambassador of our beloved king, Tibianus III."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am Roderick of Thais, commoner."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ask someone else."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "elves"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Though there are differences, I am sure we can live in peace and harmony with that noble race."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dwarfs",
+     "kazordoon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The dwarfs are verry dilligent and crafty people. Our contracts with kazordoon asure the best for both of our races."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "humans"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Though there are differences to other races, I am sure we can live in peace and harmony with them."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "troll"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I heared about them working in the local mines. I am not sure if i like the concept of having such creatures within the walls of a city."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We are watching their relations with Ab'Denriel closely."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "venore"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The tradesmen of venore show great interest in trade cotracts with the elves."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "cenath",
+     "kuridai",
+     "deraisim"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I look forward to improve our relations with them."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "abdaisim"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Unfortunately I've had no contact with them yet."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "teshial"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They hardly seem more then an elven myth."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A threat to all free races."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "crunor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am not familiar enough with the different faithes to discuss them properly."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A nice myth but nothing more."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "news"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We don't hear much at this place."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "magic"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am impressed by the magic the elves are able to wield. Many of them can cast and even teach spells."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "druid"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The elven magic is somewhat similar to that of the druids."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sorcerer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Perhaps Thaian sorcerers can teach the elves their magic in exchange for knowledge of that noble race."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibianus"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our beloved ruler seeks friendship and peace with the elves of Ab'Dendriel."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "olrik"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He is my servant and responsible for the mail. I wish he would not spent so much time with elven ladies and work harder."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "ashari"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Wait [your name]!"
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Farewell."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

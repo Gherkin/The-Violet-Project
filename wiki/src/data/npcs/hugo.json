@@ -1,0 +1,419 @@
+{
+ "name": "Hugo",
+ "look": {
+  "type": 130,
+  "head": 14,
+  "body": 81,
+  "legs": 80,
+  "feet": 93
+ },
+ "town": "Venore",
+ "place": "6 tiles west and 27 tiles south of Venore, 2 floors up",
+ "x": 32951,
+ "y": 32103,
+ "z": 5,
+ "job": "I am tailor and designer extraordinaire.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Postman Quest",
+   "about": "Missions for the post guild. Members pay less for letters and parcels, and grand postmen pay less for most ships and carpets.",
+   "text": "Makes the new uniforms, when you bring him the dress pattern.",
+   "others": [
+    "Kevin",
+    "Captain Bluebear",
+    "Uzon",
+    "Captain Seahorse",
+    "Brodrosch",
+    "A Strange Fellow",
+    "Wally",
+    "Dermot",
+    "Talphion",
+    "Queen Eloise",
+    "Noodles",
+    "Benjamin",
+    "Lokur",
+    "Kroox",
+    "Dove",
+    "Liane",
+    "Chrystal",
+    "Olrik",
+    "Markwin"
+   ],
+   "page": "postman-quest"
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "hail"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Be greeted, [your name]!"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye, [your name]."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am known as Hugo Chief."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "hugo"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well it's not my real name. I took it because people think it's scaring and manly. I hate people doubting my manhood for being a tailor, you know."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "real name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Uhm, well it's Oscar Savage, but who can become famous, especially as an artist, with a name like that I ask you?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am tailor and designer extraordinaire."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "warehouse"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I would call it a 'wearhouse'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "uniform"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are at step 1 of “the new uniforms”"
+      ],
+      "text": [
+       "A new uniform for the post officers? I am sorry but my dog ate the last dress pattern we used. You need to supply us with a new dress pattern."
+      ]
+     },
+     {
+      "text": [
+       "I don't get it, what uniforms you are talking about."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dress pattern"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are past step 1 of “the new uniforms”",
+       "you are before step 9 of “the new uniforms”"
+      ],
+      "text": [
+       "I already told you to ask your boss about that issue."
+      ]
+     },
+     {
+      "if": [
+       "you are at step 1 of “the new uniforms”"
+      ],
+      "text": [
+       "It was ... wonderous beyond wildest imaginations! I have no clue where Kevin Postner got it from. Better ask him."
+      ],
+      "does": [
+       {
+        "text": "You are now at step 2 of “the new uniforms”"
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 9 of “the new uniforms”"
+      ],
+      "text": [
+       "By the gods of fashion! Didn't it do that I fed the last dress pattern to my poor dog? Will this mocking of all which is taste and fashion never stop?? Ok, ok, you will get those ugly, stinking uniforms and now get lost, fashion terrorist."
+      ],
+      "does": [
+       {
+        "text": "You are now at step 10 of “the new uniforms”"
+       }
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sorry, a watch would ruin my stylish outfit."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king",
+     "tibianus"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He does not care much about us, we don't care much about him. I consider that a fair deal."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "army"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I think they should not wear that ugly armor in town. I will see to assure that will be changed soon."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The ferumbras-bad-ass-fashion is incredibly outdated since years."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't care for such fairytales."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Thais is kind of a fashion hell. If there was an award for the most ugly citizens, it would go to Thais."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia",
+     "uglyness",
+     "punished"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A world filled with ugly dressed people needs the skills of a fashion-hero."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fashion hero"
+    ],
+    "answers": [
+     {
+      "text": [
+       "One day Captain Catwalk will punish all crimes to fashion and bring all ugly people to justice."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "captain catwalk"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He's a supermodel! No one knows his secret identity!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "supermodel"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A model with incredible superpowers. Do you think they call them supermodels for nothing?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Women should know better than to hide in ugly armor. Like all followers of ugliness they will be punished one day."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "news"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My newest models are top secret, sorry."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tax"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't care about such mundane things like 'taxes'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "privilege"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The city was granted a few privileges by the king. I can't even tell which. They don't affect me that much."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gambling"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I too love to gamble now and then in the Hard Rock tavern."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "hail"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Perhaps we can chat later, [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye, [your name]."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

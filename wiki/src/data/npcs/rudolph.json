@@ -1,0 +1,352 @@
+{
+ "name": "Rudolph",
+ "look": {
+  "type": 128,
+  "head": 41,
+  "body": 29,
+  "legs": 78,
+  "feet": 76
+ },
+ "town": "Edron",
+ "place": "5 tiles west and 2 tiles north of Edron, 1 floor up",
+ "x": 33212,
+ "y": 31812,
+ "z": 6,
+ "job": "Oh, I am a tailor, can't you see?",
+ "services": [],
+ "sells": [
+  {
+   "id": 2650,
+   "name": "jacket",
+   "price": 12
+  },
+  {
+   "id": 2652,
+   "name": "green tunic",
+   "price": 10
+  },
+  {
+   "id": 2654,
+   "name": "cape",
+   "price": 9
+  },
+  {
+   "id": 2649,
+   "name": "leather legs",
+   "price": 10
+  },
+  {
+   "id": 2661,
+   "name": "scarf",
+   "price": 15
+  },
+  {
+   "id": 2642,
+   "name": "sandals",
+   "price": 2
+  },
+  {
+   "id": 2643,
+   "name": "leather boots",
+   "price": 2
+  }
+ ],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Oh, a customer. Hello [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Oh, good bye."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I'm Rudolph, you know."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Oh, I am a tailor, can't you see?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Oh, now it's [time]."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king",
+     "tibianus"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Oh, the king. What a well dressed man he is."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "army"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Oh, such handsome guys and such ugly uniforms."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Oh, dear."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Oh, that thing must be dangerous. One could hurt himself quite badly with it I guess."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Oh, what a lovely city it was once."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Oh, there is not much sense for fashion in this world."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Oh, these women ... oh, go away."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "edron"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Oh, what a lovely city it is."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "news",
+     "rumors"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Oh, we tailors learn much, but don't talk about it. It's the tailors' code of honor, you know."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "offer",
+     "goods",
+     "do you sell",
+     "do you have"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Oh, I have wonderful clothes and shoes."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "clothes"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Oh, I have wonderful jackets, capes, tunics, leather legs, and scarfs."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "shoes"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Oh, I have wonderful leather boots and sandals."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Oh, so wait a little, [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Oh, good bye."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Oh, do you want to buy one of my wonderful jackets for 12 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Oh, here you are."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "Oh, you do not have enough money."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Oh, but next time."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

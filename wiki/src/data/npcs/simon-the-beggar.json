@@ -1,0 +1,530 @@
+{
+ "name": "Simon the Beggar",
+ "look": {
+  "type": 128,
+  "head": 116,
+  "body": 123,
+  "legs": 32,
+  "feet": 40
+ },
+ "town": "Thais",
+ "place": "183 tiles west and 227 tiles south of Thais, on the ground floor",
+ "x": 32186,
+ "y": 32468,
+ "z": 7,
+ "job": "I have no job. I am a beggar.",
+ "services": [],
+ "sells": [
+  {
+   "id": 2554,
+   "name": "shovel",
+   "price": 50
+  }
+ ],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Deeper Fibula Quest",
+   "about": "There are two ways to get the key to the dungeon under Fibula.",
+   "text": "Sells a stolen copy for 800 gold in total, if you give him money when he asks for it.",
+   "others": [
+    "Dermot"
+   ],
+   "page": "deeper-fibula-quest"
+  },
+  {
+   "name": "Ape City Quest",
+   "about": "You need key 3940 on the way.",
+   "text": "Has key 3940.",
+   "page": "ape-city-quest",
+   "others": [
+    "Dermot"
+   ]
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hello [your name]. I am a poor man. Please help me."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Have a nice day."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have no job. I am a beggar."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "beggar"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have no gold and no job, so I am a beggar."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gold"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I need gold. I love gold. I need help."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My name is Simon. I am a very poor man."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "simon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am Simon. The poorest human all over the continent."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "help"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I need gold. Can you spend me 100 gold pieces?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have the money"
+          ],
+          "text": [
+           "Thank you very much. Can you spend me 500 more gold pieces? I will give you a nice hint."
+          ],
+          "does": [
+           {
+            "text": "You pay 100 gold"
+           }
+          ],
+          "replies": [
+           {
+            "say": [
+             "yes"
+            ],
+            "answers": [
+             {
+              "if": [
+               "you have the money"
+              ],
+              "text": [
+               "That's great! I have stolen something from Dermot. You can buy it for 200 gold. Do you want to buy it?"
+              ],
+              "does": [
+               {
+                "text": "You pay 500 gold"
+               }
+              ],
+              "replies": [
+               {
+                "say": [
+                 "yes"
+                ],
+                "answers": [
+                 {
+                  "if": [
+                   "you have the money"
+                  ],
+                  "text": [
+                   "Now you own the hot key."
+                  ],
+                  "does": [
+                   {
+                    "text": "You pay 200 gold"
+                   },
+                   {
+                    "text": "You get a wooden key (number 3940)"
+                   }
+                  ]
+                 },
+                 {
+                  "text": [
+                   "Pah! I said 200 gold. You don't have so much."
+                  ]
+                 }
+                ]
+               },
+               {
+                "say": [
+                 "anything else"
+                ],
+                "answers": [
+                 {
+                  "text": [
+                   "Ok. No problem. I'll find another buyer."
+                  ]
+                 }
+                ]
+               }
+              ]
+             },
+             {
+              "text": [
+               "Sorry, that's not enough."
+              ]
+             }
+            ]
+           },
+           {
+            "say": [
+             "anything else"
+            ],
+            "answers": [
+             {
+              "text": [
+               "It was your decision."
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "text": [
+           "You've not enough money for me."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Hmm, maybe next time."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dermot"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The magistrate of the village. I heard he is selling something for the Fibula Dungeon."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "village"
+    ],
+    "answers": [
+     {
+      "text": [
+       "To the north is the village Fibula. A very small village."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "key"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Key? There are a lot of keys. Please change the topic."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dungeon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I heard a lot about the Fibula Dungeon. But I never was there."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fibula"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I hate Fibula. Too many wolves are here."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "timur"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I hate Timur. He is too expensive. But sometimes I find maces and hatchets. Timur is buying these items."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "wolf"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Please kill them ... ALL."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "flute"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Har, har. The stupid Dermot lost his flute. I know that some minotaurs have it in their treasure room."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "minotaurs",
+     "minos"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Very rich monsters. But they are too strong for me. However, there are even stronger monsters."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "treasure"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I know there are two rooms. And I know you can pass only the first door. The second door can't be opened."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "giant spider"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I know that terrible monster. It killed the fishers on the isle to the north."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "monster"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The strongest monster I know is the giant spider."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "jetty"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I hate this jetty. I have never seen a ship here."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ship"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There is a large sea-monster outside. I think there is no gritty captain to sail in this quarter."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hehe, do you have a shovel? I can sell you a shovel if you want to return to Tibia."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Please wait, [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Have a nice day."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy a shovel for 50 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Here you are."
+        ],
+        "does": [
+         {
+          "text": "You pay 50 gold"
+         },
+         {
+          "text": "You get a shovel"
+         }
+        ]
+       },
+       {
+        "text": [
+         "Come back, when you have enough money."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Hmm, but next time."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

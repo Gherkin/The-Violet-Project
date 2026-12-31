@@ -1,0 +1,678 @@
+{
+ "name": "Ubaid",
+ "look": {
+  "type": 51,
+  "head": 0,
+  "body": 0,
+  "legs": 0,
+  "feet": 0
+ },
+ "town": "Darashia",
+ "place": "167 tiles west and 168 tiles south of Darashia, 1 floor up",
+ "x": 33046,
+ "y": 32622,
+ "z": 6,
+ "job": "Well, what do you think? I keep watch around here to make sure people like you don't enter.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Green Djinn Quest",
+   "about": "Help the Efreet, the green djinns, in their war. Then you can trade with Alesar and Yaman. You cannot join the Marid after this.",
+   "text": "Guards the gate of the Efreet, and lets you join them.",
+   "others": [
+    "Melchior",
+    "Baa'leal",
+    "Partos",
+    "Alesar",
+    "Malor",
+    "The Orc King",
+    "Yaman"
+   ],
+   "page": "green-djinn-quest"
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "greetings"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have joined the Efreet"
+      ],
+      "text": [
+       "Still alive, [your name]?"
+      ]
+     },
+     {
+      "if": [
+       "you know the djinn word of greeting"
+      ],
+      "text": [
+       "Shove off, little one! Humans are not welcome here, [your name]!"
+      ],
+      "ends": true
+     },
+     {
+      "text": [
+       "Shove off, little one! Humans are not welcome here, [your name]!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "djanni'hah"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have joined the Efreet"
+      ],
+      "text": [
+       "Still alive, [your name]?"
+      ]
+     },
+     {
+      "if": [
+       "you know the djinn word of greeting"
+      ],
+      "text": [
+       "What? You know the word, [your name]? All right then - I won't kill you. At least, not now."
+      ]
+     },
+     {
+      "text": [
+       "Hmmm? Is this human [your name] trying to say something? I don't think so."
+      ],
+      "ends": true
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hail King Malor! See you on the battlefield, human worm."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My name is Ubaid. Why do you want to know that, human? Hmm... suspicious."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ubaid"
+    ],
+    "answers": [
+     {
+      "text": [
+       "That is my name. I don't like it when a human pronounces it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, what do you think? I keep watch around here to make sure people like you don't enter."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gate",
+     "pass",
+     "door",
+     "enter",
+     "join",
+     "follow"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have joined the Efreet"
+      ],
+      "text": [
+       "You already pledged loyalty to king Malor!"
+      ]
+     },
+     {
+      "text": [
+       "Only the mighty Efreet, the true djinn of Tibia, may enter Mal'ouquah! ...",
+       "All Marids and little worms like yourself should leave now or something bad may happen. Am I right?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have joined the Marid"
+          ],
+          "text": [
+           "Who do you think you are? A Marid? Shove off, moron."
+          ],
+          "ends": true
+         },
+         {
+          "text": [
+           "Of cour... Huh!? No!? I can't believe it! ...",
+           "You... you got some nerves... Hmm. ...",
+           "Maybe we have some use for someone like you. Would you be interested in working for us. Helping to fight the Marid?"
+          ],
+          "replies": [
+           {
+            "say": [
+             "yes"
+            ],
+            "answers": [
+             {
+              "text": [
+               "So you pledge loyalty to king Malor and you are willing to never ever set foot on Marids' territory, unless you want to kill them? Yes?"
+              ],
+              "replies": [
+               {
+                "say": [
+                 "yes"
+                ],
+                "answers": [
+                 {
+                  "text": [
+                   "Well then - welcome to Mal'ouquah. ...",
+                   "Go now to general Baa'leal and don't forget to greet him correctly! ...",
+                   "And don't touch anything!"
+                  ],
+                  "does": [
+                   {
+                    "text": "Now you have joined the Efreet"
+                   }
+                  ],
+                  "ends": true
+                 }
+                ]
+               },
+               {
+                "say": [
+                 "anything else"
+                ],
+                "answers": [
+                 {
+                  "text": [
+                   "Of course. Then don't waste my time and shove off."
+                  ],
+                  "ends": true
+                 }
+                ]
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "say": [
+             "anything else"
+            ],
+            "answers": [
+             {
+              "text": [
+               "Of course. Then don't waste my time and shove off."
+              ],
+              "ends": true
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Of course. Then don't waste my time and shove off."
+          ],
+          "ends": true
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king",
+     "malor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, Malor is not officially king of all djinn yet, but now our beloved leader is back that is a mere formality."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "djinn"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We are a race of rulers and dominators! Or at least we, the Efreet, are!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "efreet"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The Efreet are the true djinn! Those namby-pamby milksops who call themselves the Marid and still follow Gabel, no longer deserve the honour to call themselves djinn."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "marid"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Marid? When? Where? How many? RED ALERT! ...",
+       "Hey! There is nobody here! Don't do that again, human!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gabel"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I used to serve under Gabel, but he is no longer my king. If that wacky wimp should ever come here to Mal'ouquah I will personally... you know... turn him away. Yes!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "mal'ouquah"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This place is our home, and as long as I'm here no meddler will trespass!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ashta'daramai"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The Marids' hideout, isn't it? I have never been there, but I am sure one day I will. That will be the day Ashta'daramai falls into our hands!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "human"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You are an inferior race of feeble, scheming jerks. No offence."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "zathroth"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Zathroth is our father! Of course, the son always has a right to hate his father, right?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This world is ours by right, and we will take it!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "daraman"
+    ],
+    "answers": [
+     {
+      "text": [
+       "How dare you utter that name in my presence, human. Don't strain my patience, worm! You may know the secret word, but... who knows... it is always possible that your head is torn off in some terrible accident."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "darashia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A human settlement to the west? I have not been there yet, but when I do I'm sure I will be remembered."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "scarab"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They make good pets if you know how to keep them. Did you know they just adore human flesh?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "edron",
+     "thais",
+     "venore",
+     "kazordoon",
+     "carlin",
+     "ab'dendriel"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Isn't that the name of some petty human settlement?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ankrahmun"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I know that damn city well. A long time ago we laid siege to it. ...",
+       "We would have taken it, but those traitorous humans allowed a Marid garrison to entrench itself there, and we never managed to throw them out. Cowards and traitors the lot of them."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "pharaoh"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They say Ankrahmun is now ruled by a crazy pharaoh who wants to tell his whole people into drooling undead. That's humans. Sickos and weirdos the lot of them."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "palace",
+     "temple"
+    ],
+    "answers": [
+     {
+      "text": [
+       "One day we will sack that place and burn it to the ground."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ascension"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I think I've heard that term before. Has to do with that weirdo pharaoh, right?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "rah",
+     "uthun",
+     "akh"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Are you drunk?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kha'zeel"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This mountain range is our home. Too bad we have to share it with the Marid. That will change, though. And pretty soon, believe me."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kha'labal"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I like the desert. Just ruins and sand. And no human scum to be seen. The Kha'labal is a foretaste of what the djinn will do to the whole of Tibia!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "war"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't know why I am stuck here! I should be at the front, killing Marid and humans. Well, perhaps I will kill you..."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "baa'leal"
+    ],
+    "answers": [
+     {
+      "text": [
+       "General Baa'leal is our commander-in-chief of all his minions. He is as tough as an ancient scarab's buttocks and as sly a sand weasel."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "alesar"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am not used to the sight of blueskins here in Mal'ouquah, and it does not make me too happy to see one. I am keeping an eye on this guy, and if I should ever find that he is playing games with us I will personally break his neck!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fa'hradin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The old wizard is dangerous, but he will get what he deserves sooner or later."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "lamp"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am not taking a nap! I am on duty!"
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "greetings"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have joined the Efreet"
+      ],
+      "text": [
+       "[your name] again. You have to wait."
+      ]
+     },
+     {
+      "if": [
+       "you know the djinn word of greeting"
+      ],
+      "text": [
+       "Shove off, little one! You are not welcome here, [your name]!"
+      ]
+     },
+     {
+      "text": [
+       "Shove off, little one! You are not welcome here, [your name]!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "djanni'hah"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have joined the Efreet"
+      ],
+      "text": [
+       "[your name] again. You have to wait."
+      ]
+     },
+     {
+      "if": [
+       "you know the djinn word of greeting"
+      ],
+      "text": [
+       "Oh no! More of you humans! I'm busy, [your name], so you better hold your tongue until I have time for you."
+      ]
+     },
+     {
+      "text": [
+       "Hmmm? Is this human trying to say something? I don't think so."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Why did you waste my time?"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,476 @@
+{
+ "name": "Shauna",
+ "look": {
+  "type": 139,
+  "head": 78,
+  "body": 95,
+  "legs": 38,
+  "feet": 58
+ },
+ "town": "Carlin",
+ "place": "24 tiles east and 4 tiles north of Carlin, on the ground floor",
+ "x": 32384,
+ "y": 31778,
+ "z": 7,
+ "job": "What do you think? I am the sheriff of Carlin.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hail",
+     "salutations",
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Howdy!"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye"
+    ],
+    "answers": [
+     {
+      "text": [
+       "LONG LIVE THE QUEEN!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "news"
+    ],
+    "answers": [
+     {
+      "text": [
+       "No news are good news."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "queen",
+     "leader"
+    ],
+    "answers": [
+     {
+      "text": [
+       "HAIL TO QUEEN ELOISE!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "What do you think? I am the sheriff of Carlin."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "how are you"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Just fine."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Would you like to buy the general key to the town?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Yeah, I bet you'd like to do that! HO, HO, HO!"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "army",
+     "guard"
+    ],
+    "answers": [
+     {
+      "text": [
+       "If they make trouble, I'll put them behind bars like all others."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "general",
+     "bonecrusher"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The Bonecrusher family is ideally suited for military jobs."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "enemies",
+     "enemy",
+     "criminal",
+     "murderer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "If you have a crime to report and clues, then do it, but dont waste my time."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "castle"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The castle is one of the safest places in Carlin."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "subject"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our people are fine and peaceful."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tbi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I bet they spy on us... not my business, however."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "todd"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I scared this bigmouth so much that he left the town by night. HO, HO, HO!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "city"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The city is is a peacful place, and it's up to me to keep it this way."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "hain"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He is the guy responsible to keep the sewers working. Someone has to do such kind of jobs. I can't handle all the garbage of the city myself."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "rowenna",
+     "weapon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Rowenna is one of our local smiths. When you look for weapons, look for Rowenna."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "cornelia",
+     "armor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Cornelia is one of our local smiths. When you look for armor, look for Rowenna."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "legola"
+    ],
+    "answers": [
+     {
+      "text": [
+       "She has the sharpest eye in the region, I'd say."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "padreia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Her peacefulness is sometimes near stupidity."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "god"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I worship Banor of course."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "banor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "For me, he's the god of justice."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "zathroth"
+    ],
+    "answers": [
+     {
+      "text": [
+       "His cult is forbidden in our town."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "brog"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Wouldn't wonder if some males worship him secretly. HO, HO, HO!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "monster"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I deal more with the human mosters, you know? HO, HO, HO!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Would certainly make a good butterknife. HO, HO, HO!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "rebellion"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The only thing that rebels here now and then is the stomach of a male after trying to make illegal alcohol. HO, HO, HO!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "alcohol"
+    ],
+    "answers": [
+     {
+      "text": [
+       "For obvious reasons it's forbidden in our city."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "waterpipe",
+     "pipe"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Oh, there's a waterpipe in one of my cells? ...",
+       "I guess my last prisoner forgot it there."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "prisoner"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My last prisoner? Hmm. ...",
+       "I think he was some guy from Darama. Can't remember his name. ...",
+       "He was here just for one night, because he got drunk and annoyed our citizens. ...",
+       "Obviously he wasn't pleased with this place, because he headed for Thais the next day. ...",
+       "Something tells me that he won't stay out of trouble for too long."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fuck",
+     "idiot",
+     "asshole",
+     "ass",
+     "fag",
+     "stupid",
+     "tyrant",
+     "shit",
+     "lunatic"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Take this!"
+      ],
+      "does": [
+       {
+        "text": "Burns you"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "hail",
+     "salutations"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Shut up!"
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "LONG LIVE THE QUEEN!"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

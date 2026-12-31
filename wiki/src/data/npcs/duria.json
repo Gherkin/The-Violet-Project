@@ -1,0 +1,494 @@
+{
+ "name": "Duria",
+ "look": {
+  "type": 70,
+  "head": 0,
+  "body": 0,
+  "legs": 0,
+  "feet": 0
+ },
+ "town": "Kazordoon",
+ "place": "32 tiles west and 13 tiles south of Kazordoon, 1 floor underground",
+ "x": 32617,
+ "y": 31938,
+ "z": 8,
+ "job": "Iam the Highknight of the dwarfs.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [
+  {
+   "name": "Find Person",
+   "price": 80,
+   "vocations": [
+    "Knight"
+   ]
+  },
+  {
+   "name": "Light",
+   "price": 100,
+   "vocations": [
+    "Knight"
+   ]
+  },
+  {
+   "name": "Light Healing",
+   "price": 170,
+   "vocations": [
+    "Knight"
+   ]
+  },
+  {
+   "name": "Antidote",
+   "price": 150,
+   "vocations": [
+    "Knight"
+   ]
+  },
+  {
+   "name": "Great Light",
+   "price": 500,
+   "vocations": [
+    "Knight"
+   ]
+  }
+ ],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "hiho"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a knight"
+      ],
+      "text": [
+       "Hiho, fellow knight [your name]!"
+      ]
+     },
+     {
+      "text": [
+       "Hiho, visitor [your name]. Whatdoyouwant?"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Goodbye."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Iam the Highknight of the dwarfs."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am Duria Steelbender, daughter of Fire, of the Dragoneaters."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Dunno."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "hero"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Heroes are rare in this days, jawoll."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Bah, to much plantsandstuff, to few tunnels ifyoudaskme."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Was there once. Can't handle the crime overthere."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "knight"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Knights are proud of being dwarfs, jawoll."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "vocation"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Vocation, vocation, wouldratherlike a vacation."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "spellbook"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sellingno spellbooks here. Do I look like a sorc?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a knight"
+      ],
+      "text": [
+       "Can teach ye healing spells and support spells. What kind of spell you like? Or for which level you want a spell?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "healing spell"
+        ],
+        "answers": [
+         {
+          "text": [
+           "In this category I have 'Light Healing' and 'Antidote'."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "support spell"
+        ],
+        "answers": [
+         {
+          "text": [
+           "In this category I have 'Light', 'Find Person' and 'Great Light'."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "bye"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Goodbye."
+          ],
+          "ends": true
+         }
+        ]
+       },
+       {
+        "say": [
+         "8"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 8 I have 'Find Person' and 'Light'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "9"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 9 I have 'Light Healing'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "10"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 10 I have 'Antidote'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "13"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 13 I have 'Great Light'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Sorry, I have only spells for level 8, 9, 10 and 13."
+          ],
+          "like": "spell"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": [
+       "Sorry, selling spells only to knights, jawoll."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "instant spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a knight"
+      ],
+      "text": [
+       "Can teach ye healing spells and support spells. What kind of spell you like?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "healing spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a knight"
+      ],
+      "text": [
+       "In this category I have 'Light Healing' and 'Antidote'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "support spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a knight"
+      ],
+      "text": [
+       "In this category I have 'Light', 'Find Person' and 'Great Light'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "level"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a knight"
+      ],
+      "text": [
+       "For which level you want a spell?"
+      ],
+      "like": "spell"
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Waitaminute [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Becarefulloutthere, jawoll."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "spell",
+    "question": "Do you want to buy the spell 'Find Person' for 80 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you know the spell"
+        ],
+        "text": [
+         "Youknowthatspell."
+        ]
+       },
+       {
+        "if": [
+         "your level is too low"
+        ],
+        "text": [
+         "Nah, you havetobe level [number] to learn this one."
+        ]
+       },
+       {
+        "if": [
+         "your magic level is too low"
+        ],
+        "text": [
+         "Nah, you havetobe magic level [number] to learn this one."
+        ]
+       },
+       {
+        "if": [
+         "you do not have the money"
+        ],
+        "text": [
+         "Hey! Whereisyourgold?"
+        ]
+       },
+       {
+        "text": [
+         "Hereyouare. It's now in your spellbook, jawoll."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You learn the spell"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Maybe nexttime."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

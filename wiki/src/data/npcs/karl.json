@@ -1,0 +1,339 @@
+{
+ "name": "Karl",
+ "look": {
+  "type": 128,
+  "head": 58,
+  "body": 68,
+  "legs": 109,
+  "feet": 131
+ },
+ "town": "Carlin",
+ "place": "42 tiles west and 15 tiles south of Carlin, 1 floor underground",
+ "x": 32318,
+ "y": 31797,
+ "z": 8,
+ "job": "I am the responsible for our ... uhm ... resistance.",
+ "services": [],
+ "sells": [
+  {
+   "id": 2012,
+   "name": "mug of beer",
+   "price": 20
+  }
+ ],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Pshhhht! Not that loud ... but welcome."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Please come back, but don't tell others."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job",
+     "saloon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am the responsible for our ... uhm ... resistance."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "resistance"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We fight the opression of the males and male needs by the women. This is our secret headquarters."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "headquarters"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well its more a hidden tavern, so to say."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tavern"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our offers are limited but here a man can buy what a man needs."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I won't tell you my name."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "karl"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Who told you that???"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "queen",
+     "eloise"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, shes not that bad ... but some of her laws are."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "laws",
+     "needs",
+     "opression",
+     "alcohol"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Those crazy women forbid us alcohol in the city! Imagine that!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "army"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They are the tools of opression. Hunting down every alcohol smuggler they can get."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "smuggler"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We collected money and hired one of the best smuggler in the whole land. His name is Todd."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "todd"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A true fighter for malehood. He will bring us all the hard stuff from Thais and even contact the king there to support us."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I'm sure if the king learns about our tragedy, he will support us with alcohol."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "hard stuff"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Todd took all the money we could gather to buy us the best stuff on the whole continent."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "hugo"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I think Todd mentioned a Hugo once."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "news",
+     "rumors"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Some travelers from Edron told about a great treasure guarded by cruel demons in the dungeons there."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "buy",
+     "offers",
+     "do you sell",
+     "do you have"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can offer you beer. For wine and realy hard stuff we have to wait for Todd."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Just a moment."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Please come back, but don't tell others."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy a mug of beer for 20 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Here. Don't take it into the city though."
+        ],
+        "does": [
+         {
+          "text": "You pay 20 gold"
+         },
+         {
+          "text": "You get a mug of beer"
+         }
+        ]
+       },
+       {
+        "text": [
+         "Sorry, come back with more gold."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Maybe later."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

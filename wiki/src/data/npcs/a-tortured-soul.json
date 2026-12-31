@@ -1,0 +1,23 @@
+{
+ "name": "A Tortured Soul",
+ "look": {
+  "type": 48,
+  "head": 0,
+  "body": 0,
+  "legs": 0,
+  "feet": 0
+ },
+ "town": "Carlin",
+ "place": "153 tiles west and 146 tiles south of Carlin, 5 floors underground",
+ "x": 32207,
+ "y": 31928,
+ "z": 12,
+ "job": "",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {}
+}

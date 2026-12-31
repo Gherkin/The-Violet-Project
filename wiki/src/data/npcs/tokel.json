@@ -1,0 +1,360 @@
+{
+ "name": "Tokel",
+ "look": {
+  "type": 128,
+  "head": 78,
+  "body": 96,
+  "legs": 30,
+  "feet": 114
+ },
+ "town": "Rookgaard",
+ "place": "113 tiles west and 185 tiles north of Thais, on the ground floor",
+ "x": 32256,
+ "y": 32056,
+ "z": 7,
+ "job": "I am a farmer, and proud of it.",
+ "services": [],
+ "sells": [
+  {
+   "id": 2689,
+   "name": "bread",
+   "price": 3
+  },
+  {
+   "id": 2696,
+   "name": "cheese",
+   "price": 5
+  },
+  {
+   "id": 2666,
+   "name": "meat",
+   "price": 5
+  },
+  {
+   "id": 2671,
+   "name": "ham",
+   "price": 8
+  }
+ ],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hi there, [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Bye."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "how are you"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am fine, thank you."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell some food."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am a farmer, and proud of it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My name is Tokel."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Oh, now that you mention it: I have much left to do, please excuse me."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "help"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sorry, I have no idea how to help you."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "monster"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's relatively peaceful here."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dungeon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Here are no dungeons as far as I know."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "god"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I pray to Crunor to bless our harvests."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I wish I'd be as rich as him."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "greenshore"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The soil is a bit dry and there are a lot of stones. It's very hard to work this soil."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "magic",
+     "weapon",
+     "spell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I know nothing but about such stuff."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have not seen much of it yet. I am thinking about moving to Edron soon."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The city is too lousy and crowded for my taste."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "edron"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They say life is easy there, the soil is rich, the city save. One day I might move there."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "offer",
+     "buy"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can offer you bread, cheese, ham, or meat."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "food"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Are you looking for food? I have bread, cheese, ham, and meat."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sorry [your name], I am busy right now. Please wait a minute."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Bye."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy a bread for 3 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Here it is."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "I am sorry, but you do not have enough gold."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Maybe later."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

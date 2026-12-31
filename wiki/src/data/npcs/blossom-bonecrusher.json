@@ -1,0 +1,595 @@
+{
+ "name": "Blossom Bonecrusher",
+ "look": {
+  "type": 139,
+  "head": 96,
+  "body": 19,
+  "legs": 63,
+  "feet": 95
+ },
+ "town": "Carlin",
+ "place": "30 tiles east and 5 tiles south of Carlin, on the ground floor",
+ "x": 32390,
+ "y": 31787,
+ "z": 7,
+ "job": "It's my duty to protect our fair city.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "LONG LIVE THE QUEEN!"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "LONG LIVE THE QUEEN!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "news"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am busy. Please ask the citizens for news."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "how are you"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am healthy and vigilant."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Visit Carlin's shopkeepers to buy their fine wares."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "queen",
+     "leader"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Queen Eloise is our beloved sovereign!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's my duty to protect our fair city."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "army"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Of course, we guards are members of the army."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "guard"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am a guard and proud of it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's Miss Bonecrusher to you!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bonecrusher"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The bonecrusher family has been serving in the army of Carlin for generations. My sister Bunny is the general of our army."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "castle"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The castle is in the northwest corner of the city."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "green ferrets"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Brave warriors, indeed."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "knights of noodles"
+    ],
+    "answers": [
+     {
+      "text": [
+       "WOOF! WOOF! Go away with theese puny king's puppys."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "secret police"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ask a higher offical about that."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "city"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Behave well, while in the city, or we'll get you! Do you want to know where to find a shop or a guild?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "shop"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There's a smith, a provisioner, a tavern, a magic shop, and the royal post office, of course."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "guild"
+    ],
+    "answers": [
+     {
+      "text": [
+       "In the city you will find the guildhouses of the Knights, the Paladins, the Druids, and the Sorcerers."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "scum"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We will get rid of all scum."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "barbara",
+     "fenbala"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Fine warrioress, even if not of our family."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bunny"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My sister is in charge of our mighty army."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "busty",
+     "bambi",
+     "blossom"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We are Bonecrushers. Mess with one of us, and we all will come for you!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "banor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Praise Banor! May the great warrior be with us!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "graveyard",
+     "crypt"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Stay away from the graveyard, it's haunted!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "haunted"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Strange things happen in our graveyard, and sometimes there are .. noises."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "noise"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I never heared them myself, but people, one can trust, did."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "male"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Bah! Who cares about males? Let them do males' work, cleaning the sewers for example."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sewer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sewers are filthy and disgusting. We let the men take care of them."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "rebellion",
+     "resistance"
+    ],
+    "answers": [
+     {
+      "text": [
+       "What a joke. The men have no guts for a rebellion."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tod"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There once was an adventurer with this name in town, made some trouble, got kicked out. No big deal."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ghostlands"
+    ],
+    "answers": [
+     {
+      "text": [
+       "In theory the ghostlands are of limits. But we don't enforce that. Anyone stupid enough to go there will meet his deserved fate."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fletcher",
+     "smith",
+     "weapon",
+     "armor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You can find the weapon and armour shops just west of the towncenter."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sarina",
+     "provision"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sarina is our provisioner. You can find her in the towncenter, south of the weaponshops."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dane",
+     "tavern"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Dane runs the local tavern and hotel. You can find it at the southwest beach of Carlin."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "liane",
+     "post"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Liane is a kind person. She runs the post office in the town's center."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "depot"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We have some depots in our town. You can't miss them."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "lea",
+     "sorcerer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Lea is the head of the local sorcerers guild. You can find it south of the towncenter at the magic shop of Rachel."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "legola",
+     "paladin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Legola runs the local paladins guild, it's near the westgate."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "padreia",
+     "druid"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Padreia is the greatest druid of the continent. You find the guild of the benevolent druids in the southwest of the city."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "trisha",
+     "knight"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Trisha is the leader of our knights guild. It is in the north of the town, near the gate."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "rachel",
+     "magic",
+     "spell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Rachel sells equipment for all magic users in her shop. There is also the sorcerer guild in the second floor."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fuck",
+     "idiot",
+     "asshole",
+     "ass",
+     "fag",
+     "stupid",
+     "tyrant",
+     "shit",
+     "lunatic"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Take this!"
+      ],
+      "does": [
+       {
+        "text": "Burns you"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am busy right now!"
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hrmpf!"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,2739 @@
+{
+ "name": "Angus",
+ "look": {
+  "type": 133,
+  "head": 57,
+  "body": 113,
+  "legs": 95,
+  "feet": 113
+ },
+ "town": "Port Hope",
+ "place": "75 tiles east and 15 tiles north of Port Hope, on the ground floor",
+ "x": 32670,
+ "y": 32730,
+ "z": 7,
+ "job": "I am the local representative of the explorer society.",
+ "services": [],
+ "sells": [
+  {
+   "id": 5022,
+   "name": "orichalcum pearl",
+   "price": 80
+  },
+  {
+   "id": 4871,
+   "name": "botanist's container",
+   "price": 500
+  },
+  {
+   "id": 4867,
+   "name": "butterfly conservation kit",
+   "price": 250,
+   "say": "preparation kit"
+  },
+  {
+   "id": 4865,
+   "name": "butterfly conservation kit",
+   "price": 750,
+   "say": "ectoplasm container"
+  }
+ ],
+ "buys": [
+  {
+   "id": 2320,
+   "name": "the skull of Ratha",
+   "price": 250,
+   "if": [
+    "you have not returned Ratha's skull"
+   ]
+  },
+  {
+   "id": 2122,
+   "name": "elven brooch",
+   "price": 50
+  },
+  {
+   "id": 2321,
+   "name": "giant smithhammer",
+   "price": 250
+  },
+  {
+   "id": 4850,
+   "name": "hydra egg",
+   "price": 500
+  },
+  {
+   "id": 4853,
+   "name": "sheet of tracing paper",
+   "price": 500
+  }
+ ],
+ "spells": [],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Explorer Society Quest",
+   "about": "Missions for the explorers in Port Hope and Northport. At the end you can travel between the two bases.",
+   "text": "Lets you join the Explorer Society, and gives you all of its missions. You can report to Mortimer too.",
+   "others": [
+    "Mortimer",
+    "Uzgod",
+    "Elvith",
+    "The Queen of the Banshee"
+   ],
+   "page": "explorer-society-quest"
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Greetings, what can I do for you?"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am the local representative of the explorer society."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "explorer society"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our noble society is dedicated to explore the unknown. No location is too remote for our members to travel there ...",
+       "No beast is too wild to be hunted. No treasure buried too deep to be unearthed ...",
+       "Only the most dedicated and fearless adventurers may join our ranks."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "base"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Currently we maintain public bases in Port Hope and Northport."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "join"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have started “your rank in the Explorer Society”"
+      ],
+      "text": [
+       "But you are already a member, [your name]"
+      ]
+     },
+     {
+      "if": [
+       "you have not started “your rank in the Explorer Society”"
+      ],
+      "text": [
+       "Do you want to join the explorer society?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "I see. Not everyone has the guts it takes to become a professional explorer."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Fine, though it takes more than a mere lip service to join our ranks. To prove your dedication to the cause you will have to acquire an item for us ...",
+           "The mission should be simple to fulfil. For our excavations we have ordered a sturdy pickaxe in Kazordoon. You would have to seek out this trader Uzgod and get the pickaxe for us ...",
+           "Simple enough? Are you interested in this task?"
+          ],
+          "replies": [
+           {
+            "say": [
+             "no"
+            ],
+            "answers": [
+             {
+              "text": [
+               "I see. Not everyone has the guts it takes to become a professional explorer."
+              ]
+             }
+            ]
+           },
+           {
+            "say": [
+             "yes"
+            ],
+            "answers": [
+             {
+              "text": [
+               "We will see if you can handle this simple task. Get the pickaxe from Uzgod in Kazordoon and bring it to one of our bases. Report there about the pickaxe."
+              ],
+              "does": [
+               {
+                "text": "You are now at step 1 of “the pickaxe”"
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "pickaxe"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have not started “your rank in the Explorer Society”"
+      ],
+      "text": [
+       "Did you get the requested pickaxe from Uzgod in Kazordoon?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Get that special pickaxe from Uzgod in Kazordoon."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you do not have a dwarven pickaxe"
+          ],
+          "text": [
+           "Get that special pickaxe from Uzgod in Kazordoon."
+          ]
+         },
+         {
+          "if": [
+           "you have a dwarven pickaxe"
+          ],
+          "text": [
+           "Excellent, you brought just the tool we need! Of course it was only a simple task. However ...",
+           "I officially welcome you to the explorer society. From now on you can ask for missions to improve your rank."
+          ],
+          "does": [
+           {
+            "text": "Takes a dwarven pickaxe"
+           },
+           {
+            "text": "You are now at step 1 of “your rank in the Explorer Society”"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "rank"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have started “your rank in the Explorer Society”",
+       "you are before step 4 of “your rank in the Explorer Society”"
+      ],
+      "text": [
+       "You are a novice of the explorer society."
+      ]
+     },
+     {
+      "if": [
+       "you are past step 3 of “your rank in the Explorer Society”",
+       "you are before step 7 of “your rank in the Explorer Society”"
+      ],
+      "text": [
+       "You are a journeyman of the explorer society."
+      ]
+     },
+     {
+      "if": [
+       "you are past step 6 of “your rank in the Explorer Society”",
+       "you are before step 9 of “your rank in the Explorer Society”"
+      ],
+      "text": [
+       "You are a relic hunter of the explorer society."
+      ]
+     },
+     {
+      "if": [
+       "you are past step 8 of “your rank in the Explorer Society”"
+      ],
+      "text": [
+       "You are an explorer of the explorer society."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ratha"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have not returned Ratha's skull"
+      ],
+      "text": [
+       "Ratha was a great explorer and even greater ladies' man. Sadly he never returned from a visit to the amazons. Probably he is dead ...",
+       "The society offers a substantial reward for the retrieval of Ratha or his remains. Do you have any news about Ratha?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "If you ever stumble across some information about Ratha, let us know."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have not returned Ratha's skull",
+           "you do not have the skull of Ratha"
+          ],
+          "text": [
+           "What are you talking about? You have nothing to clarify Ratha's whereabouts."
+          ]
+         },
+         {
+          "if": [
+           "you have not returned Ratha's skull",
+           "you have the skull of Ratha"
+          ],
+          "text": [
+           "Poor Ratha. Thank you for returning this skull to the society. We will see to a honourable burial of Ratha."
+          ],
+          "does": [
+           {
+            "text": "Takes the skull of Ratha"
+           },
+           {
+            "text": "You get 250 gold"
+           },
+           {
+            "text": "Now you have returned Ratha's skull"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you have returned Ratha's skull"
+      ],
+      "text": [
+       "Ratha was a great explorer and even greater ladies' man. Thank you for returning his remains."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "smith hammer"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have brought the giant smith hammer"
+      ],
+      "text": [
+       "The explorer society was looking for a genuine giant smith hammer until you brought us one. Thank you again."
+      ]
+     },
+     {
+      "text": [
+       "The explorer society is looking for a genuine giant smith hammer for our collection. It is rumoured the cyclopses of the Plains of Havoc might be using one. Did you by chance obtain such a hammer?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have a giant smithhammer"
+          ],
+          "text": [
+           "Marvellous! You brought a giant smith hammer for the explorer society!"
+          ],
+          "does": [
+           {
+            "text": "Takes a giant smithhammer"
+           },
+           {
+            "text": "You get 250 gold"
+           },
+           {
+            "text": "Now you have brought the giant smith hammer"
+           }
+          ]
+         },
+         {
+          "if": [
+           "you do not have a giant smithhammer"
+          ],
+          "text": [
+           "This is no giant smith hammer."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Just as you like. But think about the reward!"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "mission"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are at step 5 of “the astral travel”",
+       "you are at step 1 of “charging the first portal”",
+       "you are at step 1 of “charging the second portal”",
+       "you have not started “the portals”"
+      ],
+      "text": [
+       "Both carvings are now charged and harmonised. In theory you should be able to travel in zero time from one base to the other ...",
+       "However, you will need to have an orichalcum pearl in your possession to use it as power source. It will be destroyed during the process. I will give you 6 of such pearls and you can buy new ones in our bases ...",
+       "In addition, you need to be a premium explorer to use the astral travel ...",
+       "And remember: it's a small teleport for you, but a big teleport for all Tibians."
+      ],
+      "does": [
+       {
+        "text": "You are now at step 1 of “the portals”"
+       },
+       {
+        "text": "You get 6× orichalcum pearl"
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 5 of “the astral travel”",
+       "you are at step 1 of “charging the first portal”",
+       "you are at step 1 of “charging the second portal”",
+       "you are at step 1 of “the portals”"
+      ],
+      "text": [
+       "There are no new missions avaliable right now."
+      ]
+     },
+     {
+      "if": [
+       "you have started “your rank in the Explorer Society”",
+       "you are before step 4 of “your rank in the Explorer Society”"
+      ],
+      "text": [
+       "The missions available for your rank are the butterfly hunt, plant collection and ice delivery."
+      ]
+     },
+     {
+      "if": [
+       "you are past step 3 of “your rank in the Explorer Society”",
+       "you are before step 7 of “your rank in the Explorer Society”"
+      ],
+      "text": [
+       "The missions available for your rank are lizard urn, beholder secrets and orc powder."
+      ]
+     },
+     {
+      "if": [
+       "you are past step 6 of “your rank in the Explorer Society”",
+       "you are before step 10 of “your rank in the Explorer Society”"
+      ],
+      "text": [
+       "The missions available for your rank are elven poetry, memory stone and rune writings."
+      ]
+     },
+     {
+      "if": [
+       "you are at step 10 of “your rank in the Explorer Society”",
+       "you have not started “the ectoplasm”"
+      ],
+      "text": [
+       "The explorer society needs a great deal of help in the research of astral travel. Are you willing to help?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Perhaps you are interested at another time"
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Fine. The society is looking for new means to travel. Some of our most brilliant minds have some theories about astral travel that they want to research further ...",
+           "Therefore we need you to collect some ectoplasm from the corpse of a ghost. We will supply you with a collector that you can use on the body of a slain ghost ...",
+           "Do you think you are ready for that mission?"
+          ],
+          "replies": [
+           {
+            "say": [
+             "no"
+            ],
+            "answers": [
+             {
+              "text": [
+               "Perhaps you are interested some other time."
+              ]
+             }
+            ]
+           },
+           {
+            "say": [
+             "yes"
+            ],
+            "answers": [
+             {
+              "text": [
+               "Good! Take this container and use it on a ghost that was recently slain. Return with the collected ectoplasm and hand me that container ...",
+               "Don't lose the container. They are expensive!"
+              ],
+              "does": [
+               {
+                "text": "You get an ectoplasm container"
+               },
+               {
+                "text": "You are now at step 1 of “the ectoplasm”"
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 11 of “your rank in the Explorer Society”",
+       "you have not started “the spectral dress”"
+      ],
+      "text": [
+       "The research on ectoplasm makes good progress. Now we need some spectral article. Our scientists think a spectral dress would be a perfect object for their studies ...",
+       "The bad news is that the only source to got such a dress is the queen of the banshees. Do you dare to seek her out?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Perhaps you are interested in it some other time."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "That is quite courageous. We know, it's much we are asking for. The queen of the banshees lives in the so called Ghostlands, south west of Carlin. It is rumoured that her lair is located in the deepest dungeons beneath that cursed place ...",
+           "Any violence will probably be futile, you will have to negotiate with her. Try to get a spectral dress from her. Good luck."
+          ],
+          "does": [
+           {
+            "text": "You are now at step 1 of “the spectral dress”"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 12 of “your rank in the Explorer Society”",
+       "you have not started “the astral travel”"
+      ],
+      "text": [
+       "With the objects you've provided our researchers will make steady progress. Still we are missing some test results from fellow explorers ...",
+       "Please travel to our base in Northport and ask them to mail us their latest research reports. Then return here and ask about new missions."
+      ],
+      "does": [
+       {
+        "text": "You are now at step 1 of “the astral travel”"
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 1 of “the ectoplasm”"
+      ],
+      "text": [
+       "Do you have some collected ectoplasm with you?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Just use the container on a slain ghost. Make sure it lost its unholy mockery of life before you fulfil your task. Be quick, a partly decomposed corpse will not contain enough ectoplasm."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you do not have an ectoplasm container"
+          ],
+          "text": [
+           "Sorry, but you have no ectoplasm at all!"
+          ]
+         },
+         {
+          "if": [
+           "you have an ectoplasm container"
+          ],
+          "text": [
+           "Phew, I had no idea that ectoplasm would smell that ... oh, it's you, well, sorry. Thank you for the ectoplasm."
+          ],
+          "does": [
+           {
+            "text": "Takes an ectoplasm container"
+           },
+           {
+            "text": "You are now at step 2 of “the ectoplasm”"
+           },
+           {
+            "text": "You are now at step 11 of “your rank in the Explorer Society”"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 1 of “the spectral dress”"
+      ],
+      "text": [
+       "Have you acquired the spectral dress we need?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Remember, the queen of the banshees lives in the so called Ghostlands, south west of Carlin. Her lair is rumoured to be in the deepest dungeons beneath that cursed place ...",
+           "Any violence will probably be futile and you will have to negotiate with her. Try to get a spectral dress from her."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have a spectral dress",
+           "you have not started “the dress from the banshee queen”"
+          ],
+          "text": [
+           "Sorry, this dress is infested with spectral moths. Get a spectral dress from the banshee queen."
+          ]
+         },
+         {
+          "if": [
+           "you have a spectral dress",
+           "you are at step 1 of “the dress from the banshee queen”"
+          ],
+          "text": [
+           "Just in time! With this spectral article we can start the final phase of our research."
+          ],
+          "does": [
+           {
+            "text": "Takes a spectral dress"
+           },
+           {
+            "text": "You are now at step 2 of “the spectral dress”"
+           },
+           {
+            "text": "You are now at step 12 of “your rank in the Explorer Society”"
+           }
+          ]
+         },
+         {
+          "if": [
+           "you do not have a spectral dress"
+          ],
+          "text": [
+           "Sorry, you don't have a spectral dress!"
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 5 of “the astral travel”"
+      ],
+      "text": [
+       "Sorry, you did not charge both floor tiles as requested."
+      ]
+     },
+     {
+      "if": [
+       "you are at step 2 of “the astral travel”"
+      ],
+      "text": [
+       "Oh, yes! Tell our fellow explorer that the papers are in the mail already."
+      ],
+      "does": [
+       {
+        "text": "You are now at step 4 of “the astral travel”"
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 3 of “the astral travel”"
+      ],
+      "text": [
+       "The reports from Northport have already arrived here and our progress is astonishing. We think it is possible to create an astral bridge between our bases. Are you interested to assist us with this?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Perhaps you are interested some other time."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Good, just take this spectral essence and use it on the strange carving in this building as well as on the corresponding tile in our base at Northport ...",
+           "As soon as you have charged the portal tiles that way, report about the spectral portals."
+          ],
+          "does": [
+           {
+            "text": "You get a spectral stone"
+           },
+           {
+            "text": "You are now at step 5 of “the astral travel”"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "butterfly hunt"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have started “your rank in the Explorer Society”",
+       "you have not started “the butterfly hunt”"
+      ],
+      "text": [
+       "The mission asks you to collect some species of butterflies, are you interested?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Perhaps another mission suits you more."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "This preparation kit will allow you to collect a purple butterfly you have killed ...",
+           "Just use it on the fresh corpse of a purple butterfly, return the prepared butterfly to me and give me a report of your butterfly hunt."
+          ],
+          "does": [
+           {
+            "text": "You get a butterfly conservation kit"
+           },
+           {
+            "text": "You are now at step 1 of “the butterfly hunt”"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 1 of “the butterfly hunt”"
+      ],
+      "text": [
+       "Did you acquire the purple butterfly we are looking for?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Then go and look for one."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you do not have a butterfly conservation kit"
+          ],
+          "text": [
+           "I can't see a purple butterfly. Perhaps you lost it somewhere."
+          ]
+         },
+         {
+          "if": [
+           "you have a butterfly conservation kit"
+          ],
+          "text": [
+           "A little bit battered but it will do. Thank you! If you think you are ready, ask for another butterfly hunt."
+          ],
+          "does": [
+           {
+            "text": "Takes a butterfly conservation kit"
+           },
+           {
+            "text": "You are now at step 2 of “the butterfly hunt”"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 2 of “the butterfly hunt”"
+      ],
+      "text": [
+       "This preparation kit will allow you to collect a blue butterfly you have killed ...",
+       "Just use it on the fresh corpse of a blue butterfly, return the prepared butterfly to me and give me a report of your butterfly hunt."
+      ],
+      "does": [
+       {
+        "text": "You get a butterfly conservation kit"
+       },
+       {
+        "text": "You are now at step 3 of “the butterfly hunt”"
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 3 of “the butterfly hunt”"
+      ],
+      "text": [
+       "Did you acquire the blue butterfly we are looking for?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Then go and look for one."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you do not have a butterfly conservation kit"
+          ],
+          "text": [
+           "I can't see a blue butterfly. Perhaps you lost it somewhere."
+          ]
+         },
+         {
+          "if": [
+           "you have a butterfly conservation kit"
+          ],
+          "text": [
+           "Again I think it will do. Thank you! If you think you are ready, ask for another butterfly hunt."
+          ],
+          "does": [
+           {
+            "text": "Takes a butterfly conservation kit"
+           },
+           {
+            "text": "You are now at step 4 of “the butterfly hunt”"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 4 of “the butterfly hunt”"
+      ],
+      "text": [
+       "This preparation kit will allow you to collect a red butterfly you have killed ...",
+       "Just use it on the fresh corpse of a red butterfly, return the prepared butterfly to me and give me a report of your butterfly hunt."
+      ],
+      "does": [
+       {
+        "text": "You get a butterfly conservation kit"
+       },
+       {
+        "text": "You are now at step 5 of “the butterfly hunt”"
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 5 of “the butterfly hunt”"
+      ],
+      "text": [
+       "Did you acquire the red butterfly we are looking for?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Then go and look for one."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you do not have a butterfly conservation kit"
+          ],
+          "text": [
+           "I can't see a red butterfly. Perhaps you lost it somewhere."
+          ]
+         },
+         {
+          "if": [
+           "you have a butterfly conservation kit"
+          ],
+          "text": [
+           "That is an extraordinary species you have brought. Thank you! That was the last butterfly we needed."
+          ],
+          "does": [
+           {
+            "text": "Takes a butterfly conservation kit"
+           },
+           {
+            "text": "You are now at step 6 of “the butterfly hunt”"
+           },
+           {
+            "text": "“your rank in the Explorer Society” goes to the next step"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 6 of “the butterfly hunt”"
+      ],
+      "text": [
+       "You have already finished the butterfly hunt. Of course you can always ask me what missions are available."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "plant collection"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have started “your rank in the Explorer Society”",
+       "you have not started “the plant collection”"
+      ],
+      "text": [
+       "In this mission we require you to get us some plant samples from Tiquandan plants. Would you like to fulfil this mission?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Perhaps another mission suits you more."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Fine! Here take this botanist's container. Use it on a jungle bells plant to collect a sample for us. Report about your plant collection when you have been successful."
+          ],
+          "does": [
+           {
+            "text": "You get a botanist's container"
+           },
+           {
+            "text": "You are now at step 1 of “the plant collection”"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 1 of “the plant collection”"
+      ],
+      "text": [
+       "Did you acquire the sample of the jungle bells plant we are looking for?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Then go and look for one."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you do not have a botanist's container"
+          ],
+          "text": [
+           "Sorry, you don't have a useful sample."
+          ]
+         },
+         {
+          "if": [
+           "you have a botanist's container"
+          ],
+          "text": [
+           "I see. It seems you've got some quite useful sample by sheer luck. Thank you! Just tell me when you are ready to continue with the plant collection."
+          ],
+          "does": [
+           {
+            "text": "Takes a botanist's container"
+           },
+           {
+            "text": "You are now at step 2 of “the plant collection”"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 2 of “the plant collection”"
+      ],
+      "text": [
+       "Use this botanist's container on a witches cauldron to collect a sample for us. Bring it here and report about your plant collection."
+      ],
+      "does": [
+       {
+        "text": "You get a botanist's container"
+       },
+       {
+        "text": "You are now at step 3 of “the plant collection”"
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 3 of “the plant collection”"
+      ],
+      "text": [
+       "Did you acquire the sample of the witches cauldron we are looking for?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Then go and look for one."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you do not have a botanist's container"
+          ],
+          "text": [
+           "Sorry, you don't have any useful sample."
+          ]
+         },
+         {
+          "if": [
+           "you have a botanist's container"
+          ],
+          "text": [
+           "Ah, finally. I started to wonder what took you so long. But thank you! Another fine sample, indeed. Just tell me when you are ready to continue with the plant collection."
+          ],
+          "does": [
+           {
+            "text": "Takes a botanist's container"
+           },
+           {
+            "text": "You are now at step 4 of “the plant collection”"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 4 of “the plant collection”"
+      ],
+      "text": [
+       "Use this botanist's container on a giant jungle rose to obtain a sample for us. Bring it here and report about your plant collection."
+      ],
+      "does": [
+       {
+        "text": "You get a botanist's container"
+       },
+       {
+        "text": "You are now at step 5 of “the plant collection”"
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 5 of “the plant collection”"
+      ],
+      "text": [
+       "Did you acquire the sample of the giant jungle rose we are looking for?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Then go and look for one. Keep in mind we need samples of the giant jungle rose, not the small one."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you do not have a botanist's container"
+          ],
+          "text": [
+           "Sorry you don't have any useful sample. Perhaps you did not use the botanist's container on a giant jungle rose as requested, but on a small one."
+          ]
+         },
+         {
+          "if": [
+           "you have a botanist's container"
+          ],
+          "text": [
+           "What a lovely sample! With that you have finished your plant collection missions."
+          ],
+          "does": [
+           {
+            "text": "Takes a botanist's container"
+           },
+           {
+            "text": "You are now at step 6 of “the plant collection”"
+           },
+           {
+            "text": "“your rank in the Explorer Society” goes to the next step"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 6 of “the plant collection”"
+      ],
+      "text": [
+       "You have already finished the plant collection missions. Of course you can always ask me what missions are available."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ice delivery"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have started “your rank in the Explorer Society”",
+       "you have not started “the ice delivery”"
+      ],
+      "text": [
+       "Our finest minds came up with the theory that deep beneath the ice island of Folda ice can be found that is ancient. To prove this theory we would need a sample of the aforesaid ice ...",
+       "Of course the ice melts away quickly so you would need to hurry to bring it here ...",
+       "Would you like to accept this mission?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Perhaps another mission suits you more."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "So listen please: Take this ice pick and use it on a block of ice in the caves beneath Folda. Get some ice and bring it here as fast as you can ...",
+           "Should the ice melt away, report on your ice delivery mission anyway. I will then tell you if the time is right to start another mission."
+          ],
+          "does": [
+           {
+            "text": "You get an ice pick"
+           },
+           {
+            "text": "You are now at step 1 of “the ice delivery”"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 1 of “the ice delivery”"
+      ],
+      "text": [
+       "Did you get the ice we are looking for?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Did it melt away?"
+          ],
+          "replies": [
+           {
+            "say": [
+             "no"
+            ],
+            "answers": [
+             {
+              "text": [
+               "Then don't waste your time and go to the caves on Folda to get some ice."
+              ]
+             }
+            ]
+           },
+           {
+            "say": [
+             "yes"
+            ],
+            "answers": [
+             {
+              "if": [
+               "you are at step 1 of “the ice from Folda”",
+               "you still have an icicle"
+              ],
+              "text": [
+               "What are you talking about, I can see you still have some ice on you."
+              ]
+             },
+             {
+              "if": [
+               "you are at step 1 of “the ice from Folda”",
+               "you do not have an icicle"
+              ],
+              "text": [
+               "*Sigh* I think the time is right to grant you another chance to get that ice. Hurry up this time."
+              ],
+              "does": [
+               {
+                "text": "“the ice from Folda” starts again"
+               }
+              ]
+             },
+             {
+              "if": [
+               "you have not started “the ice from Folda”"
+              ],
+              "text": [
+               "I think you are wrong, just try to get that ice as you were told."
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have an icicle",
+           "you have not started “the ice from Folda”"
+          ],
+          "text": [
+           "This ice looks odd. I don't think it's from Folda. Make sure to travel there to get the ice we are looking for."
+          ]
+         },
+         {
+          "if": [
+           "you have an icicle",
+           "you are at step 1 of “the ice from Folda”"
+          ],
+          "text": [
+           "Just in time. Sadly not much ice is left over but it will do. Thank you again."
+          ],
+          "does": [
+           {
+            "text": "You are now at step 2 of “the ice delivery”"
+           },
+           {
+            "text": "“your rank in the Explorer Society” goes to the next step"
+           },
+           {
+            "text": "Takes an icicle"
+           }
+          ]
+         },
+         {
+          "if": [
+           "you do not have an icicle"
+          ],
+          "text": [
+           "Sorry, you don't have any ice on you."
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 2 of “the ice delivery”"
+      ],
+      "text": [
+       "You already brought us the ice sample that we needed. Of course you can always ask me what missions are available."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "lizard urn"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have not started “the lizard urn”",
+       "you are past step 3 of “your rank in the Explorer Society”"
+      ],
+      "text": [
+       "The explorer society would like to acquire an ancient urn which is some sort of relic to the lizard people of Tiquanda. Would you like to accept this mission?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Perhaps another mission suits you more."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "You have indeed the spirit of an adventurer! In the south-east of Tiquanda is a small settlement of the lizard people ...",
+           "Beneath the newly constructed temple there, the lizards hide the said urn. Our attempts to acquire this item were without success ...",
+           "Perhaps you are more successful."
+          ],
+          "does": [
+           {
+            "text": "You are now at step 1 of “the lizard urn”"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 1 of “the lizard urn”"
+      ],
+      "text": [
+       "Did you manage to get the ancient urn?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "It must be somewhere beneath the newly constructed lizard temple in the south-east of Tiquanda."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you do not have a funeral urn"
+          ],
+          "text": [
+           "Sorry, you don't have the urn. It has to be somewhere beneath the newly constructed lizard temple in the south-east of Tiquanda."
+          ]
+         },
+         {
+          "if": [
+           "you have a funeral urn"
+          ],
+          "text": [
+           "Yes, that is the prized relic we have been looking for so long. You did a great job, thank you."
+          ],
+          "does": [
+           {
+            "text": "Takes a funeral urn"
+           },
+           {
+            "text": "You are now at step 2 of “the lizard urn”"
+           },
+           {
+            "text": "“your rank in the Explorer Society” goes to the next step"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 2 of “the lizard urn”"
+      ],
+      "text": [
+       "You already retrieved the urn for us. Of course you can always ask me what missions are available."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "beholder secret"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have not started “the beholder secrets”",
+       "you are past step 3 of “your rank in the Explorer Society”"
+      ],
+      "text": [
+       "We want to learn more about the ancient race of beholders. We believe the black pyramid north east of Darashia was originally built by them ...",
+       "We ask you to explore the ruins of the black pyramid and look for any signs that prove our theory. You might probably find some document with the numeric beholder language ...",
+       "That would be sufficient proof. Would you like to accept this mission?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Perhaps another mission suits you more."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Excellent! So travel to the city of Darashia and then head north-east for the pyramid ...",
+           "If any documents are left, you probably find them in the catacombs beneath. Good luck!"
+          ],
+          "does": [
+           {
+            "text": "You are now at step 1 of “the beholder secrets”"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 1 of “the beholder secrets”"
+      ],
+      "text": [
+       "Have you found any proof that the pyramid was built by beholders?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "We are sure there is some document left. Probably in the deepest catacombs beneath the black pyramid."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you do not have a wrinkled parchment"
+          ],
+          "text": [
+           "Sorry, whatever you have found is no true proof for our theory. Please return to the black pyramid and explore it carefully."
+          ]
+         },
+         {
+          "if": [
+           "you have a wrinkled parchment"
+          ],
+          "text": [
+           "You did it! Excellent! The scientific world will be shaken by this discovery!"
+          ],
+          "does": [
+           {
+            "text": "Takes a wrinkled parchment"
+           },
+           {
+            "text": "You are now at step 2 of “the beholder secrets”"
+           },
+           {
+            "text": "“your rank in the Explorer Society” goes to the next step"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 2 of “the beholder secrets”"
+      ],
+      "text": [
+       "You already recovered the scroll. Of course you can always ask me what missions are available."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "orc powder"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have not started “the orc powder”",
+       "you are past step 3 of “your rank in the Explorer Society”"
+      ],
+      "text": [
+       "It is commonly known that orcs of Uldereks Rock use some sort of powder to increase the fierceness of their war wolves and berserkers ...",
+       "What we do not know are the ingredients of this powder and its effect on humans ...",
+       "So we would like you to get a sample of the aforesaid powder. Do you want to accept this mission?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Perhaps another mission suits you more."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "You are a brave soul. As far as we can tell, the orcs maintain some sort of training facility in some hill in the north-east of their city ...",
+           "There you should find lots of their war wolves and hopefully also some of the orcish powder. Good luck!"
+          ],
+          "does": [
+           {
+            "text": "You are now at step 1 of “the orc powder”"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 1 of “the orc powder”"
+      ],
+      "text": [
+       "Did you acquire some of the orcish powder?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Make sure to search in the hill they use to raise and train their war wolves."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you do not have a strange powder"
+          ],
+          "text": [
+           "Sorry, you have nothing with you that would fit the descriptions we got of the powder."
+          ]
+         },
+         {
+          "if": [
+           "you have a strange powder"
+          ],
+          "text": [
+           "You really got it? Amazing! Thank you for your efforts."
+          ],
+          "does": [
+           {
+            "text": "Takes a strange powder"
+           },
+           {
+            "text": "You are now at step 2 of “the orc powder”"
+           },
+           {
+            "text": "“your rank in the Explorer Society” goes to the next step"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 2 of “the orc powder”"
+      ],
+      "text": [
+       "You already brought us some orcish powder. Of course you can always ask me what missions are available."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "elven poetry"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have not started “the elven poetry”",
+       "you are past step 6 of “your rank in the Explorer Society”"
+      ],
+      "text": [
+       "Some high ranking members would like to study elven poetry. They want the rare book 'Songs of the Forest' ...",
+       "For sure someone in Ab'Dendriel will own a copy. So you would just have to ask around there. Are you willing to accept this mission?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Perhaps another mission suits you more."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Excellent. This mission is easy but nonetheless vital. Travel to Ab'Dendriel and get the book."
+          ],
+          "does": [
+           {
+            "text": "You are now at step 1 of “the elven poetry”"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 1 of “the elven poetry”"
+      ],
+      "text": [
+       "Did you acquire a copy of 'Songs of the Forest' for us?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Then try harder. Someone might own it. If you lost a copy, ask around again."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have an elven poetry book",
+           "you have not started “the real copy of the elven poetry”"
+          ],
+          "text": [
+           "It can easily be seen that this book was forged by a dwarf. Try to get a real copy somewhere."
+          ]
+         },
+         {
+          "if": [
+           "you have an elven poetry book",
+           "you are at step 1 of “the real copy of the elven poetry”"
+          ],
+          "text": [
+           "Let me have a look! Yes, that's what we wanted. A copy of 'Songs of the Forest'. I won't ask any questions about those bloodstains."
+          ],
+          "does": [
+           {
+            "text": "Takes an elven poetry book"
+           },
+           {
+            "text": "You are now at step 2 of “the elven poetry”"
+           },
+           {
+            "text": "“your rank in the Explorer Society” goes to the next step"
+           }
+          ]
+         },
+         {
+          "if": [
+           "you do not have an elven poetry book"
+          ],
+          "text": [
+           "Whatever you thought you acquired, it's not the book we are looking for! If you lost the copy, ask around again."
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 2 of “the elven poetry”"
+      ],
+      "text": [
+       "You already pleased our leadership by acquiring a copy of that book. Of course you can always ask me what missions are available."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "song forest",
+     "book"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are at step 1 of “the elven poetry”"
+      ],
+      "text": [
+       "Did you acquire a copy of 'Songs of the Forest' for us?"
+      ],
+      "like": "elven poetry"
+     }
+    ]
+   },
+   {
+    "say": [
+     "memory stone"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have not started “the memory stone”",
+       "you are past step 6 of “your rank in the Explorer Society”"
+      ],
+      "text": [
+       "We acquired some knowledge about special magic stones. Some lost civilisations used it to store knowledge and lore, just like we use books ...",
+       "The wisdom in such stones must be immense, but so are the dangers faced by every person who tries to obtain one...",
+       "As far as we know the ruins found in the north-west of Edron were once inhabited by beings who used such stones. Do you have the heart to go there and to get us such a stone?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Perhaps another mission suits you more."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "In the ruins of north-western Edron you should be able to find a memory stone. Good luck."
+          ],
+          "does": [
+           {
+            "text": "You are now at step 1 of “the memory stone”"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 1 of “the memory stone”"
+      ],
+      "text": [
+       "Were you able to acquire a memory stone for our society?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Try harder. We are sure there are memory stones left in the north-western dungeons of Edron."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have a memory stone",
+           "you have not started “the memory stone from Edron”"
+          ],
+          "text": [
+           "This memory stone looks damaged. Probably you bought it from some suspicious individual. Travel to Edron and get one on your own."
+          ]
+         },
+         {
+          "if": [
+           "you have a memory stone",
+           "you are at step 1 of “the memory stone from Edron”"
+          ],
+          "text": [
+           "A flawless memory stone! Incredible! It will take years even to figure out how it works but what an opportunity for science, thank you!"
+          ],
+          "does": [
+           {
+            "text": "Takes a memory stone"
+           },
+           {
+            "text": "You are now at step 2 of “the memory stone”"
+           },
+           {
+            "text": "“your rank in the Explorer Society” goes to the next step"
+           }
+          ]
+         },
+         {
+          "if": [
+           "you do not have a memory stone"
+          ],
+          "text": [
+           "You don't have any memory stone!"
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 2 of “the memory stone”"
+      ],
+      "text": [
+       "You already brought us a memory stone. It will take years to make it work and probably decades to decipher and understand the knowledge the stone contains."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "rune writing"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have not started “the rune writings”",
+       "you are past step 6 of “your rank in the Explorer Society”"
+      ],
+      "text": [
+       "We would like to study some ancient runes that were used by the lizard race. We suspect some relation of the lizards to the founders of Ankrahmun ...",
+       "Somewhere under the ape infested city of Banuta, one can find dungeons that were once inhabited by lizards ...",
+       "Look there for an atypical structure that would rather fit to Ankrahmun and its tombs. Copy the runes you will find on this structure ...",
+       "Are you up to that challenge?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Perhaps you are interested at another time."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Excellent! Here, take this tracing paper and use it on the object you will find there to create a copy of the ancient runes."
+          ],
+          "does": [
+           {
+            "text": "You get a sheet of tracing paper"
+           },
+           {
+            "text": "You are now at step 1 of “the rune writings”"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 1 of “the rune writings”"
+      ],
+      "text": [
+       "Did you create a copy of the ancient runes as requested?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Please remember, somewhere in the dungeons beneath Banuta has to be some structure that seemingly does not belong there. Use the copy paper on it."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have a sheet of tracing paper",
+           "you have not started “the copy from Banuta”"
+          ],
+          "text": [
+           "This copy is ruined by sweat and blood, sorry. Travel to Banuta and make sure to make a clean copy."
+          ]
+         },
+         {
+          "if": [
+           "you have a sheet of tracing paper",
+           "you are at step 1 of “the copy from Banuta”"
+          ],
+          "text": [
+           "It's a bit wrinkled but it will do. Thanks again."
+          ],
+          "does": [
+           {
+            "text": "Takes a sheet of tracing paper"
+           },
+           {
+            "text": "You are now at step 2 of “the rune writings”"
+           },
+           {
+            "text": "“your rank in the Explorer Society” goes to the next step"
+           }
+          ]
+         },
+         {
+          "if": [
+           "you do not have a sheet of tracing paper"
+          ],
+          "text": [
+           "You don't have any copy of the runes that we need!"
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 2 of “the rune writings”"
+      ],
+      "text": [
+       "You already brought us a copy of those runes which gave us some interesting insights."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ectoplasm"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are at step 1 of “the ectoplasm”"
+      ],
+      "text": [
+       "Do you have some collected ectoplasm with you?"
+      ],
+      "like": "mission"
+     },
+     {
+      "if": [
+       "you are at step 2 of “the ectoplasm”"
+      ],
+      "text": [
+       "You already brought us enough ectoplasm for our research."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "container"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are at step 1 of “the ectoplasm”"
+      ],
+      "text": [
+       "Do you have some collected ectoplasm with you?"
+      ],
+      "like": "mission"
+     }
+    ]
+   },
+   {
+    "say": [
+     "spectral dress"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are at step 1 of “the spectral dress”"
+      ],
+      "text": [
+       "Have you acquired the spectral dress we need?"
+      ],
+      "like": "mission"
+     }
+    ]
+   },
+   {
+    "say": [
+     "spectral"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are at step 2 of “the spectral dress”"
+      ],
+      "text": [
+       "You provided us with a spectral dress and we are ready for the final stages of our research project."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "portals"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are at step 5 of “the astral travel”",
+       "you are at step 1 of “charging the first portal”",
+       "you are at step 1 of “charging the second portal”",
+       "you have not started “the portals”"
+      ],
+      "text": [
+       "Both carvings are now charged and harmonised. In theory you should be able to travel in zero time from one base to the other ...",
+       "However, you will need to have an orichalcum pearl in your possession to use it as power source. It will be destroyed during the process. I will give you 6 of such pearls and you can buy new ones in our bases ...",
+       "In addition, you need to be a premium explorer to use the astral travel ...",
+       "And remember: it's a small teleport for you, but a big teleport for all Tibians."
+      ],
+      "does": [
+       {
+        "text": "You are now at step 1 of “the portals”"
+       },
+       {
+        "text": "You get 6× orichalcum pearl"
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 5 of “the astral travel”",
+       "you are at step 1 of “charging the first portal”",
+       "you are at step 1 of “charging the second portal”",
+       "you are at step 1 of “the portals”"
+      ],
+      "text": [
+       "The portals should be ready to be used now. If you have an orichalcum pearl with you, enter the portal."
+      ]
+     },
+     {
+      "if": [
+       "you are at step 5 of “the astral travel”"
+      ],
+      "text": [
+       "Sorry, you did not charge both floor tiles as requested."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "research reports"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are at step 2 of “the astral travel”"
+      ],
+      "text": [
+       "Oh, yes! Tell our fellow explorer that the papers are in the mail already."
+      ],
+      "does": [
+       {
+        "text": "You are now at step 4 of “the astral travel”"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Please wait a moment."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "How rude!"
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy an orichalcum pearl for 80 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Here, use it wisely."
+        ],
+        "does": [
+         {
+          "text": "You pay 80 gold"
+         },
+         {
+          "text": "You get an orichalcum pearl"
+         }
+        ]
+       },
+       {
+        "text": [
+         "Sorry, you don't have the money for this transaction."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Is there anything else I can do for you?"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "buy",
+    "question": "Do you want to buy [number] orichalcum pearls for [price] gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Here, use them wisely."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get an orichalcum pearl"
+         }
+        ]
+       },
+       {
+        "text": [
+         "Sorry, you don't have the money for this transaction."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Is there anything else I can do for you?"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "buy",
+    "question": "Do you want to buy a botanist container for 500 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Here, better don't lose it."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "Sorry, you don't have the money for this transaction."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Is there anything else I can do for you?"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "sell",
+    "question": "Our members travel to far away places and cross dangerous areas, many fall prey to enemies or the land ... Sometimes the personal explorer brooches can be recovered. That way we learn about the fate of our members ... We offer a reward for each brooch returned to us. Have you found an explorer brooch?",
+    "replies": [
+     {
+      "say": [
+       "no"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Sometimes no news is good news."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have an elven brooch"
+        ],
+        "text": [
+         "It's always a sad day when we learn about the death of a member. But at least we learnt about his fate. Thank you, here is your reward."
+        ],
+        "does": [
+         {
+          "text": "Takes an elven brooch"
+         },
+         {
+          "text": "You get 50 gold"
+         }
+        ]
+       },
+       {
+        "if": [
+         "you do not have an elven brooch"
+        ],
+        "text": [
+         "You don't have any lost brooch with you. This is not a topic to make fun of."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "sell",
+    "question": "The examination of hydra eggs is a valuable source of information. We buy hydra eggs for 500 gold. Are you interested in selling one?",
+    "replies": [
+     {
+      "say": [
+       "no"
+      ],
+      "answers": [
+       {
+        "text": [
+         "If you ever aquire a hydra egg, bring it here."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you do not have a hydra egg"
+        ],
+        "text": [
+         "What are you talking about? You don't own that many hydra eggs."
+        ]
+       },
+       {
+        "if": [
+         "you have a hydra egg"
+        ],
+        "text": [
+         "Thank you in the name of science."
+        ],
+        "does": [
+         {
+          "text": "Takes a hydra egg"
+         },
+         {
+          "text": "You get the money"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "sell",
+    "question": "The examination of scrolls with lizard writings is a valuable source of information. We buy such scrolls for 500 gold. Are you interested to sell one?",
+    "replies": [
+     {
+      "say": [
+       "no"
+      ],
+      "answers": [
+       {
+        "text": [
+         "If you ever aquire a parchment with lizard writings, bring it here."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you do not have a sheet of tracing paper"
+        ],
+        "text": [
+         "What are you talking about? You own no parchment with lizard writings at all."
+        ]
+       },
+       {
+        "if": [
+         "you have a sheet of tracing paper"
+        ],
+        "text": [
+         "Thank you in the name of science."
+        ],
+        "does": [
+         {
+          "text": "Takes a sheet of tracing paper"
+         },
+         {
+          "text": "You get 500 gold"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

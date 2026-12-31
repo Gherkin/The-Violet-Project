@@ -1,0 +1,158 @@
+{
+ "name": "The Crone",
+ "look": {
+  "type": 78,
+  "head": 0,
+  "body": 0,
+  "legs": 0,
+  "feet": 0
+ },
+ "town": "Darashia",
+ "place": "16 tiles east and 68 tiles south of Darashia, 7 floors underground",
+ "x": 33229,
+ "y": 32522,
+ "z": 14,
+ "job": "Once I was Vashresamun's favourite handmaiden. But I have fallen from her grace and now I am exiled from her tomb.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Be greeted, [your name]... mortal"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't remember my name, neither my days as a mortal."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Once I was Vashresamun's favourite handmaiden. But I have fallen from her grace and now I am exiled from her tomb."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "grace",
+     "fallen",
+     "exiled"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Do not ask about that, mortal. Memories bring too much grief."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "vashresamun"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I mourn the dark day I was exiled from her tomb."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tomb"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Her tomb is sealed and can only be entered by a certain melody."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "melody"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Vashresamun erased the memory of the tune from my mind, I only remember its name: the secret of the rose garden."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Patience, mortal [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

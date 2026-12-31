@@ -1,0 +1,370 @@
+{
+ "name": "Jimbin",
+ "look": {
+  "type": 160,
+  "head": 97,
+  "body": 69,
+  "legs": 58,
+  "feet": 76
+ },
+ "town": "Kazordoon",
+ "place": "13 tiles west and 39 tiles north of Kazordoon, 2 floors underground",
+ "x": 32636,
+ "y": 31886,
+ "z": 9,
+ "job": "I'm runing the Jolly Axeman together with my wife Maryza.",
+ "services": [],
+ "sells": [
+  {
+   "id": 2012,
+   "name": "mug of beer",
+   "price": 2
+  },
+  {
+   "id": 2012,
+   "name": "mug of water",
+   "price": 1
+  }
+ ],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello jimbin",
+     "hi jimbin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Welcome to the Jolly Axeman, have a good time, [your name]!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Talking to me, [your name]?"
+      ],
+      "ends": true
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell",
+     "hello maryza",
+     "hi maryza"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Come back if you enjoyed my tavern, if not ... well, get eaten by a dragon, jawoll."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job",
+     "tavern"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I'm runing the Jolly Axeman together with my wife Maryza."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "maryza"
+    ],
+    "answers": [
+     {
+      "text": [
+       "She's a fine cook; likes it bloddy, though. Humans call her Bloody Mary, but don't mention that to her if you're smart."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am Jimbin Luckythroat, son of Earth, from the Molten Rock."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It is about [time]."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The king orders huge amounts of mushroombeer for festivities."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "army"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I supply the army with dwarfish beer to keep morals high."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hah! He never dares to trespass our realm."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "general"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The general is a fine man. Can drink as much as he wants and still is sober."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Actually I belive it's more than a taverntale."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Bah! Humans, can't stand a drink, jawoll."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The Tibia our race was born into was even more fierce than the world you young ones know."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Silly town. Alcohol is forbidden there and elves visit this town quite often, what certainly suggests nothing good about a town, jawoll."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "news",
+     "rumour",
+     "rumor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Oh well, many hidden places of ancient times appear seemingly out of nowhere in these times."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "book",
+     "cookbook"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The cookbook? It belongs to maryza. I think she has a few copies for sale."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "buy",
+     "do you sell",
+     "do you have"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can offer you beer ... or water if you are sick."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "food"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ask my wife Maryza for food."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello jimbin",
+     "hi jimbin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Gimme a minute, [your name]."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Talking to me, [your name]?"
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Come back if you enjoyed my tavern, if not ... well, get eaten by a dragon, jawoll."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy a mug of beer for 2 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Here it is."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get a mug"
+         }
+        ]
+       },
+       {
+        "text": [
+         "I am sorry, but you do not have enough gold."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Maybe later."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

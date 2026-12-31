@@ -1,0 +1,446 @@
+{
+ "name": "Maria",
+ "look": {
+  "type": 136,
+  "head": 77,
+  "body": 79,
+  "legs": 61,
+  "feet": 131
+ },
+ "town": "Venore",
+ "place": "45 tiles west and 6 tiles south of Venore, 2 floors underground",
+ "x": 32912,
+ "y": 32082,
+ "z": 9,
+ "job": "I am running this upper part of the Hard Rock Tavern.",
+ "services": [],
+ "sells": [
+  {
+   "id": 2689,
+   "name": "bread",
+   "price": 4
+  },
+  {
+   "id": 2696,
+   "name": "cheese",
+   "price": 6
+  },
+  {
+   "id": 2666,
+   "name": "meat",
+   "price": 5
+  },
+  {
+   "id": 2671,
+   "name": "ham",
+   "price": 8
+  },
+  {
+   "id": 2687,
+   "name": "cookie",
+   "price": 5
+  },
+  {
+   "id": 2695,
+   "name": "egg",
+   "price": 2
+  },
+  {
+   "id": 2685,
+   "name": "tomato",
+   "price": 5
+  },
+  {
+   "id": 2012,
+   "name": "mug of lemonade",
+   "price": 2
+  },
+  {
+   "id": 2012,
+   "name": "mug of beer",
+   "price": 2
+  },
+  {
+   "id": 2012,
+   "name": "mug of wine",
+   "price": 3
+  },
+  {
+   "id": 2012,
+   "name": "mug of water",
+   "price": 1
+  }
+ ],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The Hard Rock Tavern greets you, [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye, [your name]. Tell your friends about us and visit us again."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job",
+     "tavern"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am running this upper part of the Hard Rock Tavern."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "strange fellow"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't know him. He seems very nervous and hes always fumbling around with this suspicious hat."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "david",
+     "brassacres"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am sorry but I don't know him personaly. I heared he entertained people here long before I moved to Venore."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "upper part"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Yes, that's here. Below is the Pit Tavern for those fighters that use the pits."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "pits"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, they do a lot of fighting down there."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am Maria."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "maria"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Yes, I am Maria, Maria Corona."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Don't be that hasty."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king",
+     "tibianus"
+    ],
+    "answers": [
+     {
+      "text": [
+       "In Venore, everyone is a king ... until he runs out of luck or money."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "army"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good fighters need good entertainment. That's what they get here."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I think he's more a Thaian problem."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I'd rather have a stainless steel cooking pan than such a knife."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's a shame that this lousy city is the heart of the kingdom."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "In the long run it's money that rules everything in Tibia."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "As far as the merchants say it's economically unimportant."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "amazon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can only hope those wild women don't scare away more customers than come here in order to fight against them."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "news",
+     "rumors"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Bah, only the usual swampelves stories."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "swampelves"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well there's a hidden city called Shadowthorn of those warlike elves in the swamps. They are not amused of civilisation at their doorsteps and have been plotting against Venore for years."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "buy",
+     "do you sell",
+     "do you have"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Food and drinks as much as you can pay for."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "food"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We offer cookies, bread, cheese, ham, and meat, as well as eggs and tomatoes."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "drink"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Do you want beer, wine, lemonade, or water?"
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You're served soon, [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Visit us again."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy a bread for 4 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "And here is what you ordered."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "You penniless beggar! Get out of here!"
+        ],
+        "ends": true
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Hrmpf!"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

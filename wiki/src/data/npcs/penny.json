@@ -1,0 +1,172 @@
+{
+ "name": "Penny",
+ "look": {
+  "type": 137,
+  "head": 96,
+  "body": 79,
+  "legs": 95,
+  "feet": 96
+ },
+ "town": "Carlin",
+ "place": "45 tiles west and 154 tiles south of Carlin, on the ground floor",
+ "x": 32315,
+ "y": 31936,
+ "z": 7,
+ "job": "I'm your secretary. I'm organizing all those criminal records and your mail.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are male"
+      ],
+      "text": [
+       "Welcome home, Sir [your name]."
+      ]
+     },
+     {
+      "if": [
+       "you are female"
+      ],
+      "text": [
+       "Welcome home, Lady [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "May Justice be with you!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am miss Penny, your secretary."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I'm your secretary. I'm organizing all those criminal records and your mail."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "criminal",
+     "record"
+    ],
+    "answers": [
+     {
+      "text": [
+       "<Sigh> It's an evil world, isn't it?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "mail"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You can get a letter from me."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "letter"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Here you are."
+      ],
+      "does": [
+       {
+        "text": "You get a letter"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hi",
+     "hello"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are male"
+      ],
+      "text": [
+       "Just a minute, Sir [your name]."
+      ]
+     },
+     {
+      "if": [
+       "you are female"
+      ],
+      "text": [
+       "Just a minute, Lady [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "May Justice be with you!"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,409 @@
+{
+ "name": "Boozer",
+ "look": {
+  "type": 128,
+  "head": 76,
+  "body": 20,
+  "legs": 116,
+  "feet": 76
+ },
+ "town": "Venore",
+ "place": "36 tiles west and 8 tiles north of Venore, 2 floors up",
+ "x": 32921,
+ "y": 32068,
+ "z": 5,
+ "job": "I am the bartender here at the racing track.",
+ "services": [],
+ "sells": [
+  {
+   "id": 2689,
+   "name": "bread",
+   "price": 4
+  },
+  {
+   "id": 2696,
+   "name": "cheese",
+   "price": 6
+  },
+  {
+   "id": 2666,
+   "name": "meat",
+   "price": 5
+  },
+  {
+   "id": 2671,
+   "name": "ham",
+   "price": 8
+  },
+  {
+   "id": 2687,
+   "name": "cookie",
+   "price": 5
+  },
+  {
+   "id": 2012,
+   "name": "mug of lemonade",
+   "price": 2
+  },
+  {
+   "id": 2012,
+   "name": "mug of beer",
+   "price": 2
+  },
+  {
+   "id": 2012,
+   "name": "mug of wine",
+   "price": 3
+  },
+  {
+   "id": 2012,
+   "name": "mug of water",
+   "price": 1
+  }
+ ],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Welcome to the Hard Rock Racing Track, [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You'll be back."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job",
+     "tavern"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am the bartender here at the racing track."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "frodo"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I heard about his tiny tavern in Thais."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Just call me Boozer. Everyone does that."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are male"
+      ],
+      "text": [
+       "No clue, boy."
+      ]
+     },
+     {
+      "if": [
+       "you are female"
+      ],
+      "text": [
+       "No clue, girl."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king",
+     "tibianus"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The king is far away, so who cares?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "army"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good customers."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Guess he'd be bad news for business."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Heard about it now and then. Then again I also hear there a bogeyman somewhere in the swamps."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bogeyman"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Just a tale to scare the kids."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais"
+    ],
+    "answers": [
+     {
+      "text": [
+       "If you like that Thais that much just go there."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "People from all over Tibia come here to buy, sell, gamble, and get drunk until they puke."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Heard about that women there. Must visit that wenches someday."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "amazon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I guess they just have not met the right man yet."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "news",
+     "rumors"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The swampelves, down at Shadowthorn, are up to some trouble again."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "swampelves"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Some elves gone evil so to say. They now live in a small village to the south called Shadowthorn. No big deal. Who cares about some carrot-eating musicians at all?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "buy",
+     "do you sell",
+     "do you have"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can offer you food and drinks. Get anything else somewhere else and don't bother me."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "food"
+    ],
+    "answers": [
+     {
+      "text": [
+       "So you are looking for food? We have cookies, bread, cheese, ham, and meat."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "drink"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can offer you beer, wine, lemonade, and water."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Please give me a minute, [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You'll be back."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy a bread for 4 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "And here is what you ordered."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "You don't have the gold. If we were gambling I'd call you a cheater ... and you know what happens to cheaters, don't you?"
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Then not, fine with me."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

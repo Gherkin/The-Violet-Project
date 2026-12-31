@@ -1,0 +1,613 @@
+{
+ "name": "Elvith",
+ "look": {
+  "type": 144,
+  "head": 76,
+  "body": 3,
+  "legs": 0,
+  "feet": 76
+ },
+ "town": "Ab'Dendriel",
+ "place": "63 tiles west and 27 tiles north of Ab'Dendriel, on the ground floor",
+ "x": 32669,
+ "y": 31607,
+ "z": 7,
+ "job": "I sell musical instruments of many kinds.",
+ "services": [],
+ "sells": [
+  {
+   "id": 4855,
+   "name": "elven poetry book",
+   "price": 500,
+   "if": [
+    "you are at step 1 of “the elven poetry”",
+    "you are at step 1 of “the real copy of the elven poetry”"
+   ]
+  },
+  {
+   "id": 4855,
+   "name": "elven poetry book",
+   "price": 500,
+   "if": [
+    "you are at step 1 of “the elven poetry”"
+   ]
+  },
+  {
+   "id": 2071,
+   "name": "lyre",
+   "price": 120
+  },
+  {
+   "id": 2072,
+   "name": "lute",
+   "price": 195
+  },
+  {
+   "id": 2073,
+   "name": "drum",
+   "price": 140
+  },
+  {
+   "id": 2075,
+   "name": "simple fanfare",
+   "price": 150
+  }
+ ],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Explorer Society Quest",
+   "about": "Missions for the explorers in Port Hope and Northport. At the end you can travel between the two bases.",
+   "text": "Tells you who bought his last copy of the elven poetry book.",
+   "others": [
+    "Angus",
+    "Mortimer",
+    "Uzgod",
+    "The Queen of the Banshee"
+   ],
+   "page": "explorer-society-quest"
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "ashari"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ashari [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Asha Thrazi."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am Elvith Rollingstone."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell musical instruments of many kinds."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Time has its own song. Close your eyes and listen to the symphony of the seasons."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Carlin is a city that thrives for a harmony it can never achive."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I heared about Thais and id did not sound like a place I'd want to visit."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "venore"
+    ],
+    "answers": [
+     {
+      "text": [
+       "By all what I heared this city is not only built into a swamp but its a swamp of intrigue and corruption itself."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "roderick"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This man trys too hard not to offend someone."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "olrik"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He appreciates my music and allthough he is loud and clumsy as all humans it seems not everything is lost."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "music"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Music is an attempt to condensate emotions in harmonies and save them for the times to come."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "harmonies",
+     "melodies",
+     "harmony",
+     "melody",
+     "song"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Everything is a song. Life, death, history ... everything. To listen to the song of something is the first step to understand it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sing"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sorry, but there is a melody in my heart that wants to be born. I would loose it before by singing right now."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "elf",
+     "elves"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We are the most graceful of all races. We feel the music of the universe in our hearts and souls."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dwarf"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They could at least use their picks and hammers with more rythm."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "human"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They are too loud and don't even understand the concept of a melody."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "troll"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I went down to the mines and tried to lighten up their spirit, the foolish creatures did not listen to my songs, though."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "cenath"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The Cenath think they know the 'art' but the only true art is the music."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kuridai"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They could dig some halls for a big musical event, but they won't listen to me about that matter."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "deraisim"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The other deraisim are too much concerned with mastering the nature so they don't listen to its music anymore."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "abdaisim"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The wanderers have no patience. You need patience and passion to create and to enjoy music."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "teshial"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I bet they were great musicians."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Only humans made songs about him and his evil deeds."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "crunor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "That is some god the humans worship. Our pople are not interested in this gods anymore."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There are too many songs about that weapon to retell them all. Most of them are human and therefore quite crude anyways."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "spell",
+     "magic"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sorry, I don't feel like teaching magic today."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "elven poetry"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are at step 1 of “the elven poetry”",
+       "you have not started “the real copy of the elven poetry”"
+      ],
+      "text": [
+       "The last issue I had was bought by Randor Swiftfinger. He was banished through the hellgate and probably took the book with him ...",
+       "I would not recommend to seek him or the book there but of course its possible."
+      ]
+     },
+     {
+      "if": [
+       "you are at step 1 of “the elven poetry”",
+       "you are at step 1 of “the real copy of the elven poetry”"
+      ],
+      "text": [
+       "By luck I aquired another copy of the book you are looking for. Do you want to buy a copy of 'songs of the forest' for 500 gold?."
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have the money"
+          ],
+          "text": [
+           "Thank you. Here it is."
+          ],
+          "does": [
+           {
+            "text": "You pay 500 gold"
+           },
+           {
+            "text": "You get an elven poetry book"
+           }
+          ]
+         },
+         {
+          "text": [
+           "Sorry, you do not have enough gold."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Maybe you will buy it another time."
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": [
+       "Sorry, I have no issue of this book left."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "song forest"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are at step 1 of “the elven poetry”"
+      ],
+      "text": [
+       "The last issue I had was bought by Randor Swiftfinger. He was banished through the hellgate and probably took the book with him ...",
+       "I would not recommend to seek him or the book there but of course its possible."
+      ]
+     },
+     {
+      "text": [
+       "Sorry, I have no issue of this book left."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "hellsgate"
+    ],
+    "answers": [
+     {
+      "text": [
+       "For the worst of crimes the criminals are cast into hellgate. Its said noone can return from there. Since it is not forbidden to enter hellgate you might convince Elathriel to grant you entrance."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "elathriel"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He is a kuridai and the local Az'irel. Something like the head of the human townsguards."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "offer",
+     "goods",
+     "buy",
+     "do you sell",
+     "do you have",
+     "instrument"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell lyres, lutes, drums, and simple fanfares."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Wait [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Asha Thrazi."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy a lyre for 120 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Thank you. Here it is."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "Sorry, you do not have enough gold."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Maybe you will buy it another time."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

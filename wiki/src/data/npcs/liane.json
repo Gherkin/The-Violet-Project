@@ -1,0 +1,592 @@
+{
+ "name": "Liane",
+ "look": {
+  "type": 136,
+  "head": 77,
+  "body": 60,
+  "legs": 79,
+  "feet": 114
+ },
+ "town": "Carlin",
+ "place": "28 tiles west and 2 tiles south of Carlin, on the ground floor",
+ "x": 32332,
+ "y": 31784,
+ "z": 7,
+ "job": "I am working here at the post office. If you have questions about the Royal Carlin Mail System or the depots ask me.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Postman Quest",
+   "about": "Missions for the post guild. Members pay less for letters and parcels, and grand postmen pay less for most ships and carpets.",
+   "text": "You need her measurements. She wants 12 arrows for them.",
+   "others": [
+    "Kevin",
+    "Captain Bluebear",
+    "Uzon",
+    "Captain Seahorse",
+    "Brodrosch",
+    "A Strange Fellow",
+    "Wally",
+    "Dermot",
+    "Hugo",
+    "Talphion",
+    "Queen Eloise",
+    "Noodles",
+    "Benjamin",
+    "Lokur",
+    "Kroox",
+    "Dove",
+    "Chrystal",
+    "Olrik",
+    "Markwin"
+   ],
+   "page": "postman-quest"
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hello [your name]. May I help you?"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It was a pleasure to help you."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "kevin",
+     "postner"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Kevin Postner was already leader of the guild as I joined. I can't imagine anyone better for that position."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "postmasters guild"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our guild relys heavily on the honor and trustworthyness of its members."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "join"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You might apply for a membership in our haedquarter."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "headquarter"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Its just south oh Kazordoon. Follow the road and you will run right into it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "measurements"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have started “the measurements”",
+       "you have not started “Liane's measurements”"
+      ],
+      "text": [
+       "I have more urgent problem to attend then that. Those hawks are hunting my carrier pigeons. Bring me 12 arrows and I'll see if I have the time for this nonsense. Do you have 12 arrows with you?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have 12× arrow"
+          ],
+          "text": [
+           "Great! Now I'll teach them a lesson ... For those measurements ... <tells you her measurements>"
+          ],
+          "does": [
+           {
+            "text": "Takes 12× arrow"
+           },
+           {
+            "text": "“the measurements” goes to the next step"
+           },
+           {
+            "text": "You are now at step 1 of “Liane's measurements”"
+           }
+          ]
+         },
+         {
+          "text": [
+           "Fool, you have no 12 arrows."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Don't waste my time."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "arrows"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have started “the measurements”",
+       "you have not started “Liane's measurements”"
+      ],
+      "text": [
+       "Do you have 12 arrows with you?"
+      ],
+      "like": "measurements"
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am working here at the post office. If you have questions about the Royal Carlin Mail System or the depots ask me."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "office"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I rarely leave my office. You are welcome at any time."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My name is Liane."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Now it's [time]."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "queen"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our Queen's rule makes Carlin prosper."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our wonderful town is protected by the wise Queen Eloise."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A town ruled by men, a dangerous place. Anyway, we bring also letters and parcels there."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "benjamin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He is the postman in Thais and somewhat stupid. But he never sents wrong letters or parcels."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ghostlands"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We don't deliver letters or parcels there, sorry."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "wally"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Wally and I became pen-pals in the course of years."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "mail"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our mail system is unique! And everyone can use it. Do you want to know more about it?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "The Tibia Mail System enables you to send and receive letters and parcels. You can buy them here if you want."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Is there anything else I can do for you?"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "depot"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The depots are very easy to use. Just step in front of them and you will find your items in them. They are free for all tibian citizens."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "offer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I'm selling letters and parcels."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "letter"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a member of the post guild"
+      ],
+      "text": [
+       "Do you want to buy a letter for 5 gold?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have the money"
+          ],
+          "text": [
+           "Here it is. Don't forget to write the name of the receiver in the first line and the address in the second one before you put the letter in a mailbox."
+          ],
+          "does": [
+           {
+            "text": "You pay the money"
+           },
+           {
+            "text": "You get a letter"
+           }
+          ]
+         },
+         {
+          "text": [
+           "Oh, you have not enough gold to buy a letter."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Ok."
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": [
+       "Do you want to buy a letter for 8 gold?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "parcel"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a member of the post guild"
+      ],
+      "text": [
+       "Do you want to buy a parcel for 10 gold?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have the money"
+          ],
+          "text": [
+           "Here you are. Don't forget to write the name and the address of the receiver on the label. The label has to be in the parcel before you put the parcel in a mailbox."
+          ],
+          "does": [
+           {
+            "text": "You pay the money"
+           },
+           {
+            "text": "You get a parcel"
+           },
+           {
+            "text": "You get a label"
+           }
+          ]
+         },
+         {
+          "text": [
+           "I am sorry, you have not enough gold to buy a parcel."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Ok."
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": [
+       "Do you want to buy a parcel for 15 gold?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "[number] letter"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a member of the post guild"
+      ],
+      "text": [
+       "Do you want to buy [number] letters for [price] gold?"
+      ],
+      "like": "letter"
+     },
+     {
+      "text": [
+       "Do you want to buy [number] letters for [price] gold?"
+      ],
+      "like": "letter"
+     }
+    ]
+   },
+   {
+    "say": [
+     "[number] parcel"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a member of the post guild"
+      ],
+      "text": [
+       "Do you want to buy [number] parcels for [price] gold?"
+      ],
+      "like": "parcel"
+     },
+     {
+      "text": [
+       "Do you want to buy [number] parcels for [price] gold?"
+      ],
+      "like": "parcel"
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Please wait a minute, [your name]. I am busy."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It was a pleasure to help you."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

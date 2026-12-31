@@ -1,0 +1,401 @@
+{
+ "name": "Gundralph",
+ "look": {
+  "type": 9,
+  "head": 0,
+  "body": 0,
+  "legs": 0,
+  "feet": 0
+ },
+ "town": "Edron",
+ "place": "51 tiles east and 35 tiles south of Edron, 2 floors up",
+ "x": 33268,
+ "y": 31849,
+ "z": 5,
+ "job": "I am a teacher for some powerful Spells.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [
+  {
+   "name": "Ultimate Light",
+   "price": 1600,
+   "vocations": [
+    "Sorcerer",
+    "Druid"
+   ]
+  },
+  {
+   "name": "Soulfire",
+   "price": 1800,
+   "vocations": [
+    "Sorcerer",
+    "Druid"
+   ]
+  },
+  {
+   "name": "Magic Wall",
+   "price": 2100,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "name": "Undead Legion",
+   "price": 2000,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Cancel Invisibility",
+   "price": 1600,
+   "vocations": [
+    "Sorcerer"
+   ]
+  }
+ ],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Oh, be welcome [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Goodbye"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am a teacher for some powerful Spells."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They call me Gundralph."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Let me see, it's [time]."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king",
+     "tibianus"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Unfortunately, I never met King Tibianus III in person."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "army"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They live in the castle to the west."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "How low can a sorceror sink."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "An awesome weapon if it exists."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I see Thais as a lost course."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The world is so big and we have only so little time to travel."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Carlin is a fine place for druids."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "edron"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sciences are thriving on this isle."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "news",
+     "rumors"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have heard nothing of intrest lately, sorry."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "spellbook"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Please ask the stationer in the west tower for that."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "spell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have 'Ultimate Light', 'Soulfire', 'Magic Wall', 'Cancel Invisibility', and 'Undead Legion'. Are you interested?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ultimate light",
+     "soulfire"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I'm sorry, but this spell is only for druids and sorcerers."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "magic wall",
+     "cancel invisibility"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I'm sorry, but this spell is only for sorcerers."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "undead legion"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I'm sorry, but this spell is only for druids."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Wait [your name], please."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Goodbye."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "spell",
+    "question": "Do you want to learn the spell 'Ultimate Light' for 1600 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you know the spell"
+        ],
+        "text": [
+         "Hmm, you already know this spell."
+        ]
+       },
+       {
+        "if": [
+         "your level is too low"
+        ],
+        "text": [
+         "Hmm, you need to advance to level [number] to learn this spell."
+        ]
+       },
+       {
+        "if": [
+         "your magic level is too low"
+        ],
+        "text": [
+         "Hmm, you need to advance to magic level [number] to learn this spell."
+        ]
+       },
+       {
+        "if": [
+         "you do not have the money"
+        ],
+        "text": [
+         "Hmm, you don't have enough money to pay my service."
+        ]
+       },
+       {
+        "text": [
+         "Voila, from now on you can cast this spell. Use your knowledge wisely."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You learn the spell"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Hmm, but next time."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

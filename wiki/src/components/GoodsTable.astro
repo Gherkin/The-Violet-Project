@@ -1,0 +1,37 @@
+---
+// What an NPC sells or buys.
+import { itemUrl, pageOfItem } from '../lib/items';
+import { cap, n } from '../lib/monsters';
+import type { Goods } from '../lib/npcs';
+import { itemPicture } from '../lib/pictures';
+import { runeOfItem, runeUrl } from '../lib/spells';
+const { goods } = Astro.props as { goods: Goods[] };
+const rows = goods
+	.map((g) => {
+		const page = pageOfItem.get(g.id);
+		const rune = runeOfItem.get(g.id);
+		return { ...g, name: cap(rune?.data.rune!.name ?? g.name), url: page ? itemUrl(page) : rune && runeUrl(rune.id) };
+	})
+	.sort((a, b) => a.name.localeCompare(b.name) || a.price - b.price);
+---
+<table>
+	<thead><tr><th>Item</th><th>Price</th></tr></thead>
+	<tbody>
+		{rows.map((g) => (
+			<tr>
+				<td>
+					<span class="item">
+						<img class="sprite" {...itemPicture(g.id)} alt="" loading="lazy" />
+						<span>
+							{/* The page of a rune has its real name. */}
+							{g.url ? <a href={g.url}>{g.name}</a> : g.name}{g.charges && ` (${g.charges} charge${g.charges > 1 ? 's' : ''})`}
+							{g.say && !g.url && <span class="small">Ask for “{g.say}”.</span>}
+							{g.if && <span class="small">Only if {g.if.join(', and ')}.</span>}
+						</span>
+					</span>
+				</td>
+				<td>{n(g.price)} gp{g.amount && ` for ${g.amount}`}</td>
+			</tr>
+		))}
+	</tbody>
+</table>

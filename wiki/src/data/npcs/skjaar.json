@@ -1,0 +1,510 @@
+{
+ "name": "Skjaar",
+ "look": {
+  "type": 9,
+  "head": 0,
+  "body": 0,
+  "legs": 0,
+  "feet": 0
+ },
+ "town": "Kazordoon",
+ "place": "199 tiles west and 113 tiles south of Kazordoon, 1 floor underground",
+ "x": 32450,
+ "y": 32038,
+ "z": 8,
+ "job": "Once I was the master of all mages, but now I only protect this crypt.",
+ "services": [
+  "Heals you if you are badly hurt"
+ ],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Key to the crypt",
+   "about": "Skjaar guards the crypt of his master.",
+   "text": "Gives you the key if you answer three questions about his master. He wants 1,000 gold first.",
+   "others": []
+  },
+  {
+   "name": "Noble Armor Quest",
+   "about": "You need key 3142 on the way.",
+   "text": "Has key 3142.",
+   "page": "noble-armor-quest",
+   "others": []
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a druid"
+      ],
+      "text": [
+       "Hail, friend of nature! How may I help you?"
+      ]
+     },
+     {
+      "if": [
+       "you are a knight"
+      ],
+      "text": [
+       "Another creature who believes thinks physical strength is more important than wisdom! Why are you disturbing me?"
+      ]
+     },
+     {
+      "if": [
+       "you are a sorcerer"
+      ],
+      "text": [
+       "It's good to see somebody who has chosen the path of wisdom. What do you want?"
+      ]
+     },
+     {
+      "if": [
+       "you are a paladin"
+      ],
+      "text": [
+       "Neither strong enough to be a knight nor wise enough to be a real mage. You like it easy, don't you? Why are you disturbing me?"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Farewell, [your name]!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Once I was the master of all mages, but now I only protect this crypt."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am Skjaar the Mage, master of all spells."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "door"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This door seals a crypt."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "crypt"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Here lies my master. Only his closest followers may enter."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "help"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I'm not here to help anybody. I only protect my master's crypt."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "mountain"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hundreds of years my master's castle stood on the top of this mountain. Now there is a volcano."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "volcano"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can still feel the magical energy in the volcano."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "castle"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The castle was destroyed when my master tried to summon a nameless creature. All that is left is this volcano."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "To those who have lived for a thousand years time holds no more terror."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "master"
+    ],
+    "answers": [
+     {
+      "text": [
+       "If you are one of his followers, you need not ask about him, for you will know. And if you aren't, you are not worthy anyway!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "key"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I will give the key to the crypt only to the closest followers of my master. Would you like me to test you?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Before we start I must ask you for a small donation of 1000 gold coins. Are you willing to pay 1000 gold coins for the test?"
+          ],
+          "replies": [
+           {
+            "say": [
+             "yes"
+            ],
+            "answers": [
+             {
+              "if": [
+               "you have the money"
+              ],
+              "text": [
+               "All right then. Here comes the first question. What was the name of Dago's favourite pet?"
+              ],
+              "does": [
+               {
+                "text": "You pay 1,000 gold"
+               }
+              ],
+              "replies": [
+               {
+                "say": [
+                 "redips"
+                ],
+                "answers": [
+                 {
+                  "text": [
+                   "Perhaps you knew him after all. Tell me - how many fingers did he have when he died?"
+                  ],
+                  "replies": [
+                   {
+                    "say": [
+                     "7"
+                    ],
+                    "answers": [
+                     {
+                      "text": [
+                       "Also true. But can you also tell me the colour of the deamons in which master specialized?"
+                      ],
+                      "replies": [
+                       {
+                        "say": [
+                         "black"
+                        ],
+                        "answers": [
+                         {
+                          "text": [
+                           "It seems you are worthy after all. Do you want the key to the crypt?"
+                          ],
+                          "replies": [
+                           {
+                            "say": [
+                             "yes"
+                            ],
+                            "answers": [
+                             {
+                              "text": [
+                               "Here you are."
+                              ],
+                              "does": [
+                               {
+                                "text": "You get a copper key (number 3142)"
+                               }
+                              ]
+                             }
+                            ]
+                           },
+                           {
+                            "say": [
+                             "anything else"
+                            ],
+                            "answers": [
+                             {
+                              "text": [
+                               "It is always a wise decision to leave the dead alone."
+                              ]
+                             }
+                            ]
+                           }
+                          ]
+                         }
+                        ]
+                       },
+                       {
+                        "say": [
+                         "anything else"
+                        ],
+                        "answers": [
+                         {
+                          "text": [
+                           "You are wrong. Get lost!"
+                          ],
+                          "ends": true
+                         }
+                        ]
+                       }
+                      ]
+                     }
+                    ]
+                   },
+                   {
+                    "say": [
+                     "seven"
+                    ],
+                    "answers": [
+                     {
+                      "text": [
+                       "Also true. But can you also tell me the colour of the deamons in which my master specialized?"
+                      ],
+                      "like": "7"
+                     }
+                    ]
+                   },
+                   {
+                    "say": [
+                     "anything else"
+                    ],
+                    "answers": [
+                     {
+                      "text": [
+                       "You are wrong. Get lost!"
+                      ],
+                      "ends": true
+                     }
+                    ]
+                   }
+                  ]
+                 }
+                ]
+               },
+               {
+                "say": [
+                 "anything else"
+                ],
+                "answers": [
+                 {
+                  "text": [
+                   "You are wrong. Get lost!"
+                  ],
+                  "ends": true
+                 }
+                ]
+               }
+              ]
+             },
+             {
+              "if": [
+               "you do not have the money"
+              ],
+              "text": [
+               "You don't even have the money to make a donation? Then go!"
+              ],
+              "ends": true
+             }
+            ]
+           },
+           {
+            "say": [
+             "no"
+            ],
+            "answers": [
+             {
+              "text": [
+               "You're not worthy then. Now leave!"
+              ],
+              "ends": true
+             }
+            ]
+           },
+           {
+            "say": [
+             "anything else"
+            ],
+            "answers": [
+             {
+              "text": [
+               "You're not worthy if you cannot make up your mind. Leave!"
+              ],
+              "ends": true
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Then leave, unworthy worm!"
+          ],
+          "ends": true
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "You're not worthy if you cannot make up your mind. Leave!"
+          ],
+          "ends": true
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "idiot",
+     "fuck",
+     "asshole"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Take this for your words!"
+      ],
+      "does": [
+       {
+        "text": "Heals you to 1 health"
+       }
+      ],
+      "ends": true
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are below level 15"
+      ],
+      "text": [
+       "I don't talk to little children!!"
+      ],
+      "ends": true
+     },
+     {
+      "text": [
+       "Silence, unworthy creature!"
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Run away, unworthy [your name]!"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

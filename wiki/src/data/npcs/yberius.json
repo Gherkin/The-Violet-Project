@@ -1,0 +1,565 @@
+{
+ "name": "Yberius",
+ "look": {
+  "type": 57,
+  "head": 0,
+  "body": 0,
+  "legs": 0,
+  "feet": 0
+ },
+ "town": "Venore",
+ "place": "4 tiles east of Venore, on the ground floor",
+ "x": 32961,
+ "y": 32076,
+ "z": 7,
+ "job": "I have no job. I just live for the gods of Tibia.",
+ "services": [
+  "Heals you if you are badly hurt"
+ ],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Blessings",
+   "about": "Five blessings from priests in different places. You lose them when you die.",
+   "text": "Tells you about the blessings, and which of them you have.",
+   "others": [
+    "Eremo",
+    "Kawill",
+    "Pydar",
+    "Edala",
+    "Norf",
+    "Humphrey"
+   ]
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Welcome, young [your name]! If you are new in Tibia, ask me for help."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "May the gods bless you, [your name]!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have no job. I just live for the gods of Tibia."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am Brother Yberius."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's the world of Tibia."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "god"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They are the creators of Tibia and all life on it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "life"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There are the plants, the citizens, and the monsters."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "plant"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Crunor, the god of plants and fertility, watches over all plants, small and big."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "citizen"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Just walk around and meet them. Chat and learn about them."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "monster"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Even they have their part in the bigger scheme. Even if it eludes us mere mortals."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king",
+     "tibianus"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The king resides in the far away city of Thais."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "army"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The royal army is here to protect us."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The gods only know what this spawn of darkness might be up to."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This blasphemous weapon has to be destroyed."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "news"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I won't take part in idle gossip."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "help",
+     "quest",
+     "task",
+     "what do"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Earn some gold and upgrade your equipment."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gold",
+     "money"
+    ],
+    "answers": [
+     {
+      "text": [
+       "If you need money, you have to slay monsters and take their gold. Look for swamptrolls in the swamps. But be careful. They use poisoned weapons."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "equipment"
+    ],
+    "answers": [
+     {
+      "text": [
+       "First you should buy a machete. You will need it in the swamps. And better don't explore without a shovel and a rope."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "eat",
+     "food"
+    ],
+    "answers": [
+     {
+      "text": [
+       "If you want to heal your wounds, buy somthething to eat or hunt some small game. If you are very weak just ask me to heal you."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "heal"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are burning"
+      ],
+      "text": [
+       "You are burning. I will help you."
+      ],
+      "does": [
+       {
+        "text": "You stop burning"
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are poisoned"
+      ],
+      "text": [
+       "You are poisoned. I will help you."
+      ],
+      "does": [
+       {
+        "text": "Cures your poison"
+       }
+      ]
+     },
+     {
+      "if": [
+       "you have less than 40 health"
+      ],
+      "text": [
+       "You are looking really bad. Let me heal your wounds."
+      ],
+      "does": [
+       {
+        "text": "Heals you to 40 health"
+       }
+      ]
+     },
+     {
+      "text": [
+       "You aren't looking that bad. Sorry, I can't help you. But if you are looking for additional protection you should go on the pilgrimage of ashes."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "pilgrimage",
+     "ashes"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Whenever you receive a lethal wound your lifeforce is damaged. With every single of the five blessings you have this damage will be reduced."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "blessing"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There are five different blessings available in five sacred places. These blessings are: the spiritual shielding, the spark of the phoenix, the embrace of tibia, the fire of the suns and the wisdom of solitude."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sacred places"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Just ask in which of the five blessings you are interested in."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "spiritual",
+     "shielding"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have the spiritual shielding"
+      ],
+      "text": [
+       "I see you received the spiritual shielding in the whiteflower temple south of Thais."
+      ]
+     },
+     {
+      "text": [
+       "You can receive the spiritual shielding in the whiteflower temple south of Thais."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "spark",
+     "phoenix"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have the spark of the phoenix"
+      ],
+      "text": [
+       "I an sense that the spark of the phoenix already was given to you by the dwarven priests of earth and fire in Kazordoon."
+      ]
+     },
+     {
+      "text": [
+       "The spark of the phoenix is given by the dwarven priests of earth and fire in Kazordoon."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "embrace"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have the embrace of Tibia"
+      ],
+      "text": [
+       "I can sense the druids north of Carlin provided you with the embrace of tibia."
+      ]
+     },
+     {
+      "text": [
+       "The druids north of Carlin can provide you with the embrace of tibia."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fire suns",
+     "suns"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have the fire of the suns"
+      ],
+      "text": [
+       "I can see you recieved the blessing of the two suns in the suntower near Ab'Dendriel ."
+      ]
+     },
+     {
+      "text": [
+       "Ask for the blessing of the two suns in the suntower near Ab'Dendriel ."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "wisdom",
+     "solitude"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have the wisdom of solitude"
+      ],
+      "text": [
+       "I can sense you already talked to the hermit Eremo on the isle of Cormaya and recieved this blessing."
+      ]
+     },
+     {
+      "text": [
+       "Talk to the hermit Eremo on the isle of Cormaya about this blessing."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Now, it is [time]. Ask Shiantis for a watch, if you need one."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Please wait a moment, [your name]."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "heal"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are burning"
+      ],
+      "text": [
+       "You are burning, [your name]. I will help you."
+      ],
+      "does": [
+       {
+        "text": "You stop burning"
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are poisoned"
+      ],
+      "text": [
+       "You are poisoned, [your name]. I will help you."
+      ],
+      "does": [
+       {
+        "text": "Cures your poison"
+       }
+      ]
+     },
+     {
+      "if": [
+       "you have less than 40 health"
+      ],
+      "text": [
+       "You are looking really bad, [your name]. Let me heal your wounds."
+      ],
+      "does": [
+       {
+        "text": "Heals you to 40 health"
+       }
+      ]
+     },
+     {
+      "text": [
+       "You aren't looking really bad, [your name]. Sorry, I can't help you."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Remember: If you are heavily wounded or poisoned, I can heal you for free."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,576 @@
+{
+ "name": "Snake Eye",
+ "look": {
+  "type": 73,
+  "head": 0,
+  "body": 0,
+  "legs": 0,
+  "feet": 0
+ },
+ "town": "Kazordoon",
+ "place": "8 tiles east and 265 tiles south of Kazordoon, 1 floor underground",
+ "x": 32657,
+ "y": 32190,
+ "z": 8,
+ "job": "Well, I'm the boss of this tavern.",
+ "services": [],
+ "sells": [
+  {
+   "id": 2667,
+   "name": "fish",
+   "price": 5
+  },
+  {
+   "id": 2666,
+   "name": "meat",
+   "price": 6
+  },
+  {
+   "id": 2691,
+   "name": "brown bread",
+   "price": 4
+  },
+  {
+   "id": 2012,
+   "name": "mug of beer",
+   "price": 5
+  },
+  {
+   "id": 2012,
+   "name": "mug of wine",
+   "price": 6
+  },
+  {
+   "id": 2012,
+   "name": "mug of water",
+   "price": 0
+  }
+ ],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hi [your name]. Come in and have a drink."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are female"
+      ],
+      "text": [
+       "Get lost, stinky dragon."
+      ],
+      "ends": true
+     },
+     {
+      "if": [
+       "you are male"
+      ],
+      "text": [
+       "Bye."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, I'm the boss of this tavern."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I'm Snake Eye."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "eye",
+     "snake"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, I had a dispute with a snake once. And the snake won. Bit my left eye out. Therefore, Snake Eye."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "boss"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Yeah. I'm the boss. So don't bother me."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tavern"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's a great tavern. No closing time. No problems with kings or other rulers. Best place in Tibia."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There's already too much order in Tibia. We don't need kings or whatever."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king",
+     "ruler"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We don't need one."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibianus"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We don't need him."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Go and get a watch."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "god"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The Gods of Tibia! What a crap! It's all superstition!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "crap"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Crap. Crap! CRAP! It's all CRAP!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "superstition"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Believe me! There are no gods."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "durin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He's the worst. The so called god of the dwarfs. I don't believe it. It's all crap."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "steve",
+     "guido",
+     "stephan"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Never heard of him."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "cip"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Cip sux!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais"
+    ],
+    "answers": [
+     {
+      "text": [
+       "In the beginning, it was a nice encampment. Now it's an overcrowded, polluted city. I hate it!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I've never been there. Don't know anything about it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kazordoon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Kazordoon is alright. Except the dwarfs. I don't like them. But the mountains are a good place. Been there once."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ab'dendriel"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I've never been there. I don't like the elves anyway."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "edron"
+    ],
+    "answers": [
+     {
+      "text": [
+       "That's a place for wealthy toffs!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "wild warrior"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There are a lot of wild warriors around. They built this camp."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "camp"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, the real wild warriors don't live here. They hide in the woods."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "hide"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well. I know of a small camp to the south."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "south"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's abandoned. But I bet that something is hidden there!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "hidden"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Go and find out yourself. You can tell me if you find something."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "copper key",
+     "key"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have a dead war wolf"
+      ],
+      "text": [
+       "Hmmm. A copper key. You should ask H.L. about it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "h.l.",
+     "hl"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He is a wild warrior. Nobody knows his real name. We just call im H.L. You can find him in the small armory shop."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "wood"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's the best place to live. By the way, there's an old wild warrior building to the southwest. It might be interesting for you."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "building"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Go and ask H.L. about it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "buy"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Do you want to eat or drink?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "eat"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ok, I have fish, meat, and bread. What do you want?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "drink"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can offer you beer, wine, and water. Water is for free."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hang on a second, [your name]. I'm talking!"
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are female"
+      ],
+      "text": [
+       "Get lost, stinky dragon."
+      ]
+     },
+     {
+      "text": [
+       "Bye"
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy fish for 5 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Here."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "What? You don't have the money. You crook. Get lost."
+        ],
+        "ends": true
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "OK, then not."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

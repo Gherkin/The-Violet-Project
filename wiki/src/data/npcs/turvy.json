@@ -1,0 +1,943 @@
+{
+ "name": "Turvy",
+ "look": {
+  "type": 139,
+  "head": 78,
+  "body": 52,
+  "legs": 64,
+  "feet": 115
+ },
+ "town": "Thais",
+ "place": "45 tiles east and 64 tiles north of Thais, on the ground floor",
+ "x": 32414,
+ "y": 32177,
+ "z": 7,
+ "job": "It is an absolute honour to provide weaponry and armor to the courageous adventurers of Thais, just so long as you have the gold to pay for it.",
+ "services": [],
+ "sells": [
+  {
+   "id": 2379,
+   "name": "dagger",
+   "price": 5
+  },
+  {
+   "id": 2380,
+   "name": "hand axe",
+   "price": 8
+  },
+  {
+   "id": 2389,
+   "name": "spear",
+   "price": 10
+  },
+  {
+   "id": 2384,
+   "name": "rapier",
+   "price": 15
+  },
+  {
+   "id": 2386,
+   "name": "axe",
+   "price": 20
+  },
+  {
+   "id": 2385,
+   "name": "sabre",
+   "price": 35
+  },
+  {
+   "id": 2376,
+   "name": "sword",
+   "price": 85
+  },
+  {
+   "id": 2398,
+   "name": "mace",
+   "price": 90
+  },
+  {
+   "id": 2417,
+   "name": "battle hammer",
+   "price": 350
+  },
+  {
+   "id": 2410,
+   "name": "throwing knife",
+   "price": 25
+  },
+  {
+   "id": 2464,
+   "name": "chain armor",
+   "price": 200
+  },
+  {
+   "id": 2465,
+   "name": "brass armor",
+   "price": 450
+  },
+  {
+   "id": 2467,
+   "name": "leather armor",
+   "price": 35
+  },
+  {
+   "id": 2458,
+   "name": "chain helmet",
+   "price": 52
+  },
+  {
+   "id": 2461,
+   "name": "leather helmet",
+   "price": 12
+  },
+  {
+   "id": 2509,
+   "name": "steel shield",
+   "price": 240
+  },
+  {
+   "id": 2512,
+   "name": "wooden shield",
+   "price": 15
+  },
+  {
+   "id": 2648,
+   "name": "chain legs",
+   "price": 80
+  }
+ ],
+ "buys": [
+  {
+   "id": 2377,
+   "name": "two handed sword",
+   "price": 450
+  },
+  {
+   "id": 2378,
+   "name": "battle axe",
+   "price": 80
+  },
+  {
+   "id": 2379,
+   "name": "dagger",
+   "price": 2
+  },
+  {
+   "id": 2380,
+   "name": "hand axe",
+   "price": 4
+  },
+  {
+   "id": 2381,
+   "name": "halberd",
+   "price": 400
+  },
+  {
+   "id": 2382,
+   "name": "club",
+   "price": 1
+  },
+  {
+   "id": 2384,
+   "name": "rapier",
+   "price": 5
+  },
+  {
+   "id": 2385,
+   "name": "sabre",
+   "price": 12
+  },
+  {
+   "id": 2386,
+   "name": "axe",
+   "price": 7
+  },
+  {
+   "id": 2389,
+   "name": "spear",
+   "price": 3
+  },
+  {
+   "id": 2394,
+   "name": "morning star",
+   "price": 90
+  },
+  {
+   "id": 2398,
+   "name": "mace",
+   "price": 30
+  },
+  {
+   "id": 2406,
+   "name": "short sword",
+   "price": 10
+  },
+  {
+   "id": 2417,
+   "name": "battle hammer",
+   "price": 120
+  },
+  {
+   "id": 2376,
+   "name": "sword",
+   "price": 25
+  },
+  {
+   "id": 2467,
+   "name": "leather armor",
+   "price": 12
+  },
+  {
+   "id": 2464,
+   "name": "chain armor",
+   "price": 70
+  },
+  {
+   "id": 2465,
+   "name": "brass armor",
+   "price": 150
+  },
+  {
+   "id": 2463,
+   "name": "plate armor",
+   "price": 400
+  },
+  {
+   "id": 2648,
+   "name": "chain legs",
+   "price": 25
+  },
+  {
+   "id": 2461,
+   "name": "leather helmet",
+   "price": 4
+  },
+  {
+   "id": 2458,
+   "name": "chain helmet",
+   "price": 17
+  },
+  {
+   "id": 2457,
+   "name": "steel helmet",
+   "price": 190
+  },
+  {
+   "id": 2512,
+   "name": "wooden shield",
+   "price": 5
+  },
+  {
+   "id": 2513,
+   "name": "battle shield",
+   "price": 95
+  },
+  {
+   "id": 2509,
+   "name": "steel shield",
+   "price": 80
+  }
+ ],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hi",
+     "hello"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hello, dear [your name]. Can I be of any assistance?"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye. Do come again!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "how are you"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I'm just fine and dandy, thank you for asking."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It is an absolute honour to provide weaponry and armor to the courageous adventurers of Thais, just so long as you have the gold to pay for it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Some call me Turvy. Actually, everybody calls me Turvy."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It is nearly time for my afternoon nap, so please hurry!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "help"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Help to self-help - that is my motto."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "monster"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There is a monster here? HERE?! Time to double the prices!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dungeon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "If you want to see dungeons go and insult the guards. On second thoughts - don't do that."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sewer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It is very effective, but attracts almost as many wannabe heroes as it does rats."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "assistant"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am not a mere assistant! I have a job of great responsibility! But mostly I keep annoying personages away from my boss."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "annoying"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Oh gosh - I could tell you some stories. But I won't."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thank you"
+    ],
+    "answers": [
+     {
+      "text": [
+       "So polite . . . bless you!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "god"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The Gods of Tibia play games with the fate of Tibians - but they haven't bothered to read the instructions."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ah, yes, yes, hail to King Tibianus! May he in his infinite wisdom reduce my taxes... and so on..."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sam"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A simple shopkeeper, who was last in the queue when they were handing out intelligence."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "benjamin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ah, such a shame about poor Benjamin. Lost it a bit after receiving one too many blows to the head."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gorn"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He does a good line in second-rate scrolls for first-rate prices."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "quentin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You can't tech an old monk new tricks. He is stubborn to the extreme and overly concerned about Thais. He should care more about his gods and less about that king."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bozo"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Bozo - such a tragic story. If only I could remember it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "rumour",
+     "gossip",
+     "news"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You know a rumour? Well then - don't keep it to yourself."
+      ],
+      "replies": [
+       {
+        "say": [
+         "anything"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Go on! I can't wait to hear more!"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "weapon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The word on the street is that Sam does not forge all his weapons himself, but buys them from his cousin, who is married to a cyclops."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "magic"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Magic is a thing of the past. Why bother with a colourful bit of rock and a few fancy words when you can have a foot of razor-sharp steel in your hand?!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "power"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There are people who talk about a rebellion against King Tibianus."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "rebellion"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, Venore is richer than Thais, and some people want to live in a democracy free from an oppressive tyrant - I mean monarch. I'm not one of them."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "spell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Spells - dodgy mumbo jumbo if you ask me. A sword never backfires on its user!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "elane"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A true tragedy - she has lost so many husbands in such unusual circumstances."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "venore"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ah... Venore - a wonderful city! Full of culture! So many friendly faces! So unlike Thais!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Thais is OK - I suppose. Not as nice as Venore, but good for business."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Those women really know how to run things - look at how well the trade is going there!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kazordoon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You need to shrink before you go there - they say the dwarves aren't too keen on sharing their mountain with us Tibians."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dwarves"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't know much about them - there are some civilised dwarves, of course, but I can never tell whether they are male or female."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ab'dendriel"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Aah... a beautiful leafy city. Shame about the elves."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "elves"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Elves are good with a bow and arrow, or so I am told. Shame that they are no good at peace-making."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "chester"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have never heard any rumours concerning him, isn't that odd?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ardua"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well - she isn't really my kind of person. Please don't mention her name again."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "partos"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Some thief they caught for all I know."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gamel"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Some sinister guy that is. He's not allowed to enter that markethall and thats for a good reason."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gamon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Shhh! He's a spy! He watches us all the time! Just keep smiling and he'll go away!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "quest"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hmmm yes. I think Topsy might have something for you."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "offer",
+     "do you sell",
+     "do you have"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My offers are weapons, armors, helmets, legs, and shields."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "helmet"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am selling leather helmets and chain helmets. What do you want?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "armor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am selling leather, chain, and brass armor. What do you need?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "shield"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am selling wooden shields and steel shields. What do you want?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "trousers",
+     "legs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am selling chain legs. Do you want to buy any?"
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hi",
+     "hello"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I'm so sorry, but I simply must talk to this customer first. Please wait a moment."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye. Do come again!"
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy a dagger for 5 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Thank you. Here it is."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "Sorry, you do not have enough gold."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Maybe you will buy it another time."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "sell",
+    "question": "Do you want to sell a two handed sword for 450 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have it"
+        ],
+        "text": [
+         "Ok. Here is your money."
+        ],
+        "does": [
+         {
+          "text": "Takes it"
+         },
+         {
+          "text": "You get the money"
+         }
+        ]
+       },
+       {
+        "if": [
+         "it is more than one"
+        ],
+        "text": [
+         "Sorry, you do not have so much."
+        ]
+       },
+       {
+        "text": [
+         "Sorry, you do not have one."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Maybe next time."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

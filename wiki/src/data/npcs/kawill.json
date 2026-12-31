@@ -1,0 +1,869 @@
+{
+ "name": "Kawill",
+ "look": {
+  "type": 66,
+  "head": 0,
+  "body": 0,
+  "legs": 0,
+  "feet": 0
+ },
+ "town": "Kazordoon",
+ "place": "5 tiles west and 44 tiles south of Kazordoon, 5 floors underground",
+ "x": 32644,
+ "y": 31969,
+ "z": 12,
+ "job": "I am the great geomancer of dwarvenkind.",
+ "services": [
+  "Heals you if you are badly hurt"
+ ],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Blessings",
+   "about": "Five blessings from priests in different places. You lose them when you die.",
+   "text": "Gives you the blessing of the earth. You need it before Pydar gives you the spark of the phoenix.",
+   "others": [
+    "Eremo",
+    "Pydar",
+    "Edala",
+    "Norf",
+    "Humphrey"
+   ]
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Welcome [your name]! May earth protect you!"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Earth under your feet, [your name]!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "fire suns"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You can get the blessing of the two suns in the suntower near Ab'Dendriel."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am the great geomancer of dwarvenkind."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am Kawill Marbleeye, Son of Earth, from the Molten Rock."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Nice world in general. It's a shame there is so much water ruining the general impression."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kazordoon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "By using the powers of fire and earth we forced the river that once wound its way through the big old one in other directions, and created our home."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "big old"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The mountain we live in is called the big old one. It's the mountain of mountains, and it isand like a friend and protector to our race."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "elves"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Who cares for that silly people."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "humans"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We are allied with this young race, though they seldom have the wisdom to listen to us."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "orcs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Stupid beasts. Their savagery is only rivalled by their smell."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "minotaurs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They lost their way long ago. Now they are lost and doomed. It should be a warning to all of us."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "geomancer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We investigate the will of the earth. It is our duty to make sure things to work in their natural way."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "god"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The gods are treacherous and vain. They want to use us like they did in the past. Only the elements can be trusted, because all they want is for nature to run its set course."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "earth"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The lifegiving earth protects us, feeds us and takes us home after death."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fire"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Where earth is giving, fire is taking. That is the way of the elements."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "life"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Life is born by earth and fed by earth."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "plant"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Plants are minor messengers of earth. If you understand the soil you understand the plants."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "citizen"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Many people are living in the embracement of earth in Kazordoon."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kroox"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He is a fine smith and his armour may save your neck one day."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "jimbin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He is a jolly fellow and one of the oldest dwarves alive."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "maryza"
+    ],
+    "answers": [
+     {
+      "text": [
+       "She is a fine cook, jawoll."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bezil",
+     "nezil"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Bezil and Nezil have pawn and equpiment shop with an amazing stock."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "uzgod"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Uzgod is a blacksmith and understands the ways of his element well."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "etzel"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I fear the sorcerers focus on the destructive forces of fire. They forget about the protection earth could provide."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "motos"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The scars in this dwarf's face tell the tale of many a great battle."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "durin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The celestial paladin, the protector of our race. The only divine being we care for and the only one who still cares for dwarfs."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "duria"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The first knight of dwarvenkind is a fine woman."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "emperor",
+     "kruzak"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The emperor has rarely visited the temple district in the last years. He should care more about spirituality then about politics. Jawoll."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "pyromancer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They are the followers of the great flame."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "technomancer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "FOOLS! FOOLS! ALL OF THEM! MAY EARTH SWALLOW THEM ALL!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "general"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He finally made his peace with his own heart."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "army"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our fortresses are strong and easy to defend. Any aggressor will be smashed by our armies. Most intruders will not get manage to pass the colossus."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "colossus"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The big fortress that guards our realm is shaped like a dwarf."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The day will come when he finally bites the dust."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ah, a weapon to be feared by man, beast and god alike, jawoll. He who wields it will be both blessed and cursed at the same time."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "news"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There will be nothing new, but every pain and every pleasure will return to you, and all in the same order. The eternal hour glass of existence will be turned again and again, and you will be turned with it, little speck of dust."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "nietzsche"
+    ],
+    "answers": [
+     {
+      "text": [
+       "In his mind he might have been a giant, but in his heart he was a dwarf."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "monster"
+    ],
+    "answers": [
+     {
+      "text": [
+       "May the earth swallow them all!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "stone golem"
+    ],
+    "answers": [
+     {
+      "text": [
+       "These beings are filled with the power of earth. Therefore they, too, are sacred in a way."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "help"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am a mere diviner of earth's will and not allowed to help you."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "quest",
+     "task",
+     "what do"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There's nothing I need, better ask others."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gold",
+     "money"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Gold is one of earth's treasures. To have gold is to be blessed by earth. To be rich is to be favoured by earth."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "equipment"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You can buy equiment in Bezil's and Nezil's little shop."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fight"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Never forget your defence when fighting."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "heal"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are burning"
+      ],
+      "text": [
+       "You are burning. Let me help you."
+      ],
+      "does": [
+       {
+        "text": "You stop burning"
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are poisoned"
+      ],
+      "text": [
+       "You are poisoned. Let me help you."
+      ],
+      "does": [
+       {
+        "text": "Cures your poison"
+       }
+      ]
+     },
+     {
+      "if": [
+       "you have less than 40 health"
+      ],
+      "text": [
+       "You are hurt, my child. Let me heal your wounds."
+      ],
+      "does": [
+       {
+        "text": "Heals you to 40 health"
+       }
+      ]
+     },
+     {
+      "text": [
+       "You aren't looking that bad. Sorry, I can't help you. But if you are looking for additional protection you should go on the pilgrimage of ashes."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "pilgrimage",
+     "ashes"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Whenever you recive a lethal wound your lifeforce is damaged. With every single of the five blessings you have this damage will be reduced."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "blessing"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There are five different blessings available in five sacred places. These blessings are: the spiritual shielding, the spark of the phoenix, the embrace of tibia, the fire of the suns and the wisdom of solitude."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sacred places"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Just ask in which of the five blessings you are interested in."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "spiritual",
+     "shielding"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You can receive the spiritual shielding which in the whiteflower temple south of thais."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "spark",
+     "phoenix"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The spark of the phoenix is given by me and by the great pyromancer in the nearby firetemple. Do you wish to receive my part of the blessing of the phoenix?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have the blessing of the earth"
+          ],
+          "text": [
+           "You already possess my blessing."
+          ]
+         },
+         {
+          "if": [
+           "you have the spark of the phoenix"
+          ],
+          "text": [
+           "You already possess my blessing."
+          ]
+         },
+         {
+          "text": [
+           "So receive the blessing of the live-giving earth, pilgrim."
+          ],
+          "does": [
+           {
+            "text": "Now you have the blessing of the earth"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Ok. If you don't want it ... ."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "embrace"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The druids north of Carlin will provide you with the embrace of tibia."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "wisdom",
+     "solitude"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Talk to the hermit Eremo on the isle of Cormaya about this blessing."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Time is not of importance."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Please wait a minute, [your name]."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "heal"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are burning"
+      ],
+      "text": [
+       "You are burning. Let me help you."
+      ],
+      "does": [
+       {
+        "text": "You stop burning"
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are poisoned"
+      ],
+      "text": [
+       "You are poisoned. Let me help you."
+      ],
+      "does": [
+       {
+        "text": "Cures your poison"
+       }
+      ]
+     },
+     {
+      "if": [
+       "you have less than 40 health"
+      ],
+      "text": [
+       "You are hurt, my child, let me heal your wounds."
+      ],
+      "does": [
+       {
+        "text": "Heals you to 40 health"
+       }
+      ]
+     },
+     {
+      "text": [
+       "You aren't looking really bad. Sorry, I can't help you."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Earth under your feet, pilgrim."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

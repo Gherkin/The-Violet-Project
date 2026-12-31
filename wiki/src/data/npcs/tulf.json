@@ -1,0 +1,230 @@
+{
+ "name": "Tulf",
+ "look": {
+  "type": 71,
+  "head": 0,
+  "body": 0,
+  "legs": 0,
+  "feet": 0
+ },
+ "town": "Kazordoon",
+ "place": "63 tiles west and 3 tiles south of Kazordoon, 4 floors up",
+ "x": 32586,
+ "y": 31928,
+ "z": 3,
+ "job": "I am the captain of the emperor's personal bodyguards.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "hiho"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hiho! <mumbles>"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Yeah, bye."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job",
+     "shop"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am the captain of the emperor's personal bodyguards."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My name is Tulf Beardweaver, son of Earth, from the Dragoneaters."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's [time] right now."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "help"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sorry, I am on duty!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dwarfs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "If you go to a dwarfs' city, do as the dwarfs do."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "monster"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I doubt anyone can make it through our lines of defense."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dungeon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I despise the habit to challenge the prisoners of Dwarcatra or provoke the boys in the mines."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "mines"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The mines aren't meant for foreigners. The miners there have enough troubles."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bodyguard"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We keep up law and order here, though the boys would rather need some practice like taking care for the trouble in the mines."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "trouble"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The mines are raided again and again by the bandits of the Horned Fox."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "horned fox"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's a renegade minotaur who has a hidden lair somewhere near our mines."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "lair"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The lair of the Horned Fox is surely well guarded and even better hidden."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "hiho"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Silence youngster!"
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Yeah, bye."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

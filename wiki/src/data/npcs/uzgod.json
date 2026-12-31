@@ -1,0 +1,822 @@
+{
+ "name": "Uzgod",
+ "look": {
+  "type": 160,
+  "head": 77,
+  "body": 79,
+  "legs": 56,
+  "feet": 115
+ },
+ "town": "Kazordoon",
+ "place": "15 tiles east and 31 tiles north of Kazordoon, 2 floors underground",
+ "x": 32664,
+ "y": 31894,
+ "z": 9,
+ "job": "Me a blacksmith is, an' weapons me sell. You want buy weapons?",
+ "services": [],
+ "sells": [
+  {
+   "id": 2389,
+   "name": "spear",
+   "price": 10
+  },
+  {
+   "id": 2384,
+   "name": "rapier",
+   "price": 15
+  },
+  {
+   "id": 2385,
+   "name": "sabre",
+   "price": 35
+  },
+  {
+   "id": 2376,
+   "name": "sword",
+   "price": 85
+  },
+  {
+   "id": 2378,
+   "name": "battle axe",
+   "price": 235
+  },
+  {
+   "id": 2386,
+   "name": "axe",
+   "price": 20
+  },
+  {
+   "id": 2417,
+   "name": "battle hammer",
+   "price": 350
+  },
+  {
+   "id": 2394,
+   "name": "morning star",
+   "price": 430
+  },
+  {
+   "id": 2377,
+   "name": "two handed sword",
+   "price": 950
+  },
+  {
+   "id": 2382,
+   "name": "club",
+   "price": 5
+  },
+  {
+   "id": 2379,
+   "name": "dagger",
+   "price": 5
+  },
+  {
+   "id": 2398,
+   "name": "mace",
+   "price": 90
+  },
+  {
+   "id": 2410,
+   "name": "throwing knife",
+   "price": 25
+  }
+ ],
+ "buys": [
+  {
+   "id": 2398,
+   "name": "mace",
+   "price": 23
+  },
+  {
+   "id": 2379,
+   "name": "dagger",
+   "price": 1
+  },
+  {
+   "id": 2395,
+   "name": "carlin sword",
+   "price": 118
+  },
+  {
+   "id": 2382,
+   "name": "club",
+   "price": 1
+  },
+  {
+   "id": 2389,
+   "name": "spear",
+   "price": 1
+  },
+  {
+   "id": 2384,
+   "name": "rapier",
+   "price": 3
+  },
+  {
+   "id": 2385,
+   "name": "sabre",
+   "price": 5
+  },
+  {
+   "id": 2376,
+   "name": "sword",
+   "price": 15
+  },
+  {
+   "id": 2378,
+   "name": "battle axe",
+   "price": 75
+  },
+  {
+   "id": 2417,
+   "name": "battle hammer",
+   "price": 50
+  },
+  {
+   "id": 2394,
+   "name": "morning star",
+   "price": 100
+  },
+  {
+   "id": 2377,
+   "name": "two handed sword",
+   "price": 190
+  },
+  {
+   "id": 2381,
+   "name": "halberd",
+   "price": 310
+  },
+  {
+   "id": 2387,
+   "name": "double axe",
+   "price": 260
+  },
+  {
+   "id": 2391,
+   "name": "war hammer",
+   "price": 470
+  },
+  {
+   "id": 2397,
+   "name": "longsword",
+   "price": 51
+  },
+  {
+   "id": 2383,
+   "name": "spike sword",
+   "price": 225
+  },
+  {
+   "id": 2392,
+   "name": "fire sword",
+   "price": 1000
+  }
+ ],
+ "spells": [],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Explorer Society Quest",
+   "about": "Missions for the explorers in Port Hope and Northport. At the end you can travel between the two bases.",
+   "text": "Makes the pickaxe that you need to join. He wants his stolen brooch from the dwarven prison for it.",
+   "others": [
+    "Angus",
+    "Mortimer",
+    "Elvith",
+    "The Queen of the Banshee"
+   ],
+   "page": "explorer-society-quest"
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "hiho"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hiho [your name]! Wanna weapon, eh?"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Guut bye. Coming back soon."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job",
+     "shop"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Me a blacksmith is, an' weapons me sell. You want buy weapons?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Me is Uzgod Hammerslammer, son of Fire, from the Savage Axes. You can say you to me."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Time is [time] now."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "help"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You can buy the weapons me maked or sell weapons you have, jawoll."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "monster"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Me make often hunt on big nasties. Me small, but very big muscles me have, jawoll."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dungeon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We no dungeon need. We prison isle have."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "prison"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Bad ones locked up there. Never come out again there, jawoll."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "mines"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Me hacking and smashing rocks as me was little dwarf, jawoll."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You want sell me excalibug for 1000 platinum coins and an enchanted armor?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Stop make fun of old dwarf, you not having it!"
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Me wouldn't sell it, too."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "You joke with me!"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thanks",
+     "thank you"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Me enjoy doing that."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "do you sell",
+     "do you have"
+    ],
+    "answers": [
+     {
+      "text": [
+       "What you need? Me just the weapons sell."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "light"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Me having clubs, daggers, spears, axes, swords, maces, rapiers, and sabres. What is your choice?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "heavy"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Me having the best two handed swords in tibia. I also sell battle hammers. What is your choice?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "offer",
+     "weapon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Me offer you light an' heavy weapons."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "helmet",
+     "armor",
+     "shield"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Me just sell weapons."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "pickaxe"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are at step 2 of “the pickaxe”",
+       "you have not started “Uzgod's brooch”"
+      ],
+      "text": [
+       "Get me brooch and me get you pickaxe. Look for keys that bringing you to dwarven prison and get brooch."
+      ]
+     },
+     {
+      "if": [
+       "you are at step 2 of “the pickaxe”",
+       "you are at step 1 of “Uzgod's brooch”"
+      ],
+      "text": [
+       "You got me brooch?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have a family brooch"
+          ],
+          "text": [
+           "Thanking you for brooch. Me guessing you now want your pickaxe?"
+          ],
+          "does": [
+           {
+            "text": "Takes a family brooch"
+           },
+           {
+            "text": "You are now at step 3 of “the pickaxe”"
+           }
+          ],
+          "like": "pickaxe"
+         },
+         {
+          "if": [
+           "you do not have a family brooch"
+          ],
+          "text": [
+           "Stop make fun of old dwarf."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Stop make fun of old dwarf."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "You joke with me!"
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 3 of “the pickaxe”",
+       "you are at step 1 of “Uzgod's brooch”"
+      ],
+      "text": [
+       "You want you pickaxe?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Here you have it."
+          ],
+          "does": [
+           {
+            "text": "You get a dwarven pickaxe"
+           },
+           {
+            "text": "You are now at step 4 of “the pickaxe”"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Stop make fun of old dwarf."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "You joke with me!"
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 1 of “the pickaxe”"
+      ],
+      "text": [
+       "True dwarven pickaxes having to be maded by true weaponsmith! You wanting to get pickaxe for explorer society?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Me order book quite full is. But telling you what: You getting me something me lost and Uzgod seeing that your pickaxe comes first. Jawoll! You interested?"
+          ],
+          "replies": [
+           {
+            "say": [
+             "yes"
+            ],
+            "answers": [
+             {
+              "text": [
+               "Good good. You listening: Me was stolen valuable heirloom. Brooch from my family. Good thing is criminal was caught. Bad thing is, criminal now in dwarven prison of dwacatra is and must have taken brooch with him ...",
+               "To get into dwacatra you having to get several keys. Each key opening way to other key until you get key to dwarven prison ...",
+               "Last key should be in the generals quarter near armory. Only General might have key to enter there too. But me not knowing how to enter Generals private room at barracks. You looking on your own ...",
+               "When got key, then you going down to dwarven prison and getting me that brooch. Tell me that you got brooch when having it."
+              ],
+              "does": [
+               {
+                "text": "You are now at step 2 of “the pickaxe”"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "say": [
+             "anything else"
+            ],
+            "answers": [
+             {
+              "text": [
+               "Then you trying again in five years or so. Maybe pickaxe ready then."
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Stop make fun of old dwarf."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "You joke with me!"
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": [
+       "True dwarven pickaxes having to be maded by true weaponsmith! Me order book full though."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "brooch"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are at step 2 of “the pickaxe”",
+       "you are at step 1 of “Uzgod's brooch”"
+      ],
+      "text": [
+       "You got me brooch?"
+      ],
+      "like": "pickaxe"
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "hiho"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Silence [your name], Me busy! Wait!"
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Guut bye. Coming back soon."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "You will buy a spear for 10 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Me thank you. Here is your stuff."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "No gold, no deal, jawoll."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "I sorry you not buy."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "sell",
+    "question": "You want sell me a mace for 23 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have it"
+        ],
+        "text": [
+         "Here is your money."
+        ],
+        "does": [
+         {
+          "text": "Takes it"
+         },
+         {
+          "text": "You get the money"
+         }
+        ]
+       },
+       {
+        "if": [
+         "it is more than one"
+        ],
+        "text": [
+         "You not have so many."
+        ]
+       },
+       {
+        "text": [
+         "You not have it."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "You my sorry not to sell."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

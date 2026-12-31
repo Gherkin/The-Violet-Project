@@ -1,0 +1,423 @@
+{
+ "name": "Urkalio",
+ "look": {
+  "type": 128,
+  "head": 39,
+  "body": 40,
+  "legs": 118,
+  "feet": 76
+ },
+ "town": "Venore",
+ "place": "44 tiles west and 5 tiles south of Venore, 3 floors underground",
+ "x": 32913,
+ "y": 32081,
+ "z": 10,
+ "job": "I am responsible for the Hard Rock Pits Tavern.",
+ "services": [],
+ "sells": [
+  {
+   "id": 2689,
+   "name": "bread",
+   "price": 4
+  },
+  {
+   "id": 2696,
+   "name": "cheese",
+   "price": 6
+  },
+  {
+   "id": 2666,
+   "name": "meat",
+   "price": 5
+  },
+  {
+   "id": 2671,
+   "name": "ham",
+   "price": 8
+  },
+  {
+   "id": 2687,
+   "name": "cookie",
+   "price": 5
+  },
+  {
+   "id": 2012,
+   "name": "mug of lemonade",
+   "price": 2
+  },
+  {
+   "id": 2012,
+   "name": "mug of beer",
+   "price": 2
+  },
+  {
+   "id": 2012,
+   "name": "mug of wine",
+   "price": 3
+  },
+  {
+   "id": 2012,
+   "name": "mug of water",
+   "price": 1
+  }
+ ],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Welcome to the pits of the Hard Rock Tavern, [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Have a good fight, [your name]."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job",
+     "tavern"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am responsible for the Hard Rock Pits Tavern."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "upper part"
+    ],
+    "answers": [
+     {
+      "text": [
+       "If you can't stand some blood and battlecrys, just go upstairs."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "pits"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Choose your enemies with care."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "asrak"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He's the best. To be the man, you'll have to beat the minotaur, so to say. Not that you could provoke him to a fight at all."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am Urkalio."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "maria"
+    ],
+    "answers": [
+     {
+      "text": [
+       "She's kind of my boss."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "No clue, it's equally dark down here at any time."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king",
+     "tibianus"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Down here everyone is king as far as where his weapons reach."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "army"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A shame they don't visit our pits for some training."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "THAT would be some attraction down here."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I would love to see that weapon in a fight."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Such a boring city. I wonder why anyone would live there."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sooner or later everyone comes here, so why bother to travel."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't care about their 'independence war'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "amazon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Some came here to challenge the local champions. I can't say I was impressed by their skills. However, they took a few heads as trophies."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "news",
+     "rumors"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I bet you want to hear about those swampelves from Shadowthorn."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "swampelves"
+    ],
+    "answers": [
+     {
+      "text": [
+       "If they want a fight that bad, why don't they just come here and fight in the pits?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "buy",
+     "do you sell",
+     "do you have"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell food and drinks for the hungry and thirsty."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "food"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have cookies, bread, cheese, ham, and meat."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "drink"
+    ],
+    "answers": [
+     {
+      "text": [
+       "So do you want beer, wine, lemonade, or ... uhm ... water?"
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hey, some patience, [your name]. You'll be served soon enough."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We're some hasty one, aren't we?"
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy a bread for 4 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Here you are."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "I guess you run out of money. Leave before I run out of patience."
+        ],
+        "ends": true
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Don't waste my time, kid."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

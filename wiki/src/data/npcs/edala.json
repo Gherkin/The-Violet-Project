@@ -1,0 +1,408 @@
+{
+ "name": "Edala",
+ "look": {
+  "type": 63,
+  "head": 0,
+  "body": 0,
+  "legs": 0,
+  "feet": 0
+ },
+ "town": "Ab'Dendriel",
+ "place": "34 tiles west and 84 tiles south of Ab'Dendriel, 5 floors up",
+ "x": 32698,
+ "y": 31718,
+ "z": 2,
+ "job": "I am a mystic of the suns. I provide protective blessings for those in need.",
+ "services": [
+  "Heals you if you are badly hurt",
+  "Gives you a blessing"
+ ],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Blessings",
+   "about": "Five blessings from priests in different places. You lose them when you die.",
+   "text": "Gives you the fire of the suns.",
+   "others": [
+    "Eremo",
+    "Kawill",
+    "Pydar",
+    "Norf",
+    "Humphrey"
+   ]
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "ashari"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ashari, [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "asha thrazi",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Asha Thrazi, traveller."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am a mystic of the suns. I provide protective blessings for those in need."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My name is Edala, pilgrim."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "mystic"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We mystics are philosophers and healers."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "cenath",
+     "kuridai",
+     "deraisim",
+     "abdaisim",
+     "teshial"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't consider me a member of any caste, and I don't want to talk about this matter."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "crunor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Crunor is great in his beauty."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "priyla"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The daughter of the stars is my patron."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It is true that this weapon brings great power. But you should not look for power. It is wisdom you really need."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "news"
+    ],
+    "answers": [
+     {
+      "text": [
+       "News? I don't care about news."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "heal"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are burning"
+      ],
+      "text": [
+       "You are burning. I will help you."
+      ],
+      "does": [
+       {
+        "text": "You stop burning"
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are poisoned"
+      ],
+      "text": [
+       "You are poisoned. I will help you."
+      ],
+      "does": [
+       {
+        "text": "Cures your poison"
+       }
+      ]
+     },
+     {
+      "if": [
+       "you have less than 40 health"
+      ],
+      "text": [
+       "You are looking really bad. Let me heal your wounds."
+      ],
+      "does": [
+       {
+        "text": "Heals you to 40 health"
+       }
+      ]
+     },
+     {
+      "text": [
+       "You aren't looking that bad. Sorry, I can't help you. But if you are looking for additional protection you should go on the pilgrimage of ashes."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "pilgrimage",
+     "ashes"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Whenever you receive a lethal wound your lifeforce is damaged. With every single of the five blessings you have this damage will be reduced."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "blessing"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There are five different blessings available in five sacred places. These blessings are: the spiritual shielding, the spark of the phoenix, the embrace of tibia, the fire of the suns and the wisdom of solitude."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sacred places"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Just ask my about the blessing you are interested in."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "spiritual",
+     "shielding"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You may receive the spiritual shielding in the whiteflowertemple south of Thais."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "spark",
+     "phoenix"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The spark of the phoenix will be given to you by the dwarven priests of earth and fire in Kazordoon."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "embrace"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The druids north of Carlin will provide you with the embrace of tibia."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fire",
+     "suns"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Do you wish to receive the blessing of the two suns? It will cost you 10.000 gold, pilgrim."
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have the fire of the suns"
+          ],
+          "text": [
+           "You already possess this blessing."
+          ]
+         },
+         {
+          "if": [
+           "you do not have the money"
+          ],
+          "text": [
+           "Oh. You do not have enough money."
+          ]
+         },
+         {
+          "text": [
+           "Kneel down and receive the warmth of sunfire, pilgrim."
+          ],
+          "does": [
+           {
+            "text": "You pay 10,000 gold"
+           },
+           {
+            "text": "Now you have the fire of the suns"
+           },
+           {
+            "text": "You get the blessing"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "All right. As you wish."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "wisdom",
+     "solitude"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Talk to the hermit Eremo on the isle of Cormaya about this blessing."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "ashari"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sorry, please wait a moment [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Asha Thrazi, traveller."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

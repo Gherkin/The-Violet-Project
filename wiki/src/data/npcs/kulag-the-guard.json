@@ -1,0 +1,508 @@
+{
+ "name": "Kulag, the guard",
+ "look": {
+  "type": 131,
+  "head": 19,
+  "body": 19,
+  "legs": 19,
+  "feet": 19
+ },
+ "town": "Thais",
+ "place": "82 tiles west and 23 tiles south of Thais, on the ground floor",
+ "x": 32287,
+ "y": 32264,
+ "z": 7,
+ "job": "It's my duty to protect the city.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "LONG LIVE THE KING!"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "LONG LIVE THE KING!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "news"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am busy. Please ask the citizens for news."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "how are you"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am healthy and vigilant."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Visit Tibia's shopkeepers to buy their fine wares."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibianus",
+     "king",
+     "leader"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Tibianus III is our beloved king!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's my duty to protect the city."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "army"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Of course we guards are members of the army."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "guard"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am a guard and proud of it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "battlegroups"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ask higher officials about that, please."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "castle"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The castle is at the west of the city."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dogs of war"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Brave warriors, indeed."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "knights of noodles"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Every guard dreams of becoming one of them one day."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "red guard"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We of the red guard are the special forces."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "secret police"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ask a higher offical about that."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "silver guard"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Only the best of the best serve as silver guards."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "city"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Behave while in the city or we get you! Do you want to know where to find a shop or a guild?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "shop"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There's a smith, a provisioner, and a tavern."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "guild"
+    ],
+    "answers": [
+     {
+      "text": [
+       "In the city you will find the guildhouses of the knights, paladins, druids, and sorcerers."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "scum"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We will get rid of all scum."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "stutch",
+     "harsky"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He is a soldier in the silver guard."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "baxter"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He is a role model for us."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bozo"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The royal jester."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "harkath",
+     "bloodblade",
+     "general"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The royal general. A warrior worth Banor's blessings."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "banor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Praise Banor! May the great warrior be with us!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sam",
+     "smith",
+     "weapon",
+     "armor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sam is our blacksmith. You'll find him north of the main crossroads. His shop is to the left."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gorn",
+     "provision"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Gorn is our provisioner. You'll find him north of the main crossroads. His shop is to the right."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "frodo",
+     "tavern"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Frodo runs the local tavern. You'll find it at the main crossroads to the north-west."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "benjamin",
+     "post"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Benjamin was a brave fighter. He runs the post office in the west of the city."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "depot"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The depot is at the post office in the west of the city."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "muriel",
+     "sorcerer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Muriel is the head of the local sorcerers' guild. You'll find it in the south-west of the city"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "elane",
+     "paladin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Elane is responsible for the local paladins' guild. It's in the west of the town, directly south of the post office."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "marvik",
+     "druid"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Marvik is the great druid of the local guild. You'll find him by climbing up the citywalls at the east."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gregor",
+     "knight"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The high knight of the knights' guild. It is in north-east of the town."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fuck",
+     "idiot",
+     "asshole",
+     "ass",
+     "fag",
+     "stupid",
+     "tyrant",
+     "shit",
+     "lunatic"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Take this!"
+      ],
+      "does": [
+       {
+        "text": "Burns you"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am busy right now!."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hrmpf!"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

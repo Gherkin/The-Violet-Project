@@ -1,0 +1,403 @@
+{
+ "name": "Partos",
+ "look": {
+  "type": 128,
+  "head": 116,
+  "body": 56,
+  "legs": 95,
+  "feet": 122
+ },
+ "town": "Thais",
+ "place": "46 tiles west and 39 tiles south of Thais, 1 floor underground",
+ "x": 32323,
+ "y": 32280,
+ "z": 8,
+ "job": "Guess it! I give you a hint: I am not in this cell to clean it up! I wished, I would have never left Ankrahmun.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Green Djinn Quest",
+   "about": "Help the Efreet, the green djinns, in their war. Then you can trade with Alesar and Yaman. You cannot join the Marid after this.",
+   "text": "Is the thief.",
+   "others": [
+    "Melchior",
+    "Ubaid",
+    "Baa'leal",
+    "Alesar",
+    "Malor",
+    "The Orc King",
+    "Yaman"
+   ],
+   "page": "green-djinn-quest"
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Welcome to my little kingdom, [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye, visit me again. I will be here, promised."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Guess it! I give you a hint: I am not in this cell to clean it up! ...",
+       "I wished, I would have never left Ankrahmun."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "news"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I hardly hear any news down here."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My name is Partos, but you can call me Party."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "party"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Yeah! Come in and let's have a party."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais",
+     "city"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I love the city. I just wish I could see some other part of it now and then."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I love this world. I just wish I could see some other part of it now and then."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "how are you"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am great! Free food, free room, and now and then someone coming down here to ask me silly questions. Wouldn't you love that, too?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I would like to sell you a secret, but I'm out of business for too long."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "jail",
+     "prison"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You mean that's a JAIL? They told me it's the finest hotel in town! THAT explains the lousy roomservice!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "crime",
+     "criminal"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Bah, I did nothing serious. I just had a little fun. In Ankrahmun nobody would have cared about these kind of things..."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "god",
+     "gods"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The gods seldom show up down here, so don't ask me."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "citizen"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Rich enough to spare a little, don't you agree? Well, they didn't agree."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Yeah, a king is a man that can rob people by law, and not by night like me."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "monster"
+    ],
+    "answers": [
+     {
+      "text": [
+       "At least I am safe from them down here."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gold",
+     "money"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Gold got me in here."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fight",
+     "slay"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hey, most people I killed were even worse than me."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "noodles"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I bet one could get some fine ransom, if he dognappes this furball."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "quentin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "By the gods, he visits us 'criminals' now and then to 'save' us. Who is going to save me from this boredom on two legs?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "army"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Bah, the king's pawns. I spit on them."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Geee, someone stole my watch. Bad company down here."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ankrahmun"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Yes, I've lived in Ankrahmun for quite some time. Ahh, good old times! ...",
+       "Unfortunately I had to relocate. <sigh> ...",
+       "Business reasons - you know."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "waterpipe"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My waterpipe? I lost it. But it doesn't matter. I quit smoking anyway."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "djinn",
+     "baa'leal",
+     "supplies",
+     "mal'ouquah"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are at step 1 of “the thief of the supplies”"
+      ],
+      "text": [
+       "What!? I bet, Baa'leal sent you! ...",
+       "I won't tell you anything! Shove off!"
+      ],
+      "does": [
+       {
+        "text": "You are now at step 2 of “the thief of the supplies”"
+       }
+      ],
+      "ends": true
+     },
+     {
+      "text": [
+       "I won't talk about that."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Wait [your name], don't go away, I am ready soon and don't get visitors often."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I wish I could do that, too."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

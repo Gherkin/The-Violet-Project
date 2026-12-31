@@ -1,0 +1,317 @@
+{
+ "name": "Galuna",
+ "look": {
+  "type": 137,
+  "head": 40,
+  "body": 96,
+  "legs": 95,
+  "feet": 96
+ },
+ "town": "Thais",
+ "place": "27 tiles west and 5 tiles south of Thais, 1 floor up",
+ "x": 32342,
+ "y": 32246,
+ "z": 6,
+ "job": "I am the local fletcher. I am selling bows, crossbows, and ammunition. Do you need anything?",
+ "services": [],
+ "sells": [
+  {
+   "id": 2456,
+   "name": "bow",
+   "price": 400
+  },
+  {
+   "id": 2455,
+   "name": "crossbow",
+   "price": 500
+  },
+  {
+   "id": 2544,
+   "name": "arrow",
+   "price": 2
+  },
+  {
+   "id": 2543,
+   "name": "bolt",
+   "price": 3
+  }
+ ],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Oh, please come in, [your name]. What do you need?"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job",
+     "fletcher"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am the local fletcher. I am selling bows, crossbows, and ammunition. Do you need anything?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am Galuna, paladin and fletcher."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "paladin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We are feared warriors and good marksmen. Ask Elane if want to know more about the guild."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "elane"
+    ],
+    "answers": [
+     {
+      "text": [
+       "She is the leader of all paladins."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gorn"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I supplied him with my goods in the past, now I sell them myself."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Don't bother me. Go and buy a watch."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia",
+     "forest"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Tibia, a green island. Here it is wunderful to walk into the forests and to hunt with a bow."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We have visitors of all kind in Thais, only elves show up seldom."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "elf",
+     "elves"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It is rumored that they live in the northeast of Tibia. They are the best in archery."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "buy",
+     "do you sell",
+     "do you have",
+     "offer",
+     "goods"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am selling bows, crossbows, and ammunition. Do you need anything?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ammo",
+     "ammunition"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Do you need arrows for a bow, or bolts for a crossbow?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sell bow"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't buy used bows."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sell crossbow"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't buy used crossbows."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sorry [your name], I am already talking to a customer. Please wait"
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy a bow for 400 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Here you are."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "Come back, when you have enough money."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Hmm, but next time."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

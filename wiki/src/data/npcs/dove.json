@@ -1,0 +1,631 @@
+{
+ "name": "Dove",
+ "look": {
+  "type": 136,
+  "head": 59,
+  "body": 86,
+  "legs": 106,
+  "feet": 115
+ },
+ "town": "Venore",
+ "place": "38 tiles west and 1 tile north of Venore, on the ground floor",
+ "x": 32919,
+ "y": 32075,
+ "z": 7,
+ "job": "I am responsible for this post office. If you have questions about the mail system or the depots, just ask me.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Postman Quest",
+   "about": "Missions for the post guild. Members pay less for letters and parcels, and grand postmen pay less for most ships and carpets.",
+   "text": "You need her measurements. She wants grapes for them.",
+   "others": [
+    "Kevin",
+    "Captain Bluebear",
+    "Uzon",
+    "Captain Seahorse",
+    "Brodrosch",
+    "A Strange Fellow",
+    "Wally",
+    "Dermot",
+    "Hugo",
+    "Talphion",
+    "Queen Eloise",
+    "Noodles",
+    "Benjamin",
+    "Lokur",
+    "Kroox",
+    "Liane",
+    "Chrystal",
+    "Olrik",
+    "Markwin"
+   ],
+   "page": "postman-quest"
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Be greeted, noble [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Come back soon, noble [your name]."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "kevin",
+     "postner"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Mr. Postner is one of the most honorable men I know."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "postmasters guild"
+    ],
+    "answers": [
+     {
+      "text": [
+       "As long as everyone lives up to our standarts our guild will be fine."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "join"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We are always looking able recruits. Just speak to Mr.Postner in our headquarter."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "headquarter"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Its easy to be found. Its on the road from Thais to Kazordoon and Ab'dendriel."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "measurements"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have started “the measurements”",
+       "you have not started “Dove's measurements”"
+      ],
+      "text": [
+       "Oh no! I knew that day would come! I am slightly above the allowed weight and if you can't supply me with some grapes to slim down I will get fired. Do you happen to have some grapes with you?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have grapes"
+          ],
+          "text": [
+           "Oh thank you! Thank you so much! So listen ... <whispers her measurements>"
+          ],
+          "does": [
+           {
+            "text": "Takes grapes"
+           },
+           {
+            "text": "“the measurements” goes to the next step"
+           },
+           {
+            "text": "You are now at step 1 of “Dove's measurements”"
+           }
+          ]
+         },
+         {
+          "text": [
+           "Don't tease me! You don't have any."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Oh, no! I might loose my job."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "grapes"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have started “the measurements”",
+       "you have not started “Dove's measurements”"
+      ],
+      "text": [
+       "Do you happen to have some grapes with you?"
+      ],
+      "like": "measurements"
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am responsible for this post office. If you have questions about the mail system or the depots, just ask me."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My name is Dove."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dove"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Yes, like the bird. <giggles>"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Now it's [time]."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king",
+     "tibianus"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Even the king can be reached by the mailsystem."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "army"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The soldiers get a lot of letters and parcels from Thais each week."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras",
+     "general"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Try to contact him by mail."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sam"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ham? No thanks, I ate fish already."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "If i find it in an undeliverable parcel, I will contact you."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "news"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, there are rumours about the swampelves and the amazons, as usual."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais",
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "All cities are covered by our mail system."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "swampelves"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They live somewhere in the swamp and usually stay out of our city. Only now and then some of them dare to interfere with us."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "amazon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "These women are renegades from Carlin, and one of their hidden villages or hideouts might be in the swamp."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "mail"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our mail system is unique! And everyone can use it. Do you want to know more about it?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "The Tibia Mail System enables you to send and receive letters and parcels. You can buy them here if you want."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Is there anything else I can do for you?"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "depot"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The depots are very easy to use. Just step in front of them and you will find your items in them. They are free for all tibian citizens."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "offer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I'm selling letters and parcels."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "letter"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a member of the post guild"
+      ],
+      "text": [
+       "Do you want to buy a letter for 5 gold?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have the money"
+          ],
+          "text": [
+           "Here it is. Don't forget to write the name of the receiver in the first line and the address in the second one before you put the letter in a mailbox."
+          ],
+          "does": [
+           {
+            "text": "You pay the money"
+           },
+           {
+            "text": "You get a letter"
+           }
+          ]
+         },
+         {
+          "text": [
+           "Oh, you have not enough gold to buy a letter."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Ok."
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": [
+       "Do you want to buy a letter for 8 gold?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "parcel"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a member of the post guild"
+      ],
+      "text": [
+       "Do you want to buy a parcel for 10 gold?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have the money"
+          ],
+          "text": [
+           "Here you are. Don't forget to write the name and the address of the receiver on the label. The label has to be in the parcel before you put the parcel in a mailbox."
+          ],
+          "does": [
+           {
+            "text": "You pay the money"
+           },
+           {
+            "text": "You get a parcel"
+           },
+           {
+            "text": "You get a label"
+           }
+          ]
+         },
+         {
+          "text": [
+           "I am sorry, you have not enough gold to buy a parcel."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Ok."
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": [
+       "Do you want to buy a parcel for 15 gold?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "[number] letter"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a member of the post guild"
+      ],
+      "text": [
+       "Do you want to buy [number] letters for [price] gold?"
+      ],
+      "like": "letter"
+     },
+     {
+      "text": [
+       "Do you want to buy [number] letters for [price] gold?"
+      ],
+      "like": "letter"
+     }
+    ]
+   },
+   {
+    "say": [
+     "[number] parcel"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a member of the post guild"
+      ],
+      "text": [
+       "Do you want to buy [number] parcels for [price] gold?"
+      ],
+      "like": "parcel"
+     },
+     {
+      "text": [
+       "Do you want to buy [number] parcels for [price] gold?"
+      ],
+      "like": "parcel"
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Please wait a moment, [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Come back soon, noble [your name]."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

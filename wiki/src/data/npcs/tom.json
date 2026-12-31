@@ -1,0 +1,455 @@
+{
+ "name": "Tom",
+ "look": {
+  "type": 129,
+  "head": 113,
+  "body": 115,
+  "legs": 58,
+  "feet": 115
+ },
+ "town": "Rookgaard",
+ "place": "12 tiles west and 20 tiles north of Rookgaard, on the ground floor",
+ "x": 32085,
+ "y": 32199,
+ "z": 7,
+ "job": "I'm the local tanner. I buy fresh animal corpses, tan them, and convert them into fine leather clothes I'm only selling to major customers. But I'm buying fresh corpses of rats, rabbits and wolves from you.",
+ "services": [],
+ "sells": [],
+ "buys": [
+  {
+   "id": 2813,
+   "name": "dead rat",
+   "price": 2,
+   "if": [
+    "you have not found the forgotten loot in the stables"
+   ]
+  },
+  {
+   "id": 2992,
+   "name": "dead rabbit",
+   "price": 2,
+   "if": [
+    "you have not found the forgotten loot in the stables"
+   ]
+  },
+  {
+   "id": 2813,
+   "name": "dead rat",
+   "price": 2
+  },
+  {
+   "id": 2992,
+   "name": "dead rabbit",
+   "price": 2
+  },
+  {
+   "id": 2826,
+   "name": "dead wolf",
+   "price": 5
+  }
+ ],
+ "spells": [],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Doublet Quest",
+   "about": "An adventurer forgot something in the stables of Rookgaard.",
+   "text": "Tells you where it is when you sell him a dead rat or rabbit.",
+   "others": [],
+   "page": "doublet-quest"
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I'm Tom the Tanner. How can I help you [your name]?"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are male"
+      ],
+      "text": [
+       "Good hunting, son."
+      ],
+      "ends": true
+     },
+     {
+      "if": [
+       "you are female"
+      ],
+      "text": [
+       "Good hunting, child."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "how are you"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Much to do, these days."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I'm the local tanner. I buy fresh animal corpses, tan them, and convert them into fine leather clothes ...",
+       "I'm only selling to major customers. But I'm buying fresh corpses of rats, rabbits and wolves from you."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My name is Tom the tanner."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tanner"
+    ],
+    "answers": [
+     {
+      "text": [
+       "That's my job. I buy fresh animal corpses, tan them, and convert them into fine leather clothes."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "corpse",
+     "animal",
+     "monster",
+     "wares"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I'm buying fresh corpses of rats, rabbits and wolves. What do you want to sell?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "major",
+     "customer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Yes. Obi, Norma and good old Al. Go ask them for leather clothes."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sorry, I haven't been outside for a while, so I don't know."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "help"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Help? I will give you a few gold coins if you have some dead animals for me."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "troll"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Troll leather stinks. Can't use it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "orc"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't buy Orcs. Their skin is too scratchy."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "human"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Are you crazy?!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "rat"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have not found the forgotten loot in the stables"
+      ],
+      "text": [
+       "I'll give you 2 gold for a dead rat. Do you accept?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have it"
+          ],
+          "text": [
+           "Deal. By the way: If you'd like to hunt something bigger, check the cellar of the stables to the north. Some adventurer used to store his loot under a loose board beneath a barrel. He might have forgotten something when he left the isle."
+          ],
+          "does": [
+           {
+            "text": "Takes it"
+           },
+           {
+            "text": "You get the money"
+           }
+          ]
+         },
+         {
+          "if": [
+           "it is more than one"
+          ],
+          "text": [
+           "Sorry, you do not have so many."
+          ]
+         },
+         {
+          "text": [
+           "Sorry, you do not have a fresh one."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Maybe another time."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "rabbit"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have not found the forgotten loot in the stables"
+      ],
+      "text": [
+       "I'll give you 2 gold for a dead rabbit. Do you accept?"
+      ],
+      "like": "rat"
+     }
+    ]
+   },
+   {
+    "say": [
+     "[number] rat"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have not found the forgotten loot in the stables"
+      ],
+      "text": [
+       "I'll give you [price] gold for [number] dead rats. Do you accept?"
+      ],
+      "like": "rat"
+     }
+    ]
+   },
+   {
+    "say": [
+     "[number] rabbit"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have not found the forgotten loot in the stables"
+      ],
+      "text": [
+       "I'll give you [price] gold for [number] dead rabbits. Do you accept?"
+      ],
+      "like": "rat"
+     }
+    ]
+   },
+   {
+    "say": [
+     "sell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sorry. I'm only selling to major customers. But I'm buying fresh corpses of rats, rabbits and wolves from you."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Please wait, [your name]. I'll call you in a minute."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Doh?"
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "sell",
+    "question": "I'll give you 2 gold for a dead rat. Do you accept?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have it"
+        ],
+        "text": [
+         "Ok. Corpse for me, gold for you."
+        ],
+        "does": [
+         {
+          "text": "Takes it"
+         },
+         {
+          "text": "You get the money"
+         }
+        ]
+       },
+       {
+        "if": [
+         "it is more than one"
+        ],
+        "text": [
+         "Sorry, you do not have so many."
+        ]
+       },
+       {
+        "text": [
+         "Sorry, you do not have a fresh one."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Maybe another time."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

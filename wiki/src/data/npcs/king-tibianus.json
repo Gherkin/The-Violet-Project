@@ -1,0 +1,780 @@
+{
+ "name": "King Tibianus",
+ "look": {
+  "type": 130,
+  "head": 21,
+  "body": 87,
+  "legs": 107,
+  "feet": 95
+ },
+ "town": "Thais",
+ "place": "58 tiles west and 70 tiles north of Thais, 1 floor up",
+ "x": 32311,
+ "y": 32171,
+ "z": 6,
+ "job": "I am your sovereign, King Tibianus III, and it's my duty to provide justice and guidance for my subjects.",
+ "services": [
+  "Promotes you"
+ ],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello king",
+     "hail king",
+     "salutations king"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I greet thee, my loyal subject."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye, [your name]!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am your sovereign, King Tibianus III, and it's my duty to provide justice and guidance for my subjects."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "justice"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I try my best to be just and fair to our citizens. The army and the TBI are a great help for fulfilling this duty."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's hard to believe that you don't know your own king!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "news"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The latest news are usually brought to our magnificent town by brave adventurers. They spread tales of their journeys at Frodo's tavern."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia",
+     "land"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Soon the whole land will be ruled by me once again!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "how are you"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Thank you, I'm fine."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "castle"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Rain Castle is my home."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sell? Sell what? My kingdom isn't for sale!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "god"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Honor the gods and pay your taxes."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "zathroth"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Please ask a priest about the gods."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "citizen"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The citizens of Tibia are my subjects. Ask the old monk Quentin to learn more about them."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sam"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He is a skilled blacksmith and a loyal subject."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "frodo"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He is the owner of Frodo's Hut and a faithful tax-payer."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gorn"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He was once one of Tibia's greatest fighters. Now he is selling equipment."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "benjamin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He was once my greatest general. Now he is very old and senile but we entrusted him with work for the Royal Tibia Mail."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "harkath",
+     "bloodblade",
+     "general"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Harkath Bloodblade is the general of our glorious army."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "noodles",
+     "treasure"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The royal poodle Noodles is my greatest treasure!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He is a follower of the evil god Zathroth and responsible for many attacks on us. Kill him on sight!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bozo"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He is my royal jester and cheers me up now and then."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "monster"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Go and hunt them! For king and country!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "help"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Visit Quentin, the monk, for help."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "quest",
+     "mission"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I will call for heroes as soon as the need arises again and then reward them appropriately."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gold",
+     "money",
+     "tax"
+    ],
+    "answers": [
+     {
+      "text": [
+       "To pay your taxes, visit the royal tax collector."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sewer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "What a disgusting topic!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dungeon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Dungeons are no places for kings."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "equipment"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Feel free to buy it in our town's fine shops."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "food"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ask the royal cook for some food."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time",
+     "heroes",
+     "hero",
+     "adventurer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's a time for heroes, that's for sure!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tax collector"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He has been lazy lately. I bet you have not payed any taxes at all."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am the king, so mind your words!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "army"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ask the soldiers about that topic."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "enemy",
+     "enemies"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our enemies are numerous. The evil minotaurs, Ferumbras, and the renegade city of Carlin to the north are just some of them."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "city north",
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They dare to reject my reign over the whole continent!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais",
+     "city"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our beloved city has some fine shops, guildhouses, and a modern system of sewers."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "shop"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Visit the shops of our merchants and craftsmen."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "merchant",
+     "craftsmen"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ask around about them."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "guild"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The four major guilds are the knights, the paladins, the druids, and the sorcerers."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "minotaur"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Vile monsters, but I must admit they are strong and sometimes even cunning ... in their own bestial way."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "paladin",
+     "elane"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The paladins are great protectors for Thais."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "knight",
+     "gregor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The brave knights are necessary for human survival in Thais."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sorcerer",
+     "muriel"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The magic of the sorcerers is a powerful tool to smite our enemies."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "druid",
+     "marvik"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We need the druidic healing powers to fight evil."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "good"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The forces of good are hard pressed in these dark times."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "evil"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We need all strength we can muster to smite evil!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "order"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We need order to survive!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "chaos"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Chaos arises from selfishness, and that's its weakness."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's the sword of the kings. If you could return this weapon to me I would reward you beyond your dreams."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "reward"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, if you want a reward, go on a quest to bring me Excalibug!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "chester"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A very competent person. A little nervous but very competent."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tbi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This organisation is important in holding our enemies in check. Its headquarter is located in the bastion in the northwall."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "promot"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Do you want to be promoted in your vocation for 20000 gold?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you are below level 20"
+          ],
+          "text": [
+           "You need to be at least level 20 in order to be promoted."
+          ]
+         },
+         {
+          "if": [
+           "you do not have the money"
+          ],
+          "text": [
+           "You do not have enough money."
+          ]
+         },
+         {
+          "if": [
+           "you are promoted"
+          ],
+          "text": [
+           "You are already promoted."
+          ]
+         },
+         {
+          "if": [
+           "you have a premium account"
+          ],
+          "text": [
+           "Congratulations! You are now promoted. Visit the sage Eremo for new spells."
+          ],
+          "does": [
+           {
+            "text": "You are promoted"
+           },
+           {
+            "text": "You pay 20,000 gold"
+           }
+          ]
+         },
+         {
+          "text": [
+           "You need a premium account in order to promote."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Ok, then not."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "eremo"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It is said that he lives on a small island near Edron. Maybe the people there know more about him."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "What a lack of manners!"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,463 @@
+{
+ "name": "Zerbrus",
+ "look": {
+  "type": 131,
+  "head": 76,
+  "body": 38,
+  "legs": 76,
+  "feet": 95
+ },
+ "town": "Rookgaard",
+ "place": "75 tiles west and 16 tiles north of Rookgaard, 1 floor up",
+ "x": 32022,
+ "y": 32203,
+ "z": 6,
+ "job": "I am the bridgeguard. I defend Rookgaard against the beasts of the wilderness and the dungeons!",
+ "services": [
+  "Heals you if you are badly hurt"
+ ],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Greetings young traveller."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Bye."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "how are you"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Fine."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ask the shopowners for their wares."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "advice"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are below level 4"
+      ],
+      "text": [
+       "Be careful out there and avoid the dungeons."
+      ]
+     },
+     {
+      "if": [
+       "you are above level 3"
+      ],
+      "text": [
+       "Be careful out there."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am the bridgeguard. I defend Rookgaard against the beasts of the wilderness and the dungeons!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Zerbrus at your service."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My duty is eternal. Time is of no importance."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "help"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have to stay here, sorry, but I can heal you if you are wounded."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "monster"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I will slay all monsters who dare to attack this little town."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dungeon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Dungeons are dangerous, be prepared."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "wilderness"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There are wolves, bears, snakes, deers, and spiders. You can find some dungeon entrances there, too."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sewer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "In the sewers are crowded with rats. They make fine targets for young heroes."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "god"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am a follower of Banor."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dallheim"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He does a fine job."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "banor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The heavenly warrior! Read books to learn about him."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king"
+    ],
+    "answers": [
+     {
+      "text": [
+       "HAIL TO THE KING!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "seymour"
+    ],
+    "answers": [
+     {
+      "text": [
+       "His job to teach the young heroes is important for our all survival."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "willie"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He can swear and curse as good as the rowdyest seaman I met."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "amber"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Shes verry attractive. To bad my duty leaves me no time to date her."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "hyacinth"
+    ],
+    "answers": [
+     {
+      "text": [
+       "One of theese reclusive druids."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "weapon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My weapon is property of the royal army. Find your own one."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "magic"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You will learn about magic soon enough."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "In the world of tibia many challenges await the brave adventurers."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "heal"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are burning"
+      ],
+      "text": [
+       "You are burning. I will help you."
+      ],
+      "does": [
+       {
+        "text": "You stop burning"
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are poisoned"
+      ],
+      "text": [
+       "You are poisoned. I will help you."
+      ],
+      "does": [
+       {
+        "text": "Cures your poison"
+       }
+      ]
+     },
+     {
+      "if": [
+       "you have less than 65 health"
+      ],
+      "text": [
+       "You are looking really bad. Let me heal your wounds."
+      ],
+      "does": [
+       {
+        "text": "Heals you to 65 health"
+       }
+      ]
+     },
+     {
+      "text": [
+       "You aren't looking really bad. Sorry, I can't help you."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Not now."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "heal"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are burning"
+      ],
+      "text": [
+       "You are burning. I will help you."
+      ],
+      "does": [
+       {
+        "text": "You stop burning"
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are poisoned"
+      ],
+      "text": [
+       "You are poisoned. I will help you."
+      ],
+      "does": [
+       {
+        "text": "Cures your poison"
+       }
+      ]
+     },
+     {
+      "if": [
+       "you have less than 65 health"
+      ],
+      "text": [
+       "You are looking really bad. Let me heal your wounds."
+      ],
+      "does": [
+       {
+        "text": "Heals you to 65 health"
+       }
+      ]
+     },
+     {
+      "text": [
+       "You aren't looking really bad. Sorry, I can't help you."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hm."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,1319 @@
+{
+ "name": "Topsy",
+ "look": {
+  "type": 139,
+  "head": 78,
+  "body": 52,
+  "legs": 64,
+  "feet": 115
+ },
+ "town": "Thais",
+ "place": "46 tiles east and 71 tiles north of Thais, on the ground floor",
+ "x": 32415,
+ "y": 32170,
+ "z": 7,
+ "job": "I sell runes, life and mana fluids - your best friends in any dungeon!",
+ "services": [],
+ "sells": [
+  {
+   "id": 2006,
+   "name": "vial of life fluid",
+   "price": 60
+  },
+  {
+   "id": 2006,
+   "name": "vial of mana fluid",
+   "price": 55
+  },
+  {
+   "id": 2260,
+   "name": "blank rune",
+   "price": 10
+  },
+  {
+   "id": 2175,
+   "name": "spellbook",
+   "price": 150
+  },
+  {
+   "id": 2287,
+   "name": "spell rune",
+   "price": 40,
+   "charges": 5,
+   "say": "light magic missile rune"
+  },
+  {
+   "id": 2285,
+   "name": "spell rune",
+   "price": 65,
+   "charges": 3,
+   "say": "poison field rune"
+  },
+  {
+   "id": 2266,
+   "name": "spell rune",
+   "price": 65,
+   "charges": 1,
+   "say": "antidote rune"
+  },
+  {
+   "id": 2301,
+   "name": "spell rune",
+   "price": 85,
+   "charges": 3,
+   "say": "fire field rune"
+  },
+  {
+   "id": 2265,
+   "name": "spell rune",
+   "price": 95,
+   "charges": 1,
+   "say": "intense healing rune"
+  },
+  {
+   "id": 2302,
+   "name": "spell rune",
+   "price": 95,
+   "charges": 2,
+   "say": "fireball rune"
+  },
+  {
+   "id": 2261,
+   "name": "spell rune",
+   "price": 45,
+   "charges": 3,
+   "say": "destroy field rune"
+  },
+  {
+   "id": 2311,
+   "name": "spell rune",
+   "price": 125,
+   "charges": 5,
+   "say": "heavy magic missile rune"
+  },
+  {
+   "id": 2277,
+   "name": "spell rune",
+   "price": 115,
+   "charges": 3,
+   "say": "energy field rune"
+  },
+  {
+   "id": 2273,
+   "name": "spell rune",
+   "price": 175,
+   "charges": 1,
+   "say": "ultimate healing rune"
+  },
+  {
+   "id": 2290,
+   "name": "spell rune",
+   "price": 80,
+   "charges": 1,
+   "say": "convince creature rune"
+  },
+  {
+   "id": 2304,
+   "name": "spell rune",
+   "price": 180,
+   "charges": 2,
+   "say": "great fireball rune"
+  },
+  {
+   "id": 2291,
+   "name": "spell rune",
+   "price": 210,
+   "charges": 1,
+   "say": "chameleon rune"
+  },
+  {
+   "id": 2305,
+   "name": "spell rune",
+   "price": 235,
+   "charges": 2,
+   "say": "fire bomb rune"
+  },
+  {
+   "id": 2289,
+   "name": "spell rune",
+   "price": 210,
+   "charges": 4,
+   "say": "poison wall rune"
+  },
+  {
+   "id": 2313,
+   "name": "spell rune",
+   "price": 250,
+   "charges": 3,
+   "say": "explosion rune"
+  },
+  {
+   "id": 2303,
+   "name": "spell rune",
+   "price": 245,
+   "charges": 4,
+   "say": "fire wall rune"
+  },
+  {
+   "id": 2268,
+   "name": "spell rune",
+   "price": 325,
+   "charges": 1,
+   "say": "sudden death rune"
+  },
+  {
+   "id": 2279,
+   "name": "spell rune",
+   "price": 340,
+   "charges": 4,
+   "say": "energy wall rune"
+  },
+  {
+   "id": 2190,
+   "name": "wand of vortex",
+   "price": 500
+  },
+  {
+   "id": 2191,
+   "name": "wand of dragonbreath",
+   "price": 1000
+  },
+  {
+   "id": 2188,
+   "name": "wand of plague",
+   "price": 5000
+  },
+  {
+   "id": 2189,
+   "name": "wand of cosmic energy",
+   "price": 10000
+  },
+  {
+   "id": 2182,
+   "name": "snakebite rod",
+   "price": 500
+  },
+  {
+   "id": 2186,
+   "name": "moonlight rod",
+   "price": 1000
+  },
+  {
+   "id": 2185,
+   "name": "volcanic rod",
+   "price": 5000
+  },
+  {
+   "id": 2181,
+   "name": "quagmire rod",
+   "price": 10000
+  }
+ ],
+ "buys": [
+  {
+   "id": 2006,
+   "name": "vial",
+   "price": 5
+  }
+ ],
+ "spells": [],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Free wand or rod",
+   "about": "Each sorcerer gets one wand of vortex for free, and each druid one snakebite rod.",
+   "text": "Gives you the free one. You get it only once, from one NPC.",
+   "others": []
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hi",
+     "hello"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hello, dear [your name]. How can I help you?"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye. Do come again!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "how are you"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I'm just wonderful - thank you for asking."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell runes, life and mana fluids - your best friends in any dungeon!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My name is Topsy."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Time waits for no one! Not even you, sweetheart, so please do hurry up."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "help"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I'd love to help, but I have a business to run - I am busy busy busy!."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "monster"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Better buy and charge a lot of runes before facing any monster."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dungeon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Dungeons - dank cold places if you ask me. They lead to rusty armour, severe colds and death ... on the other hand you use a lot of runes there ... so just think about the treasures you'll surely find there."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sewer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The Thais sewerage system is a model of modern rat breeding and for some reason is very popular with young adventurers such as yourself."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "boss"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I had one once. He should have bought better armour. Actually - he's upstairs."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thank you"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Oh, such a sweetie ... and so polite. I thought politeness was out of fashion, these days."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "god"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Gods - if we didn't have them, we would have invented them."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king"
+    ],
+    "answers": [
+     {
+      "text": [
+       "<mutters> Here we go again ... Hail to King Tibianus! ... Don't make me do that again!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sam"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ah, such a sweetie. A simple man, with simple tastes and a simple mind."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "benjamin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Bless him, he stood, he fought, and then left his sanity on the battlefield."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gorn"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ah yes ... Gorn ... the used-cart salesman of scrolls."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "quentin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can't tell much about that old monk."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bozo"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He wanted to be the court jester but got upset when people laughed at him"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "rumour",
+     "gossip",
+     "news"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I'm all ears"
+      ],
+      "replies": [
+       {
+        "say": [
+         "anything"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Really? Tststs."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gamon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I think he is a spy ... so I smile at him the whole day. He won't get anything out of me!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I went there on holiday once. Just goes to show that women are much better at running a place than men. King Tibianus could learn a thing or two from Queen Eloise."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "weapon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Wrong shop - go to my sister, silly!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "magic"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Magic will only protect you - a rune and some magic fluids."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "power"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There is a power struggle between Venore and Thais."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "rebellion"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There is talk of a rebellion in Venore to gain independence from the Oppressor - I mean - King of Thais - it can only help business."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "quest"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell magic stuff, my dear. If you want a quest, you've come to the wrong shop."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "spells"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You never know when you run out of mana. All the more reason to buy some good runes or fluids."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "muriel"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You should ask this guy Oswald about him ... or other pointless rumors."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "elane"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Some call her the preying mantis - apparently she has killed over a dozen husbands already."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "venore"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A marvellous city! Modern! Prosperous! Thais could learn a thing or two from Venore"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "marvik"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Who knows what the old man is up to in his hideout when no one is watching?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gregor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ah Knight ... can't expect much from those guys."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "lugri"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I only heared rumours about him, isn't he a hermit somewhere in the north?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "If you want to find out about excalibug you should ask the more sinister characters in Thais not a respectable woman like myself!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "chester"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have never seen him at all. I only heared hes kind of the townsguards chief or such."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ardua"
+    ],
+    "answers": [
+     {
+      "text": [
+       "What a strange woman. She lingers in our shop now and then ... I wonder what shes up to."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "partos"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I heared he was a thief. Good thing he was caught."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gamel"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He hung around with that partos a lot. I wouldn't be suprised if he's a thief too. He is not allowed to enter our markethall."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "offer",
+     "goods",
+     "do you sell",
+     "do you have"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I'm selling life and mana fluids, runes, wands, rods and spellbooks."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "rune"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell blank runes and spell runes."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "deposit",
+     "vial",
+     "flask"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I will pay you 5 gold for every empty vial. Ok?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have a vial"
+          ],
+          "text": [
+           "Here you are ... [price] gold."
+          ],
+          "does": [
+           {
+            "text": "Takes every vial that you have"
+           },
+           {
+            "text": "You get the money"
+           }
+          ]
+         },
+         {
+          "text": [
+           "You don't have any empty vials."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Hmm, but please keep Tibia litter free."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "spell rune"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell missile runes, explosive runes, field runes, wall runes, bomb runes, healing runes, convince creature runes and chameleon runes."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "missile rune"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can offer you light magic missile runes, heavy magic missile runes and sudden death runes."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "explosive rune"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can offer you fireball runes, great fireball runes and explosion runes."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "field rune"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can offer you fire field runes, energy field runes, poison field runes and destroy field runes."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "wall rune"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can offer you fire wall runes, energy wall runes and poison wall runes."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bomb rune"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can offer you firebomb runes."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "healing rune"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can offer you antidote runes, intense healing runes and ultimate healing runes."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "envenom rune",
+     "desintegrate rune",
+     "poison bomb rune",
+     "soulfire rune",
+     "energy bomb rune",
+     "magic wall rune",
+     "animate dead rune",
+     "paralyze rune"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sorry, but runes of this type can't be purchased here."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "wand"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Wands can be wielded by sorcerers only and have a certain level requirement. There are five different wands, would you like to hear about them?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "The names of the wands are 'Wand of Vortex', 'Wand of Dragonbreath', 'Wand of Plague', 'Wand of Cosmic Energy' and 'Wand of Inferno'. Which one would you like to buy?"
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Maybe another time."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Maybe another time."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "rod"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Rods can be wielded by druids only and have a certain level requirement. There are five different rods, would you like to hear about them?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "The names of the rods are 'Snakebite Rod', 'Moonlight Rod', 'Volcanic Rod', 'Quagmire Rod', and 'Tempest Rod'. Which one would you like to buy?"
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Maybe another time."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Maybe another time."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "wand of vortex"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a sorcerer",
+       "you have not had the free wand or rod"
+      ],
+      "text": [
+       "Oh, is this your first wand of vortex? Take this little present from me as a free sample!"
+      ],
+      "does": [
+       {
+        "text": "Now you have had the free wand or rod"
+       },
+       {
+        "text": "You get a wand of vortex"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "snakebite rod"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a druid",
+       "you have not had the free wand or rod"
+      ],
+      "text": [
+       "Oh, is this your first snakebite rod? Take this little present from me as a free sample!"
+      ],
+      "does": [
+       {
+        "text": "Now you have had the free wand or rod"
+       },
+       {
+        "text": "You get a snakebite rod"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "wand of inferno"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sorry, this wand contains magic far too powerful and we are afraid to store it here. I heard they have a few of these at the Edron academy though."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tempest rod"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sorry, this rod contains magic far too powerful and we are afraid to store it here. I heard they have a few of these at the Edron academy though."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "[number] wand of inferno"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sorry, this wand contains far too powerful magic and we are afraid to store it here. I heard they have a few of these at the Edron academy though."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "[number] tempest rod"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sorry, this rod contains far too powerful magic and we are afraid to store it here. I heard they have a few of these at the Edron academy though."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hi",
+     "hello"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My apologies, but I really must talk to this customer first. Sugar, I am busy with a customer at the moment. Please have some patience."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye. Do come again!"
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy a blank rune for 10 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Here you are."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "Come back, when you have enough money."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Hmm, but next time."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "buy",
+    "question": "Do you want to buy life fluid for 60 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Here you are. There is a deposit of 5 gold on the vial."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get a vial"
+         }
+        ]
+       },
+       {
+        "text": [
+         "Come back, when you have enough money."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Hmm, but next time."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "buy",
+    "question": "Do you want to buy a light magic missile rune for 40 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Here you are."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "Sorry, you don't have enough gold."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "As you wish."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "buy",
+    "question": "This wand is only for sorcerers of level 7 and above. Would you like to buy a wand of vortex for 500 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Here you are."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "Sorry, you don't have enough gold."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "You don't know what you're missing."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,401 @@
+{
+ "name": "Gurbasch",
+ "look": {
+  "type": 66,
+  "head": 0,
+  "body": 0,
+  "legs": 0,
+  "feet": 0
+ },
+ "town": "Edron",
+ "place": "96 tiles east and 175 tiles south of Edron, 8 floors underground",
+ "x": 33313,
+ "y": 31989,
+ "z": 15,
+ "job": "As should be quite obvious, I am operating a steamship.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [
+  {
+   "to": "Kazordoon",
+   "price": 160,
+   "premium": true,
+   "x": 32658,
+   "y": 31957,
+   "z": 15
+  },
+  {
+   "to": "Kazordoon",
+   "price": 150,
+   "premium": true,
+   "x": 32658,
+   "y": 31957,
+   "z": 15,
+   "if": [
+    "you are grand postman or higher in the post guild"
+   ]
+  }
+ ],
+ "quests": [
+  {
+   "name": "Postman Quest",
+   "about": "Missions for the post guild. Members pay less for letters and parcels, and grand postmen pay less for most ships and carpets.",
+   "text": "Asks for less money if your rank in the guild is high enough.",
+   "others": [
+    "Kevin",
+    "Captain Bluebear",
+    "Uzon",
+    "Captain Seahorse",
+    "Brodrosch",
+    "A Strange Fellow",
+    "Wally",
+    "Dermot",
+    "Hugo",
+    "Talphion",
+    "Queen Eloise",
+    "Noodles",
+    "Benjamin",
+    "Lokur",
+    "Kroox",
+    "Dove",
+    "Liane",
+    "Chrystal",
+    "Olrik",
+    "Markwin"
+   ],
+   "page": "postman-quest"
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "hiho"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Welcome, [your name]!"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Until next time."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "fare thee well"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Thou art truly in possession of fine manners. Blessings upon you!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job",
+     "work"
+    ],
+    "answers": [
+     {
+      "text": [
+       "As should be quite obvious, I am operating a steamship."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am Gurbasch Firejuggler, son of the machine, of the Molten Rock."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Tibia? Just don't ask."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ship",
+     "steamship"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It is indeed something we dwarfs may be proud of: a ship operating by steam power."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "captain"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Captain"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "technomancer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A technomancer wields power over incredible machines, as his knowledge is his magic."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "inventors",
+     "inventions"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You know, elves may be intelligent, but they are too lazy to invent. Really."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sell",
+     "buy"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am not a vendor."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais",
+     "ab'dendriel",
+     "carlin",
+     "venore",
+     "senja",
+     "folda",
+     "vega",
+     "ice islands",
+     "darashia",
+     "darama"
+    ],
+    "answers": [
+     {
+      "text": [
+       "How do you expect me to go there? Fly? Hm, wait... no, sorry."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "cormaya"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hey, we ARE at Cormaya! Must be the cavemadness..."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "beer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ah, you got some? Nah, beer only tastes fine in Kazordoon. If you have brought it from there, it tastes foul now, I guess."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dwarf"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We are an old and proud race, although we posess the best inventions."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "brodrosch"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He is my brother working the Kazordoon steamship."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "elves",
+     "elf"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Have one elf onboard a ship, and you are doomed."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kazordoon",
+     "passage"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are grand postman or higher in the post guild"
+      ],
+      "text": [
+       "Do you want to go to Kazordoon? And try the beer there? 150 gold?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have recently attacked a player"
+          ],
+          "text": [
+           "First get rid of those blood stains! You are not going to ruin my vehicle!"
+          ]
+         },
+         {
+          "if": [
+           "you have a premium account",
+           "you have the money"
+          ],
+          "text": [
+           "Full steam ahead!"
+          ],
+          "does": [
+           {
+            "text": "You pay the money"
+           },
+           {
+            "text": "Takes you to another place",
+            "x": 32658,
+            "y": 31957,
+            "z": 15
+           }
+          ],
+          "ends": true
+         },
+         {
+          "if": [
+           "you have the money"
+          ],
+          "text": [
+           "I'm sorry, but you need a premium account in order to travel onboard our ships."
+          ]
+         },
+         {
+          "text": [
+           "You don't have enough money."
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": [
+       "Do you want to go to Kazordoon? And try the beer there? 160 gold?"
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "hiho"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Don't hurry."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "No patience, these brats!"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

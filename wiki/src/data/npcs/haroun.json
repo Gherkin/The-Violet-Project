@@ -1,0 +1,887 @@
+{
+ "name": "Haroun",
+ "look": {
+  "type": 80,
+  "head": 0,
+  "body": 0,
+  "legs": 0,
+  "feet": 0
+ },
+ "town": "Darashia",
+ "place": "105 tiles west and 71 tiles south of Darashia, 3 floors up",
+ "x": 33108,
+ "y": 32525,
+ "z": 4,
+ "job": "I am a merchant. Though I have not chosen this position for myself I have accepted the task with humility and devotion. If you have the permission of Gabel to trade with me, I can sell you some useful magical equipment.",
+ "services": [],
+ "sells": [
+  {
+   "id": 2162,
+   "name": "magic light wand",
+   "price": 120
+  },
+  {
+   "id": 2207,
+   "name": "sword ring",
+   "price": 500
+  },
+  {
+   "id": 2208,
+   "name": "axe ring",
+   "price": 500
+  },
+  {
+   "id": 2209,
+   "name": "club ring",
+   "price": 500
+  },
+  {
+   "id": 2197,
+   "name": "stone skin amulet",
+   "price": 5000
+  },
+  {
+   "id": 2198,
+   "name": "elven amulet",
+   "price": 500
+  },
+  {
+   "id": 2199,
+   "name": "garlic necklace",
+   "price": 100
+  },
+  {
+   "id": 2172,
+   "name": "bronze amulet",
+   "price": 100
+  },
+  {
+   "id": 2165,
+   "name": "stealth ring",
+   "price": 5000
+  },
+  {
+   "id": 2166,
+   "name": "power ring",
+   "price": 100
+  }
+ ],
+ "buys": [
+  {
+   "id": 2162,
+   "name": "magic light wand",
+   "price": 35
+  },
+  {
+   "id": 2207,
+   "name": "sword ring",
+   "price": 100
+  },
+  {
+   "id": 2208,
+   "name": "axe ring",
+   "price": 100
+  },
+  {
+   "id": 2209,
+   "name": "club ring",
+   "price": 100
+  },
+  {
+   "id": 2197,
+   "name": "stone skin amulet",
+   "price": 500
+  },
+  {
+   "id": 2198,
+   "name": "elven amulet",
+   "price": 100
+  },
+  {
+   "id": 2199,
+   "name": "garlic necklace",
+   "price": 50
+  },
+  {
+   "id": 2172,
+   "name": "bronze amulet",
+   "price": 50
+  },
+  {
+   "id": 2165,
+   "name": "stealth ring",
+   "price": 200
+  },
+  {
+   "id": 2166,
+   "name": "power ring",
+   "price": 50
+  },
+  {
+   "id": 2178,
+   "name": "mind stone",
+   "price": 100
+  },
+  {
+   "id": 2177,
+   "name": "life crystal",
+   "price": 50
+  },
+  {
+   "id": 2176,
+   "name": "orb",
+   "price": 750
+  },
+  {
+   "id": 2190,
+   "name": "wand of vortex",
+   "price": 100
+  },
+  {
+   "id": 2191,
+   "name": "wand of dragonbreath",
+   "price": 200
+  },
+  {
+   "id": 2188,
+   "name": "wand of plague",
+   "price": 1000
+  },
+  {
+   "id": 2189,
+   "name": "wand of cosmic energy",
+   "price": 2000
+  },
+  {
+   "id": 2187,
+   "name": "wand of inferno",
+   "price": 3000
+  }
+ ],
+ "spells": [],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Blue Djinn Quest",
+   "about": "Help the Marid, the blue djinns, in their war. Then you can trade with Haroun and Nah'bob. You cannot join the Efreet after this.",
+   "text": "Trades with you after the last mission.",
+   "others": [
+    "Melchior",
+    "Umar",
+    "Bo'ques",
+    "Maryza",
+    "Fa'hradin",
+    "Rata'mari",
+    "Gabel",
+    "The Orc King",
+    "Nah'bob",
+    "Djema"
+   ],
+   "page": "blue-djinn-quest"
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "greetings",
+     "djanni'hah"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have joined the Marid"
+      ],
+      "text": [
+       "Be greeted, human [your name]. How can a humble djinn be of service?"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Farewell! May the serene light of the enlightened one rest shine on your travels."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My name is Haroun. At your service."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "haroun"
+    ],
+    "answers": [
+     {
+      "text": [
+       "That is the name my honourable father chose for me."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am a merchant. Though I have not chosen this position for myself I have accepted the task with humility and devotion. ...",
+       "If you have the permission of Gabel to trade with me, I can sell you some useful magical equipment."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "permission"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am not allowed to trade with you unless Gabel gave you the permission to trade with us."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "trade",
+     "merchant"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It is my mission to trade items on behalf of our community. ...",
+       "Just ask me for my current offers."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gabel"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He is our leader. Not because he desires power or distinction, of course, but because the community needs a guide in spiritual and in worldly matters. ...",
+       "He has accepted this burden with the modesty that is required of a true follower of Daraman."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We do not have kings. Of the members of our community, Gabel is closest to being what you would consider a leader, but he would resent being called by that presumptuous title."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "djinn"
+    ],
+    "answers": [
+     {
+      "text": [
+       "That is my race. I like to compare it to iron. It has the potential to be forged into the finest steel, but it does need a lot of work and devotion. ...",
+       "Without that it is nothing but worthless scrap metal. Like our master said in the scriptures: Forge thyself! Be a blade of the true creed! (Book VI, chapter 14, verses 3 and 4)."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "efreet"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Daraman has taught us restraint. But I am sure one day those apostates will pay dearly for their sinful rebellion!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "marid"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We are the chosen ones. Those who walk the path to enlightenment with serenity and humility."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "malor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "That filthy heretic! To me he is the very embodiment of all the evilness and the baseness we djinn must leave behind."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "mal'ouquah"
+    ],
+    "answers": [
+     {
+      "text": [
+       "That is the name of the Efreets' hideout. It certainly is one filthy hotbed of vice and degeneration."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ashta'daramai"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This is the name of the humble abode you are currently visiting. After Daraman had shown him the true way Gabel decided to tear down his former palace and to erect the present structure. ...",
+       "Its name is meant as a tribute to the invaluable service Daraman has done to our race."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "human"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Back in the dark days we used to be enemies, the humans and us. But then a human came and radically changed the way we see things. ...",
+       "He taught us to see your race as brothers. Of course... of course we still have lessons to learn, I suppose."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "zathroth"
+    ],
+    "answers": [
+     {
+      "text": [
+       "An evil, evil god. He was the creator of my race, but he rejected us because we were not evil enough and far too independent to his taste. For this reason the djinn do not worship him anymore, not even those depraved efreet. ...",
+       "It is difficult, you know. We djinn had to learn to find our own way, to create a destiny of our own. And although we are not evil by nature the fact that we were created by this fiend was lying like a curse on us. ...",
+       "For a long time we walked in darkness, filled with hate of ourselves and of all creation. But then everything changed. A human came and made us realise how blind we were. ...",
+       "Praise the gods who have spoken to us through Daraman! That human taught us how we could overcome our grim heritage and heal the scars that marred our souls. Humility and asceticism are the keys to a fuller existence. ...",
+       "The task may be tedious, but the price that awaits the disciples of the true creed is worth it all."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Despite all the evil that stalks this world it is still a source of endless marvel and joy to me. Like the master said: ...",
+       "'Look at the world and reflect in admiration. For there is peace in a sunset and wisdom in the ocean's neverending melody.' (Book I, chapter 3, verses 2 and 3)."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "daraman"
+    ],
+    "answers": [
+     {
+      "text": [
+       "How could my unworthy tongue ever find words to praise the enlightened one the way he deserves to be praised? Daraman took the veil from our eyes. He made us realise the extent of our misery. ...",
+       "However, he did much more than that. He showed us a way out. He gave meaning to our lives. The service he has done to my race will never be forgotten."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "darashia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I understand the humans living there are self-indulgent and decadent. I am sure Daraman would disapprove of their ways."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "scarab"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The scarab is an ancient species. It's chitinous shell can be turned into excellent armour."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "edron",
+     "thais",
+     "venore",
+     "kazordoon",
+     "carlin",
+     "ab'dendriel"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They say the humans have founded impressive communities to the north. I hope their spiritual integrity matches their entrepreneurial spirit."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ankrahmun"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ankrahmun has a venerable tradition, but now that heretic fool has acceeded to the throne it has degenerated into a breeding place for wicked heresy."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "pharaoh"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have heard many a gruesome stories about this presumptuous fool, who calls himself a pharaoh. Such hubris! Daraman himself, who was certainly the most divine mortal that ever walked Tibia, would never have dared to call himself a god."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "palace"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am a peaceful djinn, but with all those stories I have heard I really feel like visiting the palace and to cleanse this place from all the evil and the misbelief infesting that place."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ascension"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have heard this is what the pharaoh has promised his followers. It is sad to see this wicked sinner is still allowed to spread his heresy!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "rah",
+     "uthun",
+     "akh"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Another one of the pharaoh's confused ideas."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kha'zeel"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The Kha'zeel mountains have been created by the gods as a vantage point from where they could watch their creation. ...",
+       "Isn't it uplifting to think that even now we are standing on ground that was blessed by the great creators."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kha'labal"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Kha'labal. It makes me sad just to hear that name. Long, long time ago this used to be a garden, you know? ...",
+       "You should have seen it then. You should have seen the springs and the meadows and the flowers. It was a paradise. <sighs>. Oh, this terrible war."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "melchior"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I remember Malchior. I used to meet him regularly, but strictly in matters of business. He was not really a likeable fellow then. ...",
+       "All money and profit he was, and not as quite as clever as he thought. He made quite a pretty penny by doing business both with us and the efreet. ...",
+       "He thought we wouldn't notice, but the truth is we just chose to look the other way."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "alesar"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Who? Yes, I... I have never... I mean, I don't know who that is."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fa'hradin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Fa'hradin is a learned man, and this alone is enough to make me respect him. However, I sometimes can't help the feeling that he is lacking spiritual strength."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bo'ques"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Bo'ques is a cook. Cooking! What a useless craft. If I were Gabel I would have little use for a cook such as him, but perhaps not all djinns are as spiritual as Daraman would have them be."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "lamp"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The lamp is a djinn's resting place of choice."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "weapon",
+     "armor",
+     "armour"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I'm afraid I do not trade with weapons or armour. Nah'bob only deals with magical equipment."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "wares",
+     "offer",
+     "goods",
+     "equipment",
+     "magical",
+     "do you sell",
+     "do you have"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I only deal with magical equipment. Our range of goods include amulets, rings, wands and some special items."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "amulets"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I'm selling and buying bronze amulets, stone skin amulets, elven amulets and garlic necklaces."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "rings"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I'm selling and buying stealth rings, power rings, sword rings, axe rings, and club rings."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "wands"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I'm buying wands of vortex, wands of dragonbreath, wands of plague, wands of cosmic energy and wands of inferno as well as magic light wands."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "rods"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I'm not interested in rods."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "special"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I'm selling and buying magic light wands. I'm currently also looking for mind stones, life crystals and orbs."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "greetings",
+     "djanni'hah"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have joined the Marid"
+      ],
+      "text": [
+       "Please wait, human [your name]. I'll be with you in a minute."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Farewell, human."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy a magic light wand for 120 gold?",
+    "replies": [
+     {
+      "say": [
+       "anything"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you are before step 3 of “the lamp in Malor's chambers”"
+        ],
+        "text": [
+         "I'm sorry, human. But you need Gabel's permission to trade with me."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Thank you. May it bring you luck!"
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "I hate to disappoint you, but it seems you do not have enough gold."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "I understand. Perhaps another time then."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "sell",
+    "question": "Do you want to sell a magic light wand for 35 gold?",
+    "replies": [
+     {
+      "say": [
+       "anything"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you are before step 3 of “the lamp in Malor's chambers”"
+        ],
+        "text": [
+         "I'm sorry, human. But you need Gabel's permission to trade with me."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have it"
+        ],
+        "text": [
+         "Thank you. Here is your money."
+        ],
+        "does": [
+         {
+          "text": "Takes it"
+         },
+         {
+          "text": "You get the money"
+         }
+        ]
+       },
+       {
+        "if": [
+         "it is more than one"
+        ],
+        "text": [
+         "You do not have that many."
+        ]
+       },
+       {
+        "text": [
+         "You do not have one."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "I understand. Perhaps another time then."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

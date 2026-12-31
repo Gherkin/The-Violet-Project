@@ -1,0 +1,555 @@
+{
+ "name": "Mehkesh",
+ "look": {
+  "type": 130,
+  "head": 19,
+  "body": 92,
+  "legs": 113,
+  "feet": 40
+ },
+ "town": "Ankrahmun",
+ "place": "65 tiles west and 42 tiles north of Ankrahmun, 2 floors up",
+ "x": 33130,
+ "y": 32811,
+ "z": 5,
+ "job": "I am a trader. I sell potions brewed by the foremost alchemists of the land.",
+ "services": [],
+ "sells": [
+  {
+   "id": 2006,
+   "name": "vial of life fluid",
+   "price": 60
+  },
+  {
+   "id": 2006,
+   "name": "vial of mana fluid",
+   "price": 55
+  }
+ ],
+ "buys": [
+  {
+   "id": 2006,
+   "name": "vial",
+   "price": 5
+  }
+ ],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "be mourned pilgrim flesh"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Be mourned pilgrim in flesh."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "May enlightenment be your path."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am a trader. I sell potions brewed by the foremost alchemists of the land."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am the mourned Mehkesh."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Time is but one of the hardships our mortal flesh has to endure."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "temple"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The temple spreads the word of our wise pharaoh."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "pharaoh",
+     "arkhothep"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The pharaoh alone has achieved godhood. But in his infinite mercy he chose to stay with his people to offer them guidance."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ashmunrah"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Even though his merciful son offered him undeath I doubt the old pharaoh will ever find his way to ascension."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "scarab"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The scarabs are more then just enormous insects. They are keepers of ancient secrets."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "chosen"
+    ],
+    "answers": [
+     {
+      "text": [
+       "If we serve the pharaoh during our life time he might allow us to serve him in undeath. Only then can truly start our search for ascension."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "One day our world will be freed from the false gods and accept the guidance of our pharaoh."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin",
+     "thais",
+     "edron",
+     "venore"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Those citys are only pawns of the false gods and their misguided priests."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kazordoon",
+     "dwarves",
+     "dwarfes"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The dwarves should know better then to praise the mortal essence of the elements."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ab'dendriel",
+     "elves",
+     "elfes"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Elves are foolish and their obsession with life damns them to eternal death."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "darama"
+    ],
+    "answers": [
+     {
+      "text": [
+       "These are the lands of old secrets where the mortals will be shown the true revelations."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "darashia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A city of misguided fools."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "daraman"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The prophet caught a glimpse of ascension, but he did not understand it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ankrahmun"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This city will remain as an eternal testament of our immortal pharaoh's power."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "mortality"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Only if we leave our mortality behind can we achieve salvation and ascension."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "false gods"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The false gods use our mortal flesh to enslave us."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ascension"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ascension is a difficult process. As long as we are mortal we are too distracted to even think about it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "akh'rah uthun"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The Akh'rah Uthun is the union of that which once was separate."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "akh"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our Akh is our mortal flesh until it is replaced with something better - with an undead body."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "undead",
+     "undeath"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Undeath is the victory over the weaknesses of mortal flesh."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "rah"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The Rah is our essence. The divine part in all of us."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "uthun"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The Uthun is the knowledge we gather in the course of time."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "mourn"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We are so pathetic in our mortality."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "arena"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The arena is a challenge for every skilled fighter."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "palace"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You can find the palace to the east of this market hall."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "offer",
+     "goods",
+     "do you sell",
+     "do you have"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I'm selling life and mana fluids."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "deposit",
+     "vial",
+     "flask"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I will pay you 5 gold for every empty vial. Ok?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have a vial"
+          ],
+          "text": [
+           "Here you are ... [price] gold."
+          ],
+          "does": [
+           {
+            "text": "Takes every vial that you have"
+           },
+           {
+            "text": "You get the money"
+           }
+          ]
+         },
+         {
+          "text": [
+           "You don't have any empty vials."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Hmm, but please keep Tibia litter free."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "be mourned pilgrim flesh"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Mourned [your name], know that I am busy."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "May enlightenment be your path."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy life fluid for 60 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Here you are. There is a deposit of 5 gold on the vial."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get a vial"
+         }
+        ]
+       },
+       {
+        "text": [
+         "Come back, when you have enough money."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Hmm, but next time."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

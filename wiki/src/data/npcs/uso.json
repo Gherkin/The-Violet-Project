@@ -1,0 +1,608 @@
+{
+ "name": "Uso",
+ "look": {
+  "type": 160,
+  "head": 79,
+  "body": 39,
+  "legs": 77,
+  "feet": 115
+ },
+ "town": "Port Hope",
+ "place": "15 tiles west and 11 tiles south of Port Hope, 1 floor underground",
+ "x": 32580,
+ "y": 32756,
+ "z": 8,
+ "job": "I am the head of a little mining operation here and I train knights in my spare time to prevent my old body from rusting.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [
+  {
+   "name": "Find Person",
+   "price": 80,
+   "vocations": [
+    "Knight"
+   ]
+  },
+  {
+   "name": "Light",
+   "price": 100,
+   "vocations": [
+    "Knight"
+   ]
+  },
+  {
+   "name": "Light Healing",
+   "price": 170,
+   "vocations": [
+    "Knight"
+   ]
+  },
+  {
+   "name": "Antidote",
+   "price": 150,
+   "vocations": [
+    "Knight"
+   ]
+  },
+  {
+   "name": "Great Light",
+   "price": 500,
+   "vocations": [
+    "Knight"
+   ]
+  }
+ ],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "hiho"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hiho."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "So long."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am the head of a little mining operation here and I train knights in my spare time to prevent my old body from rusting."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am called Uso Oredigger, son of the flame from the dragoneater fellowship."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Time is of little importance at this forsaken place."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "temple"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There is a somewhat provisional temple of the humans here."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Human kings are not of my concern."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "venore",
+     "thais",
+     "carlin",
+     "edron"
+    ],
+    "answers": [
+     {
+      "text": [
+       "To me one human is like the other. I don't care what city they are from."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "jungle"
+    ],
+    "answers": [
+     {
+      "text": [
+       "All those trees and the heat are horrible. If it wasn't for the gold, we wouldn't be here, jawoll."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gold"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There IS gold out there. And a lot of it. I can feel it in my old bones."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The world is big but the random places where gold and treasures can be found are the ones that are of importance, jawoll."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kazordoon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We dwarves call it our home since the dawn of time. I miss Kazordoon a lot, but gold is of more importance. After I have made a fortune here I will return home and might settle down."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dwarves",
+     "dwarfs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We are a proud race. Dwarves are strong and fearless. Even in this forsaken jungle we can survive, jawoll."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ab'dendriel"
+    ],
+    "answers": [
+     {
+      "text": [
+       "That is no city but just a bunch of trees."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "elves",
+     "elfs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I wonder why we see so few elves over here. Those tree people should love this cursed jungle. But even they stay away from here. It makes me wonder why."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "darama"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I wonder which part of Darama is worst, that jungle or that desert. This whole continent is a dwarf's nightmare."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ankrahmun"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Another monument of the madness of the human race. Worship of death or undeath or whatever ... I wonder how often I must be slammed on my head to think of such a crazy idea."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He would be at least a diversion from all those crawling and flying insects."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "If it ever had been in this area, it surely would be rusted through by now."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "apes"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It wouldn't surprise me if they were only elves disguised with furs."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "lizard"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They say the lizards had a lot of gold in their ancient cities. Perhaps one day we will go there and look for it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dworcs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I recently broke the nose of a guy who dared to claim that those headhunters are related to dwarves."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a knight"
+      ],
+      "text": [
+       "I can teach you healing spells and support spells. What kind of spell do you wish to learn? You can also tell me for which level you would like to learn a spell, if you prefer that."
+      ],
+      "replies": [
+       {
+        "say": [
+         "healing spell"
+        ],
+        "answers": [
+         {
+          "text": [
+           "In this category I have 'Light Healing' and 'Antidote'."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "support spell"
+        ],
+        "answers": [
+         {
+          "text": [
+           "In this category I have 'Light', 'Find Person' and 'Great Light'."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "bye"
+        ],
+        "answers": [
+         {
+          "text": [
+           "So long."
+          ],
+          "ends": true
+         }
+        ]
+       },
+       {
+        "say": [
+         "8"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 8 I have 'Find Person' and 'Light'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "9"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 9 I have 'Light Healing'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "10"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 10 I have 'Antidote'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "13"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 13 I have 'Great Light'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Sorry, I have only spells for level 8, 9, 10 and 13."
+          ],
+          "like": "spell"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": [
+       "Sorry, I only sell spells to knights."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "instant spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a knight"
+      ],
+      "text": [
+       "I can teach you healing spells and support spells. What kind of spell do you wish to learn?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "healing spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a knight"
+      ],
+      "text": [
+       "In this category I have 'Light Healing' and 'Antidote'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "support spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a knight"
+      ],
+      "text": [
+       "In this category I have 'Light', 'Find Person' and 'Great Light'."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "hiho"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hey, just wait, ok?"
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "So long."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "spell",
+    "question": "Do you want to buy the spell 'Find Person' for 80 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you know the spell"
+        ],
+        "text": [
+         "You already know how to cast this spell."
+        ]
+       },
+       {
+        "if": [
+         "your level is too low"
+        ],
+        "text": [
+         "You have to be level [number] to learn this spell."
+        ]
+       },
+       {
+        "if": [
+         "your magic level is too low"
+        ],
+        "text": [
+         "You have to be magic level [number] to learn this spell."
+        ]
+       },
+       {
+        "if": [
+         "you do not have the money"
+        ],
+        "text": [
+         "Return when you have enough gold."
+        ]
+       },
+       {
+        "text": [
+         "Here you are. Look in your spellbook for the pronunciation of this spell."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You learn the spell"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Maybe next time."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

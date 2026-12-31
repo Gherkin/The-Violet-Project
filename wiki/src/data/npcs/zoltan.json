@@ -1,0 +1,491 @@
+{
+ "name": "Zoltan",
+ "look": {
+  "type": 130,
+  "head": 95,
+  "body": 94,
+  "legs": 95,
+  "feet": 57
+ },
+ "town": "Edron",
+ "place": "51 tiles east and 35 tiles south of Edron, 3 floors up",
+ "x": 33268,
+ "y": 31849,
+ "z": 4,
+ "job": "I am a teacher of the most powerful spells in Tibia.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [
+  {
+   "name": "Energybomb",
+   "price": 2300,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "name": "Mass Healing",
+   "price": 2200,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Poison Storm",
+   "price": 3400,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Paralyze",
+   "price": 1900,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Ultimate Explosion",
+   "price": 8000,
+   "vocations": [
+    "Sorcerer"
+   ]
+  }
+ ],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Paradox Tower Quest",
+   "about": "Answer the questions of the Riddler. You find the answers with other NPCs.",
+   "text": "Has the second hint. Ask about Crunor's Caress.",
+   "others": [
+    "Riddler",
+    "A Prisoner",
+    "Oldrak",
+    "Padreia",
+    "Lubo"
+   ],
+   "page": "paradox-tower-quest"
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Welcome [your name], student of the arcane arts."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Use your knowledge wisely"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am a teacher of the most powerful spells in Tibia."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am known in this world as Zoltan."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's [time]."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king",
+     "tibianus"
+    ],
+    "answers": [
+     {
+      "text": [
+       "King Tibianus III was the founder of our academy."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "army"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They rely too much on their brawn instead of their brain."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A fallen sorcerer, indeed. What a shame."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You will need no weapon if you manipulate the essence of magic."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Thais is a place of barbary."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There is still much left to be explored in this world."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Carlin's druids waste the influence they have in enviromentalism."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "edron"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sciences are thriving on this isle."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "news",
+     "rumors"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have no time for chit chat."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "eremo"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He is an old and wise man that has seen a lot of Tibia. He is also one of the best magicians. Visit him on his little island."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "visit"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You should visit Eremo on his little island. Just ask Pemaret on Cormaya for passage."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "yenny gentle"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ah, Yenny the Gentle was one of the founders of the druid order called Crunor's Caress, that has been originated in her hometown Carlin."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "yenny"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Yenny? Which Yenny? That is a common name."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "crunor caress"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are at step 1 of “the hints about the demonbunny”"
+      ],
+      "text": [
+       "A quite undruidic order of druids they were, as far as we know. I have no more enlightening knowledge about them though."
+      ],
+      "does": [
+       {
+        "text": "You are now at step 2 of “the hints about the demonbunny”"
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are past step 1 of “the hints about the demonbunny”"
+      ],
+      "text": [
+       "A quite undruidic order of druids they were, as far as we know. I have no more enlightening knowledge about them though."
+      ],
+      "does": [
+       {
+        "text": "You are now at step 2 of “the hints about the demonbunny”"
+       }
+      ]
+     },
+     {
+      "if": [
+       "you have not started “the hints about the demonbunny”"
+      ],
+      "text": [
+       "I am quite busy, ask another time!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "spellbook"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Don't bother me with that. Ask in the shops for it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "spell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have some very powerful spells: 'Energy Bomb', 'Mass Healing', 'Poison Storm', 'Paralyze', and 'Ultimate Explosion'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "energy bomb",
+     "ultimate explosion"
+    ],
+    "answers": [
+     {
+      "text": [
+       "No, no, no. This dangerous spell is only for sorcerers."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "mass healing",
+     "poison storm",
+     "paralyze"
+    ],
+    "answers": [
+     {
+      "text": [
+       "No, no, no. This elemental spell is only for druids."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Wait [your name]. Your time will come."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Use your knowledge wisely."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "spell",
+    "question": "Are you prepared to learn the spell 'Energy Bomb' for 2300 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you know the spell"
+        ],
+        "text": [
+         "Want to fool me? You already know this spell."
+        ]
+       },
+       {
+        "if": [
+         "your level is too low"
+        ],
+        "text": [
+         "Don't be in high spirits. Advance to level [number], and then come again."
+        ]
+       },
+       {
+        "if": [
+         "your magic level is too low"
+        ],
+        "text": [
+         "Don't be in high spirits. Advance to magic level [number], and then come again."
+        ]
+       },
+       {
+        "if": [
+         "you do not have the money"
+        ],
+        "text": [
+         "Want to learn one of the most powerful spells, and don't even know how much money you have?"
+        ]
+       },
+       {
+        "text": [
+         "Congratulations. You now know one of the most powerful spells. Use it wisely."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You learn the spell"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Lost your heart?"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

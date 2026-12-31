@@ -1,0 +1,447 @@
+{
+ "name": "Carlson",
+ "look": {
+  "type": 129,
+  "head": 19,
+  "body": 113,
+  "legs": 68,
+  "feet": 67
+ },
+ "town": "Carlin",
+ "place": "331 tiles west and 90 tiles north of Carlin, on the ground floor",
+ "x": 32029,
+ "y": 31692,
+ "z": 7,
+ "job": "We are ferrymen. We transport goods and passengers to the Ice Islands.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [
+  {
+   "to": "Senja",
+   "price": 10,
+   "premium": false,
+   "x": 32126,
+   "y": 31667,
+   "z": 7
+  },
+  {
+   "to": "Folda",
+   "price": 10,
+   "premium": false,
+   "x": 32048,
+   "y": 31582,
+   "z": 7
+  },
+  {
+   "to": "Tibia, the continent",
+   "price": 0,
+   "premium": false,
+   "x": 32236,
+   "y": 31677,
+   "z": 7
+  }
+ ],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are male"
+      ],
+      "text": [
+       "Ahoi, young man [your name] and welcome to the Nordic Tibia Ferries."
+      ]
+     },
+     {
+      "if": [
+       "you are female"
+      ],
+      "text": [
+       "Ahoi, young lady [your name] and welcome to the Nordic Tibia Ferries."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye. You are welcome."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My name is Carlson from the Nordic Tibia Ferries."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "anderson",
+     "svenson",
+     "carlson",
+     "nielson"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The four of us are the captains of the Nordic Tibia Ferries."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job",
+     "captain"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We are ferrymen. We transport goods and passengers to the Ice Islands."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ship",
+     "ferry",
+     "ferries",
+     "water"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our ferries are strong enough to stand the high waves of the Nordic Ocean."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "good"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We can transport everything you want."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "passenger"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We would like to welcome you on board our ferries."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "trip",
+     "passage"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Where do you want to go today? We serve the routes to Senja, Folda, and Vega, and back to Tibia."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "round trip"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The fee for the trip back to Tibia is included."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "island",
+     "route"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We serve the routes to Senja, Folda, and Vega, and back to Tibia."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "senja"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Do you want a passage to Senja for 10 gold?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have recently attacked a player"
+          ],
+          "text": [
+           "First get rid of those blood stains! You are not going to ruin my vehicle!"
+          ]
+         },
+         {
+          "if": [
+           "you have the money"
+          ],
+          "text": [
+           "Have a nice trip!"
+          ],
+          "does": [
+           {
+            "text": "You pay 10 gold"
+           },
+           {
+            "text": "Takes you to another place",
+            "x": 32126,
+            "y": 31667,
+            "z": 7
+           }
+          ],
+          "ends": true
+         },
+         {
+          "text": [
+           "You don't have enough money."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "You shouldn't miss the experience."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "folda"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Do you want a passage to Folda for 10 gold?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have recently attacked a player"
+          ],
+          "text": [
+           "First get rid of those blood stains! You are not going to ruin my vehicle!"
+          ]
+         },
+         {
+          "if": [
+           "you have the money"
+          ],
+          "text": [
+           "Have a nice trip!"
+          ],
+          "does": [
+           {
+            "text": "You pay 10 gold"
+           },
+           {
+            "text": "Takes you to another place",
+            "x": 32048,
+            "y": 31582,
+            "z": 7
+           }
+          ],
+          "ends": true
+         },
+         {
+          "text": [
+           "You don't have enough money."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "You shouldn't miss the experience."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "vega"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This island is Vega."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Do you want a free passage back to Tibia?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have recently attacked a player"
+          ],
+          "text": [
+           "First get rid of those blood stains! You are not going to ruin my vehicle!"
+          ]
+         },
+         {
+          "if": [
+           "you have the money"
+          ],
+          "text": [
+           "Have a nice trip!"
+          ],
+          "does": [
+           {
+            "text": "You pay 0 gold"
+           },
+           {
+            "text": "Takes you to another place",
+            "x": 32236,
+            "y": 31677,
+            "z": 7
+           }
+          ],
+          "ends": true
+         },
+         {
+          "text": [
+           "You don't have enough money."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "You shouldn't miss the experience."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "One moment please, [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye. You are welcome."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

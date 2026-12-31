@@ -1,11 +1,14 @@
 ---
 // The drops of a monster: <LootTable monster="dragon" />
+import Npc from './Npc.astro';
 import { itemUrl, pageOfItem } from '../lib/items';
 import { runeOfItem, runeUrl } from '../lib/spells';
 import { itemPicture } from '../lib/pictures';
 import { cap, findMonster, n, percent } from '../lib/monsters';
 const { monster } = Astro.props as { monster: string };
 const { loot } = findMonster(monster).data;
+/** "Sam (Thais)" -> ["Sam", " (Thais)"] */
+const split = (buyer: string) => [buyer.replace(/ \([^)]*\)$/, ''), buyer.match(/ \([^)]*\)$/)?.[0] ?? ''] as const;
 ---
 <table>
 	<thead><tr><th>Item</th><th>Amount</th><th>Chance</th><th>Best price</th><th>Sell to</th></tr></thead>
@@ -23,8 +26,8 @@ const { loot } = findMonster(monster).data;
 				<td>{l.price ? `${n(l.price)} gp` : ''}</td>
 				<td>
 					{l.buyers && l.buyers.length > 2 ? (
-						<details><summary>{l.buyers.length} shops</summary>{l.buyers.join(', ')}</details>
-					) : l.buyers?.join(', ')}
+						<details><summary>{l.buyers.length} shops</summary>{l.buyers.map(split).map(([name, town], i) => <>{i > 0 && ', '}<Npc name={name} />{town}</>)}</details>
+					) : l.buyers?.map(split).map(([name, town], i) => <>{i > 0 && ', '}<Npc name={name} />{town}</>)}
 				</td>
 			</tr>
 			);

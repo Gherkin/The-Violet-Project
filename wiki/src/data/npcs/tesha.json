@@ -1,0 +1,1061 @@
+{
+ "name": "Tesha",
+ "look": {
+  "type": 140,
+  "head": 77,
+  "body": 32,
+  "legs": 81,
+  "feet": 93
+ },
+ "town": "Ankrahmun",
+ "place": "60 tiles west and 32 tiles north of Ankrahmun, 1 floor up",
+ "x": 33135,
+ "y": 32821,
+ "z": 6,
+ "job": "I sell and buy gems and jewelry.",
+ "services": [
+  "Changes money"
+ ],
+ "sells": [
+  {
+   "id": 2121,
+   "name": "wedding ring",
+   "price": 990
+  },
+  {
+   "id": 2130,
+   "name": "golden amulet",
+   "price": 6600
+  },
+  {
+   "id": 2133,
+   "name": "ruby necklace",
+   "price": 3560
+  },
+  {
+   "id": 2143,
+   "name": "white pearl",
+   "price": 320
+  },
+  {
+   "id": 2144,
+   "name": "black pearl",
+   "price": 560
+  },
+  {
+   "id": 2145,
+   "name": "small diamond",
+   "price": 600
+  },
+  {
+   "id": 2146,
+   "name": "small sapphire",
+   "price": 500
+  },
+  {
+   "id": 2147,
+   "name": "small ruby",
+   "price": 500
+  },
+  {
+   "id": 2149,
+   "name": "small emerald",
+   "price": 500
+  },
+  {
+   "id": 2150,
+   "name": "small amethyst",
+   "price": 400
+  }
+ ],
+ "buys": [
+  {
+   "id": 2143,
+   "name": "white pearl",
+   "price": 160
+  },
+  {
+   "id": 2144,
+   "name": "black pearl",
+   "price": 280
+  },
+  {
+   "id": 2145,
+   "name": "small diamond",
+   "price": 300
+  },
+  {
+   "id": 2146,
+   "name": "small sapphire",
+   "price": 250
+  },
+  {
+   "id": 2147,
+   "name": "small ruby",
+   "price": 250
+  },
+  {
+   "id": 2149,
+   "name": "small emerald",
+   "price": 250
+  },
+  {
+   "id": 2150,
+   "name": "small amethyst",
+   "price": 200
+  }
+ ],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "be mourned pilgrim flesh"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Be mourned pilgrim in flesh."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "May enlightenment be your path."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell and buy gems and jewelry."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am the mourned Tesha."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Time is yet another burden that lies heavy on our mortal bodies."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "temple"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The temple can offer us guidance and solace in our mortal existence."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "pharaoh"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He is the benevolent father of this nation. Blessed be our saviour."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "oldpharaoh"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This poor man could not comprehend his son's wisdom. Perhaps he has spelled his own eternal doom."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "scarab"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The priests say they are sacred beings, although ... <whispers>I find them scary!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "chosen"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can only hope my humble work for our community and for the temple will make me worthy one day to be elevated to the rank of a chosen one. One to whom the path of ascension is opened up through undeath."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The world is so huge, and I have seen so little. Perhaps if I am chosen one day I will travel and see it all."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin",
+     "thais",
+     "edron",
+     "venore"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Those citites are so far away. So far that the enlightened preachings of our divine pharaoh cannot reach those poor misguided souls."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kazordoon",
+     "dwarves",
+     "dwarfes"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Dwarves have a strong Akh. This makes them arrogant and deaf to the true creed."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ab'dendriel",
+     "elves",
+     "elfes"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Most elves lack the sincerity to strive for ascension. At least that's what the priests are telling us."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "darama"
+    ],
+    "answers": [
+     {
+      "text": [
+       "In the desert the lines of life and death are clearly drawn. Because of this it is easier for us, its children, to focus on them. In the jungle those lines are fuzzy and blurred, and people easily fall victim to temptation."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "darashia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Those poor souls there might still be saved if only they listened."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "daraman"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He was a great man. If he had left his mortal existence behind he might have become one of the greatest prophets of the true faith, second only to the pharaoh himself."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ankrahmun"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This city is both a refuge and centre of learning for the believers of the true faith taught by his divine majesty the pharaoh."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "mortality"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Mortality can be overcome. It is a sickness, but it can be cured through undeath."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "false gods"
+    ],
+    "answers": [
+     {
+      "text": [
+       "These greedy beings are trying to devour us all. May the pharaoh thwart their evil plans and free us from their reign of terror!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ascension"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Oh, I am not asking for much, you know. I mean, I really don't have to be a god or something. All I wish for is a bit of the wisdom that comes with ascension."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "akh'rah uthun"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't really understand this concept, but from what I know it is the three components that make up every being."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "akh"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our body. The only physical part of the Akh'rah Uthun."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "undead",
+     "undeath"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Undeath is the reward for a life of faith and service."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "rah"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The Rah is our essence. The spiritual bond that keep the other parts of the Akh'rah Uthun together."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "uthun"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The Uthun is all we learned in life."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "mourn"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The dead mourn our tempted existence, and we mourn ourselves."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "arena"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Look for it in the eastern part of the city."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "palace"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Isn't the palace magnificent to behold? It is so impressive!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "offer",
+     "goods",
+     "do you sell",
+     "do you have"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can offer you various gems, pearls or some wonderful jewels. I also change money."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gem"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You can buy and sell small diamonds, small sapphires, small rubies, small emeralds, and small amethysts."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "pearl"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There are white and black pearls you can buy or sell."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "jewel"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Currently you can purchase wedding rings, golden amulets, and ruby necklaces."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "talon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't trade or work with these magic gems. It's better you ask a mage about this."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bank"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We can change money for you."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sell",
+     "buy",
+     "money",
+     "change",
+     "exchange"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We exchange gold, platinum and crystal coins."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "change gold",
+     "exchange gold"
+    ],
+    "answers": [
+     {
+      "text": [
+       "How many platinum coins do you want to get?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "[number]"
+        ],
+        "answers": [
+         {
+          "if": [
+           "the number is more than 0"
+          ],
+          "text": [
+           "So I should change [number] of your gold coins to [price] platinum coins for you?"
+          ],
+          "replies": [
+           {
+            "say": [
+             "yes"
+            ],
+            "answers": [
+             {
+              "if": [
+               "you have a gold coin"
+              ],
+              "text": [
+               "Here you are."
+              ],
+              "does": [
+               {
+                "text": "Takes every gold coin that you have"
+               },
+               {
+                "text": "You get a platinum coin"
+               }
+              ]
+             },
+             {
+              "text": [
+               "Sorry, you don't have enough gold coins."
+              ]
+             }
+            ]
+           },
+           {
+            "say": [
+             "anything else"
+            ],
+            "answers": [
+             {
+              "text": [
+               "Well, can I help you with something else?"
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Hmm, can I help you with something else?"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "change platinum",
+     "exchange platinum"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Do you want to change your platinum coins to gold or crystal?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "gold"
+        ],
+        "answers": [
+         {
+          "text": [
+           "How many platinum coins do you want to change to gold?"
+          ],
+          "replies": [
+           {
+            "say": [
+             "[number]"
+            ],
+            "answers": [
+             {
+              "if": [
+               "the number is more than 0"
+              ],
+              "text": [
+               "So I should change [number] of your platinum coins to [price] gold coins for you?"
+              ],
+              "replies": [
+               {
+                "say": [
+                 "yes"
+                ],
+                "answers": [
+                 {
+                  "if": [
+                   "you have a platinum coin"
+                  ],
+                  "text": [
+                   "Here you are."
+                  ],
+                  "does": [
+                   {
+                    "text": "Takes every platinum coin that you have"
+                   },
+                   {
+                    "text": "You get a gold coin"
+                   }
+                  ]
+                 },
+                 {
+                  "text": [
+                   "Sorry, you don't have so many platinum coins."
+                  ]
+                 }
+                ]
+               },
+               {
+                "say": [
+                 "anything else"
+                ],
+                "answers": [
+                 {
+                  "text": [
+                   "Well, can I help you with something else?"
+                  ]
+                 }
+                ]
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "say": [
+             "anything else"
+            ],
+            "answers": [
+             {
+              "text": [
+               "Well, can I help you with something else?"
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "crystal"
+        ],
+        "answers": [
+         {
+          "text": [
+           "How many crystal coins do you want to get?"
+          ],
+          "replies": [
+           {
+            "say": [
+             "[number]"
+            ],
+            "answers": [
+             {
+              "if": [
+               "the number is more than 0"
+              ],
+              "text": [
+               "So I should change [number] of your platinum coins to [price] crystal coins for you?"
+              ],
+              "replies": [
+               {
+                "say": [
+                 "yes"
+                ],
+                "answers": [
+                 {
+                  "if": [
+                   "you have a platinum coin"
+                  ],
+                  "text": [
+                   "Here you are."
+                  ],
+                  "does": [
+                   {
+                    "text": "Takes every platinum coin that you have"
+                   },
+                   {
+                    "text": "You get a crystal coin"
+                   }
+                  ]
+                 },
+                 {
+                  "text": [
+                   "Sorry, you don't have so many platinum coins."
+                  ]
+                 }
+                ]
+               },
+               {
+                "say": [
+                 "anything else"
+                ],
+                "answers": [
+                 {
+                  "text": [
+                   "Well, can I help you with something else?"
+                  ]
+                 }
+                ]
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "say": [
+             "anything else"
+            ],
+            "answers": [
+             {
+              "text": [
+               "Well, can I help you with something else?"
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Well, can I help you with something else?"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "change crystal",
+     "exchange crystal"
+    ],
+    "answers": [
+     {
+      "text": [
+       "How many crystal coins do you want to change to platinum?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "[number]"
+        ],
+        "answers": [
+         {
+          "if": [
+           "the number is more than 0"
+          ],
+          "text": [
+           "So I should change [number] of your crystal coins to [price] platinum coins for you?"
+          ],
+          "replies": [
+           {
+            "say": [
+             "yes"
+            ],
+            "answers": [
+             {
+              "if": [
+               "you have a crystal coin"
+              ],
+              "text": [
+               "Here you are."
+              ],
+              "does": [
+               {
+                "text": "Takes every crystal coin that you have"
+               },
+               {
+                "text": "You get a platinum coin"
+               }
+              ]
+             },
+             {
+              "text": [
+               "Sorry, you don't have so many crystal coins."
+              ]
+             }
+            ]
+           },
+           {
+            "say": [
+             "anything else"
+            ],
+            "answers": [
+             {
+              "text": [
+               "Well, can I help you with something else?"
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Well, can I help you with something else?"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "be mourned pilgrim flesh"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Mourned [your name], know that I am busy."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "May enlightenment be your path."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy a wedding ring for 990 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Here you are."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "Come back, when you have enough money."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Hmm, but next time."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "sell",
+    "question": "Do you want to sell a white pearl for 160 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have it"
+        ],
+        "text": [
+         "Ok. Here is your money."
+        ],
+        "does": [
+         {
+          "text": "Takes it"
+         },
+         {
+          "text": "You get the money"
+         }
+        ]
+       },
+       {
+        "if": [
+         "it is more than one"
+        ],
+        "text": [
+         "Sorry, you do not have that many."
+        ]
+       },
+       {
+        "text": [
+         "Sorry, you do not have one."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Maybe next time."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

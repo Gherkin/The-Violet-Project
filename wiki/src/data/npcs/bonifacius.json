@@ -1,0 +1,361 @@
+{
+ "name": "Bonifacius",
+ "look": {
+  "type": 128,
+  "head": 59,
+  "body": 82,
+  "legs": 58,
+  "feet": 95
+ },
+ "town": "Edron",
+ "place": "52 tiles west and 13 tiles north of Edron, on the ground floor",
+ "x": 33165,
+ "y": 31801,
+ "z": 7,
+ "job": "I sell delicious food. May I be at your service?",
+ "services": [],
+ "sells": [
+  {
+   "id": 2666,
+   "name": "meat",
+   "price": 5
+  },
+  {
+   "id": 2668,
+   "name": "salmon",
+   "price": 4
+  },
+  {
+   "id": 2675,
+   "name": "orange",
+   "price": 5
+  },
+  {
+   "id": 2676,
+   "name": "banana",
+   "price": 2
+  },
+  {
+   "id": 2681,
+   "name": "grapes",
+   "price": 3
+  },
+  {
+   "id": 2682,
+   "name": "melon",
+   "price": 8
+  },
+  {
+   "id": 2683,
+   "name": "pumpkin",
+   "price": 10
+  },
+  {
+   "id": 2687,
+   "name": "cookie",
+   "price": 2
+  },
+  {
+   "id": 2690,
+   "name": "roll",
+   "price": 2
+  },
+  {
+   "id": 2695,
+   "name": "egg",
+   "price": 2
+  },
+  {
+   "id": 2696,
+   "name": "cheese",
+   "price": 5
+  }
+ ],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Thousands greetings, [your name]. How may I help you?"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye"
+    ],
+    "answers": [
+     {
+      "text": [
+       "May the gods bless your travels."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My name is Bonifacius."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell delicious food. May I be at your service?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It is [time] right now."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king",
+     "tibianus"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our wise king, Tibianus, be praised!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "army"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am glad about their healthy appetite."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Is that a new, exotic vegetable?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Uh, I hate bugs of all kind."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We recive food from thais with every arriving ship."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The world provides us with all kinds of delicious food."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We do not buy any wares there. Our food is of high quality, Thaian origin."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "edron"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our climate is quite rough, so we can only grow wheat here, but no fruits."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "news",
+     "rumors"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I heard the corn prices in Thais are going to be increased."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "buy",
+     "do you sell",
+     "do you have",
+     "offer",
+     "food"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can offer you meat, salmons, fruits, cookies, rolls, eggs, and cheese."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fruit"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have oranges, bananas, grapes, pumpkins and melons. What do you want?"
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am deeply sorry, I am busy right now. I'll tell you when I'm done [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "May the gods bless your travels."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy meat for 5 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Here you are."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "Oh, I'm sorry, but I can't give you credit."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Don't you like my wares?."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

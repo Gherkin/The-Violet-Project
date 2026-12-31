@@ -1,0 +1,469 @@
+{
+ "name": "Iwan",
+ "look": {
+  "type": 128,
+  "head": 0,
+  "body": 112,
+  "legs": 88,
+  "feet": 113
+ },
+ "town": "Edron",
+ "place": "19 tiles south of Edron, on the ground floor",
+ "x": 33217,
+ "y": 31833,
+ "z": 7,
+ "job": "I sell gems of all kind.",
+ "services": [],
+ "sells": [
+  {
+   "id": 2121,
+   "name": "wedding ring",
+   "price": 990
+  },
+  {
+   "id": 2130,
+   "name": "golden amulet",
+   "price": 6600
+  },
+  {
+   "id": 2133,
+   "name": "ruby necklace",
+   "price": 3560
+  },
+  {
+   "id": 2143,
+   "name": "white pearl",
+   "price": 320
+  },
+  {
+   "id": 2144,
+   "name": "black pearl",
+   "price": 560
+  },
+  {
+   "id": 2145,
+   "name": "small diamond",
+   "price": 600
+  },
+  {
+   "id": 2146,
+   "name": "small sapphire",
+   "price": 500
+  },
+  {
+   "id": 2147,
+   "name": "small ruby",
+   "price": 500
+  },
+  {
+   "id": 2149,
+   "name": "small emerald",
+   "price": 500
+  },
+  {
+   "id": 2150,
+   "name": "small amethyst",
+   "price": 400
+  }
+ ],
+ "buys": [
+  {
+   "id": 2143,
+   "name": "white pearl",
+   "price": 160
+  },
+  {
+   "id": 2144,
+   "name": "black pearl",
+   "price": 280
+  },
+  {
+   "id": 2145,
+   "name": "small diamond",
+   "price": 300
+  },
+  {
+   "id": 2146,
+   "name": "small sapphire",
+   "price": 250
+  },
+  {
+   "id": 2147,
+   "name": "small ruby",
+   "price": 250
+  },
+  {
+   "id": 2149,
+   "name": "small emerald",
+   "price": 250
+  },
+  {
+   "id": 2150,
+   "name": "small amethyst",
+   "price": 200
+  }
+ ],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Feel welcome [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Bye, bye."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I'm Iwan."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell gems of all kind."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It should be [time] right now."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king",
+     "tibianus"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am sure even the king would appreciate my wares."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "army"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I know not much about the local army."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I hope the academy is safe from his assaults."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am sure you'd easily recognize it by the gems attached to it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We supply Thais with gems found on this isle."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I know only so little about our world. It's a pity."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I never visited that city."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "edron"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our island is rich in precious stones."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "news",
+     "rumors"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I haven't been told anything of interest lately."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "offer",
+     "goods",
+     "do you sell",
+     "do you have"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can offer you various gems, pearls or some wonderful jewels."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gem"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You can buy and sell small diamonds, small sapphires, small rubies, small emeralds, and small amethysts."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "pearl"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There are white and black pearls you can buy or sell."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "jewel"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Currently you can purchase wedding rings, golden amulets, and ruby necklaces."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am busy here, [your name]. Wait."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Bye, bye."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy a wedding ring for 990 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Here you are."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "Come back, when you have enough money."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Hmm, but next time."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "sell",
+    "question": "Do you want to sell a white pearl for 160 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have it"
+        ],
+        "text": [
+         "Ok. Here is your money."
+        ],
+        "does": [
+         {
+          "text": "Takes it"
+         },
+         {
+          "text": "You get the money"
+         }
+        ]
+       },
+       {
+        "if": [
+         "it is more than one"
+        ],
+        "text": [
+         "Sorry, you do not have so much."
+        ]
+       },
+       {
+        "text": [
+         "Sorry, you do not have one."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Maybe next time."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

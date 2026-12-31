@@ -1,0 +1,1028 @@
+{
+ "name": "Riddler",
+ "look": {
+  "type": 48,
+  "head": 0,
+  "body": 0,
+  "legs": 0,
+  "feet": 0
+ },
+ "town": "Carlin",
+ "place": "119 tiles east and 120 tiles south of Carlin, 5 floors up",
+ "x": 32479,
+ "y": 31902,
+ "z": 2,
+ "job": "I am the guardian of the paradox tower.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Paradox Tower Quest",
+   "about": "Answer the questions of the Riddler. You find the answers with other NPCs.",
+   "text": "Asks the questions. After a wrong answer he sends you away, and you start again.",
+   "others": [
+    "A Prisoner",
+    "Oldrak",
+    "Zoltan",
+    "Padreia",
+    "Lubo"
+   ],
+   "page": "paradox-tower-quest"
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "[your name]! HEHEHEHE! Another fool! Excellent!"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye"
+    ],
+    "answers": [
+     {
+      "text": [
+       "HEHEHE! I knew you don't have the stomach."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am known as the riddler. That is all you need to know."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am the guardian of the paradox tower."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It is the age of the talon."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tower",
+     "paradox"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This tower, of course, silly one. It holds my master's treasure."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "master"
+    ],
+    "answers": [
+     {
+      "text": [
+       "His name is none of your business."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "guard",
+     "treasure"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am guarding the treasures of the tower. Only those who pass the test of the three sigils may pass."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "test",
+     "sigil"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Death awaits those who fail the test of the three seals! Do you really want me to test you?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have not started “the test of the Riddler”"
+          ],
+          "text": [
+           "FOOL! Now you're doomed! But well ... So be it! Let's start out with the Seal of Knowledge and the first question: What name did the necromant king choose for himself?"
+          ],
+          "does": [
+           {
+            "text": "You are now at step 1 of “the test of the Riddler”"
+           }
+          ],
+          "replies": [
+           {
+            "say": [
+             "goshnar"
+            ],
+            "answers": [
+             {
+              "text": [
+               "HOHO! You have learned your lesson well. Question number two then: Who or what is the feared Hugo?"
+              ],
+              "replies": [
+               {
+                "say": [
+                 "demonbunny",
+                 "demonrabbit"
+                ],
+                "answers": [
+                 {
+                  "if": [
+                   "you are at step 4 of “the hints about the demonbunny”"
+                  ],
+                  "text": [
+                   "HOHO! Right again. All right. The final question of the first seal: Who was the first warrior to follow the path of the Mooh'Tah?"
+                  ],
+                  "replies": [
+                   {
+                    "say": [
+                     "tha'kull"
+                    ],
+                    "answers": [
+                     {
+                      "text": [
+                       "HOHO! Lucky you. You have passed the first seal! So ... would you like to continue with the Seal of the Mind?"
+                      ],
+                      "replies": [
+                       {
+                        "say": [
+                         "yes"
+                        ],
+                        "answers": [
+                         {
+                          "text": [
+                           "As you wish, foolish one! Here is my first question: Its lighter then a feather but no living creature can hold it for ten minutes?"
+                          ],
+                          "replies": [
+                           {
+                            "say": [
+                             "breath"
+                            ],
+                            "answers": [
+                             {
+                              "text": [
+                               "That was an easy one. Let's try the second: If you name it, you break it."
+                              ],
+                              "replies": [
+                               {
+                                "say": [
+                                 "silence"
+                                ],
+                                "answers": [
+                                 {
+                                  "text": [
+                                   "Hm. I bet you think you're smart. All right. How about this: What does everybody want to become but nobody to be?"
+                                  ],
+                                  "replies": [
+                                   {
+                                    "say": [
+                                     "old"
+                                    ],
+                                    "answers": [
+                                     {
+                                      "text": [
+                                       "ARGH! You did it again! Well all right. Do you wish to break the Seal of Madness?"
+                                      ],
+                                      "replies": [
+                                       {
+                                        "say": [
+                                         "yes"
+                                        ],
+                                        "answers": [
+                                         {
+                                          "text": [
+                                           "GOOD! So I will get you at last. Answer this: What is your favourite colour?"
+                                          ],
+                                          "replies": [
+                                           {
+                                            "say": [
+                                             "red"
+                                            ],
+                                            "answers": [
+                                             {
+                                              "text": [
+                                               "UHM UH OH ... How could you guess that? Are you mad??? All right. Question number two: What is the opposite?"
+                                              ],
+                                              "does": [
+                                               {
+                                                "text": "You are now at step 1 of “the colour that you told the Riddler”"
+                                               }
+                                              ],
+                                              "replies": [
+                                               {
+                                                "say": [
+                                                 "nothing",
+                                                 "none"
+                                                ],
+                                                "answers": [
+                                                 {
+                                                  "text": [
+                                                   "NO! NO! NO! That can't be true. You're not only mad, you are a complete idiot! Ah well. Here is the last question: What is 1 plus 1?"
+                                                  ],
+                                                  "replies": [
+                                                   {
+                                                    "say": [
+                                                     "49"
+                                                    ],
+                                                    "answers": [
+                                                     {
+                                                      "if": [
+                                                       "you are at step 1 of “the secret of mathemagics”"
+                                                      ],
+                                                      "text": [
+                                                       "DAMN YOUUUUUUUUUUUUUUUUUUUUUU!"
+                                                      ],
+                                                      "does": [
+                                                       {
+                                                        "text": "“the test of the Riddler” starts again"
+                                                       },
+                                                       {
+                                                        "text": "Takes you to another place",
+                                                        "x": 32478,
+                                                        "y": 31905,
+                                                        "z": 1
+                                                       }
+                                                      ],
+                                                      "ends": true
+                                                     }
+                                                    ]
+                                                   },
+                                                   {
+                                                    "say": [
+                                                     "94"
+                                                    ],
+                                                    "answers": [
+                                                     {
+                                                      "if": [
+                                                       "you are at step 2 of “the secret of mathemagics”"
+                                                      ],
+                                                      "text": [
+                                                       "DAMN YOUUUUUUUUUUUUUUUUUUUUUU!"
+                                                      ],
+                                                      "does": [
+                                                       {
+                                                        "text": "“the test of the Riddler” starts again"
+                                                       },
+                                                       {
+                                                        "text": "Takes you to another place",
+                                                        "x": 32478,
+                                                        "y": 31905,
+                                                        "z": 1
+                                                       }
+                                                      ],
+                                                      "ends": true
+                                                     }
+                                                    ]
+                                                   },
+                                                   {
+                                                    "say": [
+                                                     "13"
+                                                    ],
+                                                    "answers": [
+                                                     {
+                                                      "if": [
+                                                       "you are at step 3 of “the secret of mathemagics”"
+                                                      ],
+                                                      "text": [
+                                                       "DAMN YOUUUUUUUUUUUUUUUUUUUUUU!"
+                                                      ],
+                                                      "does": [
+                                                       {
+                                                        "text": "“the test of the Riddler” starts again"
+                                                       },
+                                                       {
+                                                        "text": "Takes you to another place",
+                                                        "x": 32478,
+                                                        "y": 31905,
+                                                        "z": 1
+                                                       }
+                                                      ],
+                                                      "ends": true
+                                                     }
+                                                    ]
+                                                   },
+                                                   {
+                                                    "say": [
+                                                     "1"
+                                                    ],
+                                                    "answers": [
+                                                     {
+                                                      "if": [
+                                                       "you are at step 4 of “the secret of mathemagics”"
+                                                      ],
+                                                      "text": [
+                                                       "DAMN YOUUUUUUUUUUUUUUUUUUUUUU!"
+                                                      ],
+                                                      "does": [
+                                                       {
+                                                        "text": "“the test of the Riddler” starts again"
+                                                       },
+                                                       {
+                                                        "text": "Takes you to another place",
+                                                        "x": 32478,
+                                                        "y": 31905,
+                                                        "z": 1
+                                                       }
+                                                      ],
+                                                      "ends": true
+                                                     }
+                                                    ]
+                                                   },
+                                                   {
+                                                    "say": [
+                                                     "anything else"
+                                                    ],
+                                                    "answers": [
+                                                     {
+                                                      "text": [
+                                                       "WRONG!"
+                                                      ],
+                                                      "does": [
+                                                       {
+                                                        "text": "“the test of the Riddler” starts again"
+                                                       },
+                                                       {
+                                                        "text": "Takes you to another place",
+                                                        "x": 32725,
+                                                        "y": 31589,
+                                                        "z": 12
+                                                       }
+                                                      ],
+                                                      "ends": true
+                                                     }
+                                                    ]
+                                                   }
+                                                  ]
+                                                 }
+                                                ]
+                                               },
+                                               {
+                                                "say": [
+                                                 "anything else"
+                                                ],
+                                                "answers": [
+                                                 {
+                                                  "text": [
+                                                   "SORRY I AM NOT ALLOWD TO HELP HEHEHE!"
+                                                  ],
+                                                  "does": [
+                                                   {
+                                                    "text": "“the test of the Riddler” starts again"
+                                                   },
+                                                   {
+                                                    "text": "Takes you to another place",
+                                                    "x": 32725,
+                                                    "y": 31589,
+                                                    "z": 12
+                                                   }
+                                                  ],
+                                                  "ends": true
+                                                 }
+                                                ]
+                                               }
+                                              ]
+                                             }
+                                            ]
+                                           },
+                                           {
+                                            "say": [
+                                             "blue"
+                                            ],
+                                            "answers": [
+                                             {
+                                              "text": [
+                                               "UHM UH OH ... How could you guess that? Are you mad??? All right. Question number two: What is the opposite?"
+                                              ],
+                                              "does": [
+                                               {
+                                                "text": "You are now at step 2 of “the colour that you told the Riddler”"
+                                               }
+                                              ],
+                                              "like": "red"
+                                             }
+                                            ]
+                                           },
+                                           {
+                                            "say": [
+                                             "black"
+                                            ],
+                                            "answers": [
+                                             {
+                                              "text": [
+                                               "UHM UH OH ... How could you guess that? Are you mad??? All right. Question number two: What is the opposite?"
+                                              ],
+                                              "does": [
+                                               {
+                                                "text": "You are now at step 3 of “the colour that you told the Riddler”"
+                                               }
+                                              ],
+                                              "like": "red"
+                                             }
+                                            ]
+                                           },
+                                           {
+                                            "say": [
+                                             "white"
+                                            ],
+                                            "answers": [
+                                             {
+                                              "text": [
+                                               "UHM UH OH ... How could you guess that? Are you mad??? All right. Question number two: What is the opposite?"
+                                              ],
+                                              "does": [
+                                               {
+                                                "text": "You are now at step 4 of “the colour that you told the Riddler”"
+                                               }
+                                              ],
+                                              "like": "red"
+                                             }
+                                            ]
+                                           },
+                                           {
+                                            "say": [
+                                             "orange"
+                                            ],
+                                            "answers": [
+                                             {
+                                              "text": [
+                                               "UHM UH OH ... How could you guess that? Are you mad??? All right. Question number two: What is the opposite?"
+                                              ],
+                                              "does": [
+                                               {
+                                                "text": "You are now at step 5 of “the colour that you told the Riddler”"
+                                               }
+                                              ],
+                                              "like": "red"
+                                             }
+                                            ]
+                                           },
+                                           {
+                                            "say": [
+                                             "green"
+                                            ],
+                                            "answers": [
+                                             {
+                                              "text": [
+                                               "UHM UH OH ... How could you guess that? Are you mad??? All right. Question number two: What is the opposite?"
+                                              ],
+                                              "does": [
+                                               {
+                                                "text": "You are now at step 6 of “the colour that you told the Riddler”"
+                                               }
+                                              ],
+                                              "like": "red"
+                                             }
+                                            ]
+                                           },
+                                           {
+                                            "say": [
+                                             "yellow"
+                                            ],
+                                            "answers": [
+                                             {
+                                              "text": [
+                                               "UHM UH OH ... How could you guess that? Are you mad??? All right. Question number two: What is the opposite?"
+                                              ],
+                                              "does": [
+                                               {
+                                                "text": "You are now at step 7 of “the colour that you told the Riddler”"
+                                               }
+                                              ],
+                                              "like": "red"
+                                             }
+                                            ]
+                                           },
+                                           {
+                                            "say": [
+                                             "brown"
+                                            ],
+                                            "answers": [
+                                             {
+                                              "text": [
+                                               "UHM UH OH ... How could you guess that? Are you mad??? All right. Question number two: What is the opposite?"
+                                              ],
+                                              "does": [
+                                               {
+                                                "text": "You are now at step 8 of “the colour that you told the Riddler”"
+                                               }
+                                              ],
+                                              "like": "red"
+                                             }
+                                            ]
+                                           },
+                                           {
+                                            "say": [
+                                             "violet"
+                                            ],
+                                            "answers": [
+                                             {
+                                              "text": [
+                                               "UHM UH OH ... How could you guess that? Are you mad??? All right. Question number two: What is the opposite?"
+                                              ],
+                                              "does": [
+                                               {
+                                                "text": "You are now at step 9 of “the colour that you told the Riddler”"
+                                               }
+                                              ],
+                                              "like": "red"
+                                             }
+                                            ]
+                                           },
+                                           {
+                                            "say": [
+                                             "pink"
+                                            ],
+                                            "answers": [
+                                             {
+                                              "text": [
+                                               "UHM UH OH ... How could you guess that? Are you mad??? All right. Question number two: What is the opposite?"
+                                              ],
+                                              "does": [
+                                               {
+                                                "text": "You are now at step 10 of “the colour that you told the Riddler”"
+                                               }
+                                              ],
+                                              "like": "red"
+                                             }
+                                            ]
+                                           },
+                                           {
+                                            "say": [
+                                             "silver"
+                                            ],
+                                            "answers": [
+                                             {
+                                              "text": [
+                                               "UHM UH OH ... How could you guess that? Are you mad??? All right. Question number two: What is the opposite?"
+                                              ],
+                                              "does": [
+                                               {
+                                                "text": "You are now at step 11 of “the colour that you told the Riddler”"
+                                               }
+                                              ],
+                                              "like": "red"
+                                             }
+                                            ]
+                                           },
+                                           {
+                                            "say": [
+                                             "gold"
+                                            ],
+                                            "answers": [
+                                             {
+                                              "text": [
+                                               "UHM UH OH ... How could you guess that? Are you mad??? All right. Question number two: What is the opposite?"
+                                              ],
+                                              "does": [
+                                               {
+                                                "text": "You are now at step 12 of “the colour that you told the Riddler”"
+                                               }
+                                              ],
+                                              "like": "red"
+                                             }
+                                            ]
+                                           },
+                                           {
+                                            "say": [
+                                             "grey"
+                                            ],
+                                            "answers": [
+                                             {
+                                              "text": [
+                                               "UHM UH OH ... How could you guess that? Are you mad??? All right. Question number two: What is the opposite?"
+                                              ],
+                                              "does": [
+                                               {
+                                                "text": "You are now at step 13 of “the colour that you told the Riddler”"
+                                               }
+                                              ],
+                                              "like": "red"
+                                             }
+                                            ]
+                                           },
+                                           {
+                                            "say": [
+                                             "anything else"
+                                            ],
+                                            "answers": [
+                                             {
+                                              "text": [
+                                               "WRONG!"
+                                              ],
+                                              "does": [
+                                               {
+                                                "text": "“the test of the Riddler” starts again"
+                                               },
+                                               {
+                                                "text": "Takes you to another place",
+                                                "x": 32725,
+                                                "y": 31589,
+                                                "z": 12
+                                               }
+                                              ],
+                                              "ends": true
+                                             }
+                                            ]
+                                           }
+                                          ]
+                                         }
+                                        ]
+                                       },
+                                       {
+                                        "say": [
+                                         "anything else"
+                                        ],
+                                        "answers": [
+                                         {
+                                          "text": [
+                                           "HEHEHE! I knew you don't have the stomach."
+                                          ],
+                                          "does": [
+                                           {
+                                            "text": "“the test of the Riddler” starts again"
+                                           }
+                                          ],
+                                          "ends": true
+                                         }
+                                        ]
+                                       }
+                                      ]
+                                     }
+                                    ]
+                                   },
+                                   {
+                                    "say": [
+                                     "anything else"
+                                    ],
+                                    "answers": [
+                                     {
+                                      "text": [
+                                       "WRONG!"
+                                      ],
+                                      "does": [
+                                       {
+                                        "text": "“the test of the Riddler” starts again"
+                                       },
+                                       {
+                                        "text": "Takes you to another place",
+                                        "x": 32725,
+                                        "y": 31589,
+                                        "z": 12
+                                       }
+                                      ],
+                                      "ends": true
+                                     }
+                                    ]
+                                   }
+                                  ]
+                                 }
+                                ]
+                               },
+                               {
+                                "say": [
+                                 "anything else"
+                                ],
+                                "answers": [
+                                 {
+                                  "text": [
+                                   "WRONG!"
+                                  ],
+                                  "does": [
+                                   {
+                                    "text": "“the test of the Riddler” starts again"
+                                   },
+                                   {
+                                    "text": "Takes you to another place",
+                                    "x": 32725,
+                                    "y": 31589,
+                                    "z": 12
+                                   }
+                                  ],
+                                  "ends": true
+                                 }
+                                ]
+                               }
+                              ]
+                             }
+                            ]
+                           },
+                           {
+                            "say": [
+                             "anything else"
+                            ],
+                            "answers": [
+                             {
+                              "text": [
+                               "WRONG!"
+                              ],
+                              "does": [
+                               {
+                                "text": "“the test of the Riddler” starts again"
+                               },
+                               {
+                                "text": "Takes you to another place",
+                                "x": 32725,
+                                "y": 31589,
+                                "z": 12
+                               }
+                              ],
+                              "ends": true
+                             }
+                            ]
+                           }
+                          ]
+                         }
+                        ]
+                       },
+                       {
+                        "say": [
+                         "anything else"
+                        ],
+                        "answers": [
+                         {
+                          "text": [
+                           "HEHEHE! I knew you don't have the stomach."
+                          ],
+                          "does": [
+                           {
+                            "text": "“the test of the Riddler” starts again"
+                           }
+                          ],
+                          "ends": true
+                         }
+                        ]
+                       }
+                      ]
+                     }
+                    ]
+                   },
+                   {
+                    "say": [
+                     "anything else"
+                    ],
+                    "answers": [
+                     {
+                      "text": [
+                       "WRONG!"
+                      ],
+                      "does": [
+                       {
+                        "text": "“the test of the Riddler” starts again"
+                       },
+                       {
+                        "text": "Takes you to another place",
+                        "x": 32725,
+                        "y": 31589,
+                        "z": 12
+                       }
+                      ],
+                      "ends": true
+                     }
+                    ]
+                   }
+                  ]
+                 },
+                 {
+                  "if": [
+                   "you are not at step 4 of “the hints about the demonbunny”"
+                  ],
+                  "text": [
+                   "Hmmm, so you think cheating will get you through that test? Then your final question of the first seal is: What is the meaning of life?"
+                  ],
+                  "replies": [
+                   {
+                    "say": [
+                     "anything"
+                    ],
+                    "answers": [
+                     {
+                      "text": [
+                       "WRONG! Next time get your own answers. To hell with thee, cheater!"
+                      ],
+                      "does": [
+                       {
+                        "text": "“the test of the Riddler” starts again"
+                       },
+                       {
+                        "text": "Takes you to another place",
+                        "x": 32725,
+                        "y": 31589,
+                        "z": 12
+                       }
+                      ],
+                      "ends": true
+                     }
+                    ]
+                   }
+                  ]
+                 }
+                ]
+               },
+               {
+                "say": [
+                 "anything else"
+                ],
+                "answers": [
+                 {
+                  "text": [
+                   "WRONG!"
+                  ],
+                  "does": [
+                   {
+                    "text": "“the test of the Riddler” starts again"
+                   },
+                   {
+                    "text": "Takes you to another place",
+                    "x": 32725,
+                    "y": 31589,
+                    "z": 12
+                   }
+                  ],
+                  "ends": true
+                 }
+                ]
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "say": [
+             "anything else"
+            ],
+            "answers": [
+             {
+              "text": [
+               "WRONG!"
+              ],
+              "does": [
+               {
+                "text": "“the test of the Riddler” starts again"
+               },
+               {
+                "text": "Takes you to another place",
+                "x": 32725,
+                "y": 31589,
+                "z": 12
+               }
+              ],
+              "ends": true
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "if": [
+           "you are at step 1 of “the test of the Riddler”"
+          ],
+          "text": [
+           "So you think you're smart! But well ... So be it! Let's start out with the Seal of Knowledge and the first question: What do I have in my pocket?"
+          ],
+          "replies": [
+           {
+            "say": [
+             "anything"
+            ],
+            "answers": [
+             {
+              "text": [
+               "WRONG!"
+              ],
+              "does": [
+               {
+                "text": "“the test of the Riddler” starts again"
+               },
+               {
+                "text": "Takes you to another place",
+                "x": 32725,
+                "y": 31589,
+                "z": 12
+               }
+              ],
+              "ends": true
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "HEHEHE! I knew you wouldn't have the stomach."
+          ],
+          "ends": true
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "key",
+     "door"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The key of this tower! You will never find it! A malicious plant spirit is guarding it!"
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Wait [your name], you'll die next!"
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "COWARD! CHICKEN! HEHEHEHE!"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

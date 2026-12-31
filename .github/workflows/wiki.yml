@@ -52,6 +52,7 @@ jobs:
           python3 generate/spells.py --check
           python3 generate/worldmap.py --check
           python3 generate/quests.py --check
+          python3 generate/npcs.py --check
 
       - run: npm ci
 

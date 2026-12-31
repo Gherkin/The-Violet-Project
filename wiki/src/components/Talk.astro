@@ -1,0 +1,27 @@
+---
+// A part of a conversation: what you can say, the answers, and below each answer what you can say next.
+import MapLink from './MapLink.astro';
+import type { Block } from '../lib/npcs';
+const { blocks, silent } = Astro.props as { blocks: Block[]; silent?: boolean };
+---
+<ul class="talk">
+	{blocks.map((b) => (
+		<li>
+			{!silent && <p class="say">{b.say.map((word, i) => <>{i > 0 && ', '}{word.startsWith('anything') ? <em>{word}</em> : <strong>{word}</strong>}</>)}</p>}
+			{b.answers.map((a, i) => (
+				<div class="answer">
+					{a.if ? <p class="small">If {a.if.join(', and ')}:</p> : i > 0 && <p class="small">Otherwise:</p>}
+					{a.text.map((text) => <p>{text}</p>)}
+					{(a.does || a.ends) && (
+						<p class="small">
+							{a.does?.map((d) => <>{d.x !== undefined ? <MapLink x={d.x} y={d.y!} z={d.z!}>{d.text}</MapLink> : d.text}.{' '}</>)}
+							{a.ends && 'The conversation ends.'}
+						</p>
+					)}
+					{a.like && <p class="small">You can answer the same as after “{a.like}”.</p>}
+					{a.replies && <Astro.self blocks={a.replies} />}
+				</div>
+			))}
+		</li>
+	))}
+</ul>

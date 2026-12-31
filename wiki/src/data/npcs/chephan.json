@@ -1,0 +1,410 @@
+{
+ "name": "Chephan",
+ "look": {
+  "type": 128,
+  "head": 2,
+  "body": 26,
+  "legs": 115,
+  "feet": 76
+ },
+ "town": "Venore",
+ "place": "67 tiles west and 1 tile south of Venore, 1 floor up",
+ "x": 32890,
+ "y": 32077,
+ "z": 6,
+ "job": "I sell all the cooking gear you can dream of.",
+ "services": [],
+ "sells": [
+  {
+   "id": 2005,
+   "name": "bucket",
+   "price": 4
+  },
+  {
+   "id": 2007,
+   "name": "bottle",
+   "price": 3
+  },
+  {
+   "id": 2012,
+   "name": "mug",
+   "price": 4
+  },
+  {
+   "id": 2013,
+   "name": "cup",
+   "price": 2
+  },
+  {
+   "id": 2014,
+   "name": "jug",
+   "price": 10
+  },
+  {
+   "id": 2035,
+   "name": "plate",
+   "price": 6
+  },
+  {
+   "id": 2561,
+   "name": "baking tray",
+   "price": 20
+  },
+  {
+   "id": 2562,
+   "name": "pot",
+   "price": 30
+  },
+  {
+   "id": 2563,
+   "name": "pan",
+   "price": 20
+  },
+  {
+   "id": 2564,
+   "name": "fork",
+   "price": 10
+  },
+  {
+   "id": 2565,
+   "name": "spoon",
+   "price": 10
+  },
+  {
+   "id": 2566,
+   "name": "knife",
+   "price": 10
+  },
+  {
+   "id": 2567,
+   "name": "wooden spoon",
+   "price": 5
+  },
+  {
+   "id": 2568,
+   "name": "cleaver",
+   "price": 15
+  },
+  {
+   "id": 2569,
+   "name": "oven spatula",
+   "price": 12
+  },
+  {
+   "id": 2570,
+   "name": "rolling pin",
+   "price": 12
+  }
+ ],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "hail"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ah, looking for some cooking gear today, [your name]?"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye"
+    ],
+    "answers": [
+     {
+      "text": [
+       "So long, [your name]."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am Chephan, at your service."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell all the cooking gear you can dream of."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "warehouse"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Here you can by so many things you will need one day or another. Just have a look."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Watches are sold in the south east part of this warehouse."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king",
+     "tibianus"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Even a king needs a fork now and then. To scratch his back or to poke servants for example."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "army"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They brought most of their cooking gear from thais."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "See this fork? Now imagine what a hero like you could do to an evil sorcerer with that fork! Care to buy one?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Just an oversized kitchenknife. Better buy the real thing."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Thaian cooking gear is of inferior quality. Make sure to upgrade yours here as soon as you can."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The world is flat as this plate. You should buy one as a symbol for Tibia."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "So many women and so little intrest in cooking, horrible."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "news"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My recipies are family secrets, sorry."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tax"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Those taxes are killing me. And they are getting worse each year!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "privilege"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't feel that privileged. In fact our beloved city is bleeding for the profit of Thais."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gambling"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Thanks to that taxes I have not enough spare money to gamble much."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "offer",
+     "goods",
+     "do you sell",
+     "do you have"
+    ],
+    "answers": [
+     {
+      "text": [
+       "That would be: Buckets, bottles, mugs, cups, jugs, plates, baking trays, pots, pans, forks, spoons, knifes, wooden spoons, cleavers, spatulas, and rolling pins."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "hail"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Please give me another minute, [your name]. I am talking already, but will be avaliable for you very soon."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "So long, [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy a bucket for 4 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Here you are."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "Please come back with more money."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "I hope next time."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

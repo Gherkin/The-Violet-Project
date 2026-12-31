@@ -1,0 +1,539 @@
+{
+ "name": "Uzon",
+ "look": {
+  "type": 130,
+  "head": 95,
+  "body": 5,
+  "legs": 18,
+  "feet": 76
+ },
+ "town": "Kazordoon",
+ "place": "112 tiles west and 89 tiles north of Kazordoon, 3 floors up",
+ "x": 32537,
+ "y": 31836,
+ "z": 4,
+ "job": "I am a licensed Darashian carpetpilot. I can bring you to Darashia or Edron.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [
+  {
+   "to": "Darashia",
+   "price": 60,
+   "premium": true,
+   "x": 33269,
+   "y": 32441,
+   "z": 6
+  },
+  {
+   "to": "Edron",
+   "price": 60,
+   "premium": true,
+   "x": 33193,
+   "y": 31784,
+   "z": 3
+  },
+  {
+   "to": "Darashia",
+   "price": 50,
+   "premium": true,
+   "x": 33269,
+   "y": 32441,
+   "z": 6,
+   "if": [
+    "you are grand postman or higher in the post guild"
+   ]
+  },
+  {
+   "to": "Edron",
+   "price": 50,
+   "premium": true,
+   "x": 33193,
+   "y": 31784,
+   "z": 3,
+   "if": [
+    "you are grand postman or higher in the post guild"
+   ]
+  }
+ ],
+ "quests": [
+  {
+   "name": "Postman Quest",
+   "about": "Missions for the post guild. Members pay less for letters and parcels, and grand postmen pay less for most ships and carpets.",
+   "text": "His flight to Edron is the second passage that you have to check.",
+   "others": [
+    "Kevin",
+    "Captain Bluebear",
+    "Captain Seahorse",
+    "Brodrosch",
+    "A Strange Fellow",
+    "Wally",
+    "Dermot",
+    "Hugo",
+    "Talphion",
+    "Queen Eloise",
+    "Noodles",
+    "Benjamin",
+    "Lokur",
+    "Kroox",
+    "Dove",
+    "Liane",
+    "Chrystal",
+    "Olrik",
+    "Markwin"
+   ],
+   "page": "postman-quest"
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Daraman's blessings, traveller [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Daraman's blessings"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am known as Uzon Ibn Kalith."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am a licensed Darashian carpetpilot. I can bring you to Darashia or Edron."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's [time] right now. The next flight is scheduled soon."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "caliph",
+     "kazzan"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The caliph welcomes travellers to his land."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "daraman"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Oh, there is so much to tell about Daraman. You better travel to Darama to learn about his teachings."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I would never transport this one."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "drefia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "So you heared about haunted Drefia? Many adventures travel there to test their skills against the undead: vampires, mummies, and ghosts."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Some people claim it is hidden somewhere under the endless sands of the devourer desert in Darama."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Thais is noisy and overcroweded. That's why I like Darashia more."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have seen almost every place on the continent."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "continent"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I could retell the tales of my travels for hours. Sadly another flight is scheduled soon."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Just another Thais but with women to lead them."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "flying carpet"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You can buy flying carpets only in Darashia."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fly"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I transport travellers to the continent of Darama for a small fee. So many want to see the wonders of the desert and learn the secrets of Darama."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "news",
+     "rumors"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I heard too many news to recall them all."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "passage",
+     "transport",
+     "ride",
+     "trip"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can fly you to Darashia on Darama or Edron if you like. Where do you want to go?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "darashia",
+     "darama"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are grand postman or higher in the post guild"
+      ],
+      "text": [
+       "Do you want to get a ride to Darashia on Darama for 50 gold?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have recently attacked a player"
+          ],
+          "text": [
+           "First get rid of those blood stains! You are not going to ruin my vehicle!"
+          ]
+         },
+         {
+          "if": [
+           "you have a premium account",
+           "you have the money"
+          ],
+          "text": [
+           "Hold on!"
+          ],
+          "does": [
+           {
+            "text": "You pay the money"
+           },
+           {
+            "text": "Takes you to another place",
+            "x": 33269,
+            "y": 32441,
+            "z": 6
+           }
+          ],
+          "ends": true
+         },
+         {
+          "if": [
+           "you have the money"
+          ],
+          "text": [
+           "I'm sorry, but you need a premium account in order to enter Darama."
+          ]
+         },
+         {
+          "text": [
+           "You don't have enough money."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "You shouldn't miss the experience."
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": [
+       "Do you want to get a ride to Darashia on Darama for 60 gold?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "edron"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are grand postman or higher in the post guild"
+      ],
+      "text": [
+       "Do you want to get a ride to Edron for 50 gold?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have recently attacked a player"
+          ],
+          "text": [
+           "First get rid of those blood stains! You are not going to ruin my vehicle!"
+          ]
+         },
+         {
+          "if": [
+           "you have a premium account",
+           "you are at step 2 of “checking the passages”",
+           "you have the money"
+          ],
+          "text": [
+           "Hold on!"
+          ],
+          "does": [
+           {
+            "text": "You pay the money"
+           },
+           {
+            "text": "Takes you to another place",
+            "x": 33193,
+            "y": 31784,
+            "z": 3
+           },
+           {
+            "text": "You are now at step 3 of “checking the passages”"
+           }
+          ],
+          "ends": true
+         },
+         {
+          "if": [
+           "you have a premium account",
+           "you have the money"
+          ],
+          "text": [
+           "Hold on!"
+          ],
+          "does": [
+           {
+            "text": "You pay the money"
+           },
+           {
+            "text": "Takes you to another place",
+            "x": 33193,
+            "y": 31784,
+            "z": 3
+           }
+          ],
+          "ends": true
+         },
+         {
+          "if": [
+           "you have the money"
+          ],
+          "text": [
+           "I'm sorry, but you need a premium account in order to enter Edron."
+          ]
+         },
+         {
+          "text": [
+           "You don't have enough money."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "You shouldn't miss the experience."
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": [
+       "Do you want to get a ride to Edron for 60 gold?"
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hastiness is not the way of the people of Darama, [your name]. Give me the time I need here."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Daraman's blessings."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

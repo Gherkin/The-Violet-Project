@@ -1,0 +1,701 @@
+{
+ "name": "Shiantis",
+ "look": {
+  "type": 136,
+  "head": 0,
+  "body": 36,
+  "legs": 13,
+  "feet": 76
+ },
+ "town": "Venore",
+ "place": "67 tiles west and 10 tiles south of Venore, 1 floor up",
+ "x": 32890,
+ "y": 32086,
+ "z": 6,
+ "job": "I am selling several kinds of equipment and decoration. What is your need?",
+ "services": [],
+ "sells": [
+  {
+   "id": 2050,
+   "name": "torch",
+   "price": 2
+  },
+  {
+   "id": 2041,
+   "name": "candelabrum",
+   "price": 8
+  },
+  {
+   "id": 2047,
+   "name": "candlestick",
+   "price": 2
+  },
+  {
+   "id": 2006,
+   "name": "vial of oil",
+   "price": 20
+  },
+  {
+   "id": 3932,
+   "name": "furniture package",
+   "price": 25,
+   "say": "coal basin"
+  },
+  {
+   "id": 1993,
+   "name": "bag",
+   "price": 5
+  },
+  {
+   "id": 2000,
+   "name": "backpack",
+   "price": 20
+  },
+  {
+   "id": 1990,
+   "name": "present",
+   "price": 10
+  },
+  {
+   "id": 1949,
+   "name": "scroll",
+   "price": 5
+  },
+  {
+   "id": 1968,
+   "name": "document",
+   "price": 12
+  },
+  {
+   "id": 1969,
+   "name": "parchment",
+   "price": 8
+  },
+  {
+   "id": 1971,
+   "name": "book",
+   "price": 15,
+   "say": "brown book"
+  },
+  {
+   "id": 1972,
+   "name": "book",
+   "price": 15,
+   "say": "black book"
+  },
+  {
+   "id": 1973,
+   "name": "book",
+   "price": 15,
+   "say": "small book"
+  },
+  {
+   "id": 2036,
+   "name": "watch",
+   "price": 20
+  },
+  {
+   "id": 2109,
+   "name": "football",
+   "price": 111
+  },
+  {
+   "id": 2601,
+   "name": "coal basin",
+   "price": 25
+  },
+  {
+   "id": 2093,
+   "name": "water pipe",
+   "price": 40
+  },
+  {
+   "id": 3927,
+   "name": "furniture package",
+   "price": 75,
+   "say": "pendulum clock"
+  },
+  {
+   "id": 3925,
+   "name": "furniture package",
+   "price": 70,
+   "say": "telescope"
+  },
+  {
+   "id": 3924,
+   "name": "furniture package",
+   "price": 35,
+   "say": "table lamp"
+  },
+  {
+   "id": 3926,
+   "name": "furniture package",
+   "price": 30,
+   "say": "rocking horse"
+  },
+  {
+   "id": 3923,
+   "name": "furniture package",
+   "price": 50,
+   "say": "globe"
+  },
+  {
+   "id": 3922,
+   "name": "furniture package",
+   "price": 50,
+   "say": "birdcage"
+  },
+  {
+   "id": 1877,
+   "name": "cuckoo clock",
+   "price": 40
+  },
+  {
+   "id": 1854,
+   "name": "picture",
+   "price": 50,
+   "say": "portrait"
+  },
+  {
+   "id": 1852,
+   "name": "picture",
+   "price": 50,
+   "say": "landscape"
+  },
+  {
+   "id": 1853,
+   "name": "picture",
+   "price": 50,
+   "say": "still life"
+  },
+  {
+   "id": 1845,
+   "name": "wall mirror",
+   "price": 40,
+   "say": "round mirror"
+  },
+  {
+   "id": 1851,
+   "name": "wall mirror",
+   "price": 40,
+   "say": "oval mirror"
+  },
+  {
+   "id": 1848,
+   "name": "wall mirror",
+   "price": 40,
+   "say": "edged mirror"
+  }
+ ],
+ "buys": [
+  {
+   "id": 2006,
+   "name": "vial",
+   "price": 5
+  }
+ ],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Welcome [your name]. What is your need today?"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am selling several kinds of equipment and decoration. What is your need?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am Shiantis."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I won't tell you for free, but maybe you want to buy a watch?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king",
+     "tibianus"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I would love to see the royal taxes lowered."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "army"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I think it's needed for protection. We pay enough taxes for this."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ferumbras dolls were not the saleshit we expected. Sold all stock to a strange guy who bought a bunch of needles, too."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sorry, we run out of stock. I expect another load of wodden excalibug simulacra to arrive next week."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "news",
+     "tax"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I heard the merchants will petition the king to lower the taxes."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "offer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "As you can see, our inventory is large, just have a look."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "goods",
+     "do you sell",
+     "do you have",
+     "equipment"
+    ],
+    "answers": [
+     {
+      "text": [
+       "At this booth we sell containers, decoration, illumination, paperware, footballs, and watches."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "containers"
+    ],
+    "answers": [
+     {
+      "text": [
+       "In that department we offer bags, backpacks, and present boxes."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "illumination"
+    ],
+    "answers": [
+     {
+      "text": [
+       "In that department we offer torches, candlesticks, candelabra, oil and coal basins."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "paperware"
+    ],
+    "answers": [
+     {
+      "text": [
+       "In that department we offer scrolls, documents, parchments, and books."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "book"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I offer different kind of books: brown, black and small books. Which book do you want?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "magic",
+     "fluid"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You will have to visit that spooky magic market for that stuff."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "deposit",
+     "vial",
+     "flask"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I will give you 5 gold for every empty vial. Ok?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have a vial"
+          ],
+          "text": [
+           "Here you are ... [price] gold."
+          ],
+          "does": [
+           {
+            "text": "Takes every vial that you have"
+           },
+           {
+            "text": "You get the money"
+           }
+          ]
+         },
+         {
+          "text": [
+           "You don't have any empty vials."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Hmm, but please keep our town litter free."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "decoration"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can offer water pipes, pendulum clock, telescopes, table lamps, rocking horses, globes and birdcages. I also sell wall hangings."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "wall hangings"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can offer mirrors, paintings and cuckoo clocks."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "painting"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Would you like a landscape, a portrait or a still life. What is your choice?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "mirror"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell round mirrors, oval mirrors and edged mirrors. Which one might it be?"
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Excuse me, [your name], I am already talking to another customer. Wait just a moment."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you wanna buy a torch for 2 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Here you are."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "Come back, when you have enough money."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Hmm, but next time."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "buy",
+    "question": "Do you wanna buy oil for 20 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Ok, take it. There is a deposit of 5 gold on the vial."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get a vial of oil"
+         }
+        ]
+       },
+       {
+        "text": [
+         "That's not funny!"
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Then not."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "buy",
+    "question": "Do you want to buy a coal basin for 25 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have a premium account",
+         "you have the money"
+        ],
+        "text": [
+         "Here you are."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "I'm sorry, but you need a premium account if you want to buy furniture."
+        ]
+       },
+       {
+        "text": [
+         "Come back, when you have enough money."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Hmm, but I'm sure, it would fit nicely into your house."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

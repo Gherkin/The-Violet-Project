@@ -1,0 +1,614 @@
+{
+ "name": "Eroth",
+ "look": {
+  "type": 63,
+  "head": 0,
+  "body": 0,
+  "legs": 0,
+  "feet": 0
+ },
+ "town": "Ab'Dendriel",
+ "place": "71 tiles west and 51 tiles south of Ab'Dendriel, 1 floor up",
+ "x": 32661,
+ "y": 31685,
+ "z": 6,
+ "job": "I am the leader of the Cenath caste.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [
+  {
+   "name": "Magic Shield",
+   "price": 450,
+   "vocations": [
+    "Druid",
+    "Paladin"
+   ]
+  },
+  {
+   "name": "Destroy Field",
+   "price": 700,
+   "vocations": [
+    "Druid",
+    "Paladin"
+   ]
+  },
+  {
+   "name": "Invisibility",
+   "price": 2000,
+   "vocations": [
+    "Druid",
+    "Paladin"
+   ]
+  },
+  {
+   "name": "Chameleon",
+   "price": 1300,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Creature Illusion",
+   "price": 1000,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Convince Creature",
+   "price": 800,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Summon Creature",
+   "price": 2000,
+   "vocations": [
+    "Druid"
+   ]
+  }
+ ],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "ashari"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I greet thee, outsider."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell",
+     "asha thrazi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Asha Thrazi. Go, where you have to go."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am the leader of the Cenath caste."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My name is Eroth Ramathi."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "That is a inferior concept invented by the minor races."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Their druids seek my counsel quite often. I provide them with as many insights their little minds can keep up with and I feel appropriate."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A city of filth and dirt. Any elf should visit this city at least once to see what a society without good guidance can become."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "venore"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The merchants of venore have prooven usefull and are therefore tolerated."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "roderick"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A stupid human who won't comprehend our complex society."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "olrik"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A human who dreams to become an elf. It would be funny if it were not that pathetic."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king",
+     "tibianus"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our people have no use for kings or queens."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "elves"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our people are the children of light and darkness, the heirs of dusk and dawn."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dwarfs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The diggers are not welcome in our realm."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "humans"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We tolerate them and allow them to be used by us."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "troll"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The Kuridai have the distasteful habit to keep some trolls for inferior work."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "army"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Stop this Kuridai nonsense."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "cenath"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We are the shepherds of our people. The other castes need our guidance."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kuridai"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The Kuridai are aggressive and victims of their instincts. Without our help they would surely die in a foolish war."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "deraisim"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They lack the understanding of unity. We are keeping them together and prevent them from being slaughtered one by one."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "abdaisim"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They are fools and almost deserve the extinction that awaits them. Though we will take it upon us to rescue even them by leading them home."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "teshial"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They are gone. They alone were almost equal to us Cenath among elvenkind."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dreamer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The Teshial were masters of the so called dream magic."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dream master",
+     "dreammaster"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The dream masters, though overestimated, wielded some impressive power without much practical use."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A human born evil. Another evidence of the destructive potential of that race."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "crunor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Gods are for the weak. We will master the world on our own. We need no gods."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Just another human myth."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "news"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I heared the new human settlement in the west became independent from the human empire."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "magic"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Magic comes almost naturally to the Cenath. We keep the secrets of ages."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "druid"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Druids master spells of defence, healing, and nature."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sorcerer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sorcerers are not attuned to nature and therefore can't master it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "vocation"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You are narrow minded to think in such boundaries."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "spellbook"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Cenath rarely use spellbooks. The minor castes rely on them though."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "spell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can teach the spells 'Magic Shield', 'Invisible', 'Destroy Field', 'Creature Illusion', 'Chameleon', 'Convince Creature', and 'Summon Creature'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "magic shield",
+     "destroy field"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I'm sorry, but this spell is only for druids and paladins."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "chameleon",
+     "creature illusion",
+     "convince creature",
+     "summon creature"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I'm sorry, but this spell is only for druids."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "ashari"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Silence!"
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Asha Thrazi."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "spell",
+    "question": "Do you want to buy the spell 'Magic Shield' for 450 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you know the spell"
+        ],
+        "text": [
+         "You already know that spell."
+        ]
+       },
+       {
+        "if": [
+         "your level is too low"
+        ],
+        "text": [
+         "You need to advance to level [number] to learn this spell."
+        ]
+       },
+       {
+        "if": [
+         "your magic level is too low"
+        ],
+        "text": [
+         "You need to advance to magic level [number] to learn this spell."
+        ]
+       },
+       {
+        "if": [
+         "you do not have the money"
+        ],
+        "text": [
+         "You do not have enough gold to pay my services."
+        ]
+       },
+       {
+        "text": [
+         "From now on you can cast this spell."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You learn the spell"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "I thought so."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

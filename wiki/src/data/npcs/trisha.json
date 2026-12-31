@@ -1,0 +1,464 @@
+{
+ "name": "Trisha",
+ "look": {
+  "type": 139,
+  "head": 94,
+  "body": 67,
+  "legs": 38,
+  "feet": 95
+ },
+ "town": "Carlin",
+ "place": "12 tiles west and 34 tiles north of Carlin, on the ground floor",
+ "x": 32348,
+ "y": 31748,
+ "z": 7,
+ "job": "I am the high knight of Carlin. I trained the the greatest heroines and even some males.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [
+  {
+   "name": "Find Person",
+   "price": 80,
+   "vocations": [
+    "Knight"
+   ]
+  },
+  {
+   "name": "Light",
+   "price": 100,
+   "vocations": [
+    "Knight"
+   ]
+  },
+  {
+   "name": "Light Healing",
+   "price": 170,
+   "vocations": [
+    "Knight"
+   ]
+  },
+  {
+   "name": "Antidote",
+   "price": 150,
+   "vocations": [
+    "Knight"
+   ]
+  },
+  {
+   "name": "Great Light",
+   "price": 500,
+   "vocations": [
+    "Knight"
+   ]
+  }
+ ],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a knight"
+      ],
+      "text": [
+       "Welcome back, knight [your name]!"
+      ]
+     },
+     {
+      "text": [
+       "Salutations, [your name]. What can I do for you?"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are male"
+      ],
+      "text": [
+       "Don't hurt yourself with that weapon, little one."
+      ],
+      "ends": true
+     },
+     {
+      "if": [
+       "you are female"
+      ],
+      "text": [
+       "Take care, sister."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am the high knight of Carlin. I trained the the greatest heroines and even some males."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am Trisha Ironfist."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It is time for a fight!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "hero"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Heroes are knights and knights are heroes, of course."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "knight"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Knights are the true heroes of Tibia. Fame can only be earned by hand to hand combat. Brave women can join us, and we even accept suitable males now and then."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "vocation"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Your vocation is your profession. There are four vocations in Tibia: Knights, paladins, sorcerers, and druids."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "spellbook"
+    ],
+    "answers": [
+     {
+      "text": [
+       "In a spellbook, all your spells are listed. There you will find the pronunciation of each spell. If you want to buy one, visit the magicians shop in the south of Carlin."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a knight"
+      ],
+      "text": [
+       "I can teach you healing spells and support spells. What kind of spell do you wish to learn? You can also tell me for which level you would like to learn a spell, if you prefer that."
+      ],
+      "replies": [
+       {
+        "say": [
+         "healing spell"
+        ],
+        "answers": [
+         {
+          "text": [
+           "In this category I have 'Light Healing' and 'Antidote'."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "support spell"
+        ],
+        "answers": [
+         {
+          "text": [
+           "In this category I have 'Light', 'Find Person' and 'Great Light'."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "bye"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Be careful on your journeys."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "8"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 8 I have 'Find Person' and 'Light'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "9"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 9 I have 'Light Healing'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "10"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 10 I have 'Antidote'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "13"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 13 I have 'Great Light'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Sorry, I have only spells for level 8, 9, 10 and 13."
+          ],
+          "like": "spell"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": [
+       "Sorry, I only sell spells to knights."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "instant spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a knight"
+      ],
+      "text": [
+       "I can teach you healing spells and support spells. What kind of spell do you wish to learn?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "healing spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a knight"
+      ],
+      "text": [
+       "In this category I have 'Light Healing' and 'Antidote'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "support spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a knight"
+      ],
+      "text": [
+       "In this category I have 'Light', 'Find Person' and 'Great Light'."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Please wait a moment, [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Be careful on your journeys."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "spell",
+    "question": "Do you want to buy the spell 'Find Person' for 80 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you know the spell"
+        ],
+        "text": [
+         "You already know how to cast this spell."
+        ]
+       },
+       {
+        "if": [
+         "your level is too low"
+        ],
+        "text": [
+         "You have to be level [number] to learn this spell."
+        ]
+       },
+       {
+        "if": [
+         "your magic level is too low"
+        ],
+        "text": [
+         "You have to be magic level [number] to learn this spell."
+        ]
+       },
+       {
+        "if": [
+         "you do not have the money"
+        ],
+        "text": [
+         "Return when you have enough gold."
+        ]
+       },
+       {
+        "text": [
+         "Here you are. Look in your spellbook for the pronunciation of this spell."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You learn the spell"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Maybe next time."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

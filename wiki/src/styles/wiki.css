@@ -132,6 +132,26 @@ svg.area circle {
 	fill: var(--sl-color-white);
 }
 
+/* Conversations. */
+ul.talk {
+	padding: 0;
+	list-style: none;
+}
+ul.talk p {
+	margin: 0;
+}
+.talk .answer {
+	margin-top: 0.25rem;
+	padding-left: 1rem;
+	border-left: 2px solid var(--sl-color-gray-5);
+}
+.talk .answer .talk {
+	margin-top: 0.75rem;
+}
+.item .small {
+	display: block;
+}
+
 /* The map page. */
 :root:has(#map) {
 	--sl-content-width: 90rem;

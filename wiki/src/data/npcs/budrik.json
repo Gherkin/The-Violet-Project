@@ -1,0 +1,207 @@
+{
+ "name": "Budrik",
+ "look": {
+  "type": 160,
+  "head": 94,
+  "body": 76,
+  "legs": 58,
+  "feet": 95
+ },
+ "town": "Kazordoon",
+ "place": "125 tiles west and 19 tiles north of Kazordoon, 1 floor underground",
+ "x": 32524,
+ "y": 31906,
+ "z": 8,
+ "job": "I am the foreman of this mine.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "hiho"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hiho, Hiho [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Bye, bye."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job",
+     "shop"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am the foreman of this mine."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My name is Budrik Deepdigger, son of Earth, from the Molten Rock."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Precisely [time], young one."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "help"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am a miner, ask someone else."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dwarfs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We understand the ways of the earth like nobody else does."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "monster"
+    ],
+    "answers": [
+     {
+      "text": [
+       "In the deeper mines we discover some nasty beasts now and then."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dungeon",
+     "mines"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This is no funhouse. Leave the miners and their drilling-worms alone and get out! We have already enough trouble without you."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "trouble"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The Horned Fox is leading his bandits in sneak attacks and raids on us."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "horned fox"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A minotaur they threw out at Mintwallin. He must have some kind of hideout nearby."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "hideout"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The hideout of the Horned Fox is probably a dangerous if not lethal place for the unexperienced ones."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "hiho"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Just a minute [your name]!"
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Bye, bye."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

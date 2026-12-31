@@ -1,0 +1,400 @@
+{
+ "name": "Brodrosch",
+ "look": {
+  "type": 66,
+  "head": 0,
+  "body": 0,
+  "legs": 0,
+  "feet": 0
+ },
+ "town": "Kazordoon",
+ "place": "12 tiles east and 32 tiles south of Kazordoon, 8 floors underground",
+ "x": 32661,
+ "y": 31957,
+ "z": 15,
+ "job": "Look at my blackened beard? I'm the steamship captain!",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [
+  {
+   "to": "Cormaya",
+   "price": 160,
+   "premium": true,
+   "x": 33309,
+   "y": 31989,
+   "z": 15
+  },
+  {
+   "to": "Cormaya",
+   "price": 150,
+   "premium": true,
+   "x": 33309,
+   "y": 31989,
+   "z": 15,
+   "if": [
+    "you are grand postman or higher in the post guild"
+   ]
+  }
+ ],
+ "quests": [
+  {
+   "name": "Postman Quest",
+   "about": "Missions for the post guild. Members pay less for letters and parcels, and grand postmen pay less for most ships and carpets.",
+   "text": "His passage to Cormaya is the last one that you have to check.",
+   "others": [
+    "Kevin",
+    "Captain Bluebear",
+    "Uzon",
+    "Captain Seahorse",
+    "A Strange Fellow",
+    "Wally",
+    "Dermot",
+    "Hugo",
+    "Talphion",
+    "Queen Eloise",
+    "Noodles",
+    "Benjamin",
+    "Lokur",
+    "Kroox",
+    "Dove",
+    "Liane",
+    "Chrystal",
+    "Olrik",
+    "Markwin"
+   ],
+   "page": "postman-quest"
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "hiho"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Welcome, [your name]! May Earth protect you, even whilst sailing!"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Earth under your feet ... it's still better than lava."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job",
+     "work"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Look at my blackened beard? I'm the steamship captain!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am Brodrosch Steamtrousers, son of the machine, of the Molten Rock."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Tibia? Just don't ask."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ship",
+     "steamship"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This is a great ship. Ha! It works without wind but with fire, and it travels not on the ocean but beneath the earth!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "captain"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Of course, I am the captain. But I am also a technomancer."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "technomancer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Being a technomancer is a privilege few dwarfs have. We form earth and fire through powerful technology into tools. Also, we are great inventors."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "inventors",
+     "inventions"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Yes. There could have been thousands of our inventions, if they wouldn't explode all the time..."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sell",
+     "buy"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This is not a shop, damn it!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais",
+     "ab'dendriel",
+     "carlin",
+     "venore",
+     "senja",
+     "folda",
+     "vega",
+     "ice islands",
+     "darashia",
+     "darama"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This is a steamship that travels only subterreneanly. No way to get on that risky ocean. Kazordoon - Cormaya only."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kazordoon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hey, we ARE at Kazordoon! Must be the cavemadness..."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "beer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sometimes being drunk means seeing two rivers. I survive by steering right between them."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dwarf"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Deep inside, we're all dwarfs."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gurbasch"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ah, my brother in Cormaya. He can take you back."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "cormaya",
+     "passage"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are grand postman or higher in the post guild"
+      ],
+      "text": [
+       "So you want to go to Cormaya? 150 gold?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have recently attacked a player"
+          ],
+          "text": [
+           "First get rid of those blood stains! You are not going to ruin my vehicle!"
+          ]
+         },
+         {
+          "if": [
+           "you have a premium account",
+           "you are at step 4 of “checking the passages”",
+           "you have the money"
+          ],
+          "text": [
+           "Full steam ahead!"
+          ],
+          "does": [
+           {
+            "text": "You pay the money"
+           },
+           {
+            "text": "Takes you to another place",
+            "x": 33309,
+            "y": 31989,
+            "z": 15
+           },
+           {
+            "text": "You are now at step 5 of “checking the passages”"
+           }
+          ],
+          "ends": true
+         },
+         {
+          "if": [
+           "you have a premium account",
+           "you have the money"
+          ],
+          "text": [
+           "Full steam ahead!"
+          ],
+          "does": [
+           {
+            "text": "You pay the money"
+           },
+           {
+            "text": "Takes you to another place",
+            "x": 33309,
+            "y": 31989,
+            "z": 15
+           }
+          ],
+          "ends": true
+         },
+         {
+          "if": [
+           "you have the money"
+          ],
+          "text": [
+           "I'm sorry, but you need a premium account in order to travel onboard our ships."
+          ]
+         },
+         {
+          "text": [
+           "You don't have enough money."
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": [
+       "So you want to go to Cormaya? 160 gold?"
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "hiho"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Shut up and wait like the rest, jawoll!"
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Yeah, yeah, walk, it's cheaper."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

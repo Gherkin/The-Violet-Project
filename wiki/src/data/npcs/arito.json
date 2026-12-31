@@ -1,0 +1,553 @@
+{
+ "name": "Arito",
+ "look": {
+  "type": 132,
+  "head": 59,
+  "body": 74,
+  "legs": 62,
+  "feet": 115
+ },
+ "town": "Ankrahmun",
+ "place": "126 tiles west and 33 tiles south of Ankrahmun, 1 floor up",
+ "x": 33069,
+ "y": 32886,
+ "z": 6,
+ "job": "I am the owner of this tavern.",
+ "services": [],
+ "sells": [
+  {
+   "id": 2689,
+   "name": "bread",
+   "price": 8
+  },
+  {
+   "id": 2696,
+   "name": "cheese",
+   "price": 12
+  },
+  {
+   "id": 2666,
+   "name": "meat",
+   "price": 10
+  },
+  {
+   "id": 2671,
+   "name": "ham",
+   "price": 16
+  },
+  {
+   "id": 2667,
+   "name": "fish",
+   "price": 6
+  },
+  {
+   "id": 2012,
+   "name": "mug of lemonade",
+   "price": 3
+  },
+  {
+   "id": 2012,
+   "name": "mug of wine",
+   "price": 4
+  },
+  {
+   "id": 2012,
+   "name": "mug of water",
+   "price": 2
+  }
+ ],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello frodo",
+     "hi frodo",
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Be mourned, pilgrim in flesh."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Do visit us again."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am the owner of this tavern."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tavern"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This tavern is called the 'Old Scarab's Shell'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My name is Arito."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It is exactly [time]."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "pharaoh"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Blessed be our saviour."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibianus"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A foolish king who resides over foolish mortals."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "army"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our army is strong and unyielding."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This servant of evil won't even dare to enter our city and to call the wrath of our pharaoh upon him."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "arena"
+    ],
+    "answers": [
+     {
+      "text": [
+       "In the arena life challenges death. Death will be victorious in the end, but in the meantime there is much for the living to learn in preparation."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our pharaoh does not have any use for such a weapon. Powerful though it may be, it is nothing compared to his divine power."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Thais is the capital of an insolent realm. Its people embrace life without understanding the alternative."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Why, this is our world of course."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Carlin is the twin sister of Thais. Another city that has not found the true path yet."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "news",
+     "rumors"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I've heard some blasphemous adventurers have excavated one of the ancient burial sites in the desert."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "darama"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This is our continent. Ankrahmun is its biggest and most marvelous city."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "darashia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A city of the lost."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "daraman"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I know little about his heretic teachings."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ankrahmun",
+     "city"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our city is a marvel. It is the envy of the whole world."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "arkhothep"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our pharaoh is our father, shepherd and teacher."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "mortality"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Mortality keeps us from finding our way to ascension."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ascension"
+    ],
+    "answers": [
+     {
+      "text": [
+       "For us mortals ascension is but a distant dream."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "akh'rah uthun"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The Akh'rah Uthun is what constitutes our self."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "akh"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The Akh is our body, both in death and in life."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "undead",
+     "undeath"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Undeath is a blessing."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "rah"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The Rah is our lifeforce. It is the source of our inner light."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "uthun"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The Uthun is what we learn and remember."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "mourn"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Mortality is a curse. That is why mortals have to be mourned."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "palace"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The residence of our beloved pharaoh can be found to the south of the arena."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "temple"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The temple is to the east, not far from the shore."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "buy",
+     "offer",
+     "do you sell",
+     "do you have"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can offer you bread, cheese, ham or meat."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "food"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Looking for food? I have lemonade, wine, water, bread, cheese, ham, meat and fish."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Please show some patience, [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Please visit us again."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Would you like to buy bread for 8 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Here it is."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "I am sorry, but you do not have enough gold."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Maybe later."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

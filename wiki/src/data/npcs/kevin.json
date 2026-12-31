@@ -1,0 +1,1418 @@
+{
+ "name": "Kevin",
+ "look": {
+  "type": 128,
+  "head": 76,
+  "body": 43,
+  "legs": 38,
+  "feet": 76
+ },
+ "town": "Kazordoon",
+ "place": "80 tiles west and 93 tiles south of Kazordoon, 1 floor up",
+ "x": 32569,
+ "y": 32018,
+ "z": 6,
+ "job": "I am the head of the Tibian Postmaster's Guild.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Postman Quest",
+   "about": "Missions for the post guild. Members pay less for letters and parcels, and grand postmen pay less for most ships and carpets.",
+   "text": "Lets you join the post guild, gives you all of its missions, and promotes you.",
+   "others": [
+    "Captain Bluebear",
+    "Uzon",
+    "Captain Seahorse",
+    "Brodrosch",
+    "A Strange Fellow",
+    "Wally",
+    "Dermot",
+    "Hugo",
+    "Talphion",
+    "Queen Eloise",
+    "Noodles",
+    "Benjamin",
+    "Lokur",
+    "Kroox",
+    "Dove",
+    "Liane",
+    "Chrystal",
+    "Olrik",
+    "Markwin"
+   ],
+   "page": "postman-quest"
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Greetings [your name], what brings you here?"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My name is Kevin. Kevin Postner, that is."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am the head of the Tibian Postmaster's Guild."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "guild",
+     "postmaster"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We are a powerful organisation that is vital part of Tibian society. It's a honour and a privilege to be a member."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "academy"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ah, yes! One day I will found a postofficers academy. Perhaps with the help of our most able members. But rhats a task for another day."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "wally"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Wally is my right hand, so to say. He is the head to our guilds office branch."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "branch"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, thers the depot branch, the office brance, the delivery branch and some officers for special operations."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "special operations"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are below grand postman for special operations in the post guild"
+      ],
+      "text": [
+       "Sorry but I won't talk about this matter with someone of your rank."
+      ]
+     },
+     {
+      "if": [
+       "you are grand postman for special operations or higher in the post guild"
+      ],
+      "text": [
+       "We have a secret branch, called 'the stamps of the gods'. They secretly supervise our members reliability and have an eye on certain groups of interest that want to gain influence over our guild."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "member"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have not started “checking the passages”"
+      ],
+      "text": [
+       "We have high standards for our members. To rise in our guild is a difficult but rewarding task. Why do you ask? Are you interested in joining?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Hm, I might consider your proposal, but first you will have to prove your worth by doing some tasks for us. Are you willing to do that?"
+          ],
+          "replies": [
+           {
+            "say": [
+             "yes"
+            ],
+            "answers": [
+             {
+              "text": [
+               "Excellent! Your first task will be quite simple. But you should better write my instructions down anyways. You can read and write?"
+              ],
+              "replies": [
+               {
+                "say": [
+                 "yes"
+                ],
+                "answers": [
+                 {
+                  "text": [
+                   "So listen, you will check certain tours our members have to take to see if there is some trouble. First travel with Captain Bluebear's ship from Thais to Carlin, understood?"
+                  ],
+                  "replies": [
+                   {
+                    "say": [
+                     "yes"
+                    ],
+                    "answers": [
+                     {
+                      "text": [
+                       "Excellent! Once you have done that you will travel with Uzon to Edron. You will find him in the Femor Hills. Understood?"
+                      ],
+                      "replies": [
+                       {
+                        "say": [
+                         "yes"
+                        ],
+                        "answers": [
+                         {
+                          "text": [
+                           "Fine, fine! Next, travel with Captain Seahorse to the city of Venore. Understood?"
+                          ],
+                          "replies": [
+                           {
+                            "say": [
+                             "yes"
+                            ],
+                            "answers": [
+                             {
+                              "text": [
+                               "Good! Finally, find the technomancer Brodrosch and travel with him to the Isle of Cormaya. After this passage report back to me here. Understood?"
+                              ],
+                              "replies": [
+                               {
+                                "say": [
+                                 "yes"
+                                ],
+                                "answers": [
+                                 {
+                                  "text": [
+                                   "Ok, remember: the Tibian mail service puts trust in you! Don't fail and report back soon. Just tell me about your MISSION."
+                                  ],
+                                  "does": [
+                                   {
+                                    "text": "You are now at step 1 of “checking the passages”"
+                                   }
+                                  ]
+                                 }
+                                ]
+                               },
+                               {
+                                "say": [
+                                 "anything else"
+                                ],
+                                "answers": [
+                                 {
+                                  "text": [
+                                   "I thought so. The mail service is not for just anyone."
+                                  ]
+                                 }
+                                ]
+                               }
+                              ]
+                             }
+                            ]
+                           },
+                           {
+                            "say": [
+                             "anything else"
+                            ],
+                            "answers": [
+                             {
+                              "text": [
+                               "I thought so. The mail service is not for just anyyone."
+                              ]
+                             }
+                            ]
+                           }
+                          ]
+                         }
+                        ]
+                       },
+                       {
+                        "say": [
+                         "anything else"
+                        ],
+                        "answers": [
+                         {
+                          "text": [
+                           "I thought so. The mail service is not for just anyone."
+                          ]
+                         }
+                        ]
+                       }
+                      ]
+                     }
+                    ]
+                   },
+                   {
+                    "say": [
+                     "anything else"
+                    ],
+                    "answers": [
+                     {
+                      "text": [
+                       "I thought so. The mail service is not for just anyone."
+                      ]
+                     }
+                    ]
+                   }
+                  ]
+                 }
+                ]
+               },
+               {
+                "say": [
+                 "anything else"
+                ],
+                "answers": [
+                 {
+                  "text": [
+                   "I am sorry, but being illiterate disqualifies you from joining."
+                  ]
+                 }
+                ]
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "say": [
+             "anything else"
+            ],
+            "answers": [
+             {
+              "text": [
+               "I thought so. The mail service is not for just anyone."
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "I thought so. The mail service is not for just anyone."
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you have started “checking the passages”"
+      ],
+      "text": [
+       "You are already a member, [your name]."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "mission"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are at step 1 of “the last mission of the post guild”",
+       "your rank in the post guild is lower than the rank that you have earned"
+      ],
+      "text": [
+       "Your eagerness is a virtue, young one, but first lets talk about advancement."
+      ]
+     },
+     {
+      "if": [
+       "you are at step 1 of “returning the posthorn”",
+       "you have not started “the letters for Santa Claus”"
+      ],
+      "text": [
+       "So are you ready for another Mission?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "your rank in the post guild is lower than the rank that you have earned"
+          ],
+          "text": [
+           "Your eagerness is a virtue, young one, but first lets talk about advancement."
+          ]
+         },
+         {
+          "text": [
+           "So listen well. Behind the lower left door you will find a bag. The letters in the bag are for none other than Santa Claus! Deliver them to his house on the isle of Vega, USE the bag on his mailbox and report back here."
+          ],
+          "does": [
+           {
+            "text": "You are now at step 1 of “the letters for Santa Claus”"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Too bad, perhaps another time then."
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you have not started “Waldo's posthorn”",
+       "you are at step 1 of “the search for Waldo”"
+      ],
+      "text": [
+       "You are not done with your current mission. Search for the whereabout of Postofficer Waldo. Please report back when you are ready."
+      ]
+     },
+     {
+      "if": [
+       "you have started “the measurements”",
+       "you are before step 7 of “the measurements”"
+      ],
+      "text": [
+       "You are not done with your current mission. We still need the measurements of several postofficers. Please report back when you are ready."
+      ]
+     },
+     {
+      "if": [
+       "you have started “the new uniforms”",
+       "you are before step 10 of “the new uniforms”"
+      ],
+      "text": [
+       "You are not done with your current mission. Make sure Hugo chief is tailoring our new uniforms. Please report back when you are ready."
+      ]
+     },
+     {
+      "if": [
+       "you are past step 1 of “the bones”",
+       "you are before step 20 of “the bones”"
+      ],
+      "text": [
+       "Do you bring a bone for our officers' safety fund?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have a bone"
+          ],
+          "text": [
+           "Excellent! You have collected [number] bones. Just report about your mission again if you find more."
+          ],
+          "does": [
+           {
+            "text": "Takes a bone"
+           },
+           {
+            "text": "“the bones” goes to the next step"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "You have no suitable bone with you. Too bad, but you surely will find some more."
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are past step 1 of “the bones”",
+       "you are at step 20 of “the bones”"
+      ],
+      "text": [
+       "Do you bring a bone for our officers' safety fund?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have a bone"
+          ],
+          "text": [
+           "You have collected all the [number] bones needed. Excellent! Now let's talk about further missions if you are interested."
+          ],
+          "does": [
+           {
+            "text": "Takes a bone"
+           },
+           {
+            "text": "“the bones” goes to the next step"
+           },
+           {
+            "text": "You are now at step 2 of “the rank that you have earned”"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "You have no suitable bone with you. Too bad, but you surely will find some more."
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you have started “the bill for David Brassacres”",
+       "you are before step 3 of “the bill for David Brassacres”"
+      ],
+      "text": [
+       "You are not done with your current mission. Find David Brassacres and hand him that bill. Report when you are ready."
+      ]
+     },
+     {
+      "if": [
+       "you have not started “checking the passages”"
+      ],
+      "text": [
+       "You are not a member of our guild yet! We have high standards for our members. To rise in our guild is a difficult but rewarding task. Are you interested in joining?"
+      ],
+      "like": "member"
+     },
+     {
+      "if": [
+       "you are at step 1 of “the last mission of the post guild”"
+      ],
+      "text": [
+       "You have mastered all our current missions. There's nothing left to be done ... for now."
+      ]
+     },
+     {
+      "if": [
+       "you are at step 1 of “the letter for Markwin”"
+      ],
+      "text": [
+       "You are not done with your current mission. Deliver that letter to king Markwin. Please report back when you are ready."
+      ]
+     },
+     {
+      "if": [
+       "you are at step 2 of “the letter for Markwin”"
+      ],
+      "text": [
+       "You have delivered that letter? You are a true postofficer. All over the land bards shall praise your name. There are no missions for you left right now."
+      ],
+      "does": [
+       {
+        "text": "You are now at step 1 of “the last mission of the post guild”"
+       },
+       {
+        "text": "You are now at step 5 of “the rank that you have earned”"
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 1 of “the letters for Santa Claus”"
+      ],
+      "text": [
+       "You are not done with your current mission. Deliver those letters to Santa. Please report back when you are ready."
+      ]
+     },
+     {
+      "if": [
+       "you are at step 2 of “the letters for Santa Claus”"
+      ],
+      "text": [
+       "You did it? I hope you did not catch a flu in the cold! However theres another mission for you. Are you interested?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Excellent. Here is a letter for you to deliver. Well, to be honest, no one else volunteered. It's a letter from the mother of Markwin, the king of Mintwallin. Deliver that letter to him, but note that you will not be welcome there."
+          ],
+          "does": [
+           {
+            "text": "You are now at step 1 of “the letter for Markwin”"
+           },
+           {
+            "text": "You get a letter to Markwin"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Too bad, perhaps another time then."
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 1 of “Waldo's posthorn”"
+      ],
+      "text": [
+       "So Waldo is dead? This is grave news indeed. Did you recover his posthorn?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have a Waldos Posthorn"
+          ],
+          "text": [
+           "Thank you. We will honour this. Your next mission will be a very special one. Good thing you are a special person as well. Are you ready?"
+          ],
+          "does": [
+           {
+            "text": "Takes a Waldos Posthorn"
+           },
+           {
+            "text": "You are now at step 1 of “returning the posthorn”"
+           },
+           {
+            "text": "You are now at step 4 of “the rank that you have earned”"
+           }
+          ],
+          "like": "mission"
+         },
+         {
+          "text": [
+           "Hm, no, you don't have it. Too bad, go and look for it."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Too bad, go and look for it."
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 7 of “the measurements”"
+      ],
+      "text": [
+       "Once more you have impressed me! Are you willing to do another job?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Ok but your next assignment might be dangerous. Our Courier Waldo has been missing for a while. I must assume he is dead. Can you follow me so far?"
+          ],
+          "replies": [
+           {
+            "say": [
+             "yes"
+            ],
+            "answers": [
+             {
+              "text": [
+               "Find out about his whereabouts and retrieve him or at least his posthorn. He was looking for a new underground passage that is rumoured to be found underneath the troll-infested Mountain east of Thais."
+              ],
+              "does": [
+               {
+                "text": "You are now at step 1 of “the search for Waldo”"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "say": [
+             "anything else"
+            ],
+            "answers": [
+             {
+              "text": [
+               "Too bad, perhaps you will try some other time then."
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Too bad, perhaps another time then."
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 10 of “the new uniforms”"
+      ],
+      "text": [
+       "Excellent! Another job well done! Would you accept another mission?"
+      ],
+      "does": [
+       {
+        "text": "You are now at step 3 of “the rank that you have earned”"
+       }
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "your rank in the post guild is lower than the rank that you have earned"
+          ],
+          "text": [
+           "Your eagerness is a virtue, young one, but first let's talk about advancement."
+          ]
+         },
+         {
+          "text": [
+           "Good, so listen. Hugo Chief informed me that he needs the measurements of our postofficers. Go and bring me the measurements of Ben, Lokur, Dove, Liane, Chrystal and Olrik."
+          ],
+          "does": [
+           {
+            "text": "You are now at step 1 of “the measurements”"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Too bad, perhaps another time then."
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 1 of “the present for Dermot”"
+      ],
+      "text": [
+       "You are not done with your current mission. Deliver that present to Fibula. Please report back when you are ready."
+      ]
+     },
+     {
+      "if": [
+       "you are at step 2 of “the present for Dermot”"
+      ],
+      "text": [
+       "Splendid, I knew we could trust you. I would like to ask for your help in another matter. Are you interested?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Ok. We need a new set of uniforms, and only the best will do for us. Please travel to Venore and negotiate with Hugo Chief a contract for new uniforms."
+          ],
+          "does": [
+           {
+            "text": "You are now at step 1 of “the new uniforms”"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Too bad, perhaps another time then."
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 1 of “the bones”"
+      ],
+      "text": [
+       "Do you bring ONE bone for our officers' safety fund or ALL bones at once?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "one"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have a bone"
+          ],
+          "text": [
+           "Excellent! You have collected [number] bones. Just report about your mission again if you find more."
+          ],
+          "does": [
+           {
+            "text": "Takes a bone"
+           },
+           {
+            "text": "“the bones” goes to the next step"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "all"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Are you sure you have collected all the 20 bones needed?"
+          ],
+          "replies": [
+           {
+            "say": [
+             "yes"
+            ],
+            "answers": [
+             {
+              "if": [
+               "you have 20× bone"
+              ],
+              "text": [
+               "You have collected all the 20 bones needed. Excellent! Now let's talk about further missions if you are interested."
+              ],
+              "does": [
+               {
+                "text": "Takes 20× bone"
+               },
+               {
+                "text": "You are now at step 21 of “the bones”"
+               },
+               {
+                "text": "You are now at step 2 of “the rank that you have earned”"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "say": [
+             "anything else"
+            ],
+            "answers": [
+             {
+              "text": [
+               "You have not enough bones with you. Too bad, but you surely will find some more."
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are past step 20 of “the bones”"
+      ],
+      "text": [
+       "You have made it! We have enough bones for the fund! You remind me of myself when I was young! Interested in another mission?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "your rank in the post guild is lower than the rank that you have earned"
+          ],
+          "text": [
+           "Your eagerness is a virtue, young one, but first lets talk about advancement."
+          ]
+         },
+         {
+          "text": [
+           "Since I am convinced I can trust you, this time you must deliver a valuable present to Dermot on Fibula. Do NOT open it!!! You will find the present behind the door here on the lower right side of this room."
+          ],
+          "does": [
+           {
+            "text": "You are now at step 1 of “the present for Dermot”"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Too bad, perhaps another time then."
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 3 of “the bill for David Brassacres”"
+      ],
+      "text": [
+       "You truly got him? Quite impressive. You are a very prommising candidate! I think I have another mission for you. Are you interested?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Ok, listen: we have some serious trouble with agressive dogs lately. We have accumulated some bones as a sort of pacifier but we need more. Collect 20 Bones like the one in my room to the left and report here."
+          ],
+          "does": [
+           {
+            "text": "You are now at step 1 of “the bones”"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Too bad, perhaps another time then."
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 1 of “the jammed mailbox”"
+      ],
+      "text": [
+       "You are not done with your current mission. The mailbox is still not fixed. Report if you are ready."
+      ]
+     },
+     {
+      "if": [
+       "you are at step 2 of “the jammed mailbox”"
+      ],
+      "text": [
+       "Excellent, you got it fixed! This will teach this mailbox a lesson indeed! Are you interested in another assignment?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For your noble deeds I grant you the title Assistant Postofficer. All Postofficers will charge you less money from now on. After every second mission ask me for an ADVANCEMENT. Your next task will be a bit more challenging. Do you feel ready for it?"
+          ],
+          "does": [
+           {
+            "text": "Now you are assistant postofficer in the post guild"
+           },
+           {
+            "text": "You are now at step 1 of “the rank that you have earned”"
+           }
+          ],
+          "replies": [
+           {
+            "say": [
+             "yes"
+            ],
+            "answers": [
+             {
+              "text": [
+               "I need you to deliver a bill to the stage magician David Brassacres. He's hiding from his creditors somewhere in Venore. It's likely you will have to trick him somehow to reveal his identity. Report back when you delivered this bill."
+              ],
+              "does": [
+               {
+                "text": "You get a bill"
+               },
+               {
+                "text": "You are now at step 1 of “the bill for David Brassacres”"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "say": [
+             "anything else"
+            ],
+            "answers": [
+             {
+              "text": [
+               "Too bad, perhaps another time then."
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Too bad, perhaps another time then."
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are before step 5 of “checking the passages”"
+      ],
+      "text": [
+       "You are not done with your current mission. Make sure all the passages are secure. Report if you are ready."
+      ]
+     },
+     {
+      "if": [
+       "you are at step 5 of “checking the passages”"
+      ],
+      "text": [
+       "So you have finally made it! I did not think that you would have it in you ... However: are you ready for another assignment?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "I am glad to hear that. One of our mailboxes was reported to be jammed. It is located on the so called 'mountain' on the isle Folda. Get a crowbar and fix the mailbox. Report about your mission when you have done so."
+          ],
+          "does": [
+           {
+            "text": "You are now at step 1 of “the jammed mailbox”"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "I thought so. The mail service is not for just anyone."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "advancement"
+    ],
+    "answers": [
+     {
+      "if": [
+       "your rank in the post guild is lower than the rank that you have earned"
+      ],
+      "text": [
+       "You are worthy indeed. Do you want to advance in our guild?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you are at step 2 of “the rank that you have earned”"
+          ],
+          "text": [
+           "I grant you the title of postman. You are now a full member of our guild. Here have your own officers hat and wear it with pride."
+          ],
+          "does": [
+           {
+            "text": "Now you are postman in the post guild"
+           },
+           {
+            "text": "You get a post officers hat"
+           }
+          ]
+         },
+         {
+          "if": [
+           "you are at step 3 of “the rank that you have earned”"
+          ],
+          "text": [
+           "From now on it shall be known that you are a grand postman. You are now a privileged member until the end of days. Most captains around the world have an agreement with our guild to transport our privileged members, like you, for less gold."
+          ],
+          "does": [
+           {
+            "text": "Now you are grand postman in the post guild"
+           }
+          ]
+         },
+         {
+          "if": [
+           "you are at step 4 of “the rank that you have earned”"
+          ],
+          "text": [
+           "From now on you are a grand postman for special operations. You are an honoured member of our guild and earned the privilege of your own post horn. Here, take it."
+          ],
+          "does": [
+           {
+            "text": "Now you are grand postman for special operations in the post guild"
+           },
+           {
+            "text": "You get a post horn"
+           }
+          ]
+         },
+         {
+          "if": [
+           "you are at step 5 of “the rank that you have earned”"
+          ],
+          "text": [
+           "I grant you the title of archpostman. You are a legend in our guild. As privilege of your newly aquired status you are allowed to make use of certain mailboxes in dangerous areas. Just look out for them and you'll see."
+          ],
+          "does": [
+           {
+            "text": "Now you are archpostman in the post guild"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "your rank in the post guild is not lower than the rank that you have earned"
+      ],
+      "text": [
+       "Sorry, but you are not yet ready for advancement."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dress pattern"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are at step 8 of “the new uniforms”"
+      ],
+      "text": [
+       "Fine, fine. I think that should do it. Tell Hugo that we order those uniforms. The completed dress pattern will soon arrive in Venore. Report to me when you have talked to him."
+      ],
+      "does": [
+       {
+        "text": "You are now at step 9 of “the new uniforms”"
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 6 of “the new uniforms”"
+      ],
+      "text": [
+       "The queen has sent me the samples we needed. The next part is tricky. We need the uniforms to emanate some odor that dogs hate.The dog with the best 'taste' in that field is Noodles, the dog of King Tibianus. Do you understand so far?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Good. Go there and find out what taste he dislikes most: moldy cheese, a piece of fur or a bananaskin. Tell him to SNIFF, then the object. Show him the object and ask 'Do you like that?'. DONT let the guards know what you are doing."
+          ],
+          "does": [
+           {
+            "text": "You are now at step 7 of “the new uniforms”"
+           },
+           {
+            "text": "Decides “the smell that Noodles hates”"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Too bad, perhaps you can try doing it some other time then."
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 2 of “the new uniforms”"
+      ],
+      "text": [
+       "Oh yes, where did we get that from ...? Let's see, first ask the great technomancer in Kazordoon for the technical details. Return here afterwards."
+      ],
+      "does": [
+       {
+        "text": "You are now at step 3 of “the new uniforms”"
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 4 of “the new uniforms”"
+      ],
+      "text": [
+       "The mail with Talphion's instructions just arrived. I remember we asked Queen Eloise of Carlin for the perfect colours. Go there, ask her about the UNIFORMS and report back here."
+      ],
+      "does": [
+       {
+        "text": "You are now at step 5 of “the new uniforms”"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "uniform"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are at step 6 of “taking the present”"
+      ],
+      "text": [
+       "The queen has sent me the samples we needed. The next part is tricky. We need the uniforms to emanate some odor that dogs hate.The dog with the best 'taste' in that field is Noodles, the dog of King Tibianus. Do you understand so far?"
+      ],
+      "like": "dress pattern"
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Please wait a moment."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "How rude!"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,404 @@
+{
+ "name": "Pemaret",
+ "look": {
+  "type": 128,
+  "head": 79,
+  "body": 10,
+  "legs": 127,
+  "feet": 127
+ },
+ "town": "Edron",
+ "place": "70 tiles east and 142 tiles south of Edron, 1 floor up",
+ "x": 33287,
+ "y": 31956,
+ "z": 6,
+ "job": "I'm a fisherman and I take along people to Edron. You can also buy some fresh fish.",
+ "services": [],
+ "sells": [
+  {
+   "id": 2667,
+   "name": "fish",
+   "price": 5
+  }
+ ],
+ "buys": [],
+ "spells": [],
+ "travels": [
+  {
+   "to": "Edron",
+   "price": 20,
+   "premium": false,
+   "x": 33175,
+   "y": 31764,
+   "z": 6
+  },
+  {
+   "to": "Edron",
+   "price": 10,
+   "premium": false,
+   "x": 33175,
+   "y": 31764,
+   "z": 6,
+   "if": [
+    "you are grand postman or higher in the post guild"
+   ]
+  }
+ ],
+ "quests": [
+  {
+   "name": "Postman Quest",
+   "about": "Missions for the post guild. Members pay less for letters and parcels, and grand postmen pay less for most ships and carpets.",
+   "text": "Asks for less money if your rank in the guild is high enough.",
+   "others": [
+    "Kevin",
+    "Captain Bluebear",
+    "Uzon",
+    "Captain Seahorse",
+    "Brodrosch",
+    "A Strange Fellow",
+    "Wally",
+    "Dermot",
+    "Hugo",
+    "Talphion",
+    "Queen Eloise",
+    "Noodles",
+    "Benjamin",
+    "Lokur",
+    "Kroox",
+    "Dove",
+    "Liane",
+    "Chrystal",
+    "Olrik",
+    "Markwin"
+   ],
+   "page": "postman-quest"
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are male"
+      ],
+      "text": [
+       "Greetings, young man. Looking for a passage or some fish, [your name]?"
+      ]
+     },
+     {
+      "if": [
+       "you are female"
+      ],
+      "text": [
+       "Greetings, young lady. Looking for a passage or some fish, [your name]?"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye. You are welcome."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My name is Pemaret, the fisherman."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I'm a fisherman and I take along people to Edron. You can also buy some fresh fish."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia",
+     "sea"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I love to sail on the seas of Tibia."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "cormaya",
+     "isle"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's a lovely and peaceful isle. Did you already visit the nice sandy beach?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "beach"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There is a nice sandy beach in the west of Cormaya."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ship",
+     "boat",
+     "passage"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My boat is ready to bring you to Edron."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "edron"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are grand postman or higher in the post guild"
+      ],
+      "text": [
+       "Do you want to get to Edron for 10 gold?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have recently attacked a player"
+          ],
+          "text": [
+           "First get rid of those blood stains! You are not going to ruin my vehicle!"
+          ]
+         },
+         {
+          "if": [
+           "you have the money"
+          ],
+          "text": [
+           "Here we go!"
+          ],
+          "does": [
+           {
+            "text": "You pay the money"
+           },
+           {
+            "text": "Takes you to another place",
+            "x": 33175,
+            "y": 31764,
+            "z": 6
+           }
+          ],
+          "ends": true
+         },
+         {
+          "text": [
+           "You don't have enough money."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Maybe later."
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": [
+       "Do you want to get to Edron for 20 gold?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "eremo",
+     "sage"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Oh, you know the good old sage Eremo. I can bring you to his little island. Do you want me to do that?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have recently attacked a player"
+          ],
+          "text": [
+           "First get rid of those blood stains! You are not going to ruin my vehicle!"
+          ]
+         },
+         {
+          "text": [
+           "Here we go!"
+          ],
+          "does": [
+           {
+            "text": "Takes you to another place",
+            "x": 33315,
+            "y": 31882,
+            "z": 7
+           }
+          ],
+          "ends": true
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Maybe later."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "One moment please, [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye. You are welcome."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy a fresh fish for 5 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Here it is."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get a fish"
+         }
+        ]
+       },
+       {
+        "text": [
+         "I am sorry, but you do not have enough gold."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Maybe later."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

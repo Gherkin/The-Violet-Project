@@ -1,0 +1,1024 @@
+{
+ "name": "Shanar",
+ "look": {
+  "type": 144,
+  "head": 0,
+  "body": 93,
+  "legs": 105,
+  "feet": 76
+ },
+ "town": "Ab'Dendriel",
+ "place": "75 tiles west and 21 tiles south of Ab'Dendriel, 1 floor underground",
+ "x": 32657,
+ "y": 31655,
+ "z": 8,
+ "job": "I sell weapons, shields, and armor, and teach protective spells.",
+ "services": [
+  "Heals you if you are badly hurt"
+ ],
+ "sells": [
+  {
+   "id": 2379,
+   "name": "dagger",
+   "price": 5
+  },
+  {
+   "id": 2389,
+   "name": "spear",
+   "price": 10
+  },
+  {
+   "id": 2384,
+   "name": "rapier",
+   "price": 15
+  },
+  {
+   "id": 2385,
+   "name": "sabre",
+   "price": 35
+  },
+  {
+   "id": 2376,
+   "name": "sword",
+   "price": 85
+  },
+  {
+   "id": 2401,
+   "name": "staff",
+   "price": 40
+  },
+  {
+   "id": 2397,
+   "name": "longsword",
+   "price": 160
+  },
+  {
+   "id": 2420,
+   "name": "machete",
+   "price": 35
+  },
+  {
+   "id": 2410,
+   "name": "throwing knife",
+   "price": 25
+  },
+  {
+   "id": 2464,
+   "name": "chain armor",
+   "price": 200
+  },
+  {
+   "id": 2465,
+   "name": "brass armor",
+   "price": 450
+  },
+  {
+   "id": 2467,
+   "name": "leather armor",
+   "price": 35
+  },
+  {
+   "id": 2458,
+   "name": "chain helmet",
+   "price": 52
+  },
+  {
+   "id": 2461,
+   "name": "leather helmet",
+   "price": 12
+  },
+  {
+   "id": 2509,
+   "name": "steel shield",
+   "price": 240
+  },
+  {
+   "id": 2512,
+   "name": "wooden shield",
+   "price": 15
+  },
+  {
+   "id": 2648,
+   "name": "chain legs",
+   "price": 80
+  }
+ ],
+ "buys": [
+  {
+   "id": 2651,
+   "name": "coat",
+   "price": 1
+  },
+  {
+   "id": 2650,
+   "name": "jacket",
+   "price": 1
+  },
+  {
+   "id": 2476,
+   "name": "knight armor",
+   "price": 875
+  },
+  {
+   "id": 2466,
+   "name": "golden armor",
+   "price": 1500
+  },
+  {
+   "id": 2467,
+   "name": "leather armor",
+   "price": 12
+  },
+  {
+   "id": 2464,
+   "name": "chain armor",
+   "price": 70
+  },
+  {
+   "id": 2465,
+   "name": "brass armor",
+   "price": 150
+  },
+  {
+   "id": 2463,
+   "name": "plate armor",
+   "price": 400
+  },
+  {
+   "id": 2461,
+   "name": "leather helmet",
+   "price": 4
+  },
+  {
+   "id": 2458,
+   "name": "chain helmet",
+   "price": 17
+  },
+  {
+   "id": 2457,
+   "name": "steel helmet",
+   "price": 190
+  },
+  {
+   "id": 2460,
+   "name": "brass helmet",
+   "price": 30
+  },
+  {
+   "id": 2473,
+   "name": "viking helmet",
+   "price": 66
+  },
+  {
+   "id": 2459,
+   "name": "iron helmet",
+   "price": 145
+  },
+  {
+   "id": 2462,
+   "name": "devil helmet",
+   "price": 450
+  },
+  {
+   "id": 2475,
+   "name": "warrior helmet",
+   "price": 696
+  },
+  {
+   "id": 2649,
+   "name": "leather legs",
+   "price": 1
+  },
+  {
+   "id": 2648,
+   "name": "chain legs",
+   "price": 20
+  },
+  {
+   "id": 2478,
+   "name": "brass legs",
+   "price": 49
+  },
+  {
+   "id": 2647,
+   "name": "plate legs",
+   "price": 115
+  },
+  {
+   "id": 2477,
+   "name": "knight legs",
+   "price": 375
+  },
+  {
+   "id": 2512,
+   "name": "wooden shield",
+   "price": 5
+  },
+  {
+   "id": 2513,
+   "name": "battle shield",
+   "price": 95
+  },
+  {
+   "id": 2509,
+   "name": "steel shield",
+   "price": 80
+  },
+  {
+   "id": 2511,
+   "name": "brass shield",
+   "price": 16
+  },
+  {
+   "id": 2510,
+   "name": "plate shield",
+   "price": 31
+  },
+  {
+   "id": 2515,
+   "name": "guardian shield",
+   "price": 180
+  },
+  {
+   "id": 2516,
+   "name": "dragon shield",
+   "price": 360
+  },
+  {
+   "id": 2377,
+   "name": "two handed sword",
+   "price": 450
+  },
+  {
+   "id": 2397,
+   "name": "longsword",
+   "price": 51
+  },
+  {
+   "id": 2379,
+   "name": "dagger",
+   "price": 2
+  },
+  {
+   "id": 2382,
+   "name": "club",
+   "price": 1
+  },
+  {
+   "id": 2384,
+   "name": "rapier",
+   "price": 5
+  },
+  {
+   "id": 2385,
+   "name": "sabre",
+   "price": 12
+  },
+  {
+   "id": 2389,
+   "name": "spear",
+   "price": 3
+  },
+  {
+   "id": 2406,
+   "name": "short sword",
+   "price": 10
+  },
+  {
+   "id": 2376,
+   "name": "sword",
+   "price": 25
+  },
+  {
+   "id": 2383,
+   "name": "spike sword",
+   "price": 225
+  },
+  {
+   "id": 2392,
+   "name": "fire sword",
+   "price": 1000
+  },
+  {
+   "id": 2398,
+   "name": "mace",
+   "price": 23
+  }
+ ],
+ "spells": [
+  {
+   "name": "Poison Field",
+   "price": 300,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Fire Field",
+   "price": 500,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Energy Field",
+   "price": 700,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Poison Wall",
+   "price": 1600,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Fire Wall",
+   "price": 2000,
+   "vocations": [
+    "Druid"
+   ]
+  },
+  {
+   "name": "Energy Wall",
+   "price": 2500,
+   "vocations": [
+    "Druid"
+   ]
+  }
+ ],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "ashari"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ashari [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "asha thrazi",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Asha Thrazi."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell weapons, shields, and armor, and teach protective spells."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am Shanar Ethkal."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't care."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Carlin is quite close and we have some trade now and then."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Thais is a town of humans far away."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "venore"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Those human merchants try to sell their low quality weapons and armor here to ruin my trade."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "roderick"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He is some human who lives in a stone house in the south of the town."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "olrik"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This human is sneaking around in the tow far too often."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "elves"
+    ],
+    "answers": [
+     {
+      "text": [
+       "That's our race, so what?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dwarfs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ugly and dirty."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "humans"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Loud and noisy."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "troll"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I own only a few."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "cenath"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Idiots."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kuridai"
+    ],
+    "answers": [
+     {
+      "text": [
+       "That's my caste."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "deraisim"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Squirrels."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "abdaisim"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They don't live here."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "teshial"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Don't know much about them"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A danger to all."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "crunor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't care about gods."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Perhaps more than a myth."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "news"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Nothing I want to talk about."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "magic"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I teach some spells of protection."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "druid"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Druids are great healers."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sorcerer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They understand so few..."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "spell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I teach 'Poison Field', 'Fire Field', 'Energy Field', 'Poison Wall', 'Fire wall', and 'Energy Wall'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "poison field",
+     "fire field",
+     "energy field",
+     "poison wall",
+     "fire wall",
+     "energy wall"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I'm sorry, but this spell is only for druids."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "heal"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are burning"
+      ],
+      "text": [
+       "You are burning. I will help you."
+      ],
+      "does": [
+       {
+        "text": "You stop burning"
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are poisoned"
+      ],
+      "text": [
+       "You are poisoned. I will help you."
+      ],
+      "does": [
+       {
+        "text": "Cures your poison"
+       }
+      ]
+     },
+     {
+      "if": [
+       "you have less than 40 health"
+      ],
+      "text": [
+       "You are looking really bad. Let me heal your wounds."
+      ],
+      "does": [
+       {
+        "text": "Heals you to 40 health"
+       }
+      ]
+     },
+     {
+      "text": [
+       "You aren't looking really bad. Sorry, I can't help you."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "weapon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have spears, swords, rapiers, daggers, longswords, machetes, staffs, and sabres. Interested?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "helmet"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am selling leather helmets and chain helmets. Anything you'd like to buy?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "armor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am selling leather, chain, and brass armor. What do you need?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "shield"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am selling wooden shields and steel shields. What do you want?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "trousers",
+     "legs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am selling chain legs. Do you want to buy any?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "spellbook"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have none here."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "ashari"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Wait, [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Asha Thrazi."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy a dagger for 5 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Thank you. Here it is."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "Sorry, you do not have enough gold."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Maybe you will buy it another time."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "sell",
+    "question": "Do you want to sell a coat for 1 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have it"
+        ],
+        "text": [
+         "Ok. Here is your money."
+        ],
+        "does": [
+         {
+          "text": "Takes it"
+         },
+         {
+          "text": "You get the money"
+         }
+        ]
+       },
+       {
+        "text": [
+         "Sorry, you do not have one."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Ok, then not."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "spell",
+    "question": "Do you want to buy the spell 'Poison Field' for 300 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you know the spell"
+        ],
+        "text": [
+         "You already know that spell."
+        ]
+       },
+       {
+        "if": [
+         "your level is too low"
+        ],
+        "text": [
+         "You need to improve to level [number] to learn this spell."
+        ]
+       },
+       {
+        "if": [
+         "your magic level is too low"
+        ],
+        "text": [
+         "You need to improve to magic level [number] to learn this spell."
+        ]
+       },
+       {
+        "if": [
+         "you do not have the money"
+        ],
+        "text": [
+         "You do not have enough gold to pay my services."
+        ]
+       },
+       {
+        "text": [
+         "From now on you may cast this spell."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You learn the spell"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "As you wish."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

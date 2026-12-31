@@ -1,0 +1,23 @@
+{
+ "name": "Lightfoot",
+ "look": {
+  "type": 32,
+  "head": 0,
+  "body": 0,
+  "legs": 0,
+  "feet": 0
+ },
+ "town": "Venore",
+ "place": "43 tiles west and 4 tiles south of Venore, 1 floor up",
+ "x": 32914,
+ "y": 32080,
+ "z": 6,
+ "job": "",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {}
+}

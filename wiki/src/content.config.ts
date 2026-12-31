@@ -257,6 +257,80 @@ const quests = defineCollection({
 	}),
 });
 
+// What you can say to an NPC, and the answers from the first to the last one that the server tries.
+type Block = {
+	say: string[]; // each of these works
+	answers: {
+		if?: string[];
+		text: string[];
+		does?: { text: string; x?: number; y?: number; z?: number }[];
+		ends?: boolean; // the conversation
+		like?: string; // you can answer the same as after this word
+		replies?: Block[];
+	}[];
+};
+const block: z.ZodType<Block> = z.lazy(() =>
+	z.strictObject({
+		say: z.array(z.string()),
+		answers: z.array(
+			z.strictObject({
+				if: z.array(z.string()).optional(),
+				text: z.array(z.string()),
+				does: z.array(z.strictObject({ text: z.string(), x: z.number().optional(), y: z.number().optional(), z: z.number().optional() })).optional(),
+				ends: z.boolean().optional(),
+				like: z.string().optional(),
+				replies: z.array(block).optional(),
+			}),
+		),
+	}),
+);
+const goods = z.array(
+	z.strictObject({
+		id: z.number(),
+		name: z.string(),
+		price: z.number(),
+		amount: z.number().optional(), // you get this many for the price
+		charges: z.number().optional(), // runes only
+		say: z.string().optional(), // what you call it, if other items have the same name
+		if: z.array(z.string()).optional(),
+	}),
+);
+
+// Written by generate/npcs.py. Do not edit the files by hand.
+const npcs = defineCollection({
+	loader: glob({ pattern: '*.json', base: './src/data/npcs' }),
+	schema: z.strictObject({
+		name: z.string(),
+		// An outfit with its colours, or an item.
+		look: z.strictObject({
+			item: z.number().optional(),
+			type: z.number().optional(),
+			head: z.number().optional(),
+			body: z.number().optional(),
+			legs: z.number().optional(),
+			feet: z.number().optional(),
+		}),
+		town: z.string(), // the nearest one
+		place: z.string(),
+		...position,
+		job: z.string(), // the answer to "job"
+		services: z.array(z.string()),
+		sells: goods,
+		buys: goods,
+		spells: z.array(z.strictObject({ name: z.string(), price: z.number(), vocations: z.array(z.string()), promoted: z.boolean().optional() })),
+		travels: z.array(z.strictObject({ to: z.string(), price: z.number(), premium: z.boolean(), ...position, if: z.array(z.string()).optional() })),
+		quests: z.array(z.strictObject({ name: z.string(), about: z.string(), text: z.string(), page: z.string().optional(), others: z.array(z.string()) })), // page: in src/data/quests
+		talk: z.strictObject({
+			greeting: z.array(block).optional(),
+			talk: z.array(block).optional(),
+			any: z.array(block).optional(), // after each question that has no answer of its own
+			busy: z.array(block).optional(),
+			leaving: z.array(block).optional(),
+			trade: z.array(z.strictObject({ kind: z.enum(['buy', 'sell', 'spell']), question: z.string(), replies: z.array(block) })).optional(),
+		}),
+	}),
+});
+
 // Written by hand. notes/monsters/dragon.mdx is shown on /monsters/dragon/, notes/quests/annihilator-quest.mdx on /quests/annihilator-quest/.
 const notes = defineCollection({
 	loader: glob({ pattern: '**/*.{md,mdx}', base: './src/content/notes' }),
@@ -272,5 +346,6 @@ export const collections = {
 	spells,
 	spawns,
 	quests,
+	npcs,
 	notes,
 };

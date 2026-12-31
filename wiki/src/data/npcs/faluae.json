@@ -1,0 +1,586 @@
+{
+ "name": "Faluae",
+ "look": {
+  "type": 62,
+  "head": 0,
+  "body": 0,
+  "legs": 0,
+  "feet": 0
+ },
+ "town": "Ab'Dendriel",
+ "place": "72 tiles west and 39 tiles south of Ab'Dendriel, on the ground floor",
+ "x": 32660,
+ "y": 31673,
+ "z": 7,
+ "job": "I am the spokesperson of the Deraisim caste.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [
+  {
+   "name": "Find Person",
+   "price": 80,
+   "vocations": [
+    "Druid",
+    "Paladin"
+   ]
+  },
+  {
+   "name": "Light",
+   "price": 100,
+   "vocations": [
+    "Druid",
+    "Paladin"
+   ]
+  },
+  {
+   "name": "Food",
+   "price": 300,
+   "vocations": [
+    "Druid",
+    "Paladin"
+   ]
+  },
+  {
+   "name": "Great Light",
+   "price": 500,
+   "vocations": [
+    "Druid",
+    "Paladin"
+   ]
+  }
+ ],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Free wand or rod",
+   "about": "Each sorcerer gets one wand of vortex for free, and each druid one snakebite rod.",
+   "text": "Gives you the free one. You get it only once, from one NPC.",
+   "others": []
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "ashari"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Greetings, traveller."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell",
+     "asha thrazi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Asha Thrazi, traveller."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am the spokesperson of the Deraisim caste."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am known as Faluae Ethrathil."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sorry, I don't know."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "For a human city Carlin is not that bad. Its still a scar in the natural enviroment of course."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Thais is fa away and that is a good thing."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "venore"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't appreciate that my people buy that much human wares but there is little I can do about it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "roderick"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He is the thaian ambassador."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "olrik"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He is the assistant of the thaian ambassador."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I know nothing about kings."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "elves"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The elves are split in three castes: the Deraisim, the Kuridai, and the Cenath."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dwarfs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Funny little people sometimes. But their tunnels are harmful to the enviroment."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "humans"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't like their stone cities and their stench."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "troll"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I still can't stand the thought of the Kuridai keeping these disgusting creatures in our settlement."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "army"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't understand what you mean."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "cenath"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They think they are so wise but they lost the ability to adore the simple things."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kuridai"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They are paranoid, what makes them so aggressive."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "deraisim"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We only stay here to keep our people together. We hunt for them, provide them with food, and scout the area."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "abdaisim"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our lost brothers and sisters. Oh, we miss them so much."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "teshial"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can only hope they will return one day."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I hope this fallen servant of evil will never find us."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "crunor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I praise the Great Tree and Mother Earth, who gave birth to all life, and Nera, the celestial paladin."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "nera"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The lady of spring, helper of Crunor and Earth itself."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "What is that?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "news"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sorry, the only news I have concern the growth of plants and the coming and going of animal herds."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "rod"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a druid",
+       "you have not had the free wand or rod"
+      ],
+      "text": [
+       "Oh, you did not purchase your first magical rod yet? Please take this little present from me as your magic teacher!"
+      ],
+      "does": [
+       {
+        "text": "Now you have had the free wand or rod"
+       },
+       {
+        "text": "You get a snakebite rod"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "magic"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I learned a little about some minor spells."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "druid"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Druids are very close to Crunor."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sorcerer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They are so ... destructive."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "spellbook"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sorry, I have none on me."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "spell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I could teach you the spells of 'Light', 'Great Light', 'Food', and 'Find Person'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "find person",
+     "light",
+     "food",
+     "great light"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I'm sorry, but this spell is only for druids and paladins."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "ashari"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sorry, I am busy now."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Asha Thrazi, traveller."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "spell",
+    "question": "Do you want to buy the spell 'Find Person' for 80 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you know the spell"
+        ],
+        "text": [
+         "You already know that spell."
+        ]
+       },
+       {
+        "if": [
+         "your level is too low"
+        ],
+        "text": [
+         "You need to advance to level [number] to learn this spell."
+        ]
+       },
+       {
+        "if": [
+         "your magic level is too low"
+        ],
+        "text": [
+         "You need to advance to magic level [number] to learn this spell."
+        ]
+       },
+       {
+        "if": [
+         "you do not have the money"
+        ],
+        "text": [
+         "You do not have enough gold to pay my services."
+        ]
+       },
+       {
+        "text": [
+         "From now on you can cast this spell."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You learn the spell"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "I thought so."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

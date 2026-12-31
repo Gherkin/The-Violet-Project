@@ -1,0 +1,552 @@
+{
+ "name": "Djema",
+ "look": {
+  "type": 136,
+  "head": 77,
+  "body": 9,
+  "legs": 86,
+  "feet": 131
+ },
+ "town": "Darashia",
+ "place": "112 tiles west and 66 tiles south of Darashia, 4 floors up",
+ "x": 33101,
+ "y": 32520,
+ "z": 3,
+ "job": "I am the librarian in this place. I don't like the work too much because we do not really have that many books, and most of them are written by people who have died thousands of years ago. If dad wanted me to have a job to keep me entertained that was a real non-starter.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Blue Djinn Quest",
+   "about": "Help the Marid, the blue djinns, in their war. Then you can trade with Haroun and Nah'bob. You cannot join the Efreet after this.",
+   "text": "Only talks to you after you have joined the Marid.",
+   "others": [
+    "Melchior",
+    "Umar",
+    "Bo'ques",
+    "Maryza",
+    "Fa'hradin",
+    "Rata'mari",
+    "Gabel",
+    "The Orc King",
+    "Haroun",
+    "Nah'bob"
+   ],
+   "page": "blue-djinn-quest"
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "greetings",
+     "djanni'hah"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have joined the Marid"
+      ],
+      "text": [
+       "Wow! A human? Here? Hey? Where do you come from, [your name]? Oh, I'm so excited!"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Aww - you really have to leave so soon? You must come and visit me again. Please - promise me!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My name is Djema. Daddy says it means 'Moonflower' in the old language."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "djem"
+    ],
+    "answers": [
+     {
+      "text": [
+       "That is my name. I do not like it much, though. Everybody around here calls me Djem."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am the librarian in this place. I don't like the work too much because we do not really have that many books, and most of them are written by people who have died thousands of years ago. ...",
+       "If dad wanted me to have a job to keep me entertained that was a real non-starter."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "librarian"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Yes. I administrate the library. You know - registering new books, sorting them in alphabetical order etc. ...",
+       "To be honest I am not very good in this. Thank goodness daddy gave that magical blackboard to me. It is quite useful."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gabel",
+     "father",
+     "dad"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Gabel is my father. He runs this place. Of course, he is not my real daddy. But he adopted me, you know. Or rather, all the Marid adopted me."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "parents"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can't remember them. I... They have both died a long time. At least that is what I have been told. Listen, can we talk about something else?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "marid"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The djinn you have met call themselves the Marid. They are generally very nice. Nice, but boring."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "djinn"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The djinn are a curious race. They are nice, but they are always so serious. Oh, don't get me wrong, there is not a single djinn around here I do not like, but, you know, they are not much fun. ...",
+       "I guess that is because they are all such devout followers of Daraman, but perhaps it is just because of all the bad things that have happened."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "daraman"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Daraman was a human, but he must have been something very special - he was a holy man. To this day daddy and all the other djinn around here look up to Daraman as a true prophet."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Officially there is no king of the djinn. Daddy used to hold the title, but he has chosen to put if off. Of course, he is still the undisputed leader of the Marid. He simply dislikes the title."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "efreet"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Apparently the greenskins are different from the Marid who have raised me. I don't know. Perhaps the Efreet would be more fun than the djinn around here, but then daddy says they are really evil."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "malor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Malor is the leader of the Efreet. I have never seen him, but they say he is really nasty. Daddy always gets upset when this name is pronounced."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "mal'ouquah"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Oh, that place. They say it is pure evil. But I don't think it looks that evil. I have seen the dark fortress once, you know?!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dark fortress"
+    ],
+    "answers": [
+     {
+      "text": [
+       "One night I went there. I wanted to see it for myself. Don't tell daddy, though. He would freak out if he heard I was there."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ashta'daramai"
+    ],
+    "answers": [
+     {
+      "text": [
+       "That's what this place is called. Sure, it is beautiful, but it is as also boring and sometimes downright depressing. Sometimes I feel like I am bound to this place by golden chains."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "human"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have lived here for as long as I can remember, but I know I don't belong here. I belong to them! I am a human! One day I will leave this place, and I will never come back."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "zathroth"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Yes, I have heard his name before. Let's see... Yes, I have read his name in a book! It was a book about gods and creation. Pretty weird stuff."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Daddy has often told me about how huge and mysterious this world is. <Sighs> How much I would like to see it all. But he won't let me go. ...",
+       "I have read books about the northern continent inhabited by thousands and thousands of people. Ordinary humans just like you and me! Imagine that!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "darashia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Darashia is a beautiful city to the north. I have been there! One day Daddy disguised himself, and he took me there. It was awesome. ...",
+       "There was so much life and colour and excitement... <Sighs> I suppose he did it because he knew how much I yearned to go there. Bless him - he only wanted to help. But after that I felt worse than ever."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "edron",
+     "thais",
+     "venore",
+     "kazordoon",
+     "carlin",
+     "ab'dendriel"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have read all about the northern cities. It is almost as if I had been there myself."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ankrahmun"
+    ],
+    "answers": [
+     {
+      "text": [
+       "If there is one city I don't want to see it is Ankrahmun. I have heard all kinds of stories about the pharaoh and his cult of weirdos!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "scarab"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ah, those nasty critters. They give me the creeps!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "pharaoh"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Apparently he is an undead! Yuk - how disgusting!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "palace"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I do not care just how beautiful the pharaoh's palace is. I will never go there. The minute I would see some undead pile of flesh I would dash for the door screaming."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ascension"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have heard that term before. Has to do with the pharaoh's cult, I think, but I do not know for sure, and I'm not particularly eager to learn more about it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "akh'rah",
+     "uthun",
+     "akh"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hm. No - doesn't ring a bell."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kha'zeel"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't know whether I should hate or love these mountains. I mean, they are so beautiful. If only you saw those peaks in the evening, when the sun is setting. It is like a thousand fires that set the horizon aglow. ...",
+       "But... ah, I don't know. I think I would give it all away if I could live somewhere among my own kind."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kha'labal"
+    ],
+    "answers": [
+     {
+      "text": [
+       "That is the huge desert to the east. You can see it from here if you look in the direction of the rising sun. It seems huge... endless... It makes my heart sink whenever I watch it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "war"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Daddy and all the other djinn around here are so restive lately. I know they try not to show it, but I can sense that they are tense and perhaps even a bit afraid. ...",
+       "To be honest I am sick of being patronised. I am a grown-up woman now, and I don't need anybody else's protection anymore!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "melchior"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hm. I think I have heard that name before. A human, wasn't it? I think he used to drop quite often when I was much younger, but I have no clear memory of him. ...",
+       "I think he has not visited Ashta'Daramai for a long time."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "alesar"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have never known this djinn, but apparently there is some sad story behind this. Daddy is very sad that Alesar left us. Of course, he tries not to show, but as usual he does a bad job about it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "lamp"
+    ],
+    "answers": [
+     {
+      "text": [
+       "When I was still a kid I could not understand how it could be that I was not able to sleep in a lamp. ...",
+       "That was when I wanted nothing more than to be like the people around me. <Sighs> I may see things a bit more clearly now, but the feeling of yearning remains."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fa'hradin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Uncle Fad is a weird guy. He is incredibly intelligent, but he is also totally inept in worldly matters. Sometimes I feel he is not quite at home in this world."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fa'hradin lamp"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have heard many a story about this artifact. It was used to trap that Malor guy. Clever idea of good old uncle Fa'hradin."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "book"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The books around here are not exactly what I would call a riveting read. Most of them are technical documents written by uncle Fad at some point or other. Now and then he turns up and brings new files. Not that anybody would ever read them. ...",
+       "It is my job to make sure they are filed and registered."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "greetings",
+     "djanni'hah"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have joined the Marid"
+      ],
+      "text": [
+       "Another human?! Please don't go away! Stay! Please wait a minute, [your name]!"
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Please don't go!"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

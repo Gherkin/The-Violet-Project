@@ -1,0 +1,574 @@
+{
+ "name": "The Queen of the Banshee",
+ "look": {
+  "type": 78,
+  "head": 0,
+  "body": 0,
+  "legs": 0,
+  "feet": 0
+ },
+ "town": "Carlin",
+ "place": "100 tiles west and 81 tiles south of Carlin, 7 floors underground",
+ "x": 32260,
+ "y": 31863,
+ "z": 14,
+ "job": "It is my curse to be the eternal guardian of this ancient place.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Explorer Society Quest",
+   "about": "Missions for the explorers in Port Hope and Northport. At the end you can travel between the two bases.",
+   "text": "Lets you take the spectral dress.",
+   "others": [
+    "Angus",
+    "Mortimer",
+    "Uzgod",
+    "Elvith"
+   ],
+   "page": "explorer-society-quest"
+  },
+  {
+   "name": "Banshee Quest",
+   "about": "Pass six seals, and the banshee queen gives you her kiss.",
+   "text": "Asks about the seals in order, and then takes you to her reward with a kiss.",
+   "others": [],
+   "page": "banshee-quest"
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Be greeted, dear visitor. Come and stay ... a while."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We will meet again."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It hurts me to even think about my mortal past. Its long lost and forgotten. So don't ask me about it!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It is my curse to be the eternal guardian of this ancient place."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "place"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It served as a temple, a source of power and ... as a sender for an ancient race in time long gone by and forgotten."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "race"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The race that built this edifice came to this place from the stars. They ran from an enemy even more horrible than even themselves. But they carried the seed of their own destruction in them."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "seed",
+     "destruction"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This ancient race was annihilated by its own doings, that's all I know. Aeons have passed since then, but the sheer presence of this complex is still defiling and desecrating this area."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "complex"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Its constructors were too strange for you or even me to understand. We cannot know what this ... thing they have built was supposed to be good for. All I can feel is a constant twisting and binding of souls, though that is probably only a side-effect."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ghostlands"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The place you know as the Ghostlands had a different name once ... and many names thereafter. Too many for me to remember them all."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "banshee"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They are my maidens. They give me comfort in my eternal vigil over the last seal."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "seal",
+     "guardian"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am the guardian of the SEVENTH and final seal. The seal to open the last door before ... but perhaps it is better you see it with your own eyes."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "seventh"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are below level 60"
+      ],
+      "text": [
+       "You are not experienced enough to master the challenges ahead or to receive knowledge about the seventh seal. Go and learn more before asking me again."
+      ]
+     },
+     {
+      "if": [
+       "you are above level 59"
+      ],
+      "text": [
+       "If you have passed the first six seals and entered the blue fires that lead to the chamber of the seal you might receive my kiss ... It will open the last seal. Do you think you are ready?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you are at step 1 of “the seal of sacrifice”"
+          ],
+          "text": [
+           "Yessss, I can sense you have passed the seal of sacrifice. Have you passed any other seal yet?"
+          ],
+          "replies": [
+           {
+            "say": [
+             "yes"
+            ],
+            "answers": [
+             {
+              "if": [
+               "you are at step 1 of “the hidden seal”"
+              ],
+              "text": [
+               "I sense you have passed the hidden seal as well. Have you passed any other seal yet?"
+              ],
+              "replies": [
+               {
+                "say": [
+                 "yes"
+                ],
+                "answers": [
+                 {
+                  "if": [
+                   "you are at step 1 of “the plague seal”"
+                  ],
+                  "text": [
+                   "Oh yes, you have braved the plagueseal. Have you passed any other seal yet?"
+                  ],
+                  "replies": [
+                   {
+                    "say": [
+                     "yes"
+                    ],
+                    "answers": [
+                     {
+                      "if": [
+                       "you are at step 1 of “the seal of demonrage”"
+                      ],
+                      "text": [
+                       "Ah, I can sense the power of the seal of demonrage burning in your heart. Have you passed any other seal yet?"
+                      ],
+                      "replies": [
+                       {
+                        "say": [
+                         "yes"
+                        ],
+                        "answers": [
+                         {
+                          "if": [
+                           "you are at step 1 of “the seal of the true path”"
+                          ],
+                          "text": [
+                           "So, you have managed to pass the seal of the true path. Have you passed any other seal yet?"
+                          ],
+                          "replies": [
+                           {
+                            "say": [
+                             "yes"
+                            ],
+                            "answers": [
+                             {
+                              "if": [
+                               "you are at step 1 of “the seal of logic”"
+                              ],
+                              "text": [
+                               "I see! You have mastered the seal of logic. You have made the sacrifice, you have seen the unseen, you possess fortitude, you have filled yourself with power and found your path. You may ask me for my kiss now."
+                              ],
+                              "replies": [
+                               {
+                                "say": [
+                                 "kiss"
+                                ],
+                                "answers": [
+                                 {
+                                  "if": [
+                                   "you have not started “the kiss of the banshee queen”"
+                                  ],
+                                  "text": [
+                                   "Are you prepared to receive my kiss, even though this will mean that your death as well as a part of your soul will forever belong to me, my dear?"
+                                  ],
+                                  "replies": [
+                                   {
+                                    "say": [
+                                     "yes"
+                                    ],
+                                    "answers": [
+                                     {
+                                      "text": [
+                                       "So be it! Hmmmmmm..."
+                                      ],
+                                      "does": [
+                                       {
+                                        "text": "You are now at step 1 of “the kiss of the banshee queen”"
+                                       },
+                                       {
+                                        "text": "“kisses” goes to the next step"
+                                       },
+                                       {
+                                        "text": "Takes you to another place",
+                                        "x": 32202,
+                                        "y": 31812,
+                                        "z": 8
+                                       }
+                                      ]
+                                     }
+                                    ]
+                                   },
+                                   {
+                                    "say": [
+                                     "no"
+                                    ],
+                                    "answers": [
+                                     {
+                                      "text": [
+                                       "Perhaps it is the better choice for you, my dear."
+                                      ]
+                                     }
+                                    ]
+                                   }
+                                  ]
+                                 }
+                                ]
+                               }
+                              ]
+                             },
+                             {
+                              "if": [
+                               "you have not started “the seal of logic”"
+                              ],
+                              "text": [
+                               "You have not found your true path yet. Return to meh when you are better prepared."
+                              ]
+                             }
+                            ]
+                           },
+                           {
+                            "say": [
+                             "no"
+                            ],
+                            "answers": [
+                             {
+                              "text": [
+                               "Then try to be better prepared next time we meet."
+                              ]
+                             }
+                            ]
+                           }
+                          ]
+                         },
+                         {
+                          "if": [
+                           "you have not started “the seal of the true path”"
+                          ],
+                          "text": [
+                           "You have not found your true path yet. Return when you are better prepared."
+                          ]
+                         }
+                        ]
+                       },
+                       {
+                        "say": [
+                         "no"
+                        ],
+                        "answers": [
+                         {
+                          "text": [
+                           "Then try to be better prepared next time we meet."
+                          ]
+                         }
+                        ]
+                       }
+                      ]
+                     },
+                     {
+                      "if": [
+                       "you have not started “the seal of demonrage”"
+                      ],
+                      "text": [
+                       "You are not filled with the fury of the imprisoned demon. Return when you are better prepared."
+                      ]
+                     }
+                    ]
+                   },
+                   {
+                    "say": [
+                     "no"
+                    ],
+                    "answers": [
+                     {
+                      "text": [
+                       "Then try to be better prepared next time we meet."
+                      ]
+                     }
+                    ]
+                   }
+                  ]
+                 },
+                 {
+                  "if": [
+                   "you have not started “the plague seal”"
+                  ],
+                  "text": [
+                   "You have not faced the plagueseal yet. Return to me when you are better prepared."
+                  ]
+                 }
+                ]
+               },
+               {
+                "say": [
+                 "no"
+                ],
+                "answers": [
+                 {
+                  "text": [
+                   "Then try to be better prepared next time we meet."
+                  ]
+                 }
+                ]
+               }
+              ]
+             },
+             {
+              "if": [
+               "you have not started “the hidden seal”"
+              ],
+              "text": [
+               "You have not found the hidden seal yet. Return when you are better prepared."
+              ]
+             }
+            ]
+           },
+           {
+            "say": [
+             "no"
+            ],
+            "answers": [
+             {
+              "text": [
+               "Then try to be better prepared next time we meet."
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "if": [
+           "you have not started “the seal of sacrifice”"
+          ],
+          "text": [
+           "You have not passed the seal of sacrifice yet. Return to me when you are better prepared."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Then try to be better prepared next time we meet."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "last"
+    ],
+    "answers": [
+     {
+      "text": [
+       "If you have passed the first six seals and entered the blue fires that lead to the chamber of the seal you might receive my kiss ... It will open the last seal. Do you think you are ready?"
+      ],
+      "like": "seventh"
+     }
+    ]
+   },
+   {
+    "say": [
+     "kiss"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have recently attacked a player"
+      ],
+      "text": [
+       "You have spilled too much blood recently and the dead are hungry for your soul. Perhaps return when you regained you inner balance."
+      ]
+     },
+     {
+      "if": [
+       "you have started “the kiss of the banshee queen”"
+      ],
+      "text": [
+       "You have already received my kiss. You should know better then to ask for it."
+      ]
+     },
+     {
+      "text": [
+       "To receive my kiss you have to pass all other seals first."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "spectral dress"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Your wish for a spectral dress is silly. Allthough I will grant you the permission to take one. My maidens left one in a box in a room, directly south of here."
+      ],
+      "does": [
+       {
+        "text": "You are now at step 1 of “the permission to take the dress”"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Wait as patiently as death is waiting for you!"
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Yes, flee from death. But know it shall be always one step behind you."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

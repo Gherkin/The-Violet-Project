@@ -1,0 +1,744 @@
+{
+ "name": "Seymour",
+ "look": {
+  "type": 128,
+  "head": 115,
+  "body": 69,
+  "legs": 87,
+  "feet": 116
+ },
+ "town": "Rookgaard",
+ "place": "6 tiles east and 24 tiles north of Rookgaard, on the ground floor",
+ "x": 32103,
+ "y": 32195,
+ "z": 7,
+ "job": "I am the master of this fine academy.",
+ "services": [],
+ "sells": [
+  {
+   "id": 2088,
+   "name": "silver key (number 4600)",
+   "price": 5
+  }
+ ],
+ "buys": [
+  {
+   "id": 2813,
+   "name": "dead rat",
+   "price": 2
+  }
+ ],
+ "spells": [],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Present Quest",
+   "about": "Seymour wants to send a present to the king.",
+   "text": "Gives you a legion helmet for a present box.",
+   "others": [],
+   "page": "present-quest"
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hello, [your name]. What do you need?"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye! And remember: No running up and down in the academy!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "how are you"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, the king doesn't send troops anymore, the academy is dreadfully low on money, and the end of the world is pretty nigh. Apart from that I am reasonably fine, I suppose."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell the Key to Adventure for 5 gold! If you are interested, tell me that you want to buy the key."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am the master of this fine academy."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "academy"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our academy has a library, a training center in the cellars and the oracle upstairs."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "library"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Go and read our books. Ignorance may mean death, so be careful."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "train",
+     "center",
+     "cellar"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You can try some basic things down there, but don't challenge the monsters in our arena if you are inexperienced."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "oracle",
+     "vocation"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You will find the oracle upstairs. Talk to the oracle as soon as you have made level 8. Choose a vocation and a new home town, and you will be sent off to the continent."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "rookgaard"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Here on Rookgaard we have some people, a temple, some shops, a farm and an academy."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name",
+     "seymour"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My name is Seymour, but to you I am 'Sir' Seymour."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sir"
+    ],
+    "answers": [
+     {
+      "text": [
+       "At least you know how to address a man of my importance."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It is [time], so you are late. Hurry!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "help",
+     "hint"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can assist you with my advice."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "people"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, there's me, Cipfried, Willie, Obi, Amber, Dallheim, Al Dee, Norma, and Hyacinth."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "advice"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Read the blackboard for some hints and visit the training center in the cellar."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "monster"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You can learn about Tibia's monsters in our library."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dungeon"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are below level 3"
+      ],
+      "text": [
+       "There are some dungeons on this isle, but almost all of them are too dangerous for you at the moment."
+      ]
+     },
+     {
+      "if": [
+       "you are above level 2"
+      ],
+      "text": [
+       "There are some dungeons on this isle. You should be strong enough to explore them now, but make sure to take a rope with you."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sewer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our sewers are overrun with rats. If you own some equipment you could go down a sewer grate and fight the vermin."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "god"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You can learn much about Tibia's gods in our library."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gamemaster",
+     "counsellor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "If you have serious problems with the game or with other people who are harassing you, contact a counsellor or a gamemaster using CTRL+R."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hail to King Tibianus! Long live our king! Not that he cares for an old veteran who is stuck on this godforsaken island..."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "obi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A cousin of Thais' smith Sam. He has a shop here where you can buy most stuff an adventurer needs."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "cipfried"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A humble monk with healing powers, and a pupil of the great Quentin himself."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "amber"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A traveller from the main land. I wonder what brought her here, since no one comes here of his own free will."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "willie"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Willie is a fine farmer, although he has short temper."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "hyacinth"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A mysterious druid who lives somewhere in the wilderness. He sells precious life fluids."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dallheim"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Oh good Dallheim! What a fighter he is! Without him we would be doomed."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "al dee"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He is a shop owner in the northwestern part of the village."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "quentin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He is responsible for the temple in Thais."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "life fluid"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A rare magic potion that restores health."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fuck"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are male"
+      ],
+      "text": [
+       "For this remark I will wash your mouth with soap, young man!"
+      ]
+     },
+     {
+      "if": [
+       "you are female"
+      ],
+      "text": [
+       "For this remark I will wash your mouth with soap, young lady!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Nasty little creatures, but once you have a suitable weapon and perhaps a shield they will be no match for you."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "weapon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You need fine weapons to fight the tougher beasts. Unfortunately only the most basic weapons and armor are available here. You will have to fight some monsters to get a better weapon."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "magic"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The only magic-user on this isle is old Hyacinth."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Oh, how I miss the crowded streets of Thais. I know one day I will get promoted and get a job at the castle... I must get out of here! The faster the better! It is people like you who are driving me mad."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "castle"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The castle of Thais is the greatest achievement in Tibian history."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "mission",
+     "quest"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are below level 4"
+      ],
+      "text": [
+       "You are pretty inexperienced. I think killing rats is a suitable challenge for you. For each fresh rat I will give you two shiny coins of gold."
+      ]
+     },
+     {
+      "if": [
+       "you are above level 3"
+      ],
+      "text": [
+       "Well I would like to send our king a little present, but I do not have a suitable box. If you find a nice box, please bring it to me."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "box"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Do you have a suitable present box for me?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have a present"
+          ],
+          "text": [
+           "THANK YOU! Here is a helmet that will serve you well."
+          ],
+          "does": [
+           {
+            "text": "Takes a present"
+           },
+           {
+            "text": "You get a legion helmet"
+           }
+          ]
+         },
+         {
+          "text": [
+           "HEY! You don't have one! Stop playing tricks on me or I will give some extra work!"
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "HEY! You don't have one! Stop playing tricks on me or I will give some extra work!"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hi",
+     "hello"
+    ],
+    "answers": [
+     {
+      "text": [
+       "[your name], I am already talking to somebody else! Please wait until it is your turn."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye! And remember: No running up and down in the academy!"
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy the Key to Adventure for 5 gold coins?",
+    "replies": [
+     {
+      "say": [
+       "no"
+      ],
+      "answers": [
+       {
+        "text": [
+         "As you wish."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Here you are."
+        ],
+        "does": [
+         {
+          "text": "You pay 5 gold"
+         },
+         {
+          "text": "You get a silver key (number 4600)"
+         }
+        ]
+       },
+       {
+        "text": [
+         "You don't have enough money."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Only nonsense on your mind, eh?"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "sell",
+    "question": "Have you brought a dead rat to me to pick up your reward?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have a dead rat"
+        ],
+        "text": [
+         "Thank you! Here is your reward."
+        ],
+        "does": [
+         {
+          "text": "Takes a dead rat"
+         },
+         {
+          "text": "You get the money"
+         }
+        ]
+       },
+       {
+        "if": [
+         "it is more than one"
+        ],
+        "text": [
+         "HEY! You do not have so many!"
+        ]
+       },
+       {
+        "text": [
+         "HEY! You don't have one! Stop playing tricks on fooling me or I will give you some extra work!"
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Go and find some rats to kill!"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

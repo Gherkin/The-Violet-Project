@@ -1,0 +1,334 @@
+{
+ "name": "Kazzan",
+ "look": {
+  "type": 130,
+  "head": 95,
+  "body": 13,
+  "legs": 15,
+  "feet": 76
+ },
+ "town": "Darashia",
+ "place": "18 tiles east and 65 tiles north of Darashia, 1 floor up",
+ "x": 33231,
+ "y": 32389,
+ "z": 6,
+ "job": "I am the caliph of the children of Daraman.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "hail",
+     "salutations"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Feel welcome in the lands of the children of the enlightened Daraman, [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye"
+    ],
+    "answers": [
+     {
+      "text": [
+       "May your soul flourish."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "news"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't give much attention to rumours."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king",
+     "tibianus",
+     "thais"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Tibianus is the shepherd of the lost souls of the so called Thaian empire."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am Kazzan Ibn Gadral, caliph of Darama."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am the caliph of the children of Daraman."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "caliph"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A caliph is a leader of his people, just like a king."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "how are you"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am fine, thank you."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "army",
+     "guard"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our people are well prepared to fight for their land and their souls."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "enemies",
+     "enemy"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The necromancers of Drefia fell under the wrath of the djinns once. If they challenge us again they might lose more than a city."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "drefia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "When the djinns destroyed the better part of the unholy town in their wrath, the brotherhood hid like worms in the sand."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "brotherhood"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The Brotherhood of Bones came here fleeing some war on the continent. They corrupted the settlers of the Thaian colony with ease."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "minotaur"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The minotaurs are another test we have to endure. They inhabit the pyramid which is taboo for our people, as Daraman taught us."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "daraman"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Daraman led our ancestors to the continent Darashia to live a life of simplicity and meditation."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "taboo"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Daraman knew our souls might get corupted by the things hidden there."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "quest",
+     "mission"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I will not entrust foreigners with any quest. Live amongst us for some years and listen to Daraman's teachings and we will see."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "god"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The gods are powerful but it's ultimately up to us to work on our souls' ascension."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Once a djinn claimed to have seen it in a dream. I guess it's just that, some dream of a supernatural creature."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kazordoon",
+     "dwarf"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We have lost contact with the dwarf people of Kazordoon."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We keep in touch with the queen but did not take sides in the conflict of Carlin and Thais ... yet."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fuck",
+     "idiot",
+     "asshole",
+     "ass",
+     "fag",
+     "stupid",
+     "tyrant",
+     "shit",
+     "lunatic"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Take this!"
+      ],
+      "does": [
+       {
+        "text": "Burns you"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "hail",
+     "salutations"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I will test your patience [your name], since I am already talking!"
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "May your soul flourish"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

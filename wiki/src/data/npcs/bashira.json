@@ -1,0 +1,706 @@
+{
+ "name": "Bashira",
+ "look": {
+  "type": 144,
+  "head": 78,
+  "body": 62,
+  "legs": 97,
+  "feet": 76
+ },
+ "town": "Ab'Dendriel",
+ "place": "63 tiles west and 21 tiles south of Ab'Dendriel, 1 floor underground",
+ "x": 32669,
+ "y": 31655,
+ "z": 8,
+ "job": "I sell various equipment and buy some stuff.",
+ "services": [],
+ "sells": [
+  {
+   "id": 2050,
+   "name": "torch",
+   "price": 2
+  },
+  {
+   "id": 2041,
+   "name": "candelabrum",
+   "price": 8
+  },
+  {
+   "id": 1991,
+   "name": "bag",
+   "price": 4
+  },
+  {
+   "id": 1949,
+   "name": "scroll",
+   "price": 5
+  },
+  {
+   "id": 1968,
+   "name": "document",
+   "price": 12
+  },
+  {
+   "id": 1969,
+   "name": "parchment",
+   "price": 8
+  },
+  {
+   "id": 2554,
+   "name": "shovel",
+   "price": 50
+  },
+  {
+   "id": 1998,
+   "name": "backpack",
+   "price": 20
+  },
+  {
+   "id": 2550,
+   "name": "scythe",
+   "price": 50
+  },
+  {
+   "id": 2553,
+   "name": "pick",
+   "price": 50
+  },
+  {
+   "id": 2036,
+   "name": "watch",
+   "price": 20
+  },
+  {
+   "id": 2120,
+   "name": "rope",
+   "price": 50
+  },
+  {
+   "id": 2580,
+   "name": "fishing rod",
+   "price": 150
+  },
+  {
+   "id": 1990,
+   "name": "present",
+   "price": 10
+  },
+  {
+   "id": 2006,
+   "name": "vial of oil",
+   "price": 20
+  },
+  {
+   "id": 2031,
+   "name": "waterskin of water",
+   "price": 10
+  },
+  {
+   "id": 2013,
+   "name": "cup",
+   "price": 2
+  },
+  {
+   "id": 2035,
+   "name": "plate",
+   "price": 6
+  },
+  {
+   "id": 2005,
+   "name": "bucket",
+   "price": 4
+  },
+  {
+   "id": 2007,
+   "name": "bottle",
+   "price": 3
+  },
+  {
+   "id": 3976,
+   "name": "worm",
+   "price": 5,
+   "amount": 6
+  }
+ ],
+ "buys": [
+  {
+   "id": 2120,
+   "name": "rope",
+   "price": 8
+  },
+  {
+   "id": 2006,
+   "name": "vial",
+   "price": 5
+  }
+ ],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "ashari"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ashari [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell",
+     "asha thrazi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Asha Thrazi."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell various equipment and buy some stuff."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "equipment",
+     "goods"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell shovels, picks, scythes, bags, ropes, backpacks, plates, cups, scrolls, parchments, documents, watches, various sources of light, fishing rods and sixpacks of worms."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "light"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell torches, candelabra, and oil."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am Bashira Darkmark."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Carlin has some capable fighters, allthough they lack the grace of an elf."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The people of thais boast about their mighty kingdom, but eventually their short lives will doom everything they buld."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "venore"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Their merchants have no patience and all to fast they loose their masks of friedlyness."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "roderick"
+    ],
+    "answers": [
+     {
+      "text": [
+       "His presence here is a waste of space and talking to or even about him a waste of time."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "olrik"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He is quite amusing for a human."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "elves"
+    ],
+    "answers": [
+     {
+      "text": [
+       "That's our race."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dwarfs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They have some talent in mining and smithing."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "humans"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They have nothing to give us."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "troll"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They are lazy and clumsy. We should use dwarfs instead."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "cenath"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Their magic is almost as impressive as their egos."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kuridai"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Without us and our tools nothing would work in this town."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "deraisim"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Useless leafeaters."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "abdaisim"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They left; perhaps we should do that, too."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "teshial"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A stupid Cenath-myth."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He may scare the treedwellers or the big-mouthes above, but not the Kuridai."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "crunor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "One god of many. They are all alike and of no use."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Buy a watch."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "food"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am not dealing with food."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "worm",
+     "worms"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell worms only in sixpacks for 5 gold each, how many sixpacks of worms do you want to buy?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "deposit",
+     "vial",
+     "flask"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I will pay you 5 gold for every empty vial. Ok?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have a vial"
+          ],
+          "text": [
+           "Here you are ... [price] gold."
+          ],
+          "does": [
+           {
+            "text": "Takes every vial that you have"
+           },
+           {
+            "text": "You get the money"
+           }
+          ]
+         },
+         {
+          "text": [
+           "You don't have any empty vials."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Hmm, but please keep Tibia litter free."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "buy",
+     "do you sell",
+     "do you have",
+     "offer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have shovels, picks, scythes, bags, ropes, backpacks, plates, scrolls, watches, some lightsources, and other stuff."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "stuff"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Water hoses, pitchforks, presents, buckets, bottles, and the like."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "ashari"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Wait one moment, [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Asha Thrazi."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy a torch for 2 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Here it is."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "You don't have so much money."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Then not."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "buy",
+    "question": "Do you want to buy oil for 20 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Here it is. There is a deposit of 5 gold on the vial."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get a vial of oil"
+         }
+        ]
+       },
+       {
+        "text": [
+         "You don't have so much money."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Then not."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "sell",
+    "question": "Do you want to sell a rope for 8 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have a rope"
+        ],
+        "text": [
+         "Ok. Here's your money."
+        ],
+        "does": [
+         {
+          "text": "Takes a rope"
+         },
+         {
+          "text": "You get the money"
+         }
+        ]
+       },
+       {
+        "text": [
+         "Sorry, you don't have one."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Maybe next time."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

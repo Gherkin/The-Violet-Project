@@ -1,0 +1,377 @@
+{
+ "name": "Pino",
+ "look": {
+  "type": 128,
+  "head": 115,
+  "body": 0,
+  "legs": 67,
+  "feet": 114
+ },
+ "town": "Edron",
+ "place": "25 tiles west and 31 tiles north of Edron, 4 floors up",
+ "x": 33192,
+ "y": 31783,
+ "z": 3,
+ "job": "I am a carpetpilot. I can fly you to the Femor Hills or Darashia.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [
+  {
+   "to": "Darashia",
+   "price": 40,
+   "premium": false,
+   "x": 33269,
+   "y": 32441,
+   "z": 6
+  },
+  {
+   "to": "Femor Hills",
+   "price": 60,
+   "premium": false,
+   "x": 32535,
+   "y": 31837,
+   "z": 4
+  },
+  {
+   "to": "Darashia",
+   "price": 30,
+   "premium": false,
+   "x": 33269,
+   "y": 32441,
+   "z": 6,
+   "if": [
+    "you are grand postman or higher in the post guild"
+   ]
+  },
+  {
+   "to": "Femor Hills",
+   "price": 50,
+   "premium": false,
+   "x": 32535,
+   "y": 31837,
+   "z": 4,
+   "if": [
+    "you are grand postman or higher in the post guild"
+   ]
+  }
+ ],
+ "quests": [
+  {
+   "name": "Postman Quest",
+   "about": "Missions for the post guild. Members pay less for letters and parcels, and grand postmen pay less for most ships and carpets.",
+   "text": "Asks for less money if your rank in the guild is high enough.",
+   "others": [
+    "Kevin",
+    "Captain Bluebear",
+    "Uzon",
+    "Captain Seahorse",
+    "Brodrosch",
+    "A Strange Fellow",
+    "Wally",
+    "Dermot",
+    "Hugo",
+    "Talphion",
+    "Queen Eloise",
+    "Noodles",
+    "Benjamin",
+    "Lokur",
+    "Kroox",
+    "Dove",
+    "Liane",
+    "Chrystal",
+    "Olrik",
+    "Markwin"
+   ],
+   "page": "postman-quest"
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Greetings, traveller [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Pino at your service."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job",
+     "service"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am a carpetpilot. I can fly you to the Femor Hills or Darashia."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's [time] right now."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "What a wonderful world. Especially if you look down on it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "passage",
+     "transport",
+     "ride",
+     "trip"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can fly you to Darashia on Darama or to the Femor Hills if you like. Where do you want to go?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "darashia",
+     "darama"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are grand postman or higher in the post guild"
+      ],
+      "text": [
+       "Do you want to get a ride to Darashia on Darama for 30 gold?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have recently attacked a player"
+          ],
+          "text": [
+           "First get rid of those blood stains! You are not going to ruin my vehicle!"
+          ]
+         },
+         {
+          "if": [
+           "you have the money"
+          ],
+          "text": [
+           "Hold on!"
+          ],
+          "does": [
+           {
+            "text": "You pay the money"
+           },
+           {
+            "text": "Takes you to another place",
+            "x": 33269,
+            "y": 32441,
+            "z": 6
+           }
+          ],
+          "ends": true
+         },
+         {
+          "text": [
+           "You don't have enough money."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "You shouldn't miss the experience."
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": [
+       "Do you want to get a ride to Darashia on Darama for 40 gold?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "hill",
+     "femor"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are grand postman or higher in the post guild"
+      ],
+      "text": [
+       "Do you want to get a ride to the Femor Hills for 50 gold?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have recently attacked a player"
+          ],
+          "text": [
+           "First get rid of those blood stains! You are not going to ruin my vehicle!"
+          ]
+         },
+         {
+          "if": [
+           "you have the money"
+          ],
+          "text": [
+           "Hold on!"
+          ],
+          "does": [
+           {
+            "text": "You pay the money"
+           },
+           {
+            "text": "Takes you to another place",
+            "x": 32535,
+            "y": 31837,
+            "z": 4
+           }
+          ],
+          "ends": true
+         },
+         {
+          "text": [
+           "You don't have enough money."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "You shouldn't miss the experience."
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": [
+       "Do you want to get a ride to the Femor Hills for 60 gold?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "femur"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You are probably talking about the FEMOR hills."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Please wait, [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye!"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

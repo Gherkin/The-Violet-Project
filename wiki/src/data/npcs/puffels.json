@@ -1,0 +1,437 @@
+{
+ "name": "Puffels",
+ "look": {
+  "type": 21,
+  "head": 0,
+  "body": 0,
+  "legs": 0,
+  "feet": 0
+ },
+ "town": "Edron",
+ "place": "52 tiles east and 36 tiles south of Edron, 1 floor underground",
+ "x": 33269,
+ "y": 31850,
+ "z": 8,
+ "job": "I have to teach the spells of least importance to some fools.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [
+  {
+   "name": "Magic Rope",
+   "price": 200,
+   "vocations": [
+    "Sorcerer",
+    "Druid",
+    "Paladin",
+    "Knight"
+   ]
+  },
+  {
+   "name": "Levitate",
+   "price": 500,
+   "vocations": [
+    "Sorcerer",
+    "Druid",
+    "Paladin",
+    "Knight"
+   ]
+  },
+  {
+   "name": "Haste",
+   "price": 600,
+   "vocations": [
+    "Sorcerer",
+    "Druid",
+    "Paladin",
+    "Knight"
+   ]
+  },
+  {
+   "name": "Berserk",
+   "price": 2500,
+   "vocations": [
+    "Knight"
+   ]
+  },
+  {
+   "name": "Force Strike",
+   "price": 600,
+   "vocations": [
+    "Sorcerer",
+    "Druid"
+   ]
+  },
+  {
+   "name": "Energy Strike",
+   "price": 800,
+   "vocations": [
+    "Sorcerer",
+    "Druid"
+   ]
+  },
+  {
+   "name": "Flame Strike",
+   "price": 800,
+   "vocations": [
+    "Sorcerer",
+    "Druid"
+   ]
+  }
+ ],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Yeah, another fool disturbing me, what a joy."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Whatever."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have to teach the spells of least importance to some fools."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am Magister Puffels, any problem with that?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Where might I hide a watch, you fool?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king",
+     "tibianus"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I give nothing for kings, queens... or other people at all."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "army"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Fine army that is. Half of them have already deserted."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The day will come even he makes a fatal casting mistake... I know what I am talking about."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have no use for such stuff."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I was there once, almost died. The fools there mistook me for an ordinary rat, can you believe that!?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Bah, the whole Tibia can &#&$*# my #$&*!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't care about some remote cities."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "edron"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sciences are thriving on this isle."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "news",
+     "rumors"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I heard in Thais the new brand of cheese was... uhm..."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "hugo"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hugo? I heared it was an accident that created this beast."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "beast"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't know more about it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "spellbook"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ask a shop owner for that."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "spell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have 'Magic Rope', 'Levitate', 'Haste', 'Berserk', 'Force Strike', 'Energy Strike', and 'Flame Strike'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "berserk"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This spell is only for knights."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "force strike",
+     "energy strike",
+     "flame strike"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This spell is only for sorcerers and druids."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Shut up!"
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Whatever."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "spell",
+    "question": "Do you want to learn the spell 'Magic Rope' for 200 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you know the spell"
+        ],
+        "text": [
+         "You already know this spell."
+        ]
+       },
+       {
+        "if": [
+         "your level is too low"
+        ],
+        "text": [
+         "You must have level [number] to learn this spell."
+        ]
+       },
+       {
+        "if": [
+         "your magic level is too low"
+        ],
+        "text": [
+         "You must have magic level [number] to learn this spell."
+        ]
+       },
+       {
+        "if": [
+         "you do not have the money"
+        ],
+        "text": [
+         "You do not have enough gold to pay my services."
+        ]
+       },
+       {
+        "text": [
+         "From now on you can cast this spell."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You learn the spell"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "I thought so."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

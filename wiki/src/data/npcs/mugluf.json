@@ -1,0 +1,319 @@
+{
+ "name": "Mugluf",
+ "look": {
+  "type": 128,
+  "head": 95,
+  "body": 0,
+  "legs": 0,
+  "feet": 96
+ },
+ "town": "Darashia",
+ "place": "7 tiles east and 38 tiles north of Darashia, on the ground floor",
+ "x": 33220,
+ "y": 32416,
+ "z": 7,
+ "job": "I sell meat, ham and salmon.",
+ "services": [],
+ "sells": [
+  {
+   "id": 2666,
+   "name": "meat",
+   "price": 7
+  },
+  {
+   "id": 2671,
+   "name": "ham",
+   "price": 10
+  },
+  {
+   "id": 2668,
+   "name": "salmon",
+   "price": 6
+  }
+ ],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Greetings [your name], seeker of delicacies."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye"
+    ],
+    "answers": [
+     {
+      "text": [
+       "May Daraman's wisdom enlighten your soul."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am known as Mugluf the younger."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell meat, ham and salmon."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Time is nothing but another illusion."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "caliph",
+     "kazzan"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Caliph Kazzan is our worldly leader."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Who might that be?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "noodles"
+    ],
+    "answers": [
+     {
+      "text": [
+       "That must be an important Thaian noble. Regulary Darashian delicacies are sent for him to Thais."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "O seeker of artifacts, I have no need for other weapons then a fork, a spoon, and a knife."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I think we have some kind of trade agreements with them."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The world is an illusion, don't get trapped in it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This town must be far away, we rarely even hear about it here."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "news",
+     "rumour"
+    ],
+    "answers": [
+     {
+      "text": [
+       "People say there is a dark cloud gathering in the west."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "desert"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's a challenge to body and soul. Praised be Daraman to have brought us here to grow on this constant test."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "offer",
+     "do you sell",
+     "do you have"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can offer you meat, ham, and salmon."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "food"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Are you looking for food? I have meat, ham, and salmon."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I will talk to you as soon as I finished this deal, [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "May Daraman's wisdom enlighten your soul."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy meat for 7 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Here it is."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "I am sorry, but you do not have enough gold."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Maybe later."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,216 @@
+{
+ "name": "William",
+ "look": {
+  "type": 128,
+  "head": 115,
+  "body": 0,
+  "legs": 67,
+  "feet": 114
+ },
+ "town": "Carlin",
+ "place": "46 tiles west and 20 tiles south of Carlin, 1 floor underground",
+ "x": 32314,
+ "y": 31802,
+ "z": 8,
+ "job": "I forgot <hicks> what a job I have.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hi",
+     "hello"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Oh, hello! <hicks>"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Bye bye <hicks>."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "how are you"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Thanks I am <hicks> drunk <giggles>."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hey! Thats my drink, buy your own!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I forgot <hicks> what a job I have."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "karl"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A good guy with <hicks> good beer."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My Name? Uh... Wait! 'Bring down the trash, William you...' William, my name is William!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Its precisely <hicks> after <hicks>."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "help"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I need another drink, then I'll help you. Promise."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin",
+     "thais"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I whish I'd live in Thais, the city of alcohol."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sewer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The sewers are our last refuge."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "refuge"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Yes, refuge from <hicks> womanhood."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "todd"
+    ],
+    "answers": [
+     {
+      "text": [
+       "In Todd we trust! TODD! TODD! TODD!"
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hi",
+     "hello"
+    ],
+    "answers": [
+     {
+      "text": [
+       "<hicks> Not right now..."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "<hicks> Damn, I am starting to imagine things... again."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

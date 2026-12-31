@@ -1,0 +1,854 @@
+{
+ "name": "Helor",
+ "look": {
+  "type": 134,
+  "head": 57,
+  "body": 79,
+  "legs": 95,
+  "feet": 98
+ },
+ "town": "Port Hope",
+ "place": "23 tiles west and 8 tiles south of Port Hope, 1 floor up",
+ "x": 32572,
+ "y": 32753,
+ "z": 6,
+ "job": "I am a paladin and a teacher.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [
+  {
+   "name": "Find Person",
+   "price": 80,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "name": "Light",
+   "price": 100,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "name": "Food",
+   "price": 300,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "name": "Light Healing",
+   "price": 170,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "name": "Light Magic Missile",
+   "price": 500,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "name": "Antidote",
+   "price": 150,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "name": "Intense Healing",
+   "price": 350,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "name": "Conjure Arrow",
+   "price": 450,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "name": "Great Light",
+   "price": 500,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "name": "Heavy Magic Missile",
+   "price": 1500,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "name": "Magic Shield",
+   "price": 450,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "name": "Fireball",
+   "price": 800,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "name": "Poisoned Arrow",
+   "price": 700,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "name": "Destroy Field",
+   "price": 700,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "name": "Ultimate Healing",
+   "price": 1000,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "name": "Explosive Arrow",
+   "price": 1000,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "name": "Invisibility",
+   "price": 2000,
+   "vocations": [
+    "Paladin"
+   ]
+  }
+ ],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "hiho"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Be greeted in the name of the gods, traveller."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "May the gods watch you."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am a paladin and a teacher."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My name is Helor."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It is [time] right now."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our king will learn about the things happening here and he will be not amused."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "venore"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Those tradesmen would gladly sell their souls. And they would sell them cheap."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Thais has its mistakes but it's a town's people that form a society and it's its people that have to be blamed for a society's failure."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "In their own way they are still following the word of the gods."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "edron"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There are certain problems in Edron for sure and the defection of some of the knights was a great loss and caused much shame. But we are growing on the obstacles we have to overcome."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "jungle"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The jungle is a challenge and even here in this city you can feel its corruptive influence. It's always lurking to crush the ones that are weak in body or mind."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The face of the world was sculpted by conflicts of the gods and the mortals."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kazordoon",
+     "dwarves",
+     "dwarfs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Dwarves abandoned the gods because they are shortsighted. They are lost people."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ab'dendriel",
+     "elves",
+     "elfs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The believes of the elves are just a pack of lies to comfort their vanity. Only the gods have the power to elevate us beyond the restrictions of our mortal form. The elves' vanity will lead them to nothing."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "darama"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's up to us to fulfil the will of the gods even here at this remote continent."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "darashia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The people there are not evil, they just follow a terribly wrong philosophy."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ankrahmun"
+    ],
+    "answers": [
+     {
+      "text": [
+       "An abnormality leading an abnormal cult. The day will come where our forces are strong enough to cleanse the city and the minds of the people."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Evil has many faces. He is only one of them."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A weapon that should be used to slay evil wherever it shows its ugly face."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "apes"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They are intelligent enough to raid Port Hope in order to steal tools, so unlike other animals they are responsible for their wrongdoing and should be punished."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "lizard"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The lizards are aggressive enemies. It's obvious they never heard about our gods and their ideals."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dworcs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They are just another breed of orcs and they will be treated like them."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a paladin"
+      ],
+      "text": [
+       "I can teach you rune spells and instant spells. What kind of spell do you wish to learn? You can also tell me for which level you would like to learn a spell, if you prefer that."
+      ],
+      "replies": [
+       {
+        "say": [
+         "rune spell"
+        ],
+        "answers": [
+         {
+          "text": [
+           "I sell 'Light Magic Missile', 'Heavy Magic Missile', 'Fireball' and 'Destroy Field'."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "instant spell"
+        ],
+        "answers": [
+         {
+          "text": [
+           "I sell healing spells, supply spells and support spells. Which of these interests you most?"
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "level"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For which level would you like to learn a spell?"
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "bye"
+        ],
+        "answers": [
+         {
+          "text": [
+           "May the gods watch you."
+          ],
+          "ends": true
+         }
+        ]
+       },
+       {
+        "say": [
+         "8"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 8 I have 'Find Person' and 'Light'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "9"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 9 I have 'Light Healing'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "10"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 10 I have 'Antidote'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "11"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 11 I have 'Intense Healing'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "13"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 13 I have 'Great Light' and 'Conjure Arrow'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "14"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 14 I have 'Food' and 'Magic Shield'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "15"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 15 I have 'Light Magic Missile'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "16"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 16 I have 'Poisoned Arrow'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "17"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 17 I have 'Fireball' and 'Destroy Field'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "20"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 20 I have 'Ultimate Healing'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "25"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 25 I have 'Explosive Arrow' and 'Heavy Magic Missile'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "35"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 35 I have 'Invisible'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Sorry, I have only spells for level 8 to 11 and 13 to 17 as well as for level 20, 25 and 35."
+          ],
+          "like": "spell"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": [
+       "Sorry, I only sell spells to paladins."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "rune spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a paladin"
+      ],
+      "text": [
+       "I sell 'Light Magic Missile', 'Heavy Magic Missile', 'Fireball' and 'Destroy Field'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "instant spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a paladin"
+      ],
+      "text": [
+       "I sell healing spells, supply spells and support spells. Which of these interests you most?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "level"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a paladin"
+      ],
+      "text": [
+       "For which level would you like to learn a spell?"
+      ],
+      "like": "spell"
+     }
+    ]
+   },
+   {
+    "say": [
+     "healing spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a paladin"
+      ],
+      "text": [
+       "In this category I have 'Light Healing', 'Intense Healing', 'Ultimate Healing' and 'Antidote'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "supply spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a paladin"
+      ],
+      "text": [
+       "In this category I have 'Food', 'Conjure Arrow', 'Poisoned Arrow' and 'Explosive Arrow'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "support spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a paladin"
+      ],
+      "text": [
+       "In this category I have 'Find Person', 'Light', 'Great Light', 'Magic Shield' and 'Invisible'."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "hiho"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Learn to show patience."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "May the gods watch over you."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "spell",
+    "question": "Do you want to buy the spell 'Find Person' for 80 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you know the spell"
+        ],
+        "text": [
+         "You already know how to cast this spell."
+        ]
+       },
+       {
+        "if": [
+         "your level is too low"
+        ],
+        "text": [
+         "You must be level [number] to learn this spell."
+        ]
+       },
+       {
+        "if": [
+         "your magic level is too low"
+        ],
+        "text": [
+         "You must be magic level [number] to learn this spell."
+        ]
+       },
+       {
+        "if": [
+         "you do not have the money"
+        ],
+        "text": [
+         "Oh. You do not have enough money."
+        ]
+       },
+       {
+        "text": [
+         "Here you are. Look in your spellbook for the pronunciation of this spell."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You learn the spell"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Ok. Then not."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

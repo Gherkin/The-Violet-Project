@@ -1,0 +1,435 @@
+{
+ "name": "Xed",
+ "look": {
+  "type": 129,
+  "head": 78,
+  "body": 36,
+  "legs": 57,
+  "feet": 97
+ },
+ "town": "Venore",
+ "place": "53 tiles west and 41 tiles south of Venore, 1 floor up",
+ "x": 32904,
+ "y": 32117,
+ "z": 6,
+ "job": "I am the humble supplier for distance fighting weapons of the Ironhouse, owned by Abran Ironeye.",
+ "services": [],
+ "sells": [
+  {
+   "id": 2456,
+   "name": "bow",
+   "price": 400
+  },
+  {
+   "id": 2455,
+   "name": "crossbow",
+   "price": 500
+  },
+  {
+   "id": 2544,
+   "name": "arrow",
+   "price": 2
+  },
+  {
+   "id": 2543,
+   "name": "bolt",
+   "price": 3
+  }
+ ],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Greetings, [your name]. Welcome to the distance fighting booth of the Ironhouse."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Goodbye, and may the gods be with you."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job",
+     "fletcher"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am the humble supplier for distance fighting weapons of the Ironhouse, owned by Abran Ironeye."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "People call me Xed, but my full name is Xedem."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't know, maybe what you really need is a watch."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "hurt"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Go to a priest. I am sure they will fix you up."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "abran ironeye"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He is the owner of this market, although - just between you and me - I'm not so sure he's honest."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "honest"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, I overheard the boss discussing some shady deals with a man in a black cloak."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "shady deals"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Something about a sword only great warlords can use and a rare distance fighting item."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "rare distance"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Yes, but I believe this is nothing but lies seeing that there are only a few distance fighting weapons."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "amazons"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They are a band or tribe of strange women that have nothing in common with civilized men like me."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "general"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You must be talking of the great general Benjamin. He saved the kingdom from ferumbras you know."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "army"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We supply the archers of the army with distance fighting weapons."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I heard rumours somewhere that his father was called Hugo."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "xed"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Yeah, nice name, eh?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I think that was the sword they were talking about. Said something about a man in Edron that could get it for him."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "news"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Some people say Ferumbras isn't really dead. Crazy kids!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "help"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell items of the distance type."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "monster"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Yeah, these awful beasts. They live in the swamps near the city and in dark dungeons."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dungeon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Oh, they are all over. You never see more of them than in Kaz, though."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kaz"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Oh, that's short for Kazordoon."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "buy",
+     "do you sell",
+     "do you have",
+     "offer",
+     "goods"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am selling bows, crossbows, and ammunition. Do you need anything?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ammo",
+     "ammunition"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Do you need arrows for a bow, or bolts for a crossbow?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sell bow"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't buy used bows."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sell crossbow"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't buy used crossbows."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "One moment please, [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Goodbye, and may the gods be with you."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy a bow for 400 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Here you are."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "Come back, when you have enough money."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Hmm, but next time."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

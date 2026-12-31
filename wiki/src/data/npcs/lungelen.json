@@ -1,0 +1,40 @@
+{
+ "name": "Lungelen",
+ "look": {
+  "type": 138,
+  "head": 77,
+  "body": 19,
+  "legs": 95,
+  "feet": 115
+ },
+ "town": "Thais",
+ "place": "66 tiles west and 26 tiles south of Thais, 1 floor up",
+ "x": 32303,
+ "y": 32267,
+ "z": 6,
+ "job": "",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Please don't disturb me, I am very busy in my recent researches. Have a nice day!"
+      ],
+      "ends": true
+     }
+    ]
+   }
+  ]
+ }
+}

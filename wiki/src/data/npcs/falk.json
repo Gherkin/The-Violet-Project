@@ -1,0 +1,401 @@
+{
+ "name": "Falk",
+ "look": {
+  "type": 131,
+  "head": 76,
+  "body": 11,
+  "legs": 11,
+  "feet": 76
+ },
+ "town": "Edron",
+ "place": "27 tiles west and 37 tiles north of Edron, on the ground floor",
+ "x": 33190,
+ "y": 31777,
+ "z": 7,
+ "job": "I'm the Edron harbour guard. I protect Edron castle and inform visitors about this building and Edron itself.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "LONG LIVE KING TIBIANUS! Welcome to the isle of Edron!"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye"
+    ],
+    "answers": [
+     {
+      "text": [
+       "LONG LIVE THE KING!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "news"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sorry, that's confidential."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "how are you"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I'm well prepared for my duty."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Visit the shopkeepers to buy their fine wares."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king",
+     "leader"
+    ],
+    "answers": [
+     {
+      "text": [
+       "LONG LIVE THE KING!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I'm Lieutenant Falk."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I'm the Edron harbour guard. I protect Edron castle and inform visitors about this building and Edron itself."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "army",
+     "guard"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The local army consists only of the Knights of Banor's Blood."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "battlegroup"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There are the Dogs of War, the Red Guards, and the Silver Guards."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "castle"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The Edron castle is the home of many shops, a tavern, a bank, a depot, a post office and the temple of Banor's blood."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "subject"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We all live under the benevolent guidance of our king."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "shop"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The shops are on the eastern side of the castle. Upstairs you'll find a tailor, a blacksmith, and an equipment store."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tavern"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The tavern is called the Horn of Plenty, and it's located upstairs in the southwest corner of the castle."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bank"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You'll find the bank in the southwest of the castle. Look for Ebenizer, you can't miss him."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "post"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The post office, run by the lovely Chrystal is in the southwest corner of the castle, near the Royal Bank."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "temple",
+     "citizen"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The temple can be found underground, in the southeast corner of the castle. There you can become a citizen of Edron"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "edron"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The mysterious isle has many secrets and sights outside the castle. The areas of interest are in the west, the southwest, the north, and the northwest."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "southwest"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There are rumours of orc buildings in the southeast. They say some daring fellows found a passage to this area in an old cavern beneath the Edron flats."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "northwest"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Don't even think about going there. Renegade Knights of Banor's Blood went there to unearth forbidden secrets in an ancient ruin."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "north"
+    ],
+    "answers": [
+     {
+      "text": [
+       "In the north, there is an ancient city of cyclopses, called the cyclopolis. They are wary of us, but trade with servants of evil from any known race."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "west"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There are rumours of two tribes of minor monsters who battle each other for dominance over the area. Not worth to crawl the sewers to get there."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "city"
+    ],
+    "answers": [
+     {
+      "text": [
+       "In the city there is a furniture store and a jeweller. The Noodles Academy and the cemetary are outside."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "academy"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The Noodles Academy of the magic arts is in the east of Edron city."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "cemetary"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The cemetary is north of the hamlet of Stonehome, which is at the east coast, northeast of Edron city. The cemetary is rumoured to be haunted."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "work",
+     "mission",
+     "quest"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Explore the isle and destroy any enemy forces encountered. The honor shall be your reward."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fuck",
+     "idiot",
+     "asshole",
+     "ass",
+     "fag",
+     "stupid",
+     "tyrant",
+     "shit",
+     "lunatic"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Take this!"
+      ],
+      "does": [
+       {
+        "text": "Burns you"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Can't you see I am busy?!."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "What a lack of manners!"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,33 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import { allNpcs, npcUrl, pictureOf, summary } from '../../lib/npcs';
+
+const columns = ['Name', 'Nearest town', 'What for'];
+---
+<StarlightPage frontmatter={{ title: 'NPCs', description: 'All NPCs, with what they sell, buy, teach and say.', tableOfContents: false }}>
+	<p><label>Filter by name, town, item, spell or quest: <input id="filter" type="search" autocomplete="off" /></label></p>
+	<table class="sortable">
+		<thead>
+			<tr><td></td>{columns.map((c, i) => <th aria-sort={i === 0 ? 'ascending' : 'none'}><button type="button">{c}</button></th>)}</tr>
+		</thead>
+		<tbody>
+			{allNpcs.map((npc) => {
+				const d = npc.data;
+				const what = summary(d).join('. ');
+				const search = [d.town, what, ...new Set([...d.sells, ...d.buys, ...d.spells, ...d.quests].map((x) => x.name)), ...d.travels.map((t) => t.to)].join(' | ');
+				return (
+					<tr data-search={search}>
+						<td class="picture"><img class="sprite" {...pictureOf(npc)} alt="" loading="lazy" /></td>
+						<td data-value={d.name}><a href={npcUrl(npc.id)}>{d.name}</a></td>
+						<td data-value={d.town}>{d.town}</td>
+						<td class="long" data-value={what}>{what}</td>
+					</tr>
+				);
+			})}
+		</tbody>
+	</table>
+</StarlightPage>
+
+<script>
+	import '../../scripts/sortable-table';
+</script>

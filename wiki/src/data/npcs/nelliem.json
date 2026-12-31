@@ -1,0 +1,271 @@
+{
+ "name": "Nelliem",
+ "look": {
+  "type": 160,
+  "head": 115,
+  "body": 100,
+  "legs": 105,
+  "feet": 76
+ },
+ "town": "Venore",
+ "place": "74 tiles west and 10 tiles south of Venore, 1 floor up",
+ "x": 32883,
+ "y": 32086,
+ "z": 6,
+ "job": "To keep my thumbs green and to sell our garden equipment, as you can see on that shelves.",
+ "services": [],
+ "sells": [
+  {
+   "id": 2554,
+   "name": "shovel",
+   "price": 20
+  },
+  {
+   "id": 2550,
+   "name": "scythe",
+   "price": 25
+  },
+  {
+   "id": 2553,
+   "name": "pick",
+   "price": 50
+  },
+  {
+   "id": 2120,
+   "name": "rope",
+   "price": 50
+  },
+  {
+   "id": 2580,
+   "name": "fishing rod",
+   "price": 150
+  },
+  {
+   "id": 2416,
+   "name": "crowbar",
+   "price": 260
+  },
+  {
+   "id": 2420,
+   "name": "machete",
+   "price": 35
+  },
+  {
+   "id": 2548,
+   "name": "pitchfork",
+   "price": 25
+  },
+  {
+   "id": 2549,
+   "name": "rake",
+   "price": 20
+  },
+  {
+   "id": 2552,
+   "name": "hoe",
+   "price": 15
+  },
+  {
+   "id": 2551,
+   "name": "broom",
+   "price": 12
+  },
+  {
+   "id": 3976,
+   "name": "worm",
+   "price": 5,
+   "amount": 6
+  }
+ ],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Greetings, [your name], traveller from afar..."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Go...! Learn the secret to green thumbs and may Crunor be good to you..."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "To keep my thumbs green and to sell our garden equipment, as you can see on that shelves."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "crunor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "May he bless all plants."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am Nelliem."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's a good time to sow some seeds."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "equipment",
+     "goods",
+     "do you sell",
+     "do you have",
+     "offer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell shovels, picks, scythes, machetes, ropes, pitchforks, rakes, hoes, brooms, fishing rods, sixpacks of worms and brandnew crowbars from Kazordoon."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "worm",
+     "worms"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell worms only in sixpacks for 5 gold each, how many sixpacks of worms do you want to buy?"
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hold on, [your name], I am busy. Just stand in the line."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Go...! Learn the secret to green thumbs and may Crunor be good to you..."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy a shovel for 20 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Here!"
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "No money, no deal!"
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Then not."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

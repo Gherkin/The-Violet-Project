@@ -1,0 +1,1004 @@
+{
+ "name": "Dario",
+ "look": {
+  "type": 144,
+  "head": 3,
+  "body": 58,
+  "legs": 41,
+  "feet": 115
+ },
+ "town": "Ankrahmun",
+ "place": "39 tiles west and 43 tiles north of Ankrahmun, 3 floors up",
+ "x": 33156,
+ "y": 32810,
+ "z": 4,
+ "job": "I am the master archer of the arena. I train distance fighters and sell them equipment.",
+ "services": [],
+ "sells": [
+  {
+   "id": 2456,
+   "name": "bow",
+   "price": 400
+  },
+  {
+   "id": 2455,
+   "name": "crossbow",
+   "price": 500
+  },
+  {
+   "id": 2544,
+   "name": "arrow",
+   "price": 2
+  },
+  {
+   "id": 2543,
+   "name": "bolt",
+   "price": 3
+  }
+ ],
+ "buys": [],
+ "spells": [
+  {
+   "name": "Find Person",
+   "price": 80,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "name": "Light",
+   "price": 100,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "name": "Food",
+   "price": 300,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "name": "Light Healing",
+   "price": 170,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "name": "Light Magic Missile",
+   "price": 500,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "name": "Antidote",
+   "price": 150,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "name": "Intense Healing",
+   "price": 350,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "name": "Conjure Arrow",
+   "price": 450,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "name": "Great Light",
+   "price": 500,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "name": "Heavy Magic Missile",
+   "price": 1500,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "name": "Magic Shield",
+   "price": 450,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "name": "Fireball",
+   "price": 800,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "name": "Poisoned Arrow",
+   "price": 700,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "name": "Destroy Field",
+   "price": 700,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "name": "Ultimate Healing",
+   "price": 1000,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "name": "Explosive Arrow",
+   "price": 1000,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "name": "Invisibility",
+   "price": 2000,
+   "vocations": [
+    "Paladin"
+   ]
+  }
+ ],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "ashari"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ashari [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "asha thrazi",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Asha Thrazi."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am the master archer of the arena. I train distance fighters and sell them equipment."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am Dario of Ab'Dendriel."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Time is unimportant to me."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "temple"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The temple is somewhere south at the coast."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "arkhothep"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The pharaoh seems to be mighty beyond imagination."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ashmunrah"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There was some fighting long ago. The old pharaoh lost his power to his son Arkhothep."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "scarab"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Scarabs are dangerous. They are quick, resistant to poison and theis shells are hard as steel."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I travel a lot to see everything. For now I settle here for some time."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I was there some time ago. It was lovely and reminded me of my home Ab'Dendriel."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Thais is too crowded for my taste."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "edron"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I think Edron is quite typical for a human settlement."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "venore"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I did not like the greedy attitude of the people there."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kazordoon",
+     "dwarves",
+     "dwarfes"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The small people are too hectic and greedy. They don't understand the harmony of nature."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ab'dendriel",
+     "elves",
+     "elfes"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sometimes I miss my brethren and sisters. But for now I want to see the world and travel around."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "darama"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This continent is hard and challenging. I like challenges."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "darashia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The city seemed a bit dull and peacefull to me, so I left for Ankrahmun."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "daraman"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You should ask about him in Darashia. People there talked a lot about him."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ankrahmun"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ankrahmun is unlike any other city I've seen. Sometimes it gives me shivers ... on the other hand it makes me stay on guard and feel alive, despite the undeath cult."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ascension",
+     "akh'rah uthun",
+     "akh",
+     "rah",
+     "uthun"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't care for this human concepts."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "undead",
+     "undeath"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't understand this cult yet. Just ask around and people will tell you."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "arena"
+    ],
+    "answers": [
+     {
+      "text": [
+       "People who fight here do it on their own choice. So I don't care."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "palace"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Under the palace are crypts, full of minor undead and creatures that have failed the pharaoh. He allows everyone to slay them as they see it fit."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a paladin"
+      ],
+      "text": [
+       "I can teach you rune spells and instant spells. What kind of spell do you wish to learn? You can also tell me for which level you would like to learn a spell, if you prefer that."
+      ],
+      "replies": [
+       {
+        "say": [
+         "rune spell"
+        ],
+        "answers": [
+         {
+          "text": [
+           "I sell 'Light Magic Missile', 'Heavy Magic Missile', 'Fireball' and 'Destroy Field'."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "instant spell"
+        ],
+        "answers": [
+         {
+          "text": [
+           "I sell healing spells, supply spells and support spells. Which of these interests you most?"
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "level"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For which level would you like to learn a spell?"
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "bye"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Asha Thrazi."
+          ],
+          "ends": true
+         }
+        ]
+       },
+       {
+        "say": [
+         "8"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 8 I have 'Find Person' and 'Light'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "9"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 9 I have 'Light Healing'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "10"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 10 I have 'Antidote'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "11"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 11 I have 'Intense Healing'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "13"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 13 I have 'Great Light' and 'Conjure Arrow'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "14"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 14 I have 'Food' and 'Magic Shield'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "15"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 15 I have 'Light Magic Missile'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "16"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 16 I have 'Poisoned Arrow'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "17"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 17 I have 'Fireball' and 'Destroy Field'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "20"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 20 I have 'Ultimate Healing'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "25"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 25 I have 'Explosive Arrow' and 'Heavy Magic Missile'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "35"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 35 I have 'Invisible'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Sorry, I have only spells for level 8 to 11 and 13 to 17 as well as for level 20, 25 and 35."
+          ],
+          "like": "spell"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": [
+       "Sorry, I only sell spells to paladins."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "rune spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a paladin"
+      ],
+      "text": [
+       "I sell 'Light Magic Missile', 'Heavy Magic Missile', 'Fireball' and 'Destroy Field'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "instant spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a paladin"
+      ],
+      "text": [
+       "I sell healing spells, supply spells and support spells. Which of these interests you most?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "level"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a paladin"
+      ],
+      "text": [
+       "For which level would you like to learn a spell?"
+      ],
+      "like": "spell"
+     }
+    ]
+   },
+   {
+    "say": [
+     "healing spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a paladin"
+      ],
+      "text": [
+       "In this category I have 'Light Healing', 'Intense Healing', 'Ultimate Healing' and 'Antidote'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "supply spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a paladin"
+      ],
+      "text": [
+       "In this category I have 'Food', 'Conjure Arrow', 'Poisoned Arrow' and 'Explosive Arrow'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "support spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a paladin"
+      ],
+      "text": [
+       "In this category I have 'Find Person', 'Light', 'Great Light', 'Magic Shield' and 'Invisible'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "buy",
+     "do you sell",
+     "do you have",
+     "offer",
+     "goods"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am selling bows, crossbows, and ammunition. Do you need anything?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ammo",
+     "ammunition"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Do you need arrows for a bow, or bolts for a crossbow?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sell bow"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't buy used bows."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sell crossbow"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't buy used crossbows."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "ashari"
+    ],
+    "answers": [
+     {
+      "text": [
+       "In a few moment I will have my attention [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Asha Thrazi."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy a bow for 400 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Here you are."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "Come back, when you have enough money."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Hmm, but next time."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "spell",
+    "question": "Do you want to buy the spell 'Find Person' for 80 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you know the spell"
+        ],
+        "text": [
+         "You already know how to cast this spell."
+        ]
+       },
+       {
+        "if": [
+         "your level is too low"
+        ],
+        "text": [
+         "You have to be level [number] to learn this spell."
+        ]
+       },
+       {
+        "if": [
+         "your magic level is too low"
+        ],
+        "text": [
+         "You have to be magic level [number] to learn this spell."
+        ]
+       },
+       {
+        "if": [
+         "you do not have the money"
+        ],
+        "text": [
+         "Return when you have enough gold."
+        ]
+       },
+       {
+        "text": [
+         "Here you are. Look in your spellbook for the pronunciation of this spell."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You learn the spell"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Maybe next time."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

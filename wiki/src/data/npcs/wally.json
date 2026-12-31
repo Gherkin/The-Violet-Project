@@ -1,0 +1,851 @@
+{
+ "name": "Wally",
+ "look": {
+  "type": 129,
+  "head": 96,
+  "body": 113,
+  "legs": 95,
+  "feet": 115
+ },
+ "town": "Kazordoon",
+ "place": "83 tiles west and 94 tiles south of Kazordoon, on the ground floor",
+ "x": 32566,
+ "y": 32019,
+ "z": 7,
+ "job": "I am working here at the post office for Kevin.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Postman Quest",
+   "about": "Missions for the post guild. Members pay less for letters and parcels, and grand postmen pay less for most ships and carpets.",
+   "text": "Has a hint about how to find David Brassacres.",
+   "others": [
+    "Kevin",
+    "Captain Bluebear",
+    "Uzon",
+    "Captain Seahorse",
+    "Brodrosch",
+    "A Strange Fellow",
+    "Dermot",
+    "Hugo",
+    "Talphion",
+    "Queen Eloise",
+    "Noodles",
+    "Benjamin",
+    "Lokur",
+    "Kroox",
+    "Dove",
+    "Liane",
+    "Chrystal",
+    "Olrik",
+    "Markwin"
+   ],
+   "page": "postman-quest"
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Be greeted, traveller."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It was a pleasure to help you."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "mail"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our mail system is unique! And everyone can use it. Do you want to know more about it?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "The Tibia Mail System enables you to send and receive letters and parcels. You can buy them here if you want."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Is there anything else I can do for you?"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "depot"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The depots are very easy to use. Just step in front of them and you will find your items in them. They are free for all tibian citizens."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "offer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I'm selling letters and parcels."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "letter"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a member of the post guild"
+      ],
+      "text": [
+       "Do you want to buy a letter for 5 gold?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have the money"
+          ],
+          "text": [
+           "Here it is. Don't forget to write the name of the receiver in the first line and the address in the second one before you put the letter in a mailbox."
+          ],
+          "does": [
+           {
+            "text": "You pay the money"
+           },
+           {
+            "text": "You get a letter"
+           }
+          ]
+         },
+         {
+          "text": [
+           "Oh, you have not enough gold to buy a letter."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Ok."
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": [
+       "Do you want to buy a letter for 8 gold?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "parcel"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a member of the post guild"
+      ],
+      "text": [
+       "Do you want to buy a parcel for 10 gold?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have the money"
+          ],
+          "text": [
+           "Here you are. Don't forget to write the name and the address of the receiver on the label. The label has to be in the parcel before you put the parcel in a mailbox."
+          ],
+          "does": [
+           {
+            "text": "You pay the money"
+           },
+           {
+            "text": "You get a parcel"
+           },
+           {
+            "text": "You get a label"
+           }
+          ]
+         },
+         {
+          "text": [
+           "I am sorry, you have not enough gold to buy a parcel."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Ok."
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": [
+       "Do you want to buy a parcel for 15 gold?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "[number] letter"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a member of the post guild"
+      ],
+      "text": [
+       "Do you want to buy [number] letters for [price] gold?"
+      ],
+      "like": "letter"
+     },
+     {
+      "text": [
+       "Do you want to buy [number] letters for [price] gold?"
+      ],
+      "like": "letter"
+     }
+    ]
+   },
+   {
+    "say": [
+     "[number] parcel"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a member of the post guild"
+      ],
+      "text": [
+       "Do you want to buy [number] parcels for [price] gold?"
+      ],
+      "like": "parcel"
+     },
+     {
+      "text": [
+       "Do you want to buy [number] parcels for [price] gold?"
+      ],
+      "like": "parcel"
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I'm Wally the post officer."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am working here at the post office for Kevin."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kevin",
+     "postner"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Oh, our boss is upstairs. Better only disturb him with important issues though."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "postmasters guild"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We are an organization of importance for the whole of Tibia. Even kings tremble before our might."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "join"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You have to talk with the exalted archpostman Kevin Postner if you want to join our prestigeous guild."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "markwin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This minotaur is quite moody. Better make sure not to anger him. He's likely to call for his guards as soon as he notices a stranger, so you are on tough luck if you ever find him."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "santa claus"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This old whitebeard lives on some hill on the western coast of Vega as far as I know."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "brassacres"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This guy might be hard to find. Hes likely disguising himself. If you see someone suspicious, try to ask other people who are around about him. That might give you some clue."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "mission"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ask Mr. Postner about your current missions."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ben"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Old Ben lost some of his marbles in some battle long ago. He is still a quite capable postman though ... on second thought thats some disturbing fact."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "lokur"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Dwarfs make quite good postmen. They are stubborn, strong and ... sturdy. Its a waste that he prefers a job behind the counter."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dove"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Dove is as good as a dozend pigeons. He He He."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "olrik"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This Olrik was made postman only for convenience. He is quite aware that his attitude and affiliation with the thaian government makes it impossible for him to rise in rank. This leads only to him behaving even worse tough."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "liane"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Although I never met her in person we became penpals over the time."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "wally"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Yes, thats me, Wally!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "advancement"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The exalted archpostman Kevin Postner alone decides about advancement of our members. All ranks come with certain privileges."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "privileges"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our privileges are top secret, other people envy us enough already for beeing members in this splendid guild."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "uniform"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are past step 6 of “the measurements”"
+      ],
+      "text": [
+       "Oh thank you, this new uniform I just got suits me well!"
+      ]
+     },
+     {
+      "text": [
+       "We could badly need new uniforms."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "waldo"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are before step 4 of “the rank that you have earned”"
+      ],
+      "text": [
+       "Waldo is an explorer. We allways feared he might one day take a risk too great for him. I hope he is ok though."
+      ]
+     },
+     {
+      "if": [
+       "you are at step 4 of “the rank that you have earned”"
+      ],
+      "text": [
+       "To hear about Waldos death strikes my heart with grief. We did not only loose our greatest explorer but a dear friend."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dress pattern"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I vaguely remember the last dress pattern of our uniforms was dependend on certain key elements. It had some technical gadgets, a special smell and was uniquely colored."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "crowbar"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Most general stores should sell crowbars. I think the store in Edron sells some for instance."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "hint"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can't help you much with your missions. Of course we tell you everything we know and do't make our missions needlesly difficult."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "headquarter"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Its humble and practical. Considering we have bases all over the known world we don't need a bigger base anyways. On the other hand Mr. Postner is dreaming about a postman academy now and then."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bones"
+    ],
+    "answers": [
+     {
+      "text": [
+       "If I would be looking for bones I'd inspect some skeletons ... If I weren't so affraid of them that is."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "banana skin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Uh? How disgusting. Look for this rubbish in some places where waste is dumped .. and don't ever tell me what you need it for."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fur"
+    ],
+    "answers": [
+     {
+      "text": [
+       "As far as I heard some of the minor orcs carry a pice of fur as a fetish or lucky charm with them."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "moldy cheese"
+    ],
+    "answers": [
+     {
+      "text": [
+       "What a disgusting taste you have. Like those Goblins who carry this stuff with them."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "noodles"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This dog is his majestys most priced possesion and heavily guarded. Anger the dog and you anger the king."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais"
+    ],
+    "answers": [
+     {
+      "text": [
+       "One of the oldest holdings of humanity that still exist and the heart of the biggest kingdom in the known world."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Carlin is an upcoming power in theese days. Albeit its ambitions it still dwarfs the old kingdom of thais in power and influence."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "venore"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I think no longer is king Tibianus reigning this city, nor are the merchants ruling it, regardless what they might think. The true monarch before whom all there bow is the money."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "edron"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I gues Edron isn't the source of wealth and rescources as the thaians hoped. The defection of those knights did cause the expansion and exploitation there to an halt."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "defection"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I know nothing special about that story. I only heared that a good part of the knightly order the king sent there succumbed to their lust for wealth and power and turned against their swordbrethren."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "darama",
+     "darashia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A far away place with strange customs and an even stranger philosophy. One day I might travel there to see it on my own."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ab'dendriel",
+     "elf",
+     "elven"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Elven volunteers for becoming a postofficer are quite rare. We had to rely on a human living there to ensure our postsystems function. Most elvish members of the guild prefer to work as courriers."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kazordoon",
+     "dwarf",
+     "dwarves",
+     "dwarfs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The city of the dwarfs is a bit hidden and new postoficers often get lost while looking for it. Just look for a hidden passage to a western valley in the mountaion called the big old one."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "big old one"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Its a huge Mountain, north of here, just across the river."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "posthorn"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A posthorn is a postmens bride ... or a postwomans husband. The only true friend a lonly postofficer has in the foregin lands and dangerous places he has to visit."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "cap"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A cap is what shows you are a postofficer. But your heart and your state of mind are what you makes a postofficer."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "mailbox"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our mailboxes are quite reliable but know and then one has to be fixed. Especually in the more rough climates."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Please wait in line."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "How rude!"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

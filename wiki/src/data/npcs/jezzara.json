@@ -1,0 +1,567 @@
+{
+ "name": "Jezzara",
+ "look": {
+  "type": 138,
+  "head": 3,
+  "body": 43,
+  "legs": 91,
+  "feet": 97
+ },
+ "town": "Ankrahmun",
+ "place": "69 tiles west and 32 tiles north of Ankrahmun, 1 floor up",
+ "x": 33126,
+ "y": 32821,
+ "z": 6,
+ "job": "I sell food of various kinds.",
+ "services": [],
+ "sells": [
+  {
+   "id": 2672,
+   "name": "dragon ham",
+   "price": 25
+  },
+  {
+   "id": 2666,
+   "name": "meat",
+   "price": 10
+  },
+  {
+   "id": 2671,
+   "name": "ham",
+   "price": 15
+  },
+  {
+   "id": 2668,
+   "name": "salmon",
+   "price": 7
+  },
+  {
+   "id": 2667,
+   "name": "fish",
+   "price": 6
+  },
+  {
+   "id": 2675,
+   "name": "orange",
+   "price": 9
+  },
+  {
+   "id": 2676,
+   "name": "banana",
+   "price": 5
+  },
+  {
+   "id": 2681,
+   "name": "grapes",
+   "price": 8
+  },
+  {
+   "id": 2682,
+   "name": "melon",
+   "price": 13
+  },
+  {
+   "id": 2684,
+   "name": "carrot",
+   "price": 8
+  },
+  {
+   "id": 2685,
+   "name": "tomato",
+   "price": 10
+  },
+  {
+   "id": 2683,
+   "name": "pumpkin",
+   "price": 10
+  }
+ ],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "be mourned pilgrim flesh"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Be mourned pilgrim in flesh."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "May enlightenment be your path."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell food of various kinds."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am the mourned Jezzara."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You can buy watches here in the markethall."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "temple"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The temple can be found in the northeast of the city."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "pharaoh"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The pharaoh is our godking and the founder of our religion."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "oldpharaoh"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He was entombed in undead state. It is said that this will finally teach him to to strive for ascension."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "scarab"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am not afraid of something that attacks only my physical form. But they stay away from the city anyway."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "chosen"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The chosen are those who are granted undeath after a life of service to the pharaoh."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The world can be a dangerous place for the whole of the Akh'rah Uthun."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin",
+     "thais",
+     "edron",
+     "venore"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The cities of the Tibian continent have little contact with us."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kazordoon",
+     "dwarves",
+     "dwarfes"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Dwarves are not really fond of the endless sands of the desert. I must say I can't blame them for it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ab'dendriel",
+     "elves",
+     "elfes"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Elves don't like this land too much so we have little contact with them."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "darama"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This continent is very diverse. There are deserts and mountains as well as a large jungle region."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "darashia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We are usually not allowed to travel that far without explicit permission, so we know this city mostly from the tales of travellers."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "daraman"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I know little of his teachings. The priests say his conclusions were inconsequent."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ankrahmun"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This city is a safe haven that gives shelter from the dangers of the desert."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "mortality"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The priests teach that mortality is a curse. I find it hard to understand but the priests will know best."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "false gods"
+    ],
+    "answers": [
+     {
+      "text": [
+       "As far as I understand the gods worshipped by other nations are nothing but imposters."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ascension"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ascension is difficult to achive. Too difficult to achieve as long as you are still alive."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "akh'rah uthun"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well its just the Akh, the Rah and the Unthun."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "akh"
+    ],
+    "answers": [
+     {
+      "text": [
+       "That is the body."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "undead",
+     "undeath"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Those who follow the pharaoh might become undead one day."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "rah"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The Rah is the spiritual part of a being."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "uthun"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The Uthun is the sentient part of all living things."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "mourn"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The priests say we are to be mourned while we are still alive."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "arena"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sometimes spectacular battles are fought in the local arena."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "palace"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The palace is where the mighty pharaoh resides."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "buy",
+     "do you sell",
+     "do you have",
+     "offer",
+     "food"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can offer you meat, ham, salmon, fish, fruits and vegetables."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fruit"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have oranges, bananas, grapes, pumpkins and melons. What do you want?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "vegetable"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have carrots and tomatoes. What do you want?"
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "be mourned pilgrim flesh"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Mourned [your name], know that I am busy."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "May enlightenment be your path."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy a dragon ham for 25 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Here you are."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "Come back, when you have enough money."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Hmm, but next time."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

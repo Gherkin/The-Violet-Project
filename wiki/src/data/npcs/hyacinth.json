@@ -1,0 +1,440 @@
+{
+ "name": "Hyacinth",
+ "look": {
+  "type": 130,
+  "head": 11,
+  "body": 123,
+  "legs": 123,
+  "feet": 94
+ },
+ "town": "Rookgaard",
+ "place": "40 tiles east and 48 tiles north of Rookgaard, 3 floors up",
+ "x": 32137,
+ "y": 32171,
+ "z": 4,
+ "job": "I am a druid and healer, a follower of Crunor.",
+ "services": [],
+ "sells": [
+  {
+   "id": 2006,
+   "name": "vial of life fluid",
+   "price": 60
+  }
+ ],
+ "buys": [
+  {
+   "id": 2006,
+   "name": "vial",
+   "price": 5
+  }
+ ],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Greetings, traveller [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "May Crunor bless you."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "how are you"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Thanks to the gods, I am fine."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I just sell some revitalizing life fluids."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am a druid and healer, a follower of Crunor."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am Hyacinth."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Time does not matter to me."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "help"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can only sell life fluids, ask Cipfried for further help."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "monster"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Most of the so called monsters of this isle are just creatures of the gods. On the mainland there are some beasts that truly are monstrous."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dungeon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The dungeons are dangerous for unexperienced adventurers."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sewer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I rarely visit the town."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "god"
+    ],
+    "answers": [
+     {
+      "text": [
+       "As far as I know there is a library in the village. Teach yourself about the gods."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't care about kings, queens, and the like."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "obi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A greedy and annoying person as most people are."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "seymour"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He has some inner devils that torture him."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dallheim"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A man of the sword."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "cipfried"
+    ],
+    "answers": [
+     {
+      "text": [
+       "His healing powers equal even mine."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "amber"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I never talked to her longer."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "weapon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't care much about weapons."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "magic"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am one of the few magic users on this isle. But I sense a follower of the dark path of magic hiding somewhere in the depths of the dungeons."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "spell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can't teach you magic. On the mainland you will learn your spells soon enough."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It is shaped by the will of the gods, so we don't have to question it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "deposit",
+     "vial",
+     "flask"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I will pay you 5 gold for every empty vial. Ok?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have a vial"
+          ],
+          "text": [
+           "Here you are ... [price] gold."
+          ],
+          "does": [
+           {
+            "text": "Takes every vial that you have"
+           },
+           {
+            "text": "You get the money"
+           }
+          ]
+         },
+         {
+          "text": [
+           "You don't have any empty vials."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Hmm, but please keep Tibia litter free."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Wait [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "May Crunor bless you."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy life fluid for 60 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Here you are. There is a deposit of 5 gold on the vial."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get a vial of life fluid"
+         }
+        ]
+       },
+       {
+        "text": [
+         "Come back, when you have enough money."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Hmm, but next time."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

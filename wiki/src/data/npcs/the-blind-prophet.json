@@ -1,0 +1,304 @@
+{
+ "name": "The Blind Prophet",
+ "look": {
+  "type": 117,
+  "head": 0,
+  "body": 0,
+  "legs": 0,
+  "feet": 0
+ },
+ "town": "Darashia",
+ "place": "191 tiles west and 150 tiles south of Darashia, on the ground floor",
+ "x": 33022,
+ "y": 32604,
+ "z": 7,
+ "job": "Me prophet and guardian is.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Ape City Quest",
+   "about": "Missions for the apes of Banuta. After some of them, Hairycles trades with you and heals you.",
+   "text": "Takes you to the forbidden land, where you find the hair of the holy ape.",
+   "others": [
+    "Hairycles",
+    "Padreia",
+    "Ustan",
+    "Brewster"
+   ],
+   "page": "ape-city-quest"
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are past step 14 of “helping the apes”"
+      ],
+      "text": [
+       "Be greeted, friend of the apes."
+      ]
+     },
+     {
+      "text": [
+       "You not should be here! You go! You go!"
+      ],
+      "ends": true
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Me put name away name long ago. Now only blind prophet of ape people are."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Me prophet and guardian is."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "prophet"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Me is who in dreams speak to holy banana. Me divine the will of banana."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "guardian",
+     "forbidden"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Me guard the forbidden land behind the great palisade. If any want to enter, he must ask me for transport."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "transport"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are past step 14 of “helping the apes”"
+      ],
+      "text": [
+       "You want me to transport you to forbidden land?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have recently attacked a player"
+          ],
+          "text": [
+           "Anger of battle is burning in you! First calm down."
+          ]
+         },
+         {
+          "text": [
+           "Take care!"
+          ],
+          "does": [
+           {
+            "text": "Takes you to another place",
+            "x": 33026,
+            "y": 32580,
+            "z": 6
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Wise decision maybe."
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are before step 15 of “helping the apes”"
+      ],
+      "text": [
+       "No!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "hairycles"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good ape he is. Has to work hard to make other apes listen but you helped a lot."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Me not know. Me seldom have visions of not banana related objects."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bong"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our holy ancestor he is. Big as mountain. Lizards say they built palisade to keep him but we not believe ...",
+       "We think Bong palisade built to have peace from pesky lizards. We respect peace of Bong, keep people away from forbidden land."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ape"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our people a lot to learn have. One day we might live in peace with you hairless apes, who knows."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "port hope"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hairless apes strange people are."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "lizard"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The lizards evil and vengeful are. Ape people on guard must be."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "hair"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Me visions show hair in the far north west of forbidden land. Near coast look for signs of Bongs presence."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sorry, I am busy."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,478 @@
+{
+ "name": "Trimegis",
+ "look": {
+  "type": 130,
+  "head": 57,
+  "body": 109,
+  "legs": 94,
+  "feet": 0
+ },
+ "town": "Thais",
+ "place": "62 tiles west and 56 tiles north of Thais, 2 floors up",
+ "x": 32307,
+ "y": 32185,
+ "z": 5,
+ "job": "I am the kings new courtmage and advisor in arcane matters.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a sorcerer",
+       "you are male"
+      ],
+      "text": [
+       "<mumbles> Greetings, brother [your name]."
+      ]
+     },
+     {
+      "if": [
+       "you are a sorcerer",
+       "you are female"
+      ],
+      "text": [
+       "<mumbles> Greetings, sister [your name]."
+      ]
+     },
+     {
+      "text": [
+       "<mumbles> Greetings, [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Farewell."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am the kings new courtmage and advisor in arcane matters."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "courtmage"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The last courtmage was killed by Ferumbras in one of his attacks."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am commonly known as Trimegis."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Time does not matter in the end."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king",
+     "tibianus"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our king frequently relies on my divinations and spells of protection."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "muriel"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He's quite good in magical theories, but lacks practice in the field."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "quentin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Mixing up magic with religion can't do any good."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "lynda"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Gods are not as reliable as something you mastered on your own."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "harkath",
+     "general"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The king listens to the advice of this swordsman far too often."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "army"
+    ],
+    "answers": [
+     {
+      "text": [
+       "In the long run, it would pay off to focus all resources on a magicians corps, but the king is not convinced of that. Not yet."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He failed in his quest for power since he ultimately forfeited greater powers for a quick but limited powerboost by enslaving himself to some dark entities."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sam"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A man as mundane as a rock."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "xodet"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He made the best he could of his limited abilities."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "frodo"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A bar is fine to distract the mundanes from doing something foolish."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "elane"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Paladins are another example that diversing one's resources between goods, mundane weapons, and magic does not make a good mixture."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gregor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Limited in his vision as all knights are."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "marvik"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Since intelligence can't be substituted by passion, all druids are nothing but hedgemages."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bozo"
+    ],
+    "answers": [
+     {
+      "text": [
+       "At least one mundane who knows his proper place."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "baxter"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Brawns but no brain."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "oswald"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A truly disgusting fellow."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sherry",
+     "donald",
+     "mcronald"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have certainly no business with such persons."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "lugri"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Another bogeyman. Who's afraid of someone who is that 'powerful' that he hides in some dirthole?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "lungelen"
+    ],
+    "answers": [
+     {
+      "text": [
+       "She has the 'know how', but sadly does not really know how to use it efficitenly."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The only weapon I need is my magic."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "news"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't care about mundane gossip."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "pits inferno",
+     "nightmare pit"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Some dumb holes for adventurers seeking trouble."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "wisdom"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Wisdom is only an excuse for the lack of consequence."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sorcerer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Many call themselves a sorcerer, but only a few truly understand what that means."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "power"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Power comes to those who have the intelligence to claim it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "rune"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have no need for runes anymore. Runes are tools for beginners."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "spell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My spells are my personal secret."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Please wait, [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Farewell."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

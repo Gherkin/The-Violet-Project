@@ -1,0 +1,454 @@
+{
+ "name": "Timur",
+ "look": {
+  "type": 128,
+  "head": 0,
+  "body": 116,
+  "legs": 102,
+  "feet": 95
+ },
+ "town": "Thais",
+ "place": "178 tiles west and 202 tiles south of Thais, on the ground floor",
+ "x": 32191,
+ "y": 32443,
+ "z": 7,
+ "job": "I am selling equipment. Do you want something?",
+ "services": [],
+ "sells": [
+  {
+   "id": 2050,
+   "name": "torch",
+   "price": 3
+  },
+  {
+   "id": 1949,
+   "name": "scroll",
+   "price": 10
+  },
+  {
+   "id": 1968,
+   "name": "document",
+   "price": 12
+  },
+  {
+   "id": 1969,
+   "name": "parchment",
+   "price": 8
+  },
+  {
+   "id": 2120,
+   "name": "rope",
+   "price": 65
+  },
+  {
+   "id": 2580,
+   "name": "fishing rod",
+   "price": 170
+  },
+  {
+   "id": 2544,
+   "name": "arrow",
+   "price": 3
+  },
+  {
+   "id": 2543,
+   "name": "bolt",
+   "price": 4
+  },
+  {
+   "id": 2473,
+   "name": "viking helmet",
+   "price": 265
+  },
+  {
+   "id": 3976,
+   "name": "worm",
+   "price": 5,
+   "amount": 6
+  }
+ ],
+ "buys": [
+  {
+   "id": 2456,
+   "name": "bow",
+   "price": 130
+  },
+  {
+   "id": 2455,
+   "name": "crossbow",
+   "price": 160
+  },
+  {
+   "id": 2473,
+   "name": "viking helmet",
+   "price": 66
+  },
+  {
+   "id": 2398,
+   "name": "mace",
+   "price": 30
+  },
+  {
+   "id": 2388,
+   "name": "hatchet",
+   "price": 25
+  }
+ ],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello timur",
+     "hi timur"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hello, [your name]. Come in and buy."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Welcome to my little shop, adventurer! First read my blackboards."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Bye, bye."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am selling equipment. Do you want something?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name",
+     "timur"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am Timur. Sorry, I have not much equipment for sale. The business is running low."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am sorry, I have no watch."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fibula"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's a very nice isle. But we don't have enough weapons to defeat the many wolves."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "wolf",
+     "wolves"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They are everywhere around the village."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "helmet"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can sell you a viking helmet in a very good quality."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "food"
+    ],
+    "answers": [
+     {
+      "text": [
+       "If you are looking for food, buy a rod and go fishing."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "weapon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "At the moment I have no weapons to offer. Weapons are very rare on this isle, so I have to buy a few."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bow"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We have too few bows on this isle for our hunters."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "crossbow"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We have too few crossbows on this isle for our hunters."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fluid",
+     "magic"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The magic shops have a monopole on fluids now... argl!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "equipment",
+     "goods",
+     "do you sell",
+     "do you have",
+     "offer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell torches, scrolls, documents, parchments, ropes, fishing rods, sixpacks of worms, arrows, bolts, and a nice helmet."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ammo",
+     "ammunition"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have arrows and bolts in this shop."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "worm",
+     "worms"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell worms only in sixpacks for 5 gold each, how many sixpacks of worms do you want to buy?"
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sorry, I am already talking to a customer, [your name]. Wait, please."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Bye, bye."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy a torch for 3 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Thank you. Nice to do business with you."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "You've not enough money."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Hmm, maybe next time."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "sell",
+    "question": "Do you want to sell a bow for 130 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have it"
+        ],
+        "text": [
+         "Ok. Here is your money."
+        ],
+        "does": [
+         {
+          "text": "Takes it"
+         },
+         {
+          "text": "You get the money"
+         }
+        ]
+       },
+       {
+        "if": [
+         "it is more than one"
+        ],
+        "text": [
+         "Sorry, you do not have so many."
+        ]
+       },
+       {
+        "text": [
+         "Hey, you do not have one."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Maybe next time."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

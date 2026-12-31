@@ -6,6 +6,7 @@ import AbilityTable from '../../components/AbilityTable.astro';
 import MapLink from '../../components/MapLink.astro';
 import LootTable from '../../components/LootTable.astro';
 import Monster from '../../components/Monster.astro';
+import Npc from '../../components/Npc.astro';
 import SpawnPlaces from '../../components/SpawnPlaces.astro';
 import { allMonsters, cap, n } from '../../lib/monsters';
 import { monsterPicture } from '../../lib/pictures';
@@ -113,7 +114,7 @@ const headings = [
 
 	{written && (<>
 		<h2 id="notes">Notes</h2>
-		<div class="notes"><written.Content components={{ ...starlight, Monster, LootTable, MapLink }} /></div>
+		<div class="notes"><written.Content components={{ ...starlight, Monster, Npc, LootTable, MapLink }} /></div>
 	</>)}
 	{import.meta.env.DEV && !written && (
 		<p class="small">No notes yet. Write them in <code>src/content/notes/monsters/{monster.id}.mdx</code>. This line is only shown in dev mode.</p>

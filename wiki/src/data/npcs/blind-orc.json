@@ -1,0 +1,254 @@
+{
+ "name": "Blind Orc",
+ "look": {
+  "type": 5,
+  "head": 0,
+  "body": 0,
+  "legs": 0,
+  "feet": 0
+ },
+ "town": "Rookgaard",
+ "place": "5 tiles east and 89 tiles north of Rookgaard, 3 floors up",
+ "x": 32102,
+ "y": 32130,
+ "z": 4,
+ "job": "",
+ "services": [],
+ "sells": [
+  {
+   "id": 2385,
+   "name": "sabre",
+   "price": 25
+  },
+  {
+   "id": 2406,
+   "name": "short sword",
+   "price": 30
+  },
+  {
+   "id": 2376,
+   "name": "sword",
+   "price": 85
+  },
+  {
+   "id": 2388,
+   "name": "hatchet",
+   "price": 85
+  },
+  {
+   "id": 2467,
+   "name": "leather armor",
+   "price": 25
+  },
+  {
+   "id": 2484,
+   "name": "studded armor",
+   "price": 90
+  },
+  {
+   "id": 2482,
+   "name": "studded helmet",
+   "price": 60
+  },
+  {
+   "id": 2511,
+   "name": "brass shield",
+   "price": 65
+  },
+  {
+   "id": 2456,
+   "name": "bow",
+   "price": 400
+  },
+  {
+   "id": 2544,
+   "name": "arrow",
+   "price": 30,
+   "amount": 10
+  }
+ ],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "charach"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ikem Charach maruk."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "anything else"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Buta humak!"
+      ],
+      "ends": true
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "futchi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Futchi!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "ikem goshak"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ikem pashak porak, bata, dora. Ba goshak maruk?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "goshak porak"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ikem pashak charcha, burka, burka bata, hakhak. Ba goshak maruk?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "goshak bata"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ikem pashak aka bora, tulak bora, grofa. Ba goshak maruk?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "goshak dora"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ikem pashak donga. Ba goshak maruk?"
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "charach"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ikem napak aluk."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Futchi."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Maruk goshak ta?",
+    "replies": [
+     {
+      "say": [
+       "mok"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Maruk rambo zambo!"
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "Maruk nixda!"
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "burp"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Buta maruk klamuk!"
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Buta maruk klamuk!"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

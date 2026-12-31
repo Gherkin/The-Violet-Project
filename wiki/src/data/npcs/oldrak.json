@@ -1,0 +1,379 @@
+{
+ "name": "Oldrak",
+ "look": {
+  "type": 57,
+  "head": 0,
+  "body": 0,
+  "legs": 0,
+  "feet": 0
+ },
+ "town": "Venore",
+ "place": "141 tiles west and 184 tiles south of Venore, 1 floor up",
+ "x": 32816,
+ "y": 32260,
+ "z": 6,
+ "job": "I guard this humble temple as a monument for the order of the nightmare knights.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Paradox Tower Quest",
+   "about": "Answer the questions of the Riddler. You find the answers with other NPCs.",
+   "text": "Has the first hint about the demonbunny. The hints only work in the right order.",
+   "others": [
+    "Riddler",
+    "A Prisoner",
+    "Zoltan",
+    "Padreia",
+    "Lubo"
+   ],
+   "page": "paradox-tower-quest"
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Welcome [your name]! Rarely I can welcome visitors in these days."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye, [your name]!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I guard this humble temple as a monument for the order of the nightmare knights."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My name is Oldrak."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "monster"
+    ],
+    "answers": [
+     {
+      "text": [
+       "These plains are not safe for ordinary travellers. It will take heroes to survive here."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "help"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can't help you, sorry!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "goshnar"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The greatest necromant who ever cursed our land with the steps of his feet. He was defeated by the nightmare knights."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "nightmare knights"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This ancient order was created by a circle of wise humans who were called 'the dreamers'. The order became extinct a long time ago."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "extinct"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Many perished in their battles against evil, some went mad, not able to stand their nightmares any longer. Others were seduced by the darkness."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dreamers"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They learned the ancient art of dreamwalking from some elves they befriended."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dreamwalking"
+    ],
+    "answers": [
+     {
+      "text": [
+       "While the dreamwalkers of the elves experienenced the brightest dreams of pleasure, the humans strangely had dreams of dark omen."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dark omen"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They dreamed of doom, destruction, talked to dead, tormented souls, and gained unwanted insight into the schemes of darkness."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "schemes darkness"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They figured out how to interpret their dark dreams and so could foresee the plans of the dark gods and their minions."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "plan dark"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Using this knowledge they formed an order to thwart these plans, and because they battled their nightmares as brave as knights, they named their order accordingly."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "necromant nectar"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It is rumoured to open the entrance to the pits of inferno, also called the nightmare pits. Even if I knew about this secret I wouldn't tell you."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "plains havok"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Before the battles raged across them, they were called the fair plains."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Now, it is [time]."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "That's where we are. The world of Tibia."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "god"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They created Tibia and all life on it ... and unlife, too."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "unlife",
+     "undead"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Beware the foul undead!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A weapon of myth and legend. It was lost in ancient times ... perhaps lost forever."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "hugo"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ah, the bane of the Plains of Havoc, the hidden beast, the unbeatable foe. I live here for years and I am sure it's only a myth."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "myth"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have not started “the hints about the demonbunny”"
+      ],
+      "text": [
+       "There are many tales about the fearsome Hugo. It's said it is an abomination, accidently created by Yenny the Gentle. It's halve demon, halve something else and people say it's still alive after dozens of years."
+      ],
+      "does": [
+       {
+        "text": "You are now at step 1 of “the hints about the demonbunny”"
+       }
+      ]
+     },
+     {
+      "if": [
+       "you have started “the hints about the demonbunny”"
+      ],
+      "text": [
+       "There are many tales about the fearsome Hugo. It's said it is an abomination, accidently created by Yenny the Gentle. It's halve demon, halve something else and people say it's still alive after dozens of years."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "yenny"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Yenny, known as the Gentle, was one of most powerfull magicwielders in ancient times and known throughout the world for her mercy and kindness."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Please wait a minute, [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Take care, it's dangerous out there."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

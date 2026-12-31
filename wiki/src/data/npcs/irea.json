@@ -1,0 +1,538 @@
+{
+ "name": "Irea",
+ "look": {
+  "type": 64,
+  "head": 0,
+  "body": 0,
+  "legs": 0,
+  "feet": 0
+ },
+ "town": "Ab'Dendriel",
+ "place": "44 tiles west and 24 tiles north of Ab'Dendriel, on the ground floor",
+ "x": 32688,
+ "y": 31610,
+ "z": 7,
+ "job": "I sell bows, arrows, crossbows and bolts. I also teach some spells.",
+ "services": [],
+ "sells": [
+  {
+   "id": 2456,
+   "name": "bow",
+   "price": 350
+  },
+  {
+   "id": 2455,
+   "name": "crossbow",
+   "price": 450
+  },
+  {
+   "id": 2544,
+   "name": "arrow",
+   "price": 2
+  },
+  {
+   "id": 2543,
+   "name": "bolt",
+   "price": 3
+  }
+ ],
+ "buys": [],
+ "spells": [
+  {
+   "name": "Conjure Arrow",
+   "price": 450,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "name": "Poisoned Arrow",
+   "price": 700,
+   "vocations": [
+    "Paladin"
+   ]
+  },
+  {
+   "name": "Explosive Arrow",
+   "price": 1000,
+   "vocations": [
+    "Paladin"
+   ]
+  }
+ ],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "ashari"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ashari [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell",
+     "asha thrazi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Asha Thrazi."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell bows, arrows, crossbows and bolts. I also teach some spells."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am known as Irea."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "That's unimportant."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The druids of Carlin seek our guidance now and then."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't understand what interest this humans form a far away land have in our town."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "venore"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Their traders are verry intrusive."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "roderick"
+    ],
+    "answers": [
+     {
+      "text": [
+       "What is this humans use at all? I don't understabd it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "olrik"
+    ],
+    "answers": [
+     {
+      "text": [
+       "His trade seems to be the delivery of messages and items."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "elves"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Humans or dwarfs will never understand us."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dwarfs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Bearded, heavy, and small."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "humans"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Humans have so little time to learn."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "troll"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I despise them."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "cenath"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I often listen to their tales."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kuridai"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They provide us with tools and metal."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "deraisim"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My people love the woods."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "abdaisim"
+    ],
+    "answers": [
+     {
+      "text": [
+       "One day we will be reunited."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "teshial"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They have left so long ago."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Who is that?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "crunor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The master of nature. He nurtures us and is our benevolent protector."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our people have a bugfarm in the southeast of Ab'Dendriel."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "news"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My news are not for your ears."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "magic"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I teach spells to create enchanted arrows."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "spell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I teach 'Conjure Arrow', 'Poison Arrow', and 'Explosive Arrow'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "conjure arrow",
+     "poison arrow",
+     "explosive arrow"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I'm sorry, but this spell is only for paladins."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "ashari"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Wait [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Asha Thrazi."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy a bow for 350 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "And here it is."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "Hey, you do not have enough gold."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Maybe we will make the deal another time."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "spell",
+    "question": "Do you want to buy the spell 'Conjure Arrow' for 450 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you know the spell"
+        ],
+        "text": [
+         "You already know that spell."
+        ]
+       },
+       {
+        "if": [
+         "your level is too low"
+        ],
+        "text": [
+         "You need to advance to level [number] to learn this spell."
+        ]
+       },
+       {
+        "if": [
+         "your magic level is too low"
+        ],
+        "text": [
+         "You need to advance to magic level [number] to learn this spell."
+        ]
+       },
+       {
+        "if": [
+         "you do not have the money"
+        ],
+        "text": [
+         "You do not have the gold to pay me."
+        ]
+       },
+       {
+        "text": [
+         "You have learned it now."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You learn the spell"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "As you wish."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

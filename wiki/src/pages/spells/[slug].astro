@@ -1,5 +1,6 @@
 ---
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import Npc from '../../components/Npc.astro';
 import SpellEffect from '../../components/SpellEffect.astro';
 import { itemUrl, pageOfItem } from '../../lib/items';
 import { cap, n } from '../../lib/monsters';
@@ -81,7 +82,7 @@ const headings = [
 			<thead><tr><th>NPC</th><th>Nearest town</th><th>Price</th><th>Teaches</th></tr></thead>
 			<tbody>
 				{s.teachers.map((t) => (
-					<tr><td>{t.npc}{t.promoted && ' (only if you are promoted)'}</td><td>{t.town}</td><td>{n(t.price)} gp</td><td>{t.vocations.length === 4 ? 'Everyone' : t.vocations.join(', ')}</td></tr>
+					<tr><td><Npc name={t.npc} />{t.promoted && ' (only if you are promoted)'}</td><td>{t.town}</td><td>{n(t.price)} gp</td><td>{t.vocations.length === 4 ? 'Everyone' : t.vocations.join(', ')}</td></tr>
 				))}
 			</tbody>
 		</table>

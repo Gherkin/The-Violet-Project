@@ -1,0 +1,820 @@
+{
+ "name": "Lugri",
+ "look": {
+  "type": 9,
+  "head": 0,
+  "body": 0,
+  "legs": 0,
+  "feet": 0
+ },
+ "town": "Thais",
+ "place": "20 tiles east and 123 tiles north of Thais, 1 floor underground",
+ "x": 32389,
+ "y": 32118,
+ "z": 8,
+ "job": "I am a priest of Zathroth, the bringer of dark secrets.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Rebellion against the king",
+   "about": "Gamel plans to curse the king. You can help him, or tell Chester Kahs about it.",
+   "text": "Takes the crystal, if you know the password 'death to noodles'. He burns you for it.",
+   "others": [
+    "Gamel",
+    "Chester Kahs",
+    "Frodo"
+   ],
+   "page": "npc-chester-kahs"
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "What do you want, [your name]?"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Leave now, [your name]. The gods of darkness will watch your soul!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am a priest of Zathroth, the bringer of dark secrets."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My name is Lugri."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "news"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You will soon see the 'news' with your own eyes. <chuckle>"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The world of Tibia is to be taken by the strongest."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "how are you"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I feel the power of evil rising and enjoy that."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am in the death business. You wouldn't like what I have to offer."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "god",
+     "gods"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The gods of darkness give us the chance to reach our whole potentials, the gods of good want to capture us in eternal stasis!"
+      ],
+      "replies": [
+       {
+        "say": [
+         "good",
+         "light"
+        ],
+        "answers": [
+         {
+          "text": [
+           "The so called gods of good are Fardos, Uman, the elements, Suon, Crunor, Nornur, Bastesh, Kirok, Toth, and Banor."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "tibia"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Tibia is just the mindless elemental power of earth."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "evil",
+         "darkness"
+        ],
+        "answers": [
+         {
+          "text": [
+           "The glorious gods of darkness are Zathroth, Fafnar, Brog, Urgith, and the Archdemons."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "life"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Life is war. It's about survival of the fittest."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "citizen",
+     "people"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The people of Tibia are sheep, so be smart and strong enough to become their wolf."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This puny king is no threat for our master's plans."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "monster"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They are a challenge to sift the chaff from the wheat."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "quest",
+     "mission",
+     "survival",
+     "supermacy"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Aren't we all on a quest for survival and supremacy?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gold",
+     "money",
+     "donation"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Do you want to make a donation?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have the money"
+          ],
+          "text": [
+           "May the gods bless you!"
+          ],
+          "does": [
+           {
+            "text": "You pay 30 gold"
+           }
+          ]
+         },
+         {
+          "text": [
+           "Don't be ashamed but you lack the gold."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "As you wish."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fight"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Life is an eternal fight!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "slay"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The weak have to be slain by the strong!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "heal"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Your wounds are your problem, not mine."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "help"
+    ],
+    "answers": [
+     {
+      "text": [
+       "If you cant help yourself you are not worth of my assistance."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He is one of Zathroth's strongest followers and wields special powers, given to him by the dark one."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Who cares?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's existence is just a lie to inspire hope and bravery in the hearts of the followers of good."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fardos"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Fardos is the creator. He is a helpless watcher whose 'creation' is far more then he bargained for."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "uman"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Uman is a jealous keeper of magic. He gives only little knowledge to the mortals."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "suon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Suon is one of the suns of our world. He gives his light mindlessly to the weak and the strong alike."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "crunor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Crunor is a plantgod ... and plants exist to be stomped over."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "nornur"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Nornur fancies himself as god of fate without even understanding the ways of fate at all."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bastesh"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Bastesh is so afraid that she hides in the depth of the seas."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kirok"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Kirok, the mad one, is the patron of scientists and jesters, more a nuisance than a god."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "toth"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Toth is just the undertaker for the other 'gods of good'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "banor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Banor isn't a god at all, but one of their tools. It is stupidity to worship a tool, isn't it?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibiasula"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Zathroth took her life, recoginzig it was necessary for the process of creation."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sula"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sula is just the mindless elemental power of water."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "air"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Air is is just a mindless elemental force."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fire"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Fire is is just a mindless elemental force."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "zathroth"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Zathroth represents the true and unbound power of magic. He is the keeper of great secrets."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fafnar"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Fafnar is the power of the sun. She burns the weak to ashes."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "brog"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Brog, the raging one, the great destroyer, the berserk of darkness ... call him how you like, but fear his awesome power."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "urgith"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Urgith is the master of the undead. The bonemaster also takes care of the damned souls."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "archdemons"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The demons are powerful followers of Zathroth. Their leaders are known as the ruthless seven."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ruthless seven"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Infernatil, Pumin, Verminor, Tafariel, Apocalypse, Bazir and Ashfalor."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tafariel"
+    ],
+    "answers": [
+     {
+      "text": [
+       "She is the mistress of the damned! Rewarding or torturing, it is the same for her victims!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "apocalypse"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It is said even speaking its TRUE name will bring total destruction to you!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "pumin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He is the lord of despair."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "infernatil"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The incendiary of hell."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bazir"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He is the great deciver, the lord of lies."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "verminor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ah, the plaguelord."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ashfalor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The right hand of Urgith. The general of the undead hordes."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "pits inferno"
+    ],
+    "answers": [
+     {
+      "text": [
+       "After the ruthless seven conquered it, it's again a holy place for the followers of the dark path."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "nightmare pits"
+    ],
+    "answers": [
+     {
+      "text": [
+       "That name is a disgrace. The pityful nightmare knights couldn't defend them and even lost the treasure of their order there."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "goshnar"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The necromant king was only defeated by the nightmare knights due to a bad twist of fate."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "necromant nectar"
+    ],
+    "answers": [
+     {
+      "text": [
+       "That's none of your business!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "death to noodles"
+    ],
+    "answers": [
+     {
+      "text": [
+       "So, I guess you bring me a magic crystal?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have a life crystal"
+          ],
+          "text": [
+           "Fine. Now you get what you deserve, you fool! DIE IN AGONY!"
+          ],
+          "does": [
+           {
+            "text": "Burns you"
+           },
+           {
+            "text": "Takes a life crystal"
+           }
+          ],
+          "ends": true
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "SILENCE!"
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "May darkness be with you!"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

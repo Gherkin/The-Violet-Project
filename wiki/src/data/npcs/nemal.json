@@ -1,0 +1,529 @@
+{
+ "name": "Nemal",
+ "look": {
+  "type": 129,
+  "head": 57,
+  "body": 97,
+  "legs": 45,
+  "feet": 115
+ },
+ "town": "Kazordoon",
+ "place": "34 tiles west and 183 tiles south of Kazordoon, 3 floors underground",
+ "x": 32615,
+ "y": 32108,
+ "z": 10,
+ "job": "I have no job. I'm a wanderer.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Potion of regained vision",
+   "about": "Nemal is blind and wants to see again.",
+   "text": "Gives you a key if you bring the ingredients and know the cooking time and the magic words.",
+   "others": []
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hello. How are you? Maybe you can help me: Do my shoes have the same colour?"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Farewell!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "May the light be with you!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My name is Nemal."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have no job. I'm a wanderer."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Yes, I used to live there a while ago. Nice town."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Aaaahh, Carlin, yes. I know this town. Strange graveyard there, isn't it?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king"
+    ],
+    "answers": [
+     {
+      "text": [
+       "King...king...yes, there is one. I still can remember the time when we had an other king. What was his name again?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "weapon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I always have weapons with me. You never know what's behind the next corner."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "help"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hmm.. help? How can I help you?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I had a watch. It was nice, but I can't see the hands anymore."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sword"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have a sword. It's very sharp. But I don't give it away, you never know."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "desert"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Desert? Where is one?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I heard the name, but I don't trust rumours."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fight"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Better know how to fight!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "guild"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hmmm.. I wouldn't ever join a guild, but i know of the existance of some."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "god"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't believe in gods, but a lot of people do. I never saw a god, why should I trust in someone I never met?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "way"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There are many ways. I don't know all of them."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "door"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Closed doors need keys. What a pity keys are not lying around like rubbish!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "library"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can't read or write. What use would I have of a library?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "secret"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Secrets should remain secret. No need of making them public."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "treasure"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You can find some treasures here - some are bigger, some are smaller, some are of true value, some are of materialistic value."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "book"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can't read. I've never learned it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gharonk"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My father knew this language."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "offer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't sell things. If you really need something, better walk straight to one of the towns or ask another adventurer."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "blind"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Yes, I seem to be blind. But I am not sure - maybe the dungeons are too dark!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "potion regain vision"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I heard of a potion of regained vision ... but I can't remember how to make it! Maybe you can help me. Do you know something about it?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "So, did you bring the ingredients with you, stranger?"
+          ],
+          "replies": [
+           {
+            "say": [
+             "yes"
+            ],
+            "answers": [
+             {
+              "if": [
+               "you have flour",
+               "you have a roll",
+               "you have a red rose",
+               "you have a lump of dough",
+               "you have a cherry"
+              ],
+              "text": [
+               "You seem to have them with you. Can you tell me, how many minutes I have to cook them?"
+              ],
+              "does": [
+               {
+                "text": "Takes flour"
+               },
+               {
+                "text": "Takes a roll"
+               },
+               {
+                "text": "Takes a red rose"
+               },
+               {
+                "text": "Takes a lump of dough"
+               },
+               {
+                "text": "Takes a cherry"
+               }
+              ],
+              "replies": [
+               {
+                "say": [
+                 "31"
+                ],
+                "answers": [
+                 {
+                  "text": [
+                   "Ah. It seems to work. But what are the words I have to speak?"
+                  ],
+                  "replies": [
+                   {
+                    "say": [
+                     "nalus murtu"
+                    ],
+                    "answers": [
+                     {
+                      "text": [
+                       "Thank you! NALUS MURTUUU! ... I can see again! To show you, how grateful I am, I'll give you a key. Be wise when using it. I can't tell you, where it matches, but ... take good care, it is useless without mental powers!"
+                      ],
+                      "does": [
+                       {
+                        "text": "You get a silver key (number 4037)"
+                       }
+                      ]
+                     }
+                    ]
+                   },
+                   {
+                    "say": [
+                     "anything else"
+                    ],
+                    "answers": [
+                     {
+                      "text": [
+                       "Oh no, I don't think these are the right words."
+                      ]
+                     }
+                    ]
+                   }
+                  ]
+                 }
+                ]
+               },
+               {
+                "say": [
+                 "anything else"
+                ],
+                "answers": [
+                 {
+                  "text": [
+                   "Oh no, I don't think this is right."
+                  ]
+                 }
+                ]
+               }
+              ]
+             },
+             {
+              "text": [
+               "It doesn't seem to me as if you have the correct ingredients with you, stranger!"
+              ]
+             }
+            ]
+           },
+           {
+            "say": [
+             "anything else"
+            ],
+            "answers": [
+             {
+              "text": [
+               "Maybe you can find them!"
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Oh. Maybe someone else could do it, then."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Is there someone else? Step closer!"
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Where are you? Are you gone?"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

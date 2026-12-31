@@ -1,0 +1,662 @@
+{
+ "name": "Gorn",
+ "look": {
+  "type": 129,
+  "head": 58,
+  "body": 68,
+  "legs": 101,
+  "feet": 95
+ },
+ "town": "Thais",
+ "place": "8 tiles east and 41 tiles north of Thais, on the ground floor",
+ "x": 32377,
+ "y": 32200,
+ "z": 7,
+ "job": "I am selling equipment of all kinds. Do you need anything?",
+ "services": [],
+ "sells": [
+  {
+   "id": 2050,
+   "name": "torch",
+   "price": 2
+  },
+  {
+   "id": 1987,
+   "name": "bag",
+   "price": 5
+  },
+  {
+   "id": 1988,
+   "name": "backpack",
+   "price": 20
+  },
+  {
+   "id": 1990,
+   "name": "present",
+   "price": 10
+  },
+  {
+   "id": 1949,
+   "name": "scroll",
+   "price": 5
+  },
+  {
+   "id": 1968,
+   "name": "document",
+   "price": 12
+  },
+  {
+   "id": 1969,
+   "name": "parchment",
+   "price": 8
+  },
+  {
+   "id": 1971,
+   "name": "book",
+   "price": 15,
+   "say": "brown book"
+  },
+  {
+   "id": 1972,
+   "name": "book",
+   "price": 15,
+   "say": "black book"
+  },
+  {
+   "id": 1973,
+   "name": "book",
+   "price": 15,
+   "say": "small book"
+  },
+  {
+   "id": 2005,
+   "name": "bucket",
+   "price": 4
+  },
+  {
+   "id": 2007,
+   "name": "bottle",
+   "price": 3
+  },
+  {
+   "id": 2012,
+   "name": "mug",
+   "price": 4
+  },
+  {
+   "id": 2013,
+   "name": "cup",
+   "price": 2
+  },
+  {
+   "id": 2014,
+   "name": "jug",
+   "price": 10
+  },
+  {
+   "id": 2035,
+   "name": "plate",
+   "price": 6
+  },
+  {
+   "id": 2036,
+   "name": "watch",
+   "price": 20
+  },
+  {
+   "id": 2109,
+   "name": "football",
+   "price": 111
+  },
+  {
+   "id": 2120,
+   "name": "rope",
+   "price": 50
+  },
+  {
+   "id": 2420,
+   "name": "machete",
+   "price": 40
+  },
+  {
+   "id": 2550,
+   "name": "scythe",
+   "price": 50
+  },
+  {
+   "id": 2553,
+   "name": "pick",
+   "price": 50
+  },
+  {
+   "id": 2554,
+   "name": "shovel",
+   "price": 50
+  },
+  {
+   "id": 2580,
+   "name": "fishing rod",
+   "price": 150
+  },
+  {
+   "id": 3976,
+   "name": "worm",
+   "price": 5,
+   "amount": 6
+  }
+ ],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Oh, please come in, [your name]. What do you need?"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am selling equipment of all kinds. Do you need anything?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am Gorn. My goods are known all over Tibia."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It is exactly [time]. Maybe you want to buy a watch?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "food"
+    ],
+    "answers": [
+     {
+      "text": [
+       "If you are looking for food, go to Frodo's Hut."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king",
+     "tibianus"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The king supports Tibia's economy a lot."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "quentin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He advices newcomers to buy at my store. I love that guy!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "lynda"
+    ],
+    "answers": [
+     {
+      "text": [
+       "That's a pretty one."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "harkath"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I hardly know him."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "army"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Armies are too hierarchical for my taste."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We had a clash or two in the old days."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "general"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't like titles."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sam"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Strong as an ox, could armwrestle a minotaur, I bet."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "frodo"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Frodo is a jolly fellow."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "elane",
+     "paladin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Elane is the leader of the paladin guild."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "muriel",
+     "sorcerer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You can find Muriel in the sorcerer guild."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gregor",
+     "knight"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Even the strong knights need my equipment on their travels though Tibia."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "marvik",
+     "druid"
+    ],
+    "answers": [
+     {
+      "text": [
+       "These druids are nice people, you will find them in the east of the town."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bozo"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Bah! Go away with this bozoguy."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "baxter"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Old Baxter was a rowdy, once. In our youth we shared some adventures and women."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "oswald"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This Oswald has not enough to work and too much time to spread rumours."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sherry",
+     "donald",
+     "mcronald"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I hardly know the McRonalds."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "lugri"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Never heared that name."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I would pay thousands of gold coins for this weapon."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "news"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Taxes will increase soon, so buy as much as you can right now."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "offer",
+     "goods",
+     "do you sell",
+     "do you have",
+     "equipment"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My inventory is large, just have a look at the blackboards."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ammunition",
+     "bow",
+     "crossbow",
+     "arrow",
+     "bolt"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Galuna sells them now in her own shop. Go and ask her about that."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "galuna"
+    ],
+    "answers": [
+     {
+      "text": [
+       "In the past she delivered me with all the bows and arrows. She has now her own shop at the paladin guild."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "magic"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Magic? Ask a sorcerer or druid about that."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fluid"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Find the magic shop."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "xodet"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He owns the magic shop here. But be aware: The prices are enormous."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "book"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I offer different kind of books: brown, black and small books. Which book do you want?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "worm",
+     "worms"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell worms only in sixpacks for 5 gold each, how many sixpacks of worms do you want to buy?"
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sorry [your name], I am already talking to a customer. Wait a moment."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy a torch for 2 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Here you are."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "Come back, when you have enough money."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Hmm, but next time."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

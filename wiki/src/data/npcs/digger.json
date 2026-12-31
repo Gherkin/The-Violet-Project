@@ -1,0 +1,322 @@
+{
+ "name": "Digger",
+ "look": {
+  "type": 9,
+  "head": 0,
+  "body": 0,
+  "legs": 0,
+  "feet": 0
+ },
+ "town": "Venore",
+ "place": "13 tiles east and 11 tiles south of Venore, 1 floor up",
+ "x": 32970,
+ "y": 32087,
+ "z": 6,
+ "job": "I am selling some potions.",
+ "services": [],
+ "sells": [
+  {
+   "id": 2006,
+   "name": "vial of life fluid",
+   "price": 60
+  },
+  {
+   "id": 2006,
+   "name": "vial of mana fluid",
+   "price": 55
+  }
+ ],
+ "buys": [
+  {
+   "id": 2006,
+   "name": "vial",
+   "price": 5
+  }
+ ],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Oh, [your name] is that you? You look inconveniently healthy."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Bye."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They call me Digger, that fine with me."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "frans"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I think the FRANS is bugged."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "digger"
+    ],
+    "answers": [
+     {
+      "text": [
+       "So what?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am selling some potions."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sorcerer",
+     "druid"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The way of the magicwielder is the only way to true power."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "magic",
+     "market"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This is the magic market. Just have a look around."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "vladruc",
+     "urghain"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Better don't cross the master!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "An upstart of minor skills and great ambitions."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Just a knights' legend."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "offer",
+     "goods",
+     "do you sell",
+     "do you have",
+     "potion"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You may be interested in my life and mana fluids."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "deposit",
+     "vial",
+     "flask"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I will pay you 5 gold for every empty vial. Ok?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have a vial"
+          ],
+          "text": [
+           "Here you are ... [price] gold."
+          ],
+          "does": [
+           {
+            "text": "Takes every vial that you have"
+           },
+           {
+            "text": "You get the money"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Don't overestimate my patience."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Wait [your name], your time will finally come."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Bye."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy life fluid for 60 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Here you are. There is a deposit of 5 gold on the vial."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get a vial"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Don't overestimate my patience."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,1134 @@
+{
+ "name": "Etzel",
+ "look": {
+  "type": 66,
+  "head": 0,
+  "body": 0,
+  "legs": 0,
+  "feet": 0
+ },
+ "town": "Kazordoon",
+ "place": "23 tiles west and 8 tiles north of Kazordoon, 2 floors up",
+ "x": 32626,
+ "y": 31917,
+ "z": 5,
+ "job": "I am der dwarfish mastermage. I am keeper of the secrets of magic.",
+ "services": [],
+ "sells": [],
+ "buys": [
+  {
+   "id": 2874,
+   "name": "dead minotaur",
+   "price": 5
+  }
+ ],
+ "spells": [
+  {
+   "name": "Find Person",
+   "price": 80,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "name": "Light",
+   "price": 100,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "name": "Light Healing",
+   "price": 170,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "name": "Light Magic Missile",
+   "price": 500,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "name": "Antidote",
+   "price": 150,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "name": "Intense Healing",
+   "price": 350,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "name": "Poison Field",
+   "price": 300,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "name": "Great Light",
+   "price": 500,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "name": "Fire Field",
+   "price": 500,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "name": "Heavy Magic Missile",
+   "price": 1500,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "name": "Magic Shield",
+   "price": 450,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "name": "Fireball",
+   "price": 800,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "name": "Energy Field",
+   "price": 700,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "name": "Destroy Field",
+   "price": 700,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "name": "Fire Wave",
+   "price": 850,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "name": "Ultimate Healing",
+   "price": 1000,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "name": "Great Fireball",
+   "price": 1200,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "name": "Firebomb",
+   "price": 1500,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "name": "Energy Beam",
+   "price": 1000,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "name": "Creature Illusion",
+   "price": 1000,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "name": "Poison Wall",
+   "price": 1600,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "name": "Explosion",
+   "price": 1800,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "name": "Fire Wall",
+   "price": 2000,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "name": "Great Energy Beam",
+   "price": 1800,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "name": "Invisibility",
+   "price": 2000,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "name": "Summon Creature",
+   "price": 2000,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "name": "Energy Wall",
+   "price": 2500,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "name": "Energy Wave",
+   "price": 2500,
+   "vocations": [
+    "Sorcerer"
+   ]
+  },
+  {
+   "name": "Sudden Death",
+   "price": 3000,
+   "vocations": [
+    "Sorcerer"
+   ]
+  }
+ ],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Free wand or rod",
+   "about": "Each sorcerer gets one wand of vortex for free, and each druid one snakebite rod.",
+   "text": "Gives you the free one. You get it only once, from one NPC.",
+   "others": []
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a sorcerer"
+      ],
+      "text": [
+       "Hiho <cough> and welcome back, [your name]!"
+      ]
+     },
+     {
+      "text": [
+       "Hiho, [your name]. <cough>"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "hiho"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a sorcerer"
+      ],
+      "text": [
+       "Hiho <cough> and welcome back, [your name]!"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Take care out there, young one. <cough>"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am der dwarfish mastermage. I am keeper of the secrets of magic."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My name is Etzel Fireworker, <cough> son of fire, of the Molten Rocks."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's precisely [time] now."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "wisdom"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Wisdom is not aquired cheeply."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sorcerer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sorcery is not for the lazy or the impatient."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "power",
+     "arcane",
+     "responsibility"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Great power brings great responsibility, young one."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "vocation"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Being sorcerer is belonging to a vocation of great arcane power and responsibility."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "rune",
+     "life fluid",
+     "mana fluid",
+     "blank rune",
+     "spellbook"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sorry, I don't sell these anymore. <cough> I'm old and have to focus on more important things. Please ask my brother Sigurd next door. <cough>"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "wand"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a sorcerer",
+       "you have not had the free wand or rod"
+      ],
+      "text": [
+       "Oh, you did not purchase your first magical wand yet? Please take this little present from me as your magic teacher!"
+      ],
+      "does": [
+       {
+        "text": "Now you have had the free wand or rod"
+       },
+       {
+        "text": "You get a wand of vortex"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a sorcerer"
+      ],
+      "text": [
+       "I can teach you rune spells and instant spells. What kind of spell do you wish to learn? You can also tell me for which level you would like to learn a spell, if you prefer that."
+      ],
+      "replies": [
+       {
+        "say": [
+         "rune spell"
+        ],
+        "answers": [
+         {
+          "text": [
+           "I sell attack rune spells and support rune spells. Which of these interests you most?"
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "instant spell"
+        ],
+        "answers": [
+         {
+          "text": [
+           "I sell attack spells, healing spells, support spells and summon spells. Which of these interests you most?"
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "level"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For which level would you like to learn a spell?"
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "bye"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Take care out there, young one. <cough>"
+          ],
+          "ends": true
+         }
+        ]
+       },
+       {
+        "say": [
+         "8"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 8 I have 'Find Person' and 'Light'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "9"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 9 I have 'Light Healing'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "10"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 10 I have 'Antidote'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "11"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 11 I have 'Intense Healing'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "13"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 13 I have 'Great Light'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "14"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 14 I have 'Poison Field' and 'Magic Shield'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "15"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 15 I have 'Fire Field' and 'Light Magic Missile'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "17"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 17 I have 'Fireball' and 'Destroy Field'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "18"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 18 I have 'Energy Field' and 'Fire Wave'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "20"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 20 I have 'Ultimate Healing'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "23"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 23 I have 'Great Fireball', 'Energy Beam' and 'Creature Illusion'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "25"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 25 I have 'Summon Creature' and 'Heavy Magic Missile'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "27"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 27 I have 'Firebomb'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "29"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 29 I have 'Poison Wall' and 'Great Energy Beam'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "31"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 31 I have 'Explosion'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "33"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 33 I have 'Fire Wall'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "35"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 35 I have 'Invisible'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "38"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 38 I have 'Energy Wave'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "41"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 41 I have 'Energy Wall'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "45"
+        ],
+        "answers": [
+         {
+          "text": [
+           "For level 45 I have 'Sudden Death'."
+          ],
+          "like": "spell"
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Hmm, I have no spells for this level, but for many levels from 8 to 45."
+          ],
+          "like": "spell"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": [
+       "Sorry, I only sell spells to Sorcerers."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "level"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a sorcerer"
+      ],
+      "text": [
+       "For which level would you like to learn a spell?"
+      ],
+      "like": "spell"
+     }
+    ]
+   },
+   {
+    "say": [
+     "rune spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a sorcerer"
+      ],
+      "text": [
+       "I sell attack rune spells and support rune spells. Which of these interests you most?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "instant spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a sorcerer"
+      ],
+      "text": [
+       "I sell attack spells, healing spells, support spells and summon spells. Which of these interests you most?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "attack rune spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a sorcerer"
+      ],
+      "text": [
+       "I sell missile rune spells, explosive rune spells, field rune spells, wall rune spells and bomb rune spells."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "support rune spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a sorcerer"
+      ],
+      "text": [
+       "In this category I have 'Destroy Field'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "missile rune spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a sorcerer"
+      ],
+      "text": [
+       "In this category I have 'Light Magic Missile', 'Heavy Magic Missile' and 'Sudden Death'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "explosive rune spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a sorcerer"
+      ],
+      "text": [
+       "In this category I have 'Fireball', 'Great Fireball' and 'Explosion'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "field rune spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a sorcerer"
+      ],
+      "text": [
+       "In this category I have 'Poison Field', 'Fire Field' and 'Energy Field'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "wall rune spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a sorcerer"
+      ],
+      "text": [
+       "In this category I have 'Fire Wall', 'Poison Wall' and 'Energy Wall'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bomb rune spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a sorcerer"
+      ],
+      "text": [
+       "In this category I have 'Firebomb'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "attack spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a sorcerer"
+      ],
+      "text": [
+       "In this category I have 'Fire Wave', 'Energy Wave', 'Energy Beam' and 'Great Energy Beam'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "healing spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a sorcerer"
+      ],
+      "text": [
+       "In this category I have 'Light Healing', 'Intense Healing', 'Ultimate Healing' and 'Antidote'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "support spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a sorcerer"
+      ],
+      "text": [
+       "In this category I have 'Find Person', 'Light', 'Great Light', 'Magic Shield', 'Creature Illusion' and 'Invisible'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "summon spell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a sorcerer"
+      ],
+      "text": [
+       "In this category I have 'Summon Creature'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "deposit",
+     "vial",
+     "flask"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I will pay you 5 gold for every empty vial. Ok?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have a dead minotaur"
+          ],
+          "text": [
+           "Here you are ... [price] gold."
+          ],
+          "does": [
+           {
+            "text": "Takes every dead minotaur that you have"
+           },
+           {
+            "text": "You get the money"
+           }
+          ]
+         },
+         {
+          "text": [
+           "You don't have any empty vials."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Hmm, but please keep Tibia litter free."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Patient, young [your name]! Wait for your turn."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Take care out there, young one. <cough>"
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "spell",
+    "question": "Do you want to buy the spell 'Find Person' for 80 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you know the spell"
+        ],
+        "text": [
+         "<cough> Come on, young one, you already know this spell."
+        ]
+       },
+       {
+        "if": [
+         "your level is too low"
+        ],
+        "text": [
+         "You have to be level [number] to learn this spell."
+        ]
+       },
+       {
+        "if": [
+         "your magic level is too low"
+        ],
+        "text": [
+         "You have to be magic level [number] to learn this spell."
+        ]
+       },
+       {
+        "if": [
+         "you do not have the money"
+        ],
+        "text": [
+         "You need some more money."
+        ]
+       },
+       {
+        "text": [
+         "IT BE! <cough> <cough> Now look into your spellbook for the words of this spell."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You learn the spell"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "As you wish."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

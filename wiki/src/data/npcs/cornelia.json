@@ -1,0 +1,532 @@
+{
+ "name": "Cornelia",
+ "look": {
+  "type": 139,
+  "head": 95,
+  "body": 57,
+  "legs": 102,
+  "feet": 115
+ },
+ "town": "Carlin",
+ "place": "26 tiles west and 14 tiles south of Carlin, on the ground floor",
+ "x": 32334,
+ "y": 31796,
+ "z": 7,
+ "job": "I run this armoury. If you want to proctect your life you'd better buy my wares.",
+ "services": [],
+ "sells": [
+  {
+   "id": 2467,
+   "name": "leather armor",
+   "price": 35
+  },
+  {
+   "id": 2464,
+   "name": "chain armor",
+   "price": 200
+  },
+  {
+   "id": 2465,
+   "name": "brass armor",
+   "price": 450
+  },
+  {
+   "id": 2461,
+   "name": "leather helmet",
+   "price": 12
+  },
+  {
+   "id": 2458,
+   "name": "chain helmet",
+   "price": 52
+  },
+  {
+   "id": 2460,
+   "name": "brass helmet",
+   "price": 120
+  },
+  {
+   "id": 2473,
+   "name": "viking helmet",
+   "price": 265
+  },
+  {
+   "id": 2512,
+   "name": "wooden shield",
+   "price": 15
+  },
+  {
+   "id": 2511,
+   "name": "brass shield",
+   "price": 65
+  },
+  {
+   "id": 2510,
+   "name": "plate shield",
+   "price": 125
+  },
+  {
+   "id": 2478,
+   "name": "brass legs",
+   "price": 195
+  },
+  {
+   "id": 2648,
+   "name": "chain legs",
+   "price": 80
+  }
+ ],
+ "buys": [
+  {
+   "id": 2467,
+   "name": "leather armor",
+   "price": 5
+  },
+  {
+   "id": 2464,
+   "name": "chain armor",
+   "price": 40
+  },
+  {
+   "id": 2465,
+   "name": "brass armor",
+   "price": 112
+  },
+  {
+   "id": 2463,
+   "name": "plate armor",
+   "price": 240
+  },
+  {
+   "id": 2457,
+   "name": "steel helmet",
+   "price": 293
+  },
+  {
+   "id": 2458,
+   "name": "chain helmet",
+   "price": 12
+  },
+  {
+   "id": 2460,
+   "name": "brass helmet",
+   "price": 30
+  },
+  {
+   "id": 2461,
+   "name": "leather helmet",
+   "price": 3
+  },
+  {
+   "id": 2473,
+   "name": "viking helmet",
+   "price": 66
+  },
+  {
+   "id": 2510,
+   "name": "plate shield",
+   "price": 45
+  },
+  {
+   "id": 2511,
+   "name": "brass shield",
+   "price": 16
+  },
+  {
+   "id": 2512,
+   "name": "wooden shield",
+   "price": 3
+  },
+  {
+   "id": 2513,
+   "name": "battle shield",
+   "price": 60
+  },
+  {
+   "id": 2478,
+   "name": "brass legs",
+   "price": 49
+  },
+  {
+   "id": 2648,
+   "name": "chain legs",
+   "price": 20
+  }
+ ],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Welcome to the finest armorshop in the land, [your name]!"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye. Come back soon."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job",
+     "shop"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I run this armoury. If you want to proctect your life you'd better buy my wares."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My name is Cornelia."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's [time] right now."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "help"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell and buy armor, helmets, and shields. Only the dwarfs can make better ones."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dwarfs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The ancient dwarfen clan halls are far to the east from here."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "monster"
+    ],
+    "answers": [
+     {
+      "text": [
+       "With my armor you need not fear any monsters!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dungeon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "While exploring the dungeons of the land you will learn how important a good armor is."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sewer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sewers are males' business."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thanks",
+     "thank you"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You are welcome."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ghostlands"
+    ],
+    "answers": [
+     {
+      "text": [
+       "THE GHOSTLANDS??? Make sure to buy the best protection in store before you get even close to them."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "buy",
+     "do you sell",
+     "do you have"
+    ],
+    "answers": [
+     {
+      "text": [
+       "What do you need? I sell armor, helmets, shields, and trousers."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "offer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My offers are armor, helmets, trousers, and shields."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "weapon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ask Rowenna in the other shop about it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "helmet"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am selling leather helmets, chain helmets, brass helmets, and viking helmets. What do you want?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "armor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am selling leather armor, chain armor, and brass armor. What do you need?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "shield"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am selling wooden shields, brass shields, and plate shields. What do you want?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "trousers",
+     "legs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am selling chain legs and brass legs. What do you need?"
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "One moment please, [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye. Come back soon."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy a leather armor for 35 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Thank you. Here it is."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "Sorry, you do not have enough gold."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Maybe you will buy it another time."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "sell",
+    "question": "Do you want to sell leather armor for 5 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have it"
+        ],
+        "text": [
+         "Ok. Here is your money."
+        ],
+        "does": [
+         {
+          "text": "Takes it"
+         },
+         {
+          "text": "You get the money"
+         }
+        ]
+       },
+       {
+        "if": [
+         "it is more than one"
+        ],
+        "text": [
+         "Sorry, you do not have so many."
+        ]
+       },
+       {
+        "text": [
+         "Sorry, you do not have one."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Maybe next time."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,129 @@
+---
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import GoodsTable from '../../components/GoodsTable.astro';
+import MapLink from '../../components/MapLink.astro';
+import Npc from '../../components/Npc.astro';
+import Talk from '../../components/Talk.astro';
+import { n } from '../../lib/monsters';
+import { allNpcs, pictureOf, summary } from '../../lib/npcs';
+import { questUrl } from '../../lib/quests';
+import { findSpell, spellUrl } from '../../lib/spells';
+
+export const getStaticPaths = () => allNpcs.map((npc) => ({ params: { slug: npc.id }, props: { npc } }));
+
+const { npc } = Astro.props;
+const d = npc.data;
+const { talk } = d;
+const picture = pictureOf(npc);
+const spells = [...d.spells].sort((a, b) => a.name.localeCompare(b.name));
+const travels = [...d.travels].sort((a, b) => a.to.localeCompare(b.to) || b.price - a.price);
+const trades = { buy: 'When you buy something', sell: 'When you sell something', spell: 'When you learn a spell' };
+
+const parts = [
+	{ slug: 'greeting', title: 'Greeting', blocks: talk.greeting },
+	{ slug: 'topics', title: 'What you can say', blocks: talk.talk },
+	{ slug: 'any', title: 'After any question about a trip', blocks: talk.any },
+	{ slug: 'busy', title: 'When busy with another player', blocks: talk.busy },
+	{ slug: 'leaving', title: 'When you walk away', blocks: talk.leaving, silent: true },
+].flatMap((p) => (p.blocks ? [{ ...p, blocks: p.blocks }] : []));
+
+const heading = (slug: string, text: string, depth = 2) => ({ depth, slug, text });
+const headings = [
+	heading('place', 'Where to find'),
+	...(d.sells.length ? [heading('sells', 'Sells')] : []),
+	...(d.buys.length ? [heading('buys', 'Buys')] : []),
+	...(d.spells.length ? [heading('spells', 'Teaches')] : []),
+	...(d.travels.length ? [heading('travel', 'Travel')] : []),
+	heading('quests', 'Quests'),
+	heading('talk', 'Conversation'),
+	...parts.map((p) => heading(p.slug, p.title, 3)),
+	...(talk.trade ? [heading('trade', 'Trading', 3)] : []),
+];
+---
+<StarlightPage
+	frontmatter={{ title: d.name, description: `${d.name}, ${d.place}. ${summary(d).join('. ')}`.replace(/\.? *$/, '.') }}
+	headings={headings}
+>
+	<img class="sprite" src={picture.src} width={picture.width * 2} height={picture.height * 2} alt={d.name} />
+	{d.job && <blockquote>{d.job}</blockquote>}
+	{d.services.length > 0 && <ul>{d.services.map((s) => <li>{s}.</li>)}</ul>}
+
+	<h2 id="place">Where to find</h2>
+	<p><MapLink x={d.x} y={d.y} z={d.z} zoom={4}>{d.place}</MapLink>. The nearest town is {d.town}.</p>
+
+	{d.sells.length > 0 && (<>
+		<h2 id="sells">Sells</h2>
+		<GoodsTable goods={d.sells} />
+	</>)}
+
+	{d.buys.length > 0 && (<>
+		<h2 id="buys">Buys</h2>
+		<GoodsTable goods={d.buys} />
+	</>)}
+
+	{spells.length > 0 && (<>
+		<h2 id="spells">Teaches</h2>
+		<table>
+			<thead><tr><th>Spell</th><th>Price</th><th>For</th></tr></thead>
+			<tbody>
+				{spells.map((s) => (
+					<tr>
+						<td><a href={spellUrl(findSpell(s.name).id)}>{s.name}</a>{s.promoted && ' (only if you are promoted)'}</td>
+						<td>{n(s.price)} gp</td>
+						<td>{s.vocations.length === 4 ? 'Everyone' : s.vocations.join(', ')}</td>
+					</tr>
+				))}
+			</tbody>
+		</table>
+		<p class="small">You need the level for the spell before you can learn it.</p>
+	</>)}
+
+	{travels.length > 0 && (<>
+		<h2 id="travel">Travel</h2>
+		<table>
+			<thead><tr><th>To</th><th>Price</th></tr></thead>
+			<tbody>
+				{travels.map((t) => (
+					<tr>
+						<td><MapLink x={t.x} y={t.y} z={t.z}>{t.to}</MapLink>{t.if && <div class="small">Only if {t.if.join(', and ')}.</div>}</td>
+						<td>{t.price ? `${n(t.price)} gp` : 'Free'}</td>
+					</tr>
+				))}
+			</tbody>
+		</table>
+		<p class="small">
+			{travels.every((t) => t.premium) ? 'You need a premium account. ' : travels.some((t) => t.premium) ? `You need a premium account for: ${[...new Set(travels.filter((t) => t.premium).map((t) => t.to))].join(', ')}. ` : ''}
+		</p>
+	</>)}
+
+	<h2 id="quests">Quests</h2>
+	{d.quests.length > 0 ? (
+		<ul>
+			{d.quests.map((q) => (
+				<li>
+					<strong>{q.page ? <a href={questUrl(q.page)}>{q.name}</a> : q.name}</strong>: {q.about}
+					<br />{d.name}: {q.text}
+					{q.others.length > 0 && <><br />Also in it: {q.others.map((name, i) => <>{i > 0 && ', '}<Npc name={name} /></>)}.</>}
+				</li>
+			))}
+		</ul>
+	) : <p>Not part of any quest that we know of.</p>}
+
+	<h2 id="talk">Conversation</h2>
+	<p class="small">
+		The words that you say are in bold. The words must be in your sentence in this order, and the start of a word is enough.
+		Prices, items and spells from the tables above are not repeated here. A step is a number that the server keeps for
+		you, to know how far you are in a quest.
+	</p>
+	{parts.map((p) => (<>
+		<h3 id={p.slug}>{p.title}</h3>
+		<Talk blocks={p.blocks} silent={p.silent} />
+	</>))}
+	{talk.trade && (<>
+		<h3 id="trade">Trading</h3>
+		{talk.trade.map((t) => (<>
+			<p>{trades[t.kind]}, for example: “{t.question}”</p>
+			<Talk blocks={t.replies} />
+		</>))}
+	</>)}
+</StarlightPage>

@@ -1,0 +1,763 @@
+{
+ "name": "Emperor Kruzak",
+ "look": {
+  "type": 66,
+  "head": 0,
+  "body": 0,
+  "legs": 0,
+  "feet": 0
+ },
+ "town": "Kazordoon",
+ "place": "22 tiles west and 2 tiles north of Kazordoon, 4 floors up",
+ "x": 32627,
+ "y": 31923,
+ "z": 3,
+ "job": "Well, I am the emperor of the dwarfs. It's my duty to protect my folk and give them justice.",
+ "services": [
+  "Promotes you"
+ ],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello emperor",
+     "hail emperor",
+     "salutations emperor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hiho, may Fire and Earth bless you, my child."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Farewell, [your name], my child!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, I am the emperor of the dwarfs. It's my duty to protect my folk and give them justice."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "justice"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, justice is a difficult thing. Can one be just to all at once, and if not, to whom should he be just?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, I am Emperor Kruzak Dustbeard, son of Fire and Earth, second only to the gods, jawoll."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "news"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, I am too old to care about gossip anymore."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia",
+     "land"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, the gods handed the lands over to the younger races, but my people will leave this word in dignity."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "how are you"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, I'm fine, the last centuries have been good to me, jawoll."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "castle"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, our people need no castle, our home IS a fortress."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, what do you expect kings to sell?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "god"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, we honor Father Earth and Mother Fire. Some of us even follow the teachings of additional gods."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "citizen"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, all dwarfs could be considered citizens. We are brothers and sisters in Fire and Earth."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "noodles"
+    ],
+    "answers": [
+     {
+      "text": [
+       "WAAAH! Don't mention that beast! It was after the bones of our ancestors, last time King Tibianus visted us!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, we are prepared even for him."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "treasure"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, we are not poor people, but we have ways to defend our wealth."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "monster"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, it's up to the younger ones to slay the beasts that roam the lands and the tunnels."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "help"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, I am too busy to help you, but feel free to ask around."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "quest",
+     "mission"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, if you wander the world with open eyes, you will see the quests without asking."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gold",
+     "money",
+     "tax"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, our people love gold; that's common knowledge."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "mines"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, our mines have been invaded by a basilisk. We trapped him with a cave in. The hero that could bring me the body of the beast will get a great reward."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dungeon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, there are a lot of dungeons in the lands, waiting to be explored by the daring ones."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "equipment",
+     "food"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, go and buy it in the city."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, after some centuries I stopped to worry about time anymore."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "hero",
+     "adventurer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, we dwarfs produced some of the greatest heroes of all times."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "emperor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, I am the emperor of the dwarfs and the oldest living dwarf, jawoll!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "age",
+     "old",
+     "youth"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, I don't want to talk about my age."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "army"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, you better ask the general."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "enemy",
+     "enemies"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, only a dead enemy is a good enemy."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais",
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well we are at peace with Carlin and Thais."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "city"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, go and see the wonders of our cities yourself."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "shop"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, my subjects maintain many fine shops. Go and have a look at their wares."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "merchant",
+     "craftsmen"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, there are some in our city. Go and visit them."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "guild"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, we have two guilds in our town, the Knights and the Sorcerers."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "minotaur"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, we don't fear them. They seem more occupied with the humans anyway."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "elves"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, they are not as bad as one might think."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "paladin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, we have some crossbowmen in our army but rely more on our knights."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "legola"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, isn't that the leader of the Carlin Paladins?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "elane"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, the High Paladin is a woman that deserves respect. I admired most Elanes I met in my life."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "knight"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, dwarfish knights are feared by our enemies in the whole world."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "trisha"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, that's the Carlin High Knight, isn't she? Not to bad as fighter for a big one."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sorceror"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, the sorcerers are followers of the elemental powers."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "durin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, Durin is one of the celestial paladins, messenger of the gods. He is the protector of the dwarfish race."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "druid"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, we have almost no druids in our town. If need arises we can call for them from Carlin."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "padreia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, thats an trustworthy ally of dwarfs."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "good",
+     "evil"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, good and evil will fight each other for all eternity."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "order"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, order is of great importance. Life has to follow rules, so do we."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "chaos"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, chaos is the ancient enemy. Dwarfs bring order to the world and give things shape. We are enemies of chaos."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, well, well, the godblade. A myth? Perhaps. Even in my youth, it was only a legend."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "reward"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, isn't it reward enough to talk to the emperor of all dwarfs?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tbi",
+     "t.b.i."
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, I don't think our southern allies have agents in our town."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "edron"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, it is a colony of this human king."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "promot"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Do you want to be promoted in your vocation for 20000 gold?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you are below level 20"
+          ],
+          "text": [
+           "You need to be at least level 20 in order to be promoted."
+          ]
+         },
+         {
+          "if": [
+           "you do not have the money"
+          ],
+          "text": [
+           "You do not have enough money."
+          ]
+         },
+         {
+          "if": [
+           "you are promoted"
+          ],
+          "text": [
+           "You are already promoted."
+          ]
+         },
+         {
+          "if": [
+           "you have a premium account"
+          ],
+          "text": [
+           "Congratulations! You are now promoted. Visit the sage Eremo for new spells."
+          ],
+          "does": [
+           {
+            "text": "You are promoted"
+           },
+           {
+            "text": "You pay 20,000 gold"
+           }
+          ]
+         },
+         {
+          "text": [
+           "You need a premium account in order to promote."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Ok, then not."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "eremo"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It is said that he lives on a small island near Edron. Maybe the people there know more about him."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Gone, like swallowed from the earth!"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

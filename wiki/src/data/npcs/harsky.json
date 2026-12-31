@@ -1,0 +1,128 @@
+{
+ "name": "Harsky",
+ "look": {
+  "type": 131,
+  "head": 79,
+  "body": 79,
+  "legs": 79,
+  "feet": 79
+ },
+ "town": "Thais",
+ "place": "57 tiles west and 71 tiles north of Thais, 1 floor up",
+ "x": 32312,
+ "y": 32170,
+ "z": 6,
+ "job": "",
+ "services": [
+  "Heals you if you are badly hurt"
+ ],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello king",
+     "hail king",
+     "salutations king"
+    ],
+    "answers": [
+     {
+      "text": [
+       "HAIL TO THE KING!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "hi",
+     "hello"
+    ],
+    "answers": [
+     {
+      "text": [
+       "MIND YOUR MANNERS COMMONER! To address the king greet with his title!"
+      ],
+      "ends": true
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "LONG LIVE THE KING! You may leave now!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "fuck",
+     "idiot",
+     "asshole",
+     "ass",
+     "fag",
+     "stupid",
+     "tyrant",
+     "shit",
+     "lunatic"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Take this!"
+      ],
+      "does": [
+       {
+        "text": "Heals you to 1 health"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello king",
+     "hail king",
+     "salutations king",
+     "hi king"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Wait for your audience!"
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "LONG LIVE THE KING!"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

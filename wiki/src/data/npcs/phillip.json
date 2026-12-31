@@ -1,0 +1,386 @@
+{
+ "name": "Phillip",
+ "look": {
+  "type": 128,
+  "head": 116,
+  "body": 54,
+  "legs": 68,
+  "feet": 76
+ },
+ "town": "Carlin",
+ "place": "9 tiles east and 18 tiles north of Carlin, on the ground floor",
+ "x": 32369,
+ "y": 31764,
+ "z": 7,
+ "job": "I am honored to be teacher in this school.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are below level 4"
+      ],
+      "text": [
+       "Hello, pupil [your name]. I hope I can help you on your quest for knowledge."
+      ]
+     },
+     {
+      "if": [
+       "you are below level 15"
+      ],
+      "text": [
+       "Hello, seeker of knowledge [your name]. How may I assist you?"
+      ]
+     },
+     {
+      "if": [
+       "you are below level 25"
+      ],
+      "text": [
+       "Hello, mighty adventurer [your name]. Can I teach you something you don't know?"
+      ]
+     },
+     {
+      "text": [
+       "Hello, famous [your name]. It should be you teaching me!"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Go and be careful. Remember what you have learned!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "how are you"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am fine, thank you very much."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My business is knowlegde and it is for free."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am honored to be teacher in this school."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "teacher"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I run this school, there are other travelling teachers who we call Loremasters."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "loremaster"
+    ],
+    "answers": [
+     {
+      "text": [
+       "If you are lucky you'll meet one in your journeys."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My name is Phillip."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It is [time]."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "help"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I will provide you with all knowledge I have."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "monster"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Monsters come in different shape and power. It's said there is a zoo in the dwarfs' town."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dungeon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Dungeons are places of danger and puzzles. In some of them a bright mind will serve you more then a blade."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sewer"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are female"
+      ],
+      "text": [
+       "The sewers of Carlin are a disgusting place. Better never crawl around in these stinking tunnels."
+      ]
+     },
+     {
+      "if": [
+       "you are male"
+      ],
+      "text": [
+       "An interesting place you should consider to visit."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thank you"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You don't have to thank me, it's only my duty."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "god"
+    ],
+    "answers": [
+     {
+      "text": [
+       "To learn about gods, visit the temples and talk to the priests."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king",
+     "queen"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The southern king is called Tibianus. He and our queen Eloise are in a constant struggle."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "rumour",
+     "gossip",
+     "news"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't like rumours."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "weapon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "To learn about weapons read appropriate books or talk to the smiths."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "magic"
+    ],
+    "answers": [
+     {
+      "text": [
+       "To learn about magic talk to the guild leaders."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "rebellion"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Rebellion? What for? We are contend with our situation."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "in tod we trust"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Tod will come and save us all. He will bring freedom and beer to the men of Carlin."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "lugri"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This servant of evil is protected by the dark gods and can't be harmed."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He is a follower of evil. His powers were boosted by a sinister force and he is beyond human restrictions now."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This weapon is said to be very powerful and unique. It was hidden in ancient times and now is thought to be lost."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hi",
+     "hello"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Patience, [your name]. Listen to my words and learn."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Did the bell ring?"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

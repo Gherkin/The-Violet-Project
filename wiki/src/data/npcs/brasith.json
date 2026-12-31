@@ -1,0 +1,461 @@
+{
+ "name": "Brasith",
+ "look": {
+  "type": 144,
+  "head": 60,
+  "body": 94,
+  "legs": 58,
+  "feet": 76
+ },
+ "town": "Ab'Dendriel",
+ "place": "40 tiles west and 45 tiles north of Ab'Dendriel, on the ground floor",
+ "x": 32692,
+ "y": 31589,
+ "z": 7,
+ "job": "You may buy all the things we grow or gather at this place.",
+ "services": [],
+ "sells": [
+  {
+   "id": 2686,
+   "name": "corncob",
+   "price": 3
+  },
+  {
+   "id": 2679,
+   "name": "cherry",
+   "price": 1
+  },
+  {
+   "id": 2681,
+   "name": "grapes",
+   "price": 3
+  },
+  {
+   "id": 2682,
+   "name": "melon",
+   "price": 8
+  },
+  {
+   "id": 2676,
+   "name": "banana",
+   "price": 2
+  },
+  {
+   "id": 2680,
+   "name": "strawberry",
+   "price": 1
+  },
+  {
+   "id": 2684,
+   "name": "carrot",
+   "price": 3
+  },
+  {
+   "id": 2683,
+   "name": "pumpkin",
+   "price": 10
+  },
+  {
+   "id": 2007,
+   "name": "bottle of milk",
+   "price": 15
+  }
+ ],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "ashari"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ashari [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Asha Thrazi."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am Brasith Seedsinger."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You may buy all the things we grow or gather at this place."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sorry, I can't help you."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The humans of Carlin at least ry to live in harmony with nature."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I heared only terrible storys about that city."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "venore"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Their traders seem suspiciously freindly. I don't trust them."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "roderick"
+    ],
+    "answers": [
+     {
+      "text": [
+       "His house is an impurity in our city in unity with nature."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "olrik"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This poor humans seems to think he might become one of us by spendig time with us."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "elf",
+     "elves"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our race lacks unity, which is a very sad thing. And the differences we have will grow and grow until eventually there is no race left."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dwarf"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They work the earth and claim knowledge about it, but they know only about minerals, not about the life it stands for."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "human"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They are so many, so planless, so divided. They have choosen a path I do not want for my own race"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "troll"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't claim to understand this creatures but sometimes they are more close to the roots than we are."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "cenath"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The Cenath forgot as many as they learned. I doubt they find the wisdom they are looking for without the things they neglected in their pursuit of knowledge."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kuridai"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The Kuridai left the true path and can't see their error. Their way of living may have been suitable in the past, but if they don't come back to us, their path will lead into darkness."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "deraisim"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We have still much to learn but we are on the correct path at least."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "abdaisim"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The Abdaisim are true to the ways of our race, maybe even more close than we. But by abandoning the other elves they harm themselves more than they know."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "teshial"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They are lost, and if they still exist they are alone in the cold and the darkness."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He thinks that he is incredibly powerful, but his is only the mindless power of destruction."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "crunor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We abandoned the gods a long time ago. A short time after they abandoned us."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "plant",
+     "tree"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Life takes many forms. Plants are a very basic form of life. Its simplicity makes them close to the core of nature."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "forest"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The beauty of a forest is something easy to be missed by the unobservant."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "field"
+    ],
+    "answers": [
+     {
+      "text": [
+       "With the growth of a community comes the need to 'use' nature rather then to 'flow' with nature. This is sad but necessary."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "offer",
+     "goods",
+     "do you sell",
+     "do you have",
+     "food"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell corncobs, cherries, grapes, melons, pumpkins, bananas, strawberries, and carrots."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Wait [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Asha Thrazi."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy a corncob for 3 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Thank you. Here it is."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "Sorry, you do not have enough gold."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Maybe you will buy it another time."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

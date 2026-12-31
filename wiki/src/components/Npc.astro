@@ -1,0 +1,7 @@
+---
+// A link to an NPC page: <Npc name="Sam" />
+import { findNpc, npcUrl } from '../lib/npcs';
+const { name } = Astro.props as { name: string };
+const npc = findNpc(name);
+---
+<a href={npcUrl(npc.id)}>{npc.data.name}</a>

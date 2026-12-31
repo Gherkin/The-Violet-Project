@@ -1,0 +1,23 @@
+{
+ "name": "Arkhothep",
+ "look": {
+  "type": 91,
+  "head": 0,
+  "body": 0,
+  "legs": 0,
+  "feet": 0
+ },
+ "town": "Ankrahmun",
+ "place": "45 tiles west and 11 tiles north of Ankrahmun, 3 floors up",
+ "x": 33150,
+ "y": 32842,
+ "z": 4,
+ "job": "",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {}
+}

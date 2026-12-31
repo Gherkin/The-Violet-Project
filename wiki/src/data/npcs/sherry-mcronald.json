@@ -1,0 +1,535 @@
+{
+ "name": "Sherry McRonald",
+ "look": {
+  "type": 136,
+  "head": 78,
+  "body": 94,
+  "legs": 38,
+  "feet": 58
+ },
+ "town": "Thais",
+ "place": "21 tiles east of Thais, on the ground floor",
+ "x": 32390,
+ "y": 32241,
+ "z": 7,
+ "job": "I and my husband run this farm.",
+ "services": [],
+ "sells": [
+  {
+   "id": 2696,
+   "name": "cheese",
+   "price": 5
+  },
+  {
+   "id": 2679,
+   "name": "cherry",
+   "price": 1
+  },
+  {
+   "id": 2682,
+   "name": "melon",
+   "price": 8
+  },
+  {
+   "id": 2683,
+   "name": "pumpkin",
+   "price": 10
+  }
+ ],
+ "buys": [
+  {
+   "id": 3600,
+   "name": "paddle",
+   "price": 2
+  }
+ ],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hello [your name]! Welcome to our humble farm."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Grace our home with another visit soon."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I and my husband run this farm."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "husband",
+     "donald"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My husband Donald is busy on the fields almost all night and day."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "farm"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It is a hard work, but the city needs us."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am Sherry McRonald."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sorry, I don't have a watch."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "weather"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The weather is the best friend and the worst enemy of a farmer."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "field"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The druids helped us by placing a blessing on our fields."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "city"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The city needs our crops."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "crops"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's hard to harvest it, carry it to the mill in the north and make flour. If you can bake some bread I will buy it for 2 gold."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "mill"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The miller is a lazy fellow and afraid of his own mill, because he thinks it is spooked."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "spooked"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't know for sure. The miller claims that his mill is threatened by some monsters sometimes."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king",
+     "tibianus"
+    ],
+    "answers": [
+     {
+      "text": [
+       "King Tibianus granted us this farm to earn a living."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "frodo"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He is a friend of my husband."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "oswald"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This lazy fellow has nothing better to do than to spread rumours."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bloodblade"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He is an impressive warrior as far as I can tell."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "muriel",
+     "elane",
+     "gregor",
+     "marvik"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We a mere peasants and don't know much about the guild leaders."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gorn"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He doesn't talk much to us."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sam"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He is too busy to care much about farmers like us."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "quentin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "What a nice person he is."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "lynda"
+    ],
+    "answers": [
+     {
+      "text": [
+       "She is sooo charming. I can't believe she is not married yet! Have you met her?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you are male"
+          ],
+          "text": [
+           "She really should find a husband with ease! You should ask her for a date."
+          ]
+         },
+         {
+          "if": [
+           "you are female"
+          ],
+          "text": [
+           "She really should find a husband with ease! If you know a bachelor, introduce him to her."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Oh, if you say so."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "spider",
+     "monster",
+     "help"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Spiders infested the sewers beneath our farm. We need some help to exterminate them. My husband pays a reward for killed spiders."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "buy",
+     "do you sell",
+     "do you have"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can offer you cheese, cherries, and melons."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "food"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Are you looking for food? I have cheese, cherries, pumpkins and melons."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sell bread"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I will pay 2 gold for every bread, is that ok?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have a paddle"
+          ],
+          "text": [
+           "Here you are ... [price] gold."
+          ],
+          "does": [
+           {
+            "text": "Takes every paddle that you have"
+           },
+           {
+            "text": "You get the money"
+           }
+          ]
+         },
+         {
+          "text": [
+           "Sorry, you don't have any bread."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Maybe another time."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Please wait a minute, [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "What a strange person."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy cheese for 5 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Here it is."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "I am sorry, but you do not have enough gold."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Maybe later."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

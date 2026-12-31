@@ -1,0 +1,281 @@
+{
+ "name": "Livielle",
+ "look": {
+  "type": 138,
+  "head": 114,
+  "body": 94,
+  "legs": 132,
+  "feet": 132
+ },
+ "town": "Venore",
+ "place": "25 tiles east and 40 tiles north of Venore, 1 floor up",
+ "x": 32982,
+ "y": 32036,
+ "z": 6,
+ "job": "Alors, guess what my job might be, standing 'ere in the middle of all these juicy exotic fruits?",
+ "services": [],
+ "sells": [
+  {
+   "id": 2676,
+   "name": "banana",
+   "price": 5
+  },
+  {
+   "id": 2787,
+   "name": "white mushroom",
+   "price": 10
+  },
+  {
+   "id": 2675,
+   "name": "orange",
+   "price": 10
+  },
+  {
+   "id": 2680,
+   "name": "strawberry",
+   "price": 2
+  },
+  {
+   "id": 2682,
+   "name": "melon",
+   "price": 10
+  },
+  {
+   "id": 2683,
+   "name": "pumpkin",
+   "price": 10
+  },
+  {
+   "id": 2677,
+   "name": "blueberry",
+   "price": 1
+  }
+ ],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "salut"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are male"
+      ],
+      "text": [
+       "Ah, 'ello, [your name]! I can see you're longing for my delicious fruits, cheri."
+      ]
+     },
+     {
+      "if": [
+       "you are female"
+      ],
+      "text": [
+       "Bienvenue, [your name]! My fruits will complete the icing on your cake."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "au revoir"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Bon appetit, and come back soon for your daily dose of vitamins!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job",
+     "shop"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Alors, guess what my job might be, standing 'ere in the middle of all these juicy exotic fruits?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are male"
+      ],
+      "text": [
+       "Moi? Livielle for you, cheri."
+      ]
+     },
+     {
+      "if": [
+       "you are female"
+      ],
+      "text": [
+       "I'm Livielle Delacroix, madame."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Time is [time] now."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "help"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Oh, for sure will my fruits 'elp you driving off all these nasty diseases and strengthen your immune system!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thanks",
+     "thank you"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You're welcome, enjoy."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "buy",
+     "do you sell",
+     "do you have",
+     "offer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "What's your favorite flavour today? I offer all sorts of exotic fruits."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fruits"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I offer you bananas, melons, pumpkins, white mushrooms, oranges, strawberries, and blueberries."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "salut"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Don't push me, don't push me. One after another, [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Aww, I don't even deserve a farewell?"
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy a banana for 5 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Merci, 'ere you go."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "Sorry, but that's not enough money, please count again."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "You should really prefer my fruits over all this fat meat offered elsewhere. They keep you lithe and lissom."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,429 @@
+{
+ "name": "Angelina",
+ "look": {
+  "type": 136,
+  "head": 57,
+  "body": 79,
+  "legs": 98,
+  "feet": 95
+ },
+ "town": "Thais",
+ "place": "266 tiles east and 161 tiles south of Thais, 3 floors underground",
+ "x": 32635,
+ "y": 32402,
+ "z": 10,
+ "job": "I am a priestess and I travelled here to learn about that order of the humble path I heard about. But when I started my investigations, this false monk Lorbas thought that I was suspicious and so he ordered his minions to take me as prisoner.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "hiho"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The gods must be praised that I am finally saved."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "May the gods bless you."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am a priestess and I travelled here to learn about that order of the humble path I heard about. ...",
+       "But when I started my investigations, this false monk Lorbas thought that I was suspicious and so he ordered his minions to take me as prisoner."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "prisoner"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I think Lorbas liked the idea to 'convert' me to their twisted cult and saw it as a test for their leaders. Now that the magic symbols are turned off, I will gather my strength within some hours and teleport to safety."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "humble path"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There are no records about the foundation of this order, and it is unknown where its 'monks' come from. Yet, travellers told us that they are living near the remains of the dark cathedral."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "monk"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I learnt that these monks are impostors that use false promises to lure unwary ones into the arms of their strange cult which seems to have more political than religious agendas."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "cult"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The cult is secretly looking for the unsatisfied, disgrunteled and poor. Its members promise such sad individuals wealth, revenge and a cause. ...",
+       "They lure them into the cells of their cult. Here they learn how to undermine the authorities of their cities. They are trained as thieves, spies and smugglers first. ...",
+       "Those who prove themselves as the most promising candidates are recruited to a special hidden circle. There they learn the dark arts of poisoning and murder, or elocution and agitation to become assassins and recruiters for the cult. ...",
+       "I know nothing about their agenda but I am quite sure there has to be some higher power behind all of this."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "power"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have no idea who is the mastermind behind all this, but it seems too big and too well organised to be the work of only a handful of false monks."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "cathedral"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The cathedral was meant to be a centre of piety and believe. A prayer to the gods that had become solid. ...",
+       "The construction works started at the height of the Order of the Nightmare Knights, right after they had won a major battle near the place where the cathedral was to be built. ...",
+       "The cathedral was meant to become a monument of the victory of good over evil. ...",
+       "Sadly it was just not meant to be. ...",
+       "As the cathedral was nearly finished, most of the monks had already moved in and even a small town for all the workers and suppliers had established itself. ...",
+       "But then the structure was struck by an earthquake and the work of two generations was destroyed. ...",
+       "Later the dwarven constructors explained that this was caused by volcanic activities and a massive cave-in. ...",
+       "Since the gods did not interfere and the setting was close to the notorious Pits of Inferno, it was assumed that this was the work of secret demonic powers."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The king is a wise ruler but his realm is large and we all need to work hard to make the world a better place."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "venore"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sadly the trade barons care more about wealth than the gods."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Many see Thais as a fallen city but it is only the loudness of an ugly minority that gives people this impression."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The druids have their own way to interpret the gods' will and this has to be respected."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "edron"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The downfall of some of the most noble knights there should serve us as a warning to stay on guard for the evil that wants to lure us on the wrong path."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gods"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I would love to discuss the teachings of the gods with you but this is neither the time nor the place."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We all have to help to make this world a better place."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kazordoon",
+     "dwarves",
+     "dwarfs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The dwarves carry bitterness and pain in their souls. But it is them that have forgotten about the gods and not the other way around."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ab'dendriel",
+     "elves",
+     "elfs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The elves have lost their balance and identity. In this unstable state they can easily be misled or might draw the wrong conclusions."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "darama"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A far away continent that will widen our view of the wonders the gods provide us with."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "darashia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I know only little about the teachings of Daraman but as far as I heard they concentrate too much on the single individual instead on the world as a whole."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ankrahmun"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This city is the best example where godless philosophies might lead to."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He is only one of the many servants of the evil. Eventually he will fall but there will be others to take his place."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "One day this weapon will be unearthed and then it will be wielded against the servants of the evil."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "assassin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The assassins are the eyes and the long arm of this damnable cult. They eliminate the enemies and those who found out too much about their plans. Be aware of that and always watch your back."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dark monk"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The dark monks are the teachers and seducers of this cult. They work covertly in the cities and train thieves and assassins in the underground base here."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "teleport",
+     "safety",
+     "help",
+     "escape",
+     "out",
+     "door"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am still gathering my strength for a teleport home, but some power already has returned. Do you wish to be teleported out of this cell?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "So be it!"
+          ],
+          "does": [
+           {
+            "text": "Takes you to another place",
+            "x": 32626,
+            "y": 32402,
+            "z": 10
+           }
+          ],
+          "ends": true
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "As you wish."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "hiho"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Please wait."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "May the gods bless you."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

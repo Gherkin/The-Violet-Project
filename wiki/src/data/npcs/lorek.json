@@ -1,0 +1,516 @@
+{
+ "name": "Lorek",
+ "look": {
+  "type": 132,
+  "head": 19,
+  "body": 10,
+  "legs": 38,
+  "feet": 95
+ },
+ "town": "Port Hope",
+ "place": "84 tiles east and 30 tiles south of Port Hope, on the ground floor",
+ "x": 32679,
+ "y": 32775,
+ "z": 7,
+ "job": "I am a ferryman. If you want me to transport you to the other end of the city, feel free to ask me for a passage.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [
+  {
+   "to": "Centre of Port Hope",
+   "price": 7,
+   "premium": true,
+   "x": 32628,
+   "y": 32771,
+   "z": 7
+  },
+  {
+   "to": "West end of Port Hope",
+   "price": 7,
+   "premium": true,
+   "x": 32558,
+   "y": 32780,
+   "z": 7
+  }
+ ],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "hiho"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Greetings, [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Bye."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am a ferryman. If you want me to transport you to the other end of the city, feel free to ask me for a passage."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am Lorek."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have no idea."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I wonder if he will inspect our colony some day."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "venore"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It seems the traders are incredibly rich."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I left Thais for the opportunities that might be found here."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am not sure if we are at war with them. I think they defy the rule of our king."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "edron"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Edron has to be very pretty and all people there are rich and such."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "jungle"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can only hope that the guards protect us all from those dangerous beasts out there."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The world is so big that it often scares me."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kazordoon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I overheard the dwarves talking about it. I have no idea what it is though."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dwarves",
+     "dwarfs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There are some dwarves living here."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ab'dendriel"
+    ],
+    "answers": [
+     {
+      "text": [
+       "What?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "elves",
+     "elfs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I only heard of them, but I never saw one. It's said that they have funny ears."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "darama"
+    ],
+    "answers": [
+     {
+      "text": [
+       "If more people move to Darama, I might get a better job and earn a fortune."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "darashia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Another human settlement on this continent. It's somewhere in the desert though."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ankrahmun"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They say it's a city full of undead and half-dead people. What a horrible thought!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I heard he is some scary magician or so."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "What's that?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "apes"
+    ],
+    "answers": [
+     {
+      "text": [
+       "If only the guards could stop their constant attacks."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "lizard"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have only heard about them. I hope they won't come here."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dworcs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Those little greenskins are more dangerous than a cobra."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "trip",
+     "route",
+     "passage",
+     "destination",
+     "sail",
+     "go"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can bring you either to the centre of Port Hope or to the west end of the town, where would you like to go?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "cent"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Do you seek a passage to the centre of Port Hope for 7 gold?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have recently attacked a player"
+          ],
+          "text": [
+           "First get rid of those blood stains! You are not going to ruin my vehicle!"
+          ]
+         },
+         {
+          "if": [
+           "you have a premium account",
+           "you have the money"
+          ],
+          "text": [
+           "Here we go!"
+          ],
+          "does": [
+           {
+            "text": "You pay 7 gold"
+           },
+           {
+            "text": "Takes you to another place",
+            "x": 32628,
+            "y": 32771,
+            "z": 7
+           }
+          ],
+          "ends": true
+         },
+         {
+          "if": [
+           "you do not have the money"
+          ],
+          "text": [
+           "Sorry, you do not have enough gold."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "west"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Do you seek a passage to the west end of Port Hope for 7 gold?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have recently attacked a player"
+          ],
+          "text": [
+           "First get rid of those blood stains! You are not going to ruin my vehicle!"
+          ]
+         },
+         {
+          "if": [
+           "you have a premium account",
+           "you have the money"
+          ],
+          "text": [
+           "Here we go!"
+          ],
+          "does": [
+           {
+            "text": "You pay 7 gold"
+           },
+           {
+            "text": "Takes you to another place",
+            "x": 32558,
+            "y": 32780,
+            "z": 7
+           }
+          ],
+          "ends": true
+         },
+         {
+          "if": [
+           "you do not have the money"
+          ],
+          "text": [
+           "Sorry, you do not have enough gold."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "hiho"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Just wait."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Bye."
+      ]
+     }
+    ]
+   }
+  ],
+  "any": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Maybe another time."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

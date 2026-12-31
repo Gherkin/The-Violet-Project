@@ -1,0 +1,922 @@
+{
+ "name": "A Prisoner",
+ "look": {
+  "type": 130,
+  "head": 81,
+  "body": 40,
+  "legs": 55,
+  "feet": 94
+ },
+ "town": "Thais",
+ "place": "24 tiles east and 104 tiles north of Thais, 6 floors underground",
+ "x": 32393,
+ "y": 32137,
+ "z": 13,
+ "job": "Job? JOB? Hey man - I am in prison! But you know - once upon a time - I was a powerful mage! A mage ... come to think of it .., what is that - a mage?",
+ "services": [],
+ "sells": [],
+ "buys": [
+  {
+   "id": 2260,
+   "name": "blank rune",
+   "price": 10
+  }
+ ],
+ "spells": [],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Paradox Tower Quest",
+   "about": "Answer the questions of the Riddler. You find the answers with other NPCs.",
+   "text": "Teaches you the secret of mathemagics, the answer to the last question. Tell him the same colour as the Riddler.",
+   "others": [
+    "Riddler",
+    "Oldrak",
+    "Zoltan",
+    "Padreia",
+    "Lubo"
+   ],
+   "page": "paradox-tower-quest"
+  },
+  {
+   "name": "Key from the prisoner",
+   "about": "The mad prisoner in Mintwallin has a key.",
+   "text": "Gives you the key for 7 apples, after you say the secret code.",
+   "others": []
+  },
+  {
+   "name": "Mad Mage Room Quest",
+   "about": "You need key 3666 on the way.",
+   "text": "Has key 3666.",
+   "page": "mad-mage-room-quest",
+   "others": []
+  },
+  {
+   "name": "Mintwallin Cyclops Quest",
+   "about": "You need key 3666 on the way.",
+   "text": "Has key 3666.",
+   "page": "mintwallin-cyclops-quest",
+   "others": []
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Huh? What? I can see! Wow! A non-mino. Did they capture you as well?"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Next time we should talk about my surreal numbers."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Job? JOB? Hey man - I am in prison! But you know - once upon a time - I was a powerful mage! A mage ... come to think of it .., what is that - a mage?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My name is - uhm - hang on? I knew it yesterday, didn't I? Doesn't matter!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Better save time than comitting a crime. I am a poet and I know it!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sorcerer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am the mightiest sorcerer from here to there! Yeah!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "power"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Power. Hmmm. Once while we were crossing the mountains together a man named Aureus said to me that parcels are equal to power. Any idea what that meant?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "books"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have many books in my home. But only powerful people can read them. I bet you will only see three dots after the headline! Hehehe! Hahaha! Excellent!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "mad mage"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hey! That's me! You got it! Thanks mate - now I remember my name!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "riddle"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Great riddle, isn't it? If you can tell me the correct answer, I will give you something. Hehehe!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "something"
+    ],
+    "answers": [
+     {
+      "text": [
+       "No! I won't tell you. Shame coz it would be useful for you - hehehe."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "apple"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Apples! Real apples! Man I love them! Can I have one? Oh please say yes!"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have a red apple"
+          ],
+          "text": [
+           "Mnjam. Excellent! Thanks, man!"
+          ],
+          "does": [
+           {
+            "text": "Takes a red apple"
+           }
+          ]
+         },
+         {
+          "text": [
+           "Do you want to trick me? You don't have one lousy apple!"
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Ooooooooooo.<sniff>"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "escape"
+    ],
+    "answers": [
+     {
+      "text": [
+       "How could I escape? They only give me rotten food here. I can't regain my powers because I have no mana!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "key"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sure I have the key! Hehehe! Perhaps I will give it to you. IF you can solve my riddle."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "mino"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They are trying to capture me! Or hang on! Haven't they already captured me? Hmmm - I will have to think about this."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "markwin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He is the worst of them all! He is the king of the minos! May he burn in hell!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "labyrinth",
+     "way"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's easy to find your way through it! Just follow the pools of mud. Hehe - useful hint, isn't it?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "palkar"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He is the leader of the outcasts. I hope he will never conquer the city of Mintwallin. That would be the end of me!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "karl"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Tataah!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "demon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The only monster I cannot conjure. But soon I will be powerful enough!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "monster",
+     "conjure",
+     "home"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Yeah! There are many monsters guarding my home. Only the bravest hero will be able to slay them!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "number",
+     "math",
+     "1+1",
+     "1 + 1",
+     "1 plus 1",
+     "one plus one"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have not started “the secret of mathemagics”"
+      ],
+      "text": [
+       "My surreal numbers are based on astonishing facts. Are you interested in learning the secret of mathemagics?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "But first tell me your favourite colour please!"
+          ],
+          "replies": [
+           {
+            "say": [
+             "red"
+            ],
+            "answers": [
+             {
+              "if": [
+               "you are at step 1 of “the colour that you told the Riddler”"
+              ],
+              "text": [
+               "Very interesting. So are you ready to proceed in you lesson in mathemagics?"
+              ],
+              "replies": [
+               {
+                "say": [
+                 "yes"
+                ],
+                "answers": [
+                 {
+                  "if": [
+                   "the secret number is 1"
+                  ],
+                  "text": [
+                   "So know that everthing is based on the simple fact that 1 + 1 = 49!"
+                  ],
+                  "does": [
+                   {
+                    "text": "You are now at step 1 of “the secret of mathemagics”"
+                   }
+                  ]
+                 },
+                 {
+                  "if": [
+                   "the secret number is 2"
+                  ],
+                  "text": [
+                   "So know that everthing is based on the simple fact that 1 + 1 = 94!"
+                  ],
+                  "does": [
+                   {
+                    "text": "You are now at step 2 of “the secret of mathemagics”"
+                   }
+                  ]
+                 },
+                 {
+                  "if": [
+                   "the secret number is 3"
+                  ],
+                  "text": [
+                   "So know that everthing is based on the simple fact that 1 + 1 = 13!"
+                  ],
+                  "does": [
+                   {
+                    "text": "You are now at step 3 of “the secret of mathemagics”"
+                   }
+                  ]
+                 },
+                 {
+                  "if": [
+                   "the secret number is 4"
+                  ],
+                  "text": [
+                   "So know that everthing is based on the simple fact that 1 + 1 = 1!"
+                  ],
+                  "does": [
+                   {
+                    "text": "You are now at step 4 of “the secret of mathemagics”"
+                   }
+                  ]
+                 }
+                ]
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "say": [
+             "blue"
+            ],
+            "answers": [
+             {
+              "if": [
+               "you are at step 2 of “the colour that you told the Riddler”"
+              ],
+              "text": [
+               "Very interesting. So are you ready to proceed in you lesson in mathemagics?"
+              ],
+              "like": "red"
+             }
+            ]
+           },
+           {
+            "say": [
+             "black"
+            ],
+            "answers": [
+             {
+              "if": [
+               "you are at step 3 of “the colour that you told the Riddler”"
+              ],
+              "text": [
+               "Very interesting. So are you ready to proceed in you lesson in mathemagics?"
+              ],
+              "like": "red"
+             }
+            ]
+           },
+           {
+            "say": [
+             "white"
+            ],
+            "answers": [
+             {
+              "if": [
+               "you are at step 4 of “the colour that you told the Riddler”"
+              ],
+              "text": [
+               "Very interesting. So are you ready to proceed in you lesson in mathemagics?"
+              ],
+              "like": "red"
+             }
+            ]
+           },
+           {
+            "say": [
+             "orange"
+            ],
+            "answers": [
+             {
+              "if": [
+               "you are at step 5 of “the colour that you told the Riddler”"
+              ],
+              "text": [
+               "Very interesting. So are you ready to proceed in you lesson in mathemagics?"
+              ],
+              "like": "red"
+             }
+            ]
+           },
+           {
+            "say": [
+             "green"
+            ],
+            "answers": [
+             {
+              "if": [
+               "you are at step 6 of “the colour that you told the Riddler”"
+              ],
+              "text": [
+               "Very interesting. So are you ready to proceed in you lesson in mathemagics?"
+              ],
+              "like": "red"
+             }
+            ]
+           },
+           {
+            "say": [
+             "yellow"
+            ],
+            "answers": [
+             {
+              "if": [
+               "you are at step 7 of “the colour that you told the Riddler”"
+              ],
+              "text": [
+               "Very interesting. So are you ready to proceed in you lesson in mathemagics?"
+              ],
+              "like": "red"
+             }
+            ]
+           },
+           {
+            "say": [
+             "brown"
+            ],
+            "answers": [
+             {
+              "if": [
+               "you are at step 8 of “the colour that you told the Riddler”"
+              ],
+              "text": [
+               "Very interesting. So are you ready to proceed in you lesson in mathemagics?"
+              ],
+              "like": "red"
+             }
+            ]
+           },
+           {
+            "say": [
+             "violet"
+            ],
+            "answers": [
+             {
+              "if": [
+               "you are at step 9 of “the colour that you told the Riddler”"
+              ],
+              "text": [
+               "Very interesting. So are you ready to proceed in you lesson in mathemagics?"
+              ],
+              "like": "red"
+             }
+            ]
+           },
+           {
+            "say": [
+             "pink"
+            ],
+            "answers": [
+             {
+              "if": [
+               "you are at step 10 of “the colour that you told the Riddler”"
+              ],
+              "text": [
+               "Very interesting. So are you ready to proceed in you lesson in mathemagics?"
+              ],
+              "like": "red"
+             }
+            ]
+           },
+           {
+            "say": [
+             "silver"
+            ],
+            "answers": [
+             {
+              "if": [
+               "you are at step 11 of “the colour that you told the Riddler”"
+              ],
+              "text": [
+               "Very interesting. So are you ready to proceed in you lesson in mathemagics?"
+              ],
+              "like": "red"
+             }
+            ]
+           },
+           {
+            "say": [
+             "gold"
+            ],
+            "answers": [
+             {
+              "if": [
+               "you are at step 12 of “the colour that you told the Riddler”"
+              ],
+              "text": [
+               "Very interesting. So are you ready to proceed in you lesson in mathemagics?"
+              ],
+              "like": "red"
+             }
+            ]
+           },
+           {
+            "say": [
+             "grey"
+            ],
+            "answers": [
+             {
+              "if": [
+               "you are at step 13 of “the colour that you told the Riddler”"
+              ],
+              "text": [
+               "Very interesting. So are you ready to proceed in you lesson in mathemagics?"
+              ],
+              "like": "red"
+             }
+            ]
+           },
+           {
+            "say": [
+             "anything else"
+            ],
+            "answers": [
+             {
+              "text": [
+               "I think you are not in touch with yourself, come back if you have tuned in on your own feelings."
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you have started “the secret of mathemagics”"
+      ],
+      "text": [
+       "You already know the secrets of mathemagics! Now go and use them to learn."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dp-d-ks-p-dp",
+     "dp-d-sk-p-dp",
+     "pd-d-ks-p-pd",
+     "pd-d-sk-p-pd",
+     "dp-p-ks-d-dp",
+     "dp-p-sk-d-dp",
+     "pd-p-ks-d-pd",
+     "pd-p-sk-d-pd"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hurray! For that I will give you my key for - hmm - let's say ... some apples. Interested?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have 7× red apple"
+          ],
+          "text": [
+           "Mnjam - excellent apples. Now - about that key. You are sure want it?"
+          ],
+          "does": [
+           {
+            "text": "Takes 7× red apple"
+           }
+          ],
+          "replies": [
+           {
+            "say": [
+             "yes"
+            ],
+            "answers": [
+             {
+              "text": [
+               "Really, really?"
+              ],
+              "replies": [
+               {
+                "say": [
+                 "yes"
+                ],
+                "answers": [
+                 {
+                  "text": [
+                   "Really, really, really, really?"
+                  ],
+                  "replies": [
+                   {
+                    "say": [
+                     "yes"
+                    ],
+                    "answers": [
+                     {
+                      "text": [
+                       "Then take it and get happy - or die, hehe."
+                      ],
+                      "does": [
+                       {
+                        "text": "You get a silver key (number 3666)"
+                       }
+                      ]
+                     }
+                    ]
+                   },
+                   {
+                    "say": [
+                     "anything else"
+                    ],
+                    "answers": [
+                     {
+                      "text": [
+                       "Then go away!"
+                      ],
+                      "ends": true
+                     }
+                    ]
+                   }
+                  ]
+                 }
+                ]
+               },
+               {
+                "say": [
+                 "anything else"
+                ],
+                "answers": [
+                 {
+                  "text": [
+                   "Then go away!"
+                  ],
+                  "ends": true
+                 }
+                ]
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "say": [
+             "anything else"
+            ],
+            "answers": [
+             {
+              "text": [
+               "Then go away!"
+              ],
+              "ends": true
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "text": [
+           "Get some more apples first!"
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Then go away!"
+          ],
+          "ends": true
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Not much space right here. Hehe. I haven't had a visitor for some time and right now there are two! Hehehe! Great!"
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have started “the secret of mathemagics”"
+      ],
+      "text": [
+       "Good bye! Don't forget about the secrets of mathemagics."
+      ]
+     },
+     {
+      "if": [
+       "you have not started “the secret of mathemagics”"
+      ],
+      "text": [
+       "Wait! Don't leave! I want to tell you about my surreal numbers."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "sell",
+    "question": "You want to sell me blank runes! I will give you 50000 gold for each rune! Interested?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have a blank rune"
+        ],
+        "text": [
+         "Ok. Take my money. I can summon new money anytime - hehehe."
+        ],
+        "does": [
+         {
+          "text": "Takes a blank rune"
+         },
+         {
+          "text": "You get 10 gold"
+         }
+        ]
+       },
+       {
+        "text": [
+         "You do not have one."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Hmmmmm."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

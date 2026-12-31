@@ -1,0 +1,211 @@
+{
+ "name": "Carina",
+ "look": {
+  "type": 138,
+  "head": 97,
+  "body": 70,
+  "legs": 94,
+  "feet": 76
+ },
+ "town": "Venore",
+ "place": "58 tiles east and 28 tiles north of Venore, 1 floor up",
+ "x": 33015,
+ "y": 32048,
+ "z": 6,
+ "job": "I sell some of the most beautiful jewels of the lands.",
+ "services": [],
+ "sells": [
+  {
+   "id": 2121,
+   "name": "wedding ring",
+   "price": 990
+  },
+  {
+   "id": 2130,
+   "name": "golden amulet",
+   "price": 6600
+  },
+  {
+   "id": 2133,
+   "name": "ruby necklace",
+   "price": 3560
+  }
+ ],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Welcome, [your name]. I am looking forward to trade with you."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell some of the most beautiful jewels of the lands."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am Carina Carlson."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's [time]."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "offer",
+     "goods",
+     "do you sell",
+     "do you have"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am selling jewels, just have a look."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "jewel"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We offer wedding rings, golden amulets, and ruby necklaces."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Please, [your name], give me another minute with our other customer first."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy a wedding ring for 990 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Here you are."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "Sorry, make sure to come back, as soon as you have enough money."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Perhaps next time."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

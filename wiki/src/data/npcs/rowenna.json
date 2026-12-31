@@ -1,0 +1,529 @@
+{
+ "name": "Rowenna",
+ "look": {
+  "type": 139,
+  "head": 132,
+  "body": 38,
+  "legs": 76,
+  "feet": 38
+ },
+ "town": "Carlin",
+ "place": "36 tiles west and 12 tiles south of Carlin, on the ground floor",
+ "x": 32324,
+ "y": 31794,
+ "z": 7,
+ "job": "I am blacksmith and shopowner. If you need weapons or armor you are at the right place.",
+ "services": [],
+ "sells": [
+  {
+   "id": 2389,
+   "name": "spear",
+   "price": 10
+  },
+  {
+   "id": 2384,
+   "name": "rapier",
+   "price": 15
+  },
+  {
+   "id": 2385,
+   "name": "sabre",
+   "price": 25
+  },
+  {
+   "id": 2376,
+   "name": "sword",
+   "price": 85
+  },
+  {
+   "id": 2378,
+   "name": "battle axe",
+   "price": 235
+  },
+  {
+   "id": 2417,
+   "name": "battle hammer",
+   "price": 350
+  },
+  {
+   "id": 2394,
+   "name": "morning star",
+   "price": 430
+  },
+  {
+   "id": 2377,
+   "name": "two handed sword",
+   "price": 950
+  },
+  {
+   "id": 2382,
+   "name": "club",
+   "price": 5
+  },
+  {
+   "id": 2379,
+   "name": "dagger",
+   "price": 5
+  },
+  {
+   "id": 2398,
+   "name": "mace",
+   "price": 90
+  },
+  {
+   "id": 2395,
+   "name": "carlin sword",
+   "price": 473
+  },
+  {
+   "id": 2410,
+   "name": "throwing knife",
+   "price": 25
+  }
+ ],
+ "buys": [
+  {
+   "id": 2398,
+   "name": "mace",
+   "price": 23
+  },
+  {
+   "id": 2406,
+   "name": "short sword",
+   "price": 8
+  },
+  {
+   "id": 2379,
+   "name": "dagger",
+   "price": 1
+  },
+  {
+   "id": 2395,
+   "name": "carlin sword",
+   "price": 118
+  },
+  {
+   "id": 2382,
+   "name": "club",
+   "price": 1
+  },
+  {
+   "id": 2389,
+   "name": "spear",
+   "price": 1
+  },
+  {
+   "id": 2384,
+   "name": "rapier",
+   "price": 3
+  },
+  {
+   "id": 2385,
+   "name": "sabre",
+   "price": 5
+  },
+  {
+   "id": 2376,
+   "name": "sword",
+   "price": 15
+  },
+  {
+   "id": 2378,
+   "name": "battle axe",
+   "price": 75
+  },
+  {
+   "id": 2417,
+   "name": "battle hammer",
+   "price": 50
+  },
+  {
+   "id": 2394,
+   "name": "morning star",
+   "price": 100
+  },
+  {
+   "id": 2377,
+   "name": "two handed sword",
+   "price": 190
+  },
+  {
+   "id": 2381,
+   "name": "halberd",
+   "price": 310
+  },
+  {
+   "id": 2387,
+   "name": "double axe",
+   "price": 260
+  },
+  {
+   "id": 2391,
+   "name": "war hammer",
+   "price": 470
+  }
+ ],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Welcome to the finest weaponshop in the land, [your name]!"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye. Come back soon."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job",
+     "shop"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am blacksmith and shopowner. If you need weapons or armor you are at the right place."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My name is Rowenna."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Right now it's [time]."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "help"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell and buy weapons. Some of the finest in the land, indeed."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "monster"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Are we talking about the fured or scaly ones or just about males? Ha, ha, ha!."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dungeon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "In our fair city is no place for dungeons. I heared rumours that the crypts in the east are haunted."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sewer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our city has a sewersystem, of course! But we leave it to the males to take care of it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thanks",
+     "thank you"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You are welcome."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ghostlands"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Only the mad would travel there ... the few sane people who went there returned mad. I am not comfortable with enemys from beyond the grave, you know?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "buy",
+     "do you sell",
+     "do you have"
+    ],
+    "answers": [
+     {
+      "text": [
+       "What do you need? I sell only weapons. For armor, ask Cornelia."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "offer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My offers are light and heavy weapons."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "weapon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have light and heavy weapons. What are you looking for?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "light"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have clubs, daggers, spears, swords, maces, rapiers, morning stars, and sabres. What's your choice?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "heavy"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have the best two handed swords in Tibia. I also sell battle hammers, battle axes, and the famous carlin swords. What's your choice?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "armor",
+     "shield",
+     "helmet",
+     "trousers",
+     "legs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell only weapons. For armor, ask Cornelia in the other shop."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are male"
+      ],
+      "text": [
+       "Learn patience, male!"
+      ]
+     },
+     {
+      "text": [
+       "One moment please, [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye. Come back soon."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy a spear for 10 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Thank you. Here it is."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "Sorry, you do not have enough gold."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Maybe you will buy it another time."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "sell",
+    "question": "Do you want to sell a mace for 23 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have it"
+        ],
+        "text": [
+         "Ok. Here is your money."
+        ],
+        "does": [
+         {
+          "text": "Takes it"
+         },
+         {
+          "text": "You get the money"
+         }
+        ]
+       },
+       {
+        "if": [
+         "it is more than one"
+        ],
+        "text": [
+         "Sorry, you do not have so much."
+        ]
+       },
+       {
+        "text": [
+         "Sorry, you do not have one."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Maybe next time."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

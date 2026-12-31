@@ -1,0 +1,377 @@
+{
+ "name": "Ishebad",
+ "look": {
+  "type": 65,
+  "head": 0,
+  "body": 0,
+  "legs": 0,
+  "feet": 0
+ },
+ "town": "Ankrahmun",
+ "place": "37 tiles west and 5 tiles north of Ankrahmun, on the ground floor",
+ "x": 33158,
+ "y": 32848,
+ "z": 7,
+ "job": "The pharaoh wants not to be disturbed. I am his grand vizier and responsible for the daily affairs of the city and promotions of heroes.",
+ "services": [
+  "Promotes you"
+ ],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "salutations"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Be mourned, pilgrim in flesh."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye, [your name]!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am Ishebad the chosen."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Time does not matter to the undead."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "temple"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The temple will take care of your spiritual matters."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "pharaoh"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our immortal ruler, may he be blessed, is the keeper of our enlightenment and our saviour."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ashmunrah"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The fallen pharaoh did not see it was time to step back and let his son rule. So he met the fate that he deserved."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "scarab"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The scarabs are keepers of secrets. Some secrets are not ment for your mortals. Ever keep that in mind."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This world just awaits the wisdom of our pharaoh. It needs that wisdom and will soon learn to appreciate it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin",
+     "thais",
+     "edron",
+     "venore",
+     "kazordoon",
+     "ab'dendriel"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Other cities are of no importance. Ankrahmun will become the center of the known world anyways."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "darama"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The rule of our beloved pharaoh will soon spread this continent and one day the whole known world."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "darashia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This village is so insignificant that our wise pharaoh has choosen to ignore it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "daraman"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Some lunatic who was driven mad by the heat of the desert and dehydration."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ankrahmun"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our city will become the capital of a worldwide empire."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "arkhothep",
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The pharaoh wants not to be disturbed. I am his grand vizier and responsible for the daily affairs of the city and promotions of heroes."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "mortality"
+    ],
+    "answers": [
+     {
+      "text": [
+       "If you please our pharaoh, he will reward you and free you from your mortality."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ascension",
+     "akh'rah uthun",
+     "akh",
+     "rah",
+     "uthun"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Consult a priest to learn how you could achieve ascension."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "undead",
+     "undeath"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Undeath is only for the choosen."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "mourn"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You mortals are all to be mourned for your miserable existance."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "promot"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Do you want to be promoted in your vocation for 20000 gold?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you are below level 20"
+          ],
+          "text": [
+           "You need to be at least level 20 in order to be promoted."
+          ]
+         },
+         {
+          "if": [
+           "you do not have the money"
+          ],
+          "text": [
+           "You do not have enough money."
+          ]
+         },
+         {
+          "if": [
+           "you are promoted"
+          ],
+          "text": [
+           "You are already promoted."
+          ]
+         },
+         {
+          "if": [
+           "you have a premium account"
+          ],
+          "text": [
+           "Congratulations! You are now promoted. Visit the sage Eremo for new spells."
+          ],
+          "does": [
+           {
+            "text": "You are promoted"
+           },
+           {
+            "text": "You pay 20,000 gold"
+           }
+          ]
+         },
+         {
+          "text": [
+           "You need a premium account in order to promote."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Ok, then not."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "eremo"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It is said that he lives on a small island near Edron. Maybe the people there know more about him."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This person will never achieve ascension that way!"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

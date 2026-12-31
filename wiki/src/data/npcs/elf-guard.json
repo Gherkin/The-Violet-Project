@@ -1,0 +1,330 @@
+{
+ "name": "Elf Guard",
+ "look": {
+  "type": 63,
+  "head": 0,
+  "body": 0,
+  "legs": 0,
+  "feet": 0
+ },
+ "town": "Ab'Dendriel",
+ "place": "90 tiles west and 75 tiles south of Ab'Dendriel, 1 floor up",
+ "x": 32642,
+ "y": 31709,
+ "z": 6,
+ "job": "I am a guardian of this town. I have no time to chat!",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "ashari"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ashari [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Asha Thrazi."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My name is unimportant, only my duty does matter."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am a guardian of this town. I have no time to chat!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's [time]."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "town",
+     "city",
+     "ab'dendriel"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This is the elven town of Ab'Dendriel."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The city of the humans lies somewhere far to the south beyond the mountains of the dwarfs."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This city of humankind is located to the west of our area."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kazordoon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The dwarfish settlement is hidden somewhere in the mountains in the south."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "elf",
+     "elves"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The elves of this city are the casts of the Cenath, the Kuridai, and the Deraisim."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "cenath"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The Cenath are magic users. Look for them on the upper levels of the town."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kuridai"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The Kuridai are the smiths and craftsmen. Look for them in the underground parts of the city."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "deraisim"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The Deraisim are scouts and hunters. You may find them on the groundlevel of the city."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "abdaisim"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The Abdaisim are wanderers. Since they live as nomads and travel the world you won't find them here."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "teshial"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There are no Teshial."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He is not allowed to enter this city."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "army"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Such a thing is a human concept. We have no need for that, though some Kuridai might think otherwise."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "spell",
+     "magic"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ask around in Ab'Dendriel. Many elves can teach you something about magic. The Cenath love magic most of all."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "armor",
+     "weapon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "If you are looking for that kind of equipment you should ask a Kuridai."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "food"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ask some Deraisim where you can get food."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tha'shi ab'dendriel"
+    ],
+    "answers": [
+     {
+      "text": [
+       "In the crude human language you would translate it with 'My life for Ab'Dendriel' or even 'I am one with Ab'Dendriel'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bahaha aka"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This means 'Take your punishment, defiler'."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Wait [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Asha Thrazi."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

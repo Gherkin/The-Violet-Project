@@ -1,0 +1,328 @@
+{
+ "name": "Hardek",
+ "look": {
+  "type": 129,
+  "head": 96,
+  "body": 86,
+  "legs": 63,
+  "feet": 115
+ },
+ "town": "Thais",
+ "place": "97 tiles west and 98 tiles south of Thais, on the ground floor",
+ "x": 32272,
+ "y": 32339,
+ "z": 7,
+ "job": "I am buying some weapons and armors.",
+ "services": [],
+ "sells": [],
+ "buys": [
+  {
+   "id": 2511,
+   "name": "brass shield",
+   "price": 16
+  },
+  {
+   "id": 2510,
+   "name": "plate shield",
+   "price": 31
+  },
+  {
+   "id": 2513,
+   "name": "battle shield",
+   "price": 95
+  },
+  {
+   "id": 2515,
+   "name": "guardian shield",
+   "price": 180
+  },
+  {
+   "id": 2516,
+   "name": "dragon shield",
+   "price": 360
+  },
+  {
+   "id": 2651,
+   "name": "coat",
+   "price": 1
+  },
+  {
+   "id": 2650,
+   "name": "jacket",
+   "price": 1
+  },
+  {
+   "id": 2465,
+   "name": "brass armor",
+   "price": 112
+  },
+  {
+   "id": 2476,
+   "name": "knight armor",
+   "price": 875
+  },
+  {
+   "id": 2466,
+   "name": "golden armor",
+   "price": 1500
+  },
+  {
+   "id": 2460,
+   "name": "brass helmet",
+   "price": 30
+  },
+  {
+   "id": 2473,
+   "name": "viking helmet",
+   "price": 66
+  },
+  {
+   "id": 2459,
+   "name": "iron helmet",
+   "price": 145
+  },
+  {
+   "id": 2462,
+   "name": "devil helmet",
+   "price": 450
+  },
+  {
+   "id": 2475,
+   "name": "warrior helmet",
+   "price": 696
+  },
+  {
+   "id": 2649,
+   "name": "leather legs",
+   "price": 1
+  },
+  {
+   "id": 2648,
+   "name": "chain legs",
+   "price": 20
+  },
+  {
+   "id": 2478,
+   "name": "brass legs",
+   "price": 49
+  },
+  {
+   "id": 2647,
+   "name": "plate legs",
+   "price": 115
+  },
+  {
+   "id": 2477,
+   "name": "knight legs",
+   "price": 375
+  },
+  {
+   "id": 2379,
+   "name": "dagger",
+   "price": 1
+  },
+  {
+   "id": 2397,
+   "name": "longsword",
+   "price": 51
+  },
+  {
+   "id": 2383,
+   "name": "spike sword",
+   "price": 225
+  },
+  {
+   "id": 2392,
+   "name": "fire sword",
+   "price": 1000
+  },
+  {
+   "id": 2398,
+   "name": "mace",
+   "price": 23
+  }
+ ],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hello [your name]! Do you need my services?"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye. Visit me whenever you want to sell something."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job",
+     "forestaller"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am buying some weapons and armors."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am Hardek, the forestaller."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It is [time]."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "help"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I buy stuff. If you want to sell something, offer it to me, and we'll see if it catches my interest."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thanks",
+     "thank you"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You are welcome."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "One moment please [your name], I am busy."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye. Visit me whenever you want to sell something."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "sell",
+    "question": "Do you want to sell a brass shield for 16 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have it"
+        ],
+        "text": [
+         "Ok. Here is your money."
+        ],
+        "does": [
+         {
+          "text": "Takes it"
+         },
+         {
+          "text": "You get the money"
+         }
+        ]
+       },
+       {
+        "if": [
+         "it is more than one"
+        ],
+        "text": [
+         "Sorry, you do not have that many."
+        ]
+       },
+       {
+        "text": [
+         "Sorry, you do not have one."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Maybe next time."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

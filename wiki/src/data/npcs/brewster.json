@@ -1,0 +1,631 @@
+{
+ "name": "Brewster",
+ "look": {
+  "type": 133,
+  "head": 57,
+  "body": 115,
+  "legs": 115,
+  "feet": 95
+ },
+ "town": "Port Hope",
+ "place": "1 tile north of Port Hope, on the ground floor",
+ "x": 32595,
+ "y": 32744,
+ "z": 7,
+ "job": "I am a priest. <hicks> The worldly representative of the gods so to speak. <hicks> Not that I would say such a thing of course. <hicks> This would be vanity after all.",
+ "services": [
+  "Heals you if you are badly hurt"
+ ],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Ape City Quest",
+   "about": "Missions for the apes of Banuta. After some of them, Hairycles trades with you and heals you.",
+   "text": "Sends you to Ustan for the cough syrup.",
+   "others": [
+    "Hairycles",
+    "Padreia",
+    "Ustan",
+    "The Blind Prophet"
+   ],
+   "page": "ape-city-quest"
+  },
+  {
+   "name": "Blessings",
+   "about": "Five blessings from priests in different places. You lose them when you die.",
+   "text": "Tells you about the blessings, and which of them you have.",
+   "others": [
+    "Eremo",
+    "Kawill",
+    "Pydar",
+    "Edala",
+    "Norf",
+    "Humphrey"
+   ]
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "hiho"
+    ],
+    "answers": [
+     {
+      "text": [
+       "G...greetings <hicks>."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Exactly! <hicks>"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am a priest. <hicks> The worldly representative of the gods so to speak. <hicks> Not that I would say such a thing of course. <hicks> This would be vanity after all."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am ... ah, yes, Brewster. That's me, my name I mean <hicks>."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Uhm ... Uh ... No idea, sorry."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "temple"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hehe! <hicks> Well if you call this hut a temple you are not a devoted churchgoer I guess. But never mind, I won't tell anyone and the gods know it anyway ... if they care."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ah the king, how lucky he must be - being the ruler of this lovely little piece of dirt here. Hehe."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "venore"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Venore, Venore, city of splendour. Hm, the best thing about that city is its brewery."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Thais!! My beloved hometown! Oh how I miss my good, old Thais."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ha! That's probably even worse than this dump of a jungle here that they call a colony."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "edron"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They would never appoint a priest of such a low rank like me to Edron."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "jungle"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This jungle must be the way of the gods to give us mortals a taste of hell <hicks>."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gods"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Oh come on, just leave me alone. <hicks> Read a book to find out more."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "If Tibia is a fallen god, make your guess what bodypart you are on now. <hicks> I have my assumptions ... but I won't tell. Hehe."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kazordoon",
+     "dwarves",
+     "dwarfs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The dwarves I met can't stop to praise the dwarven beer. That wakes the urge in me to ... uhm spread the word of our gods in that city of Kazordoon."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ab'dendriel"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Was never there <hicks> For all what I have heard it's not that much different from this ugly little settlement."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "elves",
+     "elfs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "After being in that jungle for a while, I can't trust people that love trees anymore."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "darama"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The teachings of our temple counts little on this continent. I think it's a sign from the gods to abandon it. But why should anyone listen to poor old Brewster?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ankrahmun"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Just to think about this cursed town and its inhabitants makes me shiver. I better take a quick drink to forget about it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "<hicks> Oh well, he is just that what I'd expect next in all my misery."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Who knows if it is real or just some myth? <hicks> And who cares at all?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "apes"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They don't believe me but I have seen them. There are pink apes! They come when I am sleeping and try to steal my beer and wine <hicks>."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "lizard"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They usually stay away from here so who cares?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dworcs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Heard enough of them to dislike them."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "cough syrup"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The only person who might have some cough syrup is this druid Ustan. You find him in the tavern. Hmmm the tavern ... <hicks>"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "help"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have less than 40 health"
+      ],
+      "text": [
+       "You are hurt my child. I will heal your wounds."
+      ],
+      "does": [
+       {
+        "text": "Heals you to 40 health"
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are poisoned"
+      ],
+      "text": [
+       "You are poisoned my child. I will help you."
+      ],
+      "does": [
+       {
+        "text": "Cures your poison"
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are burning"
+      ],
+      "text": [
+       "You are burning my child. I will help you."
+      ],
+      "does": [
+       {
+        "text": "You stop burning"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "heal"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are burning"
+      ],
+      "text": [
+       "You are burning. I will help you."
+      ],
+      "does": [
+       {
+        "text": "You stop burning"
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are poisoned"
+      ],
+      "text": [
+       "You are poisoned. I will help you."
+      ],
+      "does": [
+       {
+        "text": "Cures your poison"
+       }
+      ]
+     },
+     {
+      "if": [
+       "you have less than 40 health"
+      ],
+      "text": [
+       "You are looking really bad. Let me heal your wounds."
+      ],
+      "does": [
+       {
+        "text": "Heals you to 40 health"
+       }
+      ]
+     },
+     {
+      "text": [
+       "You aren't looking that bad. Sorry, I can't help you. But if you are looking for additional protection you should go on the pilgrimage of ashes."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "pilgrimage",
+     "ashes"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Whenever you receive a lethal wound your vital force is damaged. Each one of the five blessings will reduce this damage."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "blessing"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There are five different blessings available in five sacred places. These blessings are: the spiritual shielding, the spark of the phoenix, the embrace of Tibia, the fire of the suns and the wisdom of solitude."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sacred places"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Just tell me in which of the five blessings you are interested."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "spiritual",
+     "shielding"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have the spiritual shielding"
+      ],
+      "text": [
+       "I see you have received the spiritual shielding in the whiteflower temple south of Thais."
+      ]
+     },
+     {
+      "text": [
+       "You can receive the spiritual shielding in the whiteflower temple south of Thais."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "spark",
+     "phoenix"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have the spark of the phoenix"
+      ],
+      "text": [
+       "I can sense that the spark of the phoenix has already been given to you by the dwarven priests of earth and fire in Kazordoon."
+      ]
+     },
+     {
+      "text": [
+       "The spark of the phoenix is given by the dwarven priests of earth and fire in Kazordoon."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "embrace"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have the embrace of Tibia"
+      ],
+      "text": [
+       "I can sense the druids north of Carlin have provided you with the embrace of Tibia."
+      ]
+     },
+     {
+      "text": [
+       "The druids north of Carlin can provide you with the embrace of Tibia."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fire suns",
+     "suns"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have the fire of the suns"
+      ],
+      "text": [
+       "I can see you have received the blessing of the two suns in the suntower near Ab'Dendriel."
+      ]
+     },
+     {
+      "text": [
+       "Ask for the blessing of the two suns in the suntower near Ab'Dendriel ."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "wisdom",
+     "solitude"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have the wisdom of solitude"
+      ],
+      "text": [
+       "I can sense you have already talked to the hermit Eremo on the isle of Cormaya and received this blessing."
+      ]
+     },
+     {
+      "text": [
+       "Talk to the hermit Eremo on the isle of Cormaya about this blessing."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "hiho"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Uh? Gimme a break. As you can see there's another one first."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Bye ... and now I'll have a quick drink."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

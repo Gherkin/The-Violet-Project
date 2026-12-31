@@ -1,0 +1,333 @@
+{
+ "name": "Odemara",
+ "look": {
+  "type": 138,
+  "head": 22,
+  "body": 99,
+  "legs": 5,
+  "feet": 76
+ },
+ "town": "Venore",
+ "place": "58 tiles east and 18 tiles north of Venore, 1 floor up",
+ "x": 33015,
+ "y": 32058,
+ "z": 6,
+ "job": "I am responsible for buying and selling gems, pearls, and the like.",
+ "services": [],
+ "sells": [
+  {
+   "id": 2143,
+   "name": "white pearl",
+   "price": 320
+  },
+  {
+   "id": 2144,
+   "name": "black pearl",
+   "price": 560
+  },
+  {
+   "id": 2145,
+   "name": "small diamond",
+   "price": 600
+  },
+  {
+   "id": 2146,
+   "name": "small sapphire",
+   "price": 500
+  },
+  {
+   "id": 2147,
+   "name": "small ruby",
+   "price": 500
+  },
+  {
+   "id": 2149,
+   "name": "small emerald",
+   "price": 500
+  },
+  {
+   "id": 2150,
+   "name": "small amethyst",
+   "price": 400
+  }
+ ],
+ "buys": [
+  {
+   "id": 2143,
+   "name": "white pearl",
+   "price": 160
+  },
+  {
+   "id": 2144,
+   "name": "black pearl",
+   "price": 280
+  },
+  {
+   "id": 2145,
+   "name": "small diamond",
+   "price": 300
+  },
+  {
+   "id": 2146,
+   "name": "small sapphire",
+   "price": 250
+  },
+  {
+   "id": 2147,
+   "name": "small ruby",
+   "price": 250
+  },
+  {
+   "id": 2149,
+   "name": "small emerald",
+   "price": 250
+  },
+  {
+   "id": 2150,
+   "name": "small amethyst",
+   "price": 200
+  }
+ ],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Be greeted, dear [your name]. Have a look at our offers."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Farewell."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am responsible for buying and selling gems, pearls, and the like."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am Odemara Taleris, it's a pleasure to meet you."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's [time]."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "offer",
+     "goods",
+     "do you sell",
+     "do you have"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We offer a great assortment of gems and pearls."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gem"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We trade small diamonds, sapphires, rubies, emeralds, and amethysts."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "pearl"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We trade white and black pearls."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am deeply sorry, dear [your name], but I am busy with a customer. Please wait a moment."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Farewell."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy a white pearl for 320 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Here you are."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "I am sorry, but you don't have enough money."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Too bad, perhaps we can trade on the next occasion you visit us."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "sell",
+    "question": "Do you want to sell a white pearl for 160 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have it"
+        ],
+        "text": [
+         "Excellent. Here is your money."
+        ],
+        "does": [
+         {
+          "text": "Takes it"
+         },
+         {
+          "text": "You get the money"
+         }
+        ]
+       },
+       {
+        "if": [
+         "it is more than one"
+        ],
+        "text": [
+         "Sorry, you do not have so many."
+        ]
+       },
+       {
+        "text": [
+         "I am sorry, but you do not have one."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Too bad, perhaps we can trade on the next occasion you visit us."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

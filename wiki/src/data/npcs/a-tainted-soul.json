@@ -1,0 +1,23 @@
+{
+ "name": "A Tainted Soul",
+ "look": {
+  "type": 48,
+  "head": 0,
+  "body": 0,
+  "legs": 0,
+  "feet": 0
+ },
+ "town": "Carlin",
+ "place": "144 tiles west and 145 tiles south of Carlin, 5 floors underground",
+ "x": 32216,
+ "y": 31927,
+ "z": 12,
+ "job": "",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {}
+}

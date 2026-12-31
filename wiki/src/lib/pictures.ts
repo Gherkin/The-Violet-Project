@@ -11,4 +11,6 @@ function picture(path: string, width: (file: Buffer) => number, height: (file: B
 }
 
 export const monsterPicture = (slug: string) => picture(`monsters/${slug}.gif`, (f) => f.readUInt16LE(6), (f) => f.readUInt16LE(8));
-export const itemPicture = (id: number) => picture(`items/${id}.png`, (f) => f.readUInt32BE(16), (f) => f.readUInt32BE(20));
+const png = (path: string) => picture(path, (f) => f.readUInt32BE(16), (f) => f.readUInt32BE(20));
+export const itemPicture = (id: number) => png(`items/${id}.png`);
+export const npcPicture = (slug: string) => png(`npcs/${slug}.png`);

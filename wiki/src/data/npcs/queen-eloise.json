@@ -1,0 +1,776 @@
+{
+ "name": "Queen Eloise",
+ "look": {
+  "type": 138,
+  "head": 96,
+  "body": 94,
+  "legs": 79,
+  "feet": 115
+ },
+ "town": "Carlin",
+ "place": "45 tiles west and 29 tiles north of Carlin, on the ground floor",
+ "x": 32315,
+ "y": 31753,
+ "z": 7,
+ "job": "I am Queen Eloise. It is my duty to reign over this marvellous city and the lands of the north.",
+ "services": [
+  "Promotes you"
+ ],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Postman Quest",
+   "about": "Missions for the post guild. Members pay less for letters and parcels, and grand postmen pay less for most ships and carpets.",
+   "text": "Knows the colours of the uniforms.",
+   "others": [
+    "Kevin",
+    "Captain Bluebear",
+    "Uzon",
+    "Captain Seahorse",
+    "Brodrosch",
+    "A Strange Fellow",
+    "Wally",
+    "Dermot",
+    "Hugo",
+    "Talphion",
+    "Noodles",
+    "Benjamin",
+    "Lokur",
+    "Kroox",
+    "Dove",
+    "Liane",
+    "Chrystal",
+    "Olrik",
+    "Markwin"
+   ],
+   "page": "postman-quest"
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello queen",
+     "hail queen",
+     "salutations queen"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I greet thee, my loyal subject."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "uniform"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are at step 5 of “the new uniforms”"
+      ],
+      "text": [
+       "I remember about those uniforms, they had a camouflage inlay so they could be worn the inside out too. I will send some colorsamples via mail to Mr. Postner."
+      ],
+      "does": [
+       {
+        "text": "You are now at step 6 of “the new uniforms”"
+       }
+      ]
+     },
+     {
+      "text": [
+       "The uniforms of our guards and soldiers are of unparraleled quality of course."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Farewell, [your name]!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am Queen Eloise. It is my duty to reign over this marvellous city and the lands of the north."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "justice"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We women try to bring justice and wisdom to all, even to males."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am Queen Eloise. For you it's 'My Queen' or 'Your Majesty', of course."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "news"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't care about gossip like a simpleminded male would do."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia",
+     "land"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Soon the whole land will be ruled by women at last!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "how are you"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Thank you, I'm fine."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "castle"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's my humble domain."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are male"
+      ],
+      "text": [
+       "Sell? Your question shows that you are a typical member of your gender!"
+      ]
+     },
+     {
+      "if": [
+       "you are female"
+      ],
+      "text": [
+       "I beg you pardon? A queen that sells things? Be serious!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "god"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We honor the gods of good in our fair city, especially Crunor, of course."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "citizen"
+    ],
+    "answers": [
+     {
+      "text": [
+       "All citizens of Carlin are my subjects. I see them more as my childs, though, epecially the male population."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "noodles"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This beast scared my cat away on my last diplomatic mission in this filthy town."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He is the scourge of the whole continent!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "treasure"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The royal treasure is hidden beyond the grasps of any thieves by magical means."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "monster"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Go and hunt them! For queen and country!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "help"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Visit the church or the townguards for help."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "quest",
+     "mission"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I will call for heroes as soon as the need arises again."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gold",
+     "money",
+     "tax"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our city is rich and prospering."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sewer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't want to talk about 'sewers'."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dungeon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Dungeons are places where males crawl around and look for trouble."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "equipment",
+     "food"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Feel free to visit our town's magnificent shops."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Don't worry about time in the presence of your Queen."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "hero",
+     "adventurer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We need the assistance of heroes now and then. Even males prove useful now and then."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tax collector"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The taxes in Carlin are not high, more a symbol than a sacrifice."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "queen"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am the Queen, the only rightful ruler on the continent!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "army"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ask one of the soldiers about that."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "enemy",
+     "enemies"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our enemies are numerous. We have to fight vile monsters and have to watch this silly king in the south carefully."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais",
+     "city south"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They dare to reject my reign over them!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin",
+     "city"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Isn't our city marvellous? Have you noticed the lovely gardens on the roofs?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "shop"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My subjects maintain many fine shops. Go and have a look at their wares."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "merchant",
+     "craftsmen"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ask around about them."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "guild"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The four major guilds are the Knights, the Paladins, the Druids, and the Sorcerers."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "minotaur"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They havn't troubled our city lately. I guess, they fear the wrath of our druids."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "paladin",
+     "legola"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The paladins are great hunters."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "elane"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's a shame that the High Paladin does not reside in Carlin."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "knight",
+     "trisha"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The knights of Carlin are the bravest."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sorceror",
+     "lea"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The sorcerers have a small isle for their guild. So if they blow something up it does not burn the whole city to ruins."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "druid",
+     "padreia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The druids of Carlin are our protectors and advisors. Their powers provide us with wealth and food."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "good"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Carlin is a center of the forces of good, of course."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "evil"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The forces of evil have a firm grip on this puny city to the south."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "order"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The order, Crunor gives the world, is essential for survival."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "chaos"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Chaos is common in the southern regions, where they allow a man to reign over a realm."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A mans tale ... that means 'nonsense', of course."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "reward"
+    ],
+    "answers": [
+     {
+      "text": [
+       "If you want a reward, go and bring me something this silly King Tibianus wants dearly!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tbi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A dusgusting organisation, which could be only created by men."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "promot"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Do you want to be promoted in your vocation for 20000 gold?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you are below level 20"
+          ],
+          "text": [
+           "You need to be at least level 20 in order to be promoted."
+          ]
+         },
+         {
+          "if": [
+           "you do not have the money"
+          ],
+          "text": [
+           "You do not have enough money."
+          ]
+         },
+         {
+          "if": [
+           "you are promoted"
+          ],
+          "text": [
+           "You are already promoted."
+          ]
+         },
+         {
+          "if": [
+           "you have a premium account"
+          ],
+          "text": [
+           "Congratulations! You are now promoted. Visit the sage Eremo for new spells."
+          ],
+          "does": [
+           {
+            "text": "You are promoted"
+           },
+           {
+            "text": "You pay 20,000 gold"
+           }
+          ]
+         },
+         {
+          "text": [
+           "You need a premium account in order to promote."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Ok, then not."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "eremo"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It is said that he lives on a small island near Edron. Maybe the people there know more about him."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are male"
+      ],
+      "text": [
+       "Typical behaviour for males!"
+      ]
+     },
+     {
+      "text": [
+       "What a strange behaviour for a lady!"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

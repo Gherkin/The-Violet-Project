@@ -1,0 +1,595 @@
+{
+ "name": "Oswald",
+ "look": {
+  "type": 128,
+  "head": 115,
+  "body": 0,
+  "legs": 67,
+  "feet": 114
+ },
+ "town": "Thais",
+ "place": "12 tiles east and 21 tiles north of Thais, on the ground floor",
+ "x": 32381,
+ "y": 32220,
+ "z": 7,
+ "job": "I am honored to be the assistant of the great, the illustrious, the magnificent Durin!",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hi",
+     "hello"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Oh, hello [your name]. What is it?"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are above level 0"
+      ],
+      "text": [
+       "Finally!"
+      ],
+      "ends": true
+     },
+     {
+      "if": [
+       "you are below level 2"
+      ],
+      "text": [
+       "Good bye, master [your name]. Have a nice day!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "how are you"
+    ],
+    "answers": [
+     {
+      "text": [
+       "If there weren't so many people harassing me, life could be great."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hey, I am not a shopkeeper, I am an important man!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "harassing"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You need not ask me about that, you are perfect in that."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job",
+     "important"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am honored to be the assistant of the great, the illustrious, the magnificent Durin!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "durin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Just between you and me, he can be quite a tyrant."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My name is Oswald, but let's proceed, I am a very busy man."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It is nearly tea time, so please hurry!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "help"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I inform higher officials of your need... sometimes."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "monster"
+    ],
+    "answers": [
+     {
+      "text": [
+       "AHHHH!!! WHERE??? WHERE???"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "dungeon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "If you want to see dungeons just don't pay your taxes."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sewer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our sewer system is very modern, but crowded with rats and wannabe heroes."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "assistant"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have a job of great responsibility, mostly I keep annoying persons away from my boss."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "annoying"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You better don't ask, you wouldn't like the answer."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thank you"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You are... uhm... welcome. Are you finished already?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "god"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I think the gods are too busy to care about us mortals, hmm... that makes me feel godlike, too."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ah, yes, yes, hail to King Tibianus! Long live the king and so on..."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sam"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A simple shopkeeper with minor intelligence."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "benjamin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "What do you expect from ex-soldiers? He is nuts! Hacked on the head far too often."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gorn"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He sells his scrolls far too expensive."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "quentin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I heard he was a ladies' man in younger days. In our days he is rumoured to wear women clothes now and then."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bozo"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Isn't he the artist formerly known as the prince?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "rumour",
+     "gossip",
+     "news"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You know a rumour? TELL ME! TELL ME! TELL ME!"
+      ],
+      "replies": [
+       {
+        "say": [
+         "anything"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Fascinating! Absolutely fascinating!"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "mud"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I heared Sam dated a female mud-wrestler once."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "weapon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's rumoured that Sam does not forge all weapons himself, but buys them from his cousin, who is married to a cyclops."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "magic"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I overheard a conversation of officials, that magic will be forbidden soon."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "power",
+     "rebellion"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There are people who talk about a rebellion against King Tibianus."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "spell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I was told sometimes that sorcerers are toasted by misfired spells of their own."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "muriel"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He is rumoured to summon kinky demons to... well you know."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "elane"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They say she killed over a dozen husbands already."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "marvik"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Who knows what this old man is up to in his hideout when no one is watching?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gregor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I was told he lost a body part or two in duels... if you know what I mean."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "lugri"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Some say he is Ferumbras in disguise."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's beyond all doubt that certain sinister elements in our city have certain knowledge about this myth."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "chester"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I never found any rumour concerning him, isn't that odd?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ardua"
+    ],
+    "answers": [
+     {
+      "text": [
+       "She's a bitch, trust me. She was the girlfriend of the evil Partos some time ago."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "partos"
+    ],
+    "answers": [
+     {
+      "text": [
+       "What a shame. He claimed to be the king of thiefs and was caught stealing some fruit."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gamel"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This man lives in the darkness like a rat and is also as handsome as one of them. He surely is up to no good and often consorts with sinister strangers."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sinister strangers"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Just last week a one eyed man, who had a room at Frodo's, met him in the middle of the night."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "goshnar"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They say he isn't truly dead. He was... or is a necromant after all."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "necromant nectar"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You are not the first one to ask about that. Am I the only one that preferes wine to such disgusting stuff?"
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hi",
+     "hello"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Be patient, draw a number, [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye, and don't come back too soon."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

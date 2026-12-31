@@ -1,0 +1,854 @@
+{
+ "name": "Talphion",
+ "look": {
+  "type": 160,
+  "head": 11,
+  "body": 86,
+  "legs": 87,
+  "feet": 106
+ },
+ "town": "Kazordoon",
+ "place": "86 tiles west and 31 tiles north of Kazordoon, 5 floors underground",
+ "x": 32563,
+ "y": 31894,
+ "z": 12,
+ "job": "WHERE SHOULD I HOP?",
+ "services": [],
+ "sells": [
+  {
+   "id": 2455,
+   "name": "crossbow",
+   "price": 1150
+  },
+  {
+   "id": 2543,
+   "name": "bolt",
+   "price": 5
+  }
+ ],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Postman Quest",
+   "about": "Missions for the post guild. Members pay less for letters and parcels, and grand postmen pay less for most ships and carpets.",
+   "text": "Knows the technical details of the dress pattern.",
+   "others": [
+    "Kevin",
+    "Captain Bluebear",
+    "Uzon",
+    "Captain Seahorse",
+    "Brodrosch",
+    "A Strange Fellow",
+    "Wally",
+    "Dermot",
+    "Hugo",
+    "Queen Eloise",
+    "Noodles",
+    "Benjamin",
+    "Lokur",
+    "Kroox",
+    "Dove",
+    "Liane",
+    "Chrystal",
+    "Olrik",
+    "Markwin"
+   ],
+   "page": "postman-quest"
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "HIHOOOO [your name]! <waves his hands>"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "YEAH, GO AWAY!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "WHERE SHOULD I HOP?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "job"
+        ],
+        "answers": [
+         {
+          "text": [
+           "OH, JOB? I AM THE CHIEF TECHNOMANCER!"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I HAVE NO TIME FOR A GAME!"
+      ],
+      "replies": [
+       {
+        "say": [
+         "name"
+        ],
+        "answers": [
+         {
+          "text": [
+           "I AM TALPHION SPARKBENDER, SON OF THE MACHINE, FROM THE SAVAGE AXES."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "hall ancients"
+    ],
+    "answers": [
+     {
+      "text": [
+       "JUST A BUNCH OF BONES."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "CAN'T TELL MUCH ABOUT IT. SELDOM GET OUT HERE, I AM A BUSY DWARF."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kazordoon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "WHAT?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "kazordoon"
+        ],
+        "answers": [
+         {
+          "text": [
+           "WHOS DOOMED?"
+          ],
+          "replies": [
+           {
+            "say": [
+             "kazordoon"
+            ],
+            "answers": [
+             {
+              "text": [
+               "OH, THE CITY? NICE, ISN'T IT?"
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "big old"
+    ],
+    "answers": [
+     {
+      "text": [
+       "THIS IS THE NAME OF THIS MOUNTAIN!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "elves"
+    ],
+    "answers": [
+     {
+      "text": [
+       "NO. I DON'T NEED ANY SHELVES!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "humans"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A PROMISING RACE, SOME OF THEM ACTUALLY ADMIRE MECHANICS."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "orcs",
+     "minotaurs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "LET THEM COME, I AM WORKING ON A LITTLE SURPRISE FOR THEM! <chukles madly>"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "pyromancer",
+     "geomancer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "OLD FOOLS, TO MUCH CONCERNED ABOUT TRADITION."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "technomancer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "WE ARE THE FUTURE. WE WILL BECOME A MAJOR POWER IN DWARFEN SOCIETY SOON! THEY WILL SEE, THEY WILL ALL SEE! <chuckles and rolls his eyes>"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "god"
+    ],
+    "answers": [
+     {
+      "text": [
+       "GODS, WHO NEEDS GODS, WHEN WE CAN BUILD THE CORRECT MACHINE FOR EVERY OCCASION?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fire",
+     "flame"
+    ],
+    "answers": [
+     {
+      "text": [
+       "NICE RESOURCE FOR OUR MACHINES, BUT NO NEED TO MAKE A BIG DEAL ABOUT IT, JAWOLL!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "earth"
+    ],
+    "answers": [
+     {
+      "text": [
+       "SORRY, BUT JUST DUST AND MUD TO ME."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "durin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I AM SURE HE WOULD BE SMART ENOUGH TO SEE THE CHANCES WE PROVIDE FOR DWARFENHOOD."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "life"
+    ],
+    "answers": [
+     {
+      "text": [
+       "WHAT HIVE?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "plant"
+    ],
+    "answers": [
+     {
+      "text": [
+       "HEY! HOW DID YOU LEARN ABOUT OUR SECRET PLANT?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "citizen"
+    ],
+    "answers": [
+     {
+      "text": [
+       "YOU CAN BECOME CITIZEN IN THE HALL OF ANCIENTS."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kroox"
+    ],
+    "answers": [
+     {
+      "text": [
+       "WE COULD TEACH HIM MUCH IF HE LISTENED."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "jimbin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "HIS BREWERY SAVED OUR DAY MORE THEN ONCE IN MANY WAYS."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "maryza"
+    ],
+    "answers": [
+     {
+      "text": [
+       "LOVELY, BUT PREDJUDICED AS MOST DWARFS ARE."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bezil",
+     "nezil"
+    ],
+    "answers": [
+     {
+      "text": [
+       "BEZIL AND NEZIL ARE RUNNING A SHOP."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "uzgod"
+    ],
+    "answers": [
+     {
+      "text": [
+       "WE COULD MAKE FOR HIM MACHINES TO DO HIS WORK IN HALF THE TIME I BET."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "etzel"
+    ],
+    "answers": [
+     {
+      "text": [
+       "WHO NEEDS MAGIC? PAH!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "duria"
+    ],
+    "answers": [
+     {
+      "text": [
+       "KNIGHTS DO NOT HAVE THE BRAIN TO EVEN UNDERSTAND WHAT WE ARE OFFERING THEM."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "offering"
+    ],
+    "answers": [
+     {
+      "text": [
+       "YES, THE MOST SOPHISTICATED ITEMS THEY BUY ARE CROSSBOWS."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "emperor",
+     "kruzak"
+    ],
+    "answers": [
+     {
+      "text": [
+       "AT LEAST HES SMART ENOUGH TO LEAVE US ALONE, SO THERES HOPE FOR HIM."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "motos",
+     "general"
+    ],
+    "answers": [
+     {
+      "text": [
+       "STUPID IDIOT, WITH SOME MORE RESOURCES I COULD BUILD FOR HIM WARMACHINES BEYOND HIS WILDEST DREAMS! <insane laughter>"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "army"
+    ],
+    "answers": [
+     {
+      "text": [
+       "ONE DAY OUR MACHINES WILL CHANGE THE ARMY STRUCTURES DRASTICALLY, JAWOLL!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I BET I COULD BUILD A MACHINE TO SHRED HIM INTO PIECES!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "OLD FASHIONED BUTTERKNIFE! IF THEY LET ME, I WOULD CREATE WEAPONS THAT LEVEL ENTIRE CITIES!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "news"
+    ],
+    "answers": [
+     {
+      "text": [
+       "ASK JIMBIN ABOUT HIS BREWS, NOT ME!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "monster"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I COULDN'T CARE LESS ABOUT THEM."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "help"
+    ],
+    "answers": [
+     {
+      "text": [
+       "WHOM YOU ARE CALLING A WHELP, YOU &$(&*#!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "quest",
+     "task",
+     "what do"
+    ],
+    "answers": [
+     {
+      "text": [
+       "BRING ME THE SCREWDRIVER OF KURIK AND I WILL REWARD YOU WITH A STEAMPOWERED SPIKESWORD!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gold",
+     "money"
+    ],
+    "answers": [
+     {
+      "text": [
+       "DONATIONS ARE ALWAYS WELCOME!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "equipment"
+    ],
+    "answers": [
+     {
+      "text": [
+       "YOU ARE TOO STUPID FOR MOST OF OUR STUFF, BUT I COULD SELL YOU SOME CROSSBOWS."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fight"
+    ],
+    "answers": [
+     {
+      "text": [
+       "NO, DONT SWITCH OUT THE LIGHT."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "technical details"
+    ],
+    "answers": [
+     {
+      "text": [
+       "TECH DETAILS ABOUT WHAT???"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dress pattern"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are at step 3 of “the new uniforms”"
+      ],
+      "text": [
+       "DRESS FLATTEN? WHO WANTS ME TO FLATTEN A DRESS?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "dress pattern"
+        ],
+        "answers": [
+         {
+          "text": [
+           "A PRESS LANTERN? NEVER HEARD ABOUT IT!"
+          ],
+          "replies": [
+           {
+            "say": [
+             "dress pattern"
+            ],
+            "answers": [
+             {
+              "text": [
+               "CHESS? I DONT PLAY CHESS!"
+              ],
+              "replies": [
+               {
+                "say": [
+                 "dress pattern"
+                ],
+                "answers": [
+                 {
+                  "text": [
+                   "A PATTERN IN THIS MESS?? HEY DON'T INSULT MY MACHINEHALL!"
+                  ],
+                  "replies": [
+                   {
+                    "say": [
+                     "dress pattern",
+                     "uniform"
+                    ],
+                    "answers": [
+                     {
+                      "text": [
+                       "AH YES! I WORKED ON THE DRESS PATTERN FOR THOSE UNIFORMS. STAINLESS TROUSERS, STEAM DRIVEN BOOTS! ANOTHER MARVEL TO BEHOLD! I'LL SEND A COPY TO KEVIN IMEDIATELY!"
+                      ],
+                      "does": [
+                       {
+                        "text": "You are now at step 4 of “the new uniforms”"
+                       }
+                      ]
+                     }
+                    ]
+                   }
+                  ]
+                 }
+                ]
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are not at step 3 of “the new uniforms”"
+      ],
+      "text": [
+       "DRESS FLATTEN? WHO WANTS ME TO FLATTEN A DRESS?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "uniform"
+    ],
+    "answers": [
+     {
+      "text": [
+       "NO, HERE IS NO UNICORN!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "heal"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are burning"
+      ],
+      "text": [
+       "YOU ARE BURNING! THAT'S FUN, HOW DO YOU DO THAT?"
+      ]
+     },
+     {
+      "if": [
+       "you are poisoned"
+      ],
+      "text": [
+       "YOU ARE POISONED! HAVE YOU DRUNK THE STUFF IN A GREEN BOTTLE? THAT'S SUPERGLUE, NOT SUPPER-GLUE, STUPID!"
+      ]
+     },
+     {
+      "text": [
+       "I AM AN ENGINEER, NOT A DOCTOR!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "ONE DAY I WILL CREATE A CLOCK FOR THE COLOSSUS"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "colossus"
+    ],
+    "answers": [
+     {
+      "text": [
+       "NICE PIECE OF WORK. WOULD BE MORE FUN IF IT COULD MOVE AROUND... WE HAVE PLANS..."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "NOT NOW! TALKING! STAND IN LINE!."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "HEY! CAREFUL WHERE YOU STEP!"
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "DO YOU WANT TO BUY A CROSSBOW FOR 1150 GOLD?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "HERE YOU ARE."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "NOT ENOUGH MONEY. SORRY."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "PERHAPS NEXT TIME."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

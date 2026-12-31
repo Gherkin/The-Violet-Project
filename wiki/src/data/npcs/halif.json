@@ -1,0 +1,397 @@
+{
+ "name": "Halif",
+ "look": {
+  "type": 128,
+  "head": 95,
+  "body": 2,
+  "legs": 10,
+  "feet": 131
+ },
+ "town": "Darashia",
+ "place": "4 tiles east and 31 tiles north of Darashia, on the ground floor",
+ "x": 33217,
+ "y": 32423,
+ "z": 7,
+ "job": "Oh, I guess your cleverness already made the profession of the humble equipment tradesman obvious to you.",
+ "services": [],
+ "sells": [
+  {
+   "id": 2050,
+   "name": "torch",
+   "price": 2
+  },
+  {
+   "id": 2041,
+   "name": "candelabrum",
+   "price": 8
+  },
+  {
+   "id": 2047,
+   "name": "candlestick",
+   "price": 2
+  },
+  {
+   "id": 1992,
+   "name": "bag",
+   "price": 4
+  },
+  {
+   "id": 1949,
+   "name": "scroll",
+   "price": 5
+  },
+  {
+   "id": 1968,
+   "name": "document",
+   "price": 12
+  },
+  {
+   "id": 1969,
+   "name": "parchment",
+   "price": 8
+  },
+  {
+   "id": 2554,
+   "name": "shovel",
+   "price": 10
+  },
+  {
+   "id": 1999,
+   "name": "backpack",
+   "price": 10
+  },
+  {
+   "id": 2550,
+   "name": "scythe",
+   "price": 50
+  },
+  {
+   "id": 2553,
+   "name": "pick",
+   "price": 50
+  },
+  {
+   "id": 2036,
+   "name": "watch",
+   "price": 20
+  },
+  {
+   "id": 2120,
+   "name": "rope",
+   "price": 50
+  },
+  {
+   "id": 2580,
+   "name": "fishing rod",
+   "price": 150
+  },
+  {
+   "id": 2416,
+   "name": "crowbar",
+   "price": 260
+  },
+  {
+   "id": 1990,
+   "name": "present",
+   "price": 10
+  },
+  {
+   "id": 2005,
+   "name": "bucket",
+   "price": 4
+  },
+  {
+   "id": 2013,
+   "name": "cup",
+   "price": 2
+  },
+  {
+   "id": 2035,
+   "name": "plate",
+   "price": 6
+  },
+  {
+   "id": 2007,
+   "name": "bottle",
+   "price": 3
+  },
+  {
+   "id": 2006,
+   "name": "vial of oil",
+   "price": 20
+  },
+  {
+   "id": 2031,
+   "name": "waterskin of water",
+   "price": 40
+  },
+  {
+   "id": 3976,
+   "name": "worm",
+   "price": 5,
+   "amount": 6
+  }
+ ],
+ "buys": [
+  {
+   "id": 2120,
+   "name": "rope",
+   "price": 8
+  }
+ ],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Greetings [your name], you child of wealth and generousity. What wise decision to buy my wares."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye, may Daraman bless your travels."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Oh, I guess your cleverness already made the profession of the humble equipment tradesman obvious to you."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "light"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell torches, candlesticks, candelabras, and oil, o seeker of enlightment."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am Halif Ibn Onor, known as Halif the honest."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I would love to tell you the time, but I can not make the watchmaker's kids starve as a gazelle in the heart of the desert."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "food"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am deeply sorry but you have to look for that elsewhere."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "equipment",
+     "goods",
+     "do you sell",
+     "do you have",
+     "offer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell shovels, picks, scythes, bags, ropes, backpacks, plates, cups, scrolls, documents, parchments, watches, fishing rods and sixpacks of worms. Of course, I sell lightsources, too."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "worm",
+     "worms"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell worms only in sixpacks for 5 gold each, how many sixpacks of worms do you want to buy?"
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sorry [your name], please could you wait a moment until I finish this deal."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye, may Daraman bless your travels."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy a torch for 2 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "I hope it will serve you well, my prized customer."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "My twelve starving children don't allow me to sell it for less, o grandmaster of haggling."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "What a pity."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "sell",
+    "question": "Do you want to sell a rope for 8 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have a rope"
+        ],
+        "text": [
+         "I hardly can explain my wife I gave you that much money."
+        ],
+        "does": [
+         {
+          "text": "Takes a rope"
+         },
+         {
+          "text": "You get the money"
+         }
+        ]
+       },
+       {
+        "if": [
+         "it is more than one"
+        ],
+        "text": [
+         "Sorry, you do not have that many."
+        ]
+       },
+       {
+        "text": [
+         "Sorry, you own none."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Maybe next time."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

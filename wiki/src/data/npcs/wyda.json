@@ -1,0 +1,943 @@
+{
+ "name": "Wyda",
+ "look": {
+  "type": 54,
+  "head": 0,
+  "body": 0,
+  "legs": 0,
+  "feet": 0
+ },
+ "town": "Kazordoon",
+ "place": "77 tiles east and 55 tiles south of Kazordoon, 1 floor up",
+ "x": 32726,
+ "y": 31980,
+ "z": 6,
+ "job": "I am a witch. Didn't you notice?",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Blood Herb Quest",
+   "about": "Wyda needs a blood herb.",
+   "text": "Gives you a witchesbroom for a blood herb.",
+   "others": [],
+   "page": "blood-herb-quest"
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "greet"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a druid",
+       "you have a quagmire rod"
+      ],
+      "text": [
+       "Welcome back, [your name]. Hey, nice wand you have there!"
+      ]
+     },
+     {
+      "if": [
+       "you are a druid"
+      ],
+      "text": [
+       "Welcome to my hut, [your name]! It's always nice to see a druid here."
+      ]
+     },
+     {
+      "if": [
+       "you are a sorcerer"
+      ],
+      "text": [
+       "What do you want, [your name]?"
+      ]
+     },
+     {
+      "text": [
+       "Good day, [your name]."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "good day"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good day, [your name]."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "What? Talking to me, [your name]?"
+      ],
+      "ends": true
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell",
+     "see you"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good luck on your journeys."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am a witch. Didn't you notice?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My name is Wyda, and what's yours?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "my name is"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Nice to meet you."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I think it is the fourth year after Queen Eloise's crowning, but I cannot tell you date or time."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sorcerer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sorcerers have forgotten about the root of all beings: nature."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "druid"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Druids are mostly fine people. I'm always happy when I meet one."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "knight"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Knights succumb to the blindness of rage and the desire for violence and blood."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "paladin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Paladins can use bows, but not brains."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "queen"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Eloise is Queen of Carlin. I don't care about royals much, as long as they don't try to tax me."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "i live"
+    ],
+    "answers": [
+     {
+      "text": [
+       "That's nice."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Carlin is a beautiful town, but far from here. Do you live there?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I've heard stories about that city. It's nowhere near here, that's all I can tell you about it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "stories"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Thais is an overcrowded place inhabited by brutal murderers. At least that's what I've been told."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Tibia is the name of our continent."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibianus",
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Haha, that's a stupid name. Who's that?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There are too many royals on this continent if you ask me..."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "evil"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Evilness doesn't scare me."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "aureus"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Aureus is a good friend who spends much time in this area!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bridge"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There's a bridge to the west, but it's guarded by dwarfs."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "plains",
+     "havoc"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Many tales exist about some so-called Plains of Havoc. It seems to be a dangerous place."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "help"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can only help with knowledge. What do you want me to tell you about?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "hunter"
+    ],
+    "answers": [
+     {
+      "text": [
+       "To the east, there is a little settlement of hunters. They are cruel humans who attack everything they see."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "buy",
+     "offer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I'm currently not selling anything."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There's nothing I need right now, thanks."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "key"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I keep my keys where they belong - in my pocket."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "monster",
+     "creature"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Many creatures live in, around, and beneath the swamp. Be careful!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "swamp"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Be careful of the swamp water, it's poisonous!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "nature"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There are many swamp plants, mushrooms, and herbs around here."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "plant"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There are many kinds of swamp plants, some can be used for potions, some not."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "potion",
+     "secret",
+     "recipe"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The recipe of the potions is one of the witches' secrets!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sister",
+     "witches"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Some sisters of mine are having a meeting nearby. Don't disturb them, or they will get angry and attack you."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "mushroom"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Mushrooms taste good and are useful for potions."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "heal"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I do not have any potions for healing available right now."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "giant spider"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Yes, there is such a thing in the east, on a small island. It's very powerful."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "beholder"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Beholders? Strange creatures that have mysterious magical abilities."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "slime"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There's lots of slime around. It is said that they live from the swamp water."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "god"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I believe that nature itself is God."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "magic",
+     "spell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The magic of the witches is one of our secrets!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "weatherwax",
+     "ogg"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I think I've heard that name before..."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "voodoo"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't practice such nonsense, that's just a rumour."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "coffin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "That's none of your business."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dwarf",
+     "dwarves",
+     "little fellows"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The little bearded fellows have a town somewhere in the northwest."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kazordoon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Isn't that the name of the little bearded fellows' town?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gold",
+     "platin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Money means nothing to me."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "cookie"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I bake cookies now and then in my spare time."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "orange"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I love exotic fruits. I have oranges imported from the south sometimes, but that's very expensive."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fly broom",
+     "ride broom",
+     "broom fly"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Haha, no... where did you get that idea? I use it to sweep my platform."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "broom"
+    ],
+    "answers": [
+     {
+      "text": [
+       "What about it?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "platform"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This platform and house were built by my mother, long ago."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "mother"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Of course my mother was also a witch!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "crystal ball"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's a magical item that only witches can use."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "black knight"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A black knight? Black is the color of witches, why whould any knight carry black?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "earthquake"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The earth in this region shakes now and then. Foolish people think that this is because the Gods are angry."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "become witch"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are female"
+      ],
+      "text": [
+       "You can't just become a witch. Either you are or you aren't - and YOU obviously aren't!"
+      ]
+     },
+     {
+      "if": [
+       "you are male"
+      ],
+      "text": [
+       "You're a MAN!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "witch"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Aye, I am a witch."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "man",
+     "men"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There are only female witches."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "power wand",
+     "use wand",
+     "what do wand"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The power of the wand can only be used by witches."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "wand",
+     "spellwand"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I use a wooden spellwand. Why are you asking?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "quest"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A quest? Well, if you're so keen on doing me a favour... Why don't you try to find a blood herb?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "herbs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The swamp is home to a wide variety of herbs, but the most famous is the blood herb."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "blood herb"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have a blood herb"
+      ],
+      "text": [
+       "Do you have a blood herb for me?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you do not have a blood herb"
+          ],
+          "text": [
+           "Well, do you own one or not?"
+          ]
+         },
+         {
+          "text": [
+           "Thank you so much! Here, let me give you a reward..."
+          ],
+          "does": [
+           {
+            "text": "Takes a blood herb"
+           },
+           {
+            "text": "You get a witchesbroom"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": [
+       "The blood herb is very rare. This plant would be very useful for me, but I don't know any accessible places to find it."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "greet",
+     "good day"
+    ],
+    "answers": [
+     {
+      "text": [
+       "[your name], just a moment, please."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Farewell."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

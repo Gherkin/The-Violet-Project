@@ -1,0 +1,590 @@
+{
+ "name": "Amber",
+ "look": {
+  "type": 137,
+  "head": 59,
+  "body": 113,
+  "legs": 132,
+  "feet": 76
+ },
+ "town": "Rookgaard",
+ "place": "6 tiles east and 37 tiles north of Rookgaard, 1 floor underground",
+ "x": 32103,
+ "y": 32182,
+ "z": 8,
+ "job": "I explore and seek adventure.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Short Sword Quest",
+   "about": "Amber lost a notebook on the shore of Rookgaard.",
+   "text": "Gives you a short sword for the notebook. For a salmon, you learn an orcish word.",
+   "others": [],
+   "page": "short-sword-quest"
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Oh hello, nice to see you [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "See you later."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "how are you"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am recovering from a sea journey."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I explore and seek adventure."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "explore"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have been almost everywhere in Tibia."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "adventure"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I fought fierce monsters, climbed the highest mountains, and crossed the sea on a raft."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sea"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My trip over the sea was horrible. The weather was bad, the waves high and my raft quite simple."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sorry, I lost my watch in a storm."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "help"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can't help you much beyond information."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "information"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Just ask and I'll try to answer."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dungeon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have not had the time to explore the dungeons of this isle, but I have seen two big caves in the east, and there is a ruined tower in the northwest."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sewer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I like sewers. I made my very first battle experience in the Thais sewers. The small sewersystem of Rookgaard has some nasty rats to fight."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "assistant"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have a job of great responsibility. Mostly I keep annoying persons away from my boss."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "monster"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Oh, I fought orcs, cyclopses, minotaurs, and even green dragons."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "cyclops",
+     "minotaur",
+     "dragon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Horrible monsters they are."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "raft",
+     "quest",
+     "mission"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I left my raft at the south eastern shore. I forgot my private notebook on it. If you could return it to me I would be very grateful."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "seymour"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I think this poor guy was a bad choice as the head of the academy."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "academy"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A fine institution, but it needs definitely more funds from the king."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king"
+    ],
+    "answers": [
+     {
+      "text": [
+       "King Tibianus is the ruler of Thais."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A fine city, but the king has some problems enforcing the law."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "cipfried"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A gentle person. You should visit him, if you have problems."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dallheim"
+    ],
+    "answers": [
+     {
+      "text": [
+       "An extraordinary warrior. He's the first and last line of defense of Rookgaard."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "hyacinth"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hyacinth is a great healer. He lives somewhere hidden on this isle."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "willie"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He's funny in his own, gruffy way."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "obi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He's a funny little man."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "weapon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The best weapons on this isle are just toothpicks, compared with the weapons warriors of the mainland wield."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "magic"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You can learn spells only in the guildhalls of the mainland."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I try to explore each spot of Tibia, and one day I will succeed."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "castle"
+    ],
+    "answers": [
+     {
+      "text": [
+       "If you travel to Thais, you really should visit the marvelous castle."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "book",
+     "notebook"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Do you bring me my notebook?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have a book"
+          ],
+          "text": [
+           "Excellent. Here, take this short sword, that might serve you well."
+          ],
+          "does": [
+           {
+            "text": "Takes a book"
+           },
+           {
+            "text": "You get a short sword"
+           }
+          ]
+         },
+         {
+          "text": [
+           "Hm, you don't have it."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Too bad."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "orcish",
+     "language",
+     "prisoner"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I speak some orcish words, not much though, just 'yes' and 'no' and such basic."
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "It's 'mok' in orcish. I help you more about that if you have some food."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "In orcish that's 'burp'. I help you more about that if you have some food."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "orc"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Not the nicest guys you can encounter. I had some clashes with them and was prisoner of the orcs for some months."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "food"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My favorite dish is salmon. Oh please, bring me some of it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "salmon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Yeah! If you give me some salmon I will tell you more about the orcish language."
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have a salmon"
+          ],
+          "text": [
+           "Thank you. Orcs call arrows 'pixo'."
+          ],
+          "does": [
+           {
+            "text": "Takes a salmon"
+           }
+          ]
+         },
+         {
+          "text": [
+           "You don't have one!"
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Ok, then I don't tell you more about the orcish language."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sorry, I'm already talking to someone."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "See you later."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,249 @@
+{
+ "name": "Dane",
+ "look": {
+  "type": 136,
+  "head": 79,
+  "body": 58,
+  "legs": 86,
+  "feet": 96
+ },
+ "town": "Carlin",
+ "place": "52 tiles west and 56 tiles south of Carlin, 1 floor underground",
+ "x": 32308,
+ "y": 31838,
+ "z": 8,
+ "job": "I am the owner of this place of relaxation.",
+ "services": [],
+ "sells": [
+  {
+   "id": 2007,
+   "name": "bottle of lemonade",
+   "price": 5
+  },
+  {
+   "id": 2007,
+   "name": "bottle of milk",
+   "price": 4
+  },
+  {
+   "id": 2007,
+   "name": "bottle of water",
+   "price": 2
+  }
+ ],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Welcome to the wave cellar, [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Please come back from time to time."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job",
+     "saloon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am the owner of this place of relaxation."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "cellar"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's pretty, isn't it?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am Dane."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It is exactly [time]."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "news"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I heard nothing interesting lately."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "offer",
+     "do you sell",
+     "do you have"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can offer you milk, water, and lemonade."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "food"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sorry, we just sell drinks."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "alcohol",
+     "wine",
+     "beer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Alcohol makes people too aggressive. We don't need such stuff in Carlin."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Just a minute, [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Please come back from time to time."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy a bottle of refreshing lemonade for 5 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Here it is."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get a bottle"
+         }
+        ]
+       },
+       {
+        "text": [
+         "I am sorry, but you do not have enough gold."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Maybe later."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

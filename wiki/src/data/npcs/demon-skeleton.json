@@ -1,0 +1,23 @@
+{
+ "name": "Demon Skeleton",
+ "look": {
+  "type": 37,
+  "head": 0,
+  "body": 0,
+  "legs": 0,
+  "feet": 0
+ },
+ "town": "Ab'Dendriel",
+ "place": "66 tiles west and 42 tiles south of Ab'Dendriel, 8 floors underground",
+ "x": 32666,
+ "y": 31676,
+ "z": 15,
+ "job": "",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {}
+}

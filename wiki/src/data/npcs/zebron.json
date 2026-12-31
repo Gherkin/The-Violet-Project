@@ -1,0 +1,355 @@
+{
+ "name": "Zebron",
+ "look": {
+  "type": 128,
+  "head": 95,
+  "body": 15,
+  "legs": 109,
+  "feet": 76
+ },
+ "town": "Venore",
+ "place": "26 tiles west and 5 tiles north of Venore, 2 floors underground",
+ "x": 32931,
+ "y": 32071,
+ "z": 9,
+ "job": "Oh, I am just sitting around here and gamble now and then.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Greetings, high roller. So you care for a game, [your name]?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "I will roll a dice. If it shows 6, you will get five times your bet. How much do you want to bet?"
+          ],
+          "replies": [
+           {
+            "say": [
+             "[number]"
+            ],
+            "answers": [
+             {
+              "if": [
+               "the number is more than 0",
+               "the number is less than 100",
+               "you have the money",
+               "the secret number is 6"
+              ],
+              "text": [
+               "Ok, here we go ... 6! You have won [price], congratulations. One more game?"
+              ],
+              "does": [
+               {
+                "text": "You get the money"
+               }
+              ],
+              "like": "hello"
+             },
+             {
+              "if": [
+               "the number is more than 0",
+               "the number is less than 100",
+               "you have the money"
+              ],
+              "text": [
+               "Ok, here we go ... [number]! You have lost. Bad luck. One more game?"
+              ],
+              "does": [
+               {
+                "text": "You pay the money"
+               }
+              ],
+              "like": "hello"
+             },
+             {
+              "if": [
+               "the number is more than 0",
+               "the number is less than 100"
+              ],
+              "text": [
+               "I am sorry, but you don't have so much money. How much do you want to bet?"
+              ],
+              "like": "yes"
+             },
+             {
+              "text": [
+               "I am sorry, but I accept only bets between 1 and 99 gold. I don't want to ruin you after all. How much do you want to bet?"
+              ],
+              "like": "yes"
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Oh come on, don't be a child."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hey, you can't leave. Luck is smiling on you. I can feel it!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Oh, I am just sitting around here and gamble now and then."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tavern"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's a fine place to be around, isn't it?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am known as Zebron."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It is exactly [time]."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king",
+     "tibianus"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ah, our beloved king! Bless him for the gambling licence of Venore."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "licence"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't care much for that law stuff, but as far as I know those Venore merchants got a royal gambling licence for the city."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "venore"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Aaaah, Venore, Venore, what a wonderful town. Especially for someone with love for gambling like me."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "army"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hehe, they spent a good part of their salary here in the tavern."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I would not bet that anyone will ever find it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Thais is a bit too conservative for me."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "What would I need more than that what I can get right here?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Carlin, the beerless ... what a shame."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "hugo"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I had a cousin named hugo, why do you ask?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "news",
+     "rumors",
+     "swamp",
+     "amazon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Bah, always the same chitchat. Swampelves this and amazons that ... blah blah."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gambl",
+     "game",
+     "dice"
+    ],
+    "answers": [
+     {
+      "text": [
+       "So you care for a civilized game of dice?"
+      ],
+      "like": "hello"
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Take a minute to count your money, [your name]. I'll be here soon."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hey, you can't leave. Luck is smiling on you. I can feel it!"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

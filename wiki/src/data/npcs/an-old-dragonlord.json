@@ -1,0 +1,85 @@
+{
+ "name": "An Old Dragonlord",
+ "look": {
+  "type": 39,
+  "head": 0,
+  "body": 0,
+  "legs": 0,
+  "feet": 0
+ },
+ "town": "Ab'Dendriel",
+ "place": "64 tiles east and 77 tiles north of Ab'Dendriel, 5 floors up",
+ "x": 32796,
+ "y": 31557,
+ "z": 2,
+ "job": "",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Draconia Quest",
+   "about": "The old dragonlord has pain, and wants mushrooms.",
+   "text": "Gives you a dragonfetish if you have a white mushroom with you when you greet it. It works only once.",
+   "others": [],
+   "page": "draconia-quest"
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have a white mushroom",
+       "you have not started “the mushrooms for the old dragonlord”"
+      ],
+      "text": [
+       "AHHH MUSHRRROOOMSSS! NOW MY PAIN WILL BE EASSSED FOR A WHILE! TAKE THISS AND LEAVE THE DRAGONSSS' CEMETERY AT ONCE!"
+      ],
+      "does": [
+       {
+        "text": "Takes a white mushroom"
+       },
+       {
+        "text": "You get a dragonfetish"
+       },
+       {
+        "text": "You are now at step 1 of “the mushrooms for the old dragonlord”"
+       }
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "anything else"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are at step 1 of “the mushrooms for the old dragonlord”"
+      ],
+      "text": [
+       "LEAVE THE DRAGONS' CEMETERY AT ONCE!"
+      ],
+      "ends": true
+     },
+     {
+      "text": [
+       "AHHHH THE PAIN OF AGESSS! I NEED MUSSSSHRROOOMSSS TO EASSSE MY PAIN! BRRRING ME MUSHRRROOOMSSS!"
+      ],
+      "ends": true
+     }
+    ]
+   }
+  ]
+ }
+}

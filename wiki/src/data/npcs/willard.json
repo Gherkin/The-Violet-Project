@@ -1,0 +1,712 @@
+{
+ "name": "Willard",
+ "look": {
+  "type": 131,
+  "head": 58,
+  "body": 104,
+  "legs": 19,
+  "feet": 116
+ },
+ "town": "Edron",
+ "place": "3 tiles west and 21 tiles north of Edron, 1 floor up",
+ "x": 33214,
+ "y": 31793,
+ "z": 6,
+ "job": "I am the blacksmith of castle Bloodrock.",
+ "services": [],
+ "sells": [
+  {
+   "id": 2379,
+   "name": "dagger",
+   "price": 5
+  },
+  {
+   "id": 2380,
+   "name": "hand axe",
+   "price": 8
+  },
+  {
+   "id": 2389,
+   "name": "spear",
+   "price": 10
+  },
+  {
+   "id": 2384,
+   "name": "rapier",
+   "price": 15
+  },
+  {
+   "id": 2386,
+   "name": "axe",
+   "price": 20
+  },
+  {
+   "id": 2429,
+   "name": "barbarian axe",
+   "price": 590
+  },
+  {
+   "id": 2385,
+   "name": "sabre",
+   "price": 35
+  },
+  {
+   "id": 2376,
+   "name": "sword",
+   "price": 85
+  },
+  {
+   "id": 2398,
+   "name": "mace",
+   "price": 90
+  },
+  {
+   "id": 2423,
+   "name": "clerical mace",
+   "price": 540
+  },
+  {
+   "id": 2417,
+   "name": "battle hammer",
+   "price": 350
+  },
+  {
+   "id": 2456,
+   "name": "bow",
+   "price": 400
+  },
+  {
+   "id": 2455,
+   "name": "crossbow",
+   "price": 500
+  },
+  {
+   "id": 2544,
+   "name": "arrow",
+   "price": 2
+  },
+  {
+   "id": 2543,
+   "name": "bolt",
+   "price": 3
+  },
+  {
+   "id": 2399,
+   "name": "throwing star",
+   "price": 50
+  },
+  {
+   "id": 2464,
+   "name": "chain armor",
+   "price": 200
+  },
+  {
+   "id": 2465,
+   "name": "brass armor",
+   "price": 450
+  },
+  {
+   "id": 2467,
+   "name": "leather armor",
+   "price": 35
+  },
+  {
+   "id": 2458,
+   "name": "chain helmet",
+   "price": 52
+  },
+  {
+   "id": 2461,
+   "name": "leather helmet",
+   "price": 12
+  },
+  {
+   "id": 2509,
+   "name": "steel shield",
+   "price": 240
+  },
+  {
+   "id": 2512,
+   "name": "wooden shield",
+   "price": 15
+  },
+  {
+   "id": 2531,
+   "name": "viking shield",
+   "price": 260
+  },
+  {
+   "id": 2648,
+   "name": "chain legs",
+   "price": 80
+  }
+ ],
+ "buys": [
+  {
+   "id": 2377,
+   "name": "two handed sword",
+   "price": 450
+  },
+  {
+   "id": 2378,
+   "name": "battle axe",
+   "price": 80
+  },
+  {
+   "id": 2379,
+   "name": "dagger",
+   "price": 2
+  },
+  {
+   "id": 2380,
+   "name": "hand axe",
+   "price": 4
+  },
+  {
+   "id": 2381,
+   "name": "halberd",
+   "price": 400
+  },
+  {
+   "id": 2382,
+   "name": "club",
+   "price": 1
+  },
+  {
+   "id": 2383,
+   "name": "spike sword",
+   "price": 240
+  },
+  {
+   "id": 2384,
+   "name": "rapier",
+   "price": 5
+  },
+  {
+   "id": 2385,
+   "name": "sabre",
+   "price": 12
+  },
+  {
+   "id": 2386,
+   "name": "axe",
+   "price": 7
+  },
+  {
+   "id": 2389,
+   "name": "spear",
+   "price": 3
+  },
+  {
+   "id": 2394,
+   "name": "morning star",
+   "price": 90
+  },
+  {
+   "id": 2398,
+   "name": "mace",
+   "price": 30
+  },
+  {
+   "id": 2406,
+   "name": "short sword",
+   "price": 10
+  },
+  {
+   "id": 2417,
+   "name": "battle hammer",
+   "price": 120
+  },
+  {
+   "id": 2423,
+   "name": "clerical mace",
+   "price": 170
+  },
+  {
+   "id": 2429,
+   "name": "barbarian axe",
+   "price": 185
+  },
+  {
+   "id": 2376,
+   "name": "sword",
+   "price": 25
+  },
+  {
+   "id": 2467,
+   "name": "leather armor",
+   "price": 12
+  },
+  {
+   "id": 2464,
+   "name": "chain armor",
+   "price": 70
+  },
+  {
+   "id": 2465,
+   "name": "brass armor",
+   "price": 150
+  },
+  {
+   "id": 2463,
+   "name": "plate armor",
+   "price": 400
+  },
+  {
+   "id": 2648,
+   "name": "chain legs",
+   "price": 25
+  },
+  {
+   "id": 2461,
+   "name": "leather helmet",
+   "price": 4
+  },
+  {
+   "id": 2459,
+   "name": "iron helmet",
+   "price": 150
+  },
+  {
+   "id": 2458,
+   "name": "chain helmet",
+   "price": 17
+  },
+  {
+   "id": 2457,
+   "name": "steel helmet",
+   "price": 190
+  },
+  {
+   "id": 2512,
+   "name": "wooden shield",
+   "price": 5
+  },
+  {
+   "id": 2513,
+   "name": "battle shield",
+   "price": 95
+  },
+  {
+   "id": 2509,
+   "name": "steel shield",
+   "price": 80
+  },
+  {
+   "id": 2531,
+   "name": "viking shield",
+   "price": 85
+  }
+ ],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Greetings and Banor be with you, [your name]!"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Farewell."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am Willard, the smith."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am the blacksmith of castle Bloodrock."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Now it is [time]."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king",
+     "tibianus"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hail to the King! He's our benevolent protector."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "army"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I supply them with all they need."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I would be honored if it's one of my blades that one day delivers him his punishment."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Adventurers search for this blade all over the world. Even here."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A fine city, but I love the peace of Edron more."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's my dream that one day the whole world will profit from the Thaian governance."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "If the king sees the time is right, he will certainly start a campaign to reclaim what belongs to Thais."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "edron"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Edron is a fine city to live in."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "news",
+     "rumors"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Rumors are too sinister things that a true warrior would care for them."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "buy",
+     "do you sell",
+     "do you have"
+    ],
+    "answers": [
+     {
+      "text": [
+       "What do you need? I sell weapons, armors, helmets, and shields."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "offer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My offers are weapons, ammunition, armors, helmets, legs, and shields."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "weapon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have hand axes, axes, barbarian axes, spears, maces, clerical maces, battle hammers, swords, rapiers, daggers, sabres, bows, and crossbows. What's your choice?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ammunition"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have arrows for bows and bolts for crossbows. What do you want?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "helmet"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am selling leather helmets and chain helmets. What do you want?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "armor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am selling leather, chain, and brass armor. What do you need?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "shield"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am selling wooden shields, steel shields, and viking shields. What do you want?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "trousers",
+     "legs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am selling chain legs. Do you want to buy any?"
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I'm ready soon, [your name]. Please wait."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Farewell."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy a dagger for 5 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Thank you. Here it is."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "Sorry, you do not have enough gold."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Maybe you will buy it another time."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "sell",
+    "question": "Do you want to sell a two handed sword for 450 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have it"
+        ],
+        "text": [
+         "Ok. Here is your money."
+        ],
+        "does": [
+         {
+          "text": "Takes it"
+         },
+         {
+          "text": "You get the money"
+         }
+        ]
+       },
+       {
+        "if": [
+         "it is more than one"
+        ],
+        "text": [
+         "Sorry, you do not have so much."
+        ]
+       },
+       {
+        "text": [
+         "Sorry, you do not have one."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Maybe next time."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,513 @@
+{
+ "name": "Eva",
+ "look": {
+  "type": 136,
+  "head": 96,
+  "body": 60,
+  "legs": 95,
+  "feet": 0
+ },
+ "town": "Carlin",
+ "place": "35 tiles west and 2 tiles north of Carlin, on the ground floor",
+ "x": 32325,
+ "y": 31780,
+ "z": 7,
+ "job": "I work in this bank. I can change money for you.",
+ "services": [
+  "Changes money"
+ ],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Welcome [your name]! What can I do for you?"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I work in this bank. I can change money for you."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am Eva."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It is exactly [time]."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bank"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We can change money for you."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "offer",
+     "sell",
+     "do you have",
+     "buy",
+     "money",
+     "change",
+     "exchange"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We exchange gold, platinum and crystal coins."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "change gold",
+     "exchange gold"
+    ],
+    "answers": [
+     {
+      "text": [
+       "How many platinum coins do you want to get?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "[number]"
+        ],
+        "answers": [
+         {
+          "if": [
+           "the number is more than 0"
+          ],
+          "text": [
+           "So I should change [number] of your gold coins to [price] platinum coins for you?"
+          ],
+          "replies": [
+           {
+            "say": [
+             "yes"
+            ],
+            "answers": [
+             {
+              "if": [
+               "you have a gold coin"
+              ],
+              "text": [
+               "Here you are."
+              ],
+              "does": [
+               {
+                "text": "Takes every gold coin that you have"
+               },
+               {
+                "text": "You get a platinum coin"
+               }
+              ]
+             },
+             {
+              "text": [
+               "Sorry, you don't have enough gold coins."
+              ]
+             }
+            ]
+           },
+           {
+            "say": [
+             "anything else"
+            ],
+            "answers": [
+             {
+              "text": [
+               "Well, can I help you with something else?"
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Hmm, can I help you with something else?"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "change platinum",
+     "exchange platinum"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Do you want to change your platinum coins to gold or crystal?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "gold"
+        ],
+        "answers": [
+         {
+          "text": [
+           "How many platinum coins do you want to change to gold?"
+          ],
+          "replies": [
+           {
+            "say": [
+             "[number]"
+            ],
+            "answers": [
+             {
+              "if": [
+               "the number is more than 0"
+              ],
+              "text": [
+               "So I should change [number] of your platinum coins to [price] gold coins for you?"
+              ],
+              "replies": [
+               {
+                "say": [
+                 "yes"
+                ],
+                "answers": [
+                 {
+                  "if": [
+                   "you have a platinum coin"
+                  ],
+                  "text": [
+                   "Here you are."
+                  ],
+                  "does": [
+                   {
+                    "text": "Takes every platinum coin that you have"
+                   },
+                   {
+                    "text": "You get a gold coin"
+                   }
+                  ]
+                 },
+                 {
+                  "text": [
+                   "Sorry, you don't have so many platinum coins."
+                  ]
+                 }
+                ]
+               },
+               {
+                "say": [
+                 "anything else"
+                ],
+                "answers": [
+                 {
+                  "text": [
+                   "Well, can I help you with something else?"
+                  ]
+                 }
+                ]
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "say": [
+             "anything else"
+            ],
+            "answers": [
+             {
+              "text": [
+               "Well, can I help you with something else?"
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "crystal"
+        ],
+        "answers": [
+         {
+          "text": [
+           "How many crystal coins do you want to get?"
+          ],
+          "replies": [
+           {
+            "say": [
+             "[number]"
+            ],
+            "answers": [
+             {
+              "if": [
+               "the number is more than 0"
+              ],
+              "text": [
+               "So I should change [number] of your platinum coins to [price] crystal coins for you?"
+              ],
+              "replies": [
+               {
+                "say": [
+                 "yes"
+                ],
+                "answers": [
+                 {
+                  "if": [
+                   "you have a platinum coin"
+                  ],
+                  "text": [
+                   "Here you are."
+                  ],
+                  "does": [
+                   {
+                    "text": "Takes every platinum coin that you have"
+                   },
+                   {
+                    "text": "You get a crystal coin"
+                   }
+                  ]
+                 },
+                 {
+                  "text": [
+                   "Sorry, you don't have so many platinum coins."
+                  ]
+                 }
+                ]
+               },
+               {
+                "say": [
+                 "anything else"
+                ],
+                "answers": [
+                 {
+                  "text": [
+                   "Well, can I help you with something else?"
+                  ]
+                 }
+                ]
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "say": [
+             "anything else"
+            ],
+            "answers": [
+             {
+              "text": [
+               "Well, can I help you with something else?"
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Well, can I help you with something else?"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "change crystal",
+     "exchange crystal"
+    ],
+    "answers": [
+     {
+      "text": [
+       "How many crystal coins do you want to change to platinum?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "[number]"
+        ],
+        "answers": [
+         {
+          "if": [
+           "the number is more than 0"
+          ],
+          "text": [
+           "So I should change [number] of your crystal coins to [price] platinum coins for you?"
+          ],
+          "replies": [
+           {
+            "say": [
+             "yes"
+            ],
+            "answers": [
+             {
+              "if": [
+               "you have a crystal coin"
+              ],
+              "text": [
+               "Here you are."
+              ],
+              "does": [
+               {
+                "text": "Takes every crystal coin that you have"
+               },
+               {
+                "text": "You get a platinum coin"
+               }
+              ]
+             },
+             {
+              "text": [
+               "Sorry, you don't have so many crystal coins."
+              ]
+             }
+            ]
+           },
+           {
+            "say": [
+             "anything else"
+            ],
+            "answers": [
+             {
+              "text": [
+               "Well, can I help you with something else?"
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Well, can I help you with something else?"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sorry [your name], I am already talking to a customer. Take a seat, please."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

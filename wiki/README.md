@@ -35,12 +35,12 @@ Text, and a link to <Monster name="dragon lord" />.
 <LootTable monster="dragon" />
 ```
 
-Notes can use `Monster`, `LootTable`, `MapLink` and all Starlight components (`Tabs`,
+Notes can use `Monster`, `Npc`, `LootTable`, `MapLink` and all Starlight components (`Tabs`,
 `Steps`, `Card` and so on) without importing them. Pages in `docs/` must import
 them first. New components go in `src/components/`. To use one in notes without
 an import, add it to the list in `src/pages/monsters/[slug].astro`.
 
-The build stops if a note or a link names a monster that does not exist.
+The build stops if a note or a link names a monster or an NPC that does not exist.
 
 The site is in a subfolder on GitHub Pages, so do not start links with `/`. Use
 `<Monster name="..." />`, or a relative link such as `../reading-monster-pages/`.
@@ -50,9 +50,9 @@ The build on GitHub stops if a link is broken.
 
 `src/data/monsters/*.json` is written by `generate/monsters.py`, and
 `src/data/items` (armors, weapons, shields, rings and amulets) by `generate/items.py`, and
-`src/data/spells` (spells, and the runes that they make) by `generate/spells.py`, and
-`src/data/quests` by `generate/quests.py`. Do not edit them.
-After a change to monsters, items, spells, NPC shops, raids, quests, spawns or the map, run:
+`src/data/spells` (spells, and the runes that they make) by `generate/spells.py`,
+`src/data/quests` by `generate/quests.py`, and `src/data/npcs` by `generate/npcs.py`. Do not edit them.
+After a change to monsters, items, spells, NPCs, raids, quests, spawns or the map, run:
 
 ```sh
 npm run generate
@@ -99,9 +99,9 @@ size of a tile in pixels. `quest="annihilator-quest"` shows the routes of a ques
 
 ## Pictures
 
-`public/img` holds a walking animation for each monster and an icon for each
-dropped item, each rune and each item with a page. They are made from the files of a Tibia 8.00 client, which are not
-in this repository. After adding a monster, a drop or a new look, run
+`public/img` holds a walking animation for each monster, a picture of each NPC, and an icon for each
+dropped or traded item, each rune and each item with a page. They are made from the files of a Tibia 8.00 client, which are not
+in this repository. After adding a monster, an NPC, a drop, a shop item or a new look, run
 `npm run generate` first, and then (needs Pillow):
 
 ```sh
@@ -119,6 +119,16 @@ is not covered by the license of this repository.
 The texts about what a spell does are in `TEXTS` in `generate/spells.py`, for spells where the numbers in the
 script do not say enough. The levels are for `spellRequirementSystem = "level"`. The damage formula is in
 `src/lib/spells.ts`, and must be the same as `Player:computeDamage` in `functions.lua`.
+
+## NPCs
+
+`generate/npc_script.py` reads the scripts in `gameserver/data/npc/behavior`, and `generate/npcs.py` finds the
+shops, spells, trips and conversations in them. The conversations are for `worldType = "pvp"` and
+`spellRequirementSystem = "level"`. Lines that the server can never reach are left out.
+
+The texts about quests are written by hand in `generate/npc_quests.py`. After a change to a quest, check them. A quest
+with the name of a quest page links to that page. The generator stops if a script uses a quest number that has no text
+there, or if an NPC on a quest page is missing in the list of that quest.
 
 ## Rates
 

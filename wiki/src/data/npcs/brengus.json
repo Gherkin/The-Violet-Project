@@ -1,0 +1,812 @@
+{
+ "name": "Brengus",
+ "look": {
+  "type": 132,
+  "head": 79,
+  "body": 57,
+  "legs": 57,
+  "feet": 95
+ },
+ "town": "Port Hope",
+ "place": "39 tiles east and 2 tiles south of Port Hope, 1 floor up",
+ "x": 32634,
+ "y": 32747,
+ "z": 6,
+ "job": "I am a tradesman. I sell and buy weapons and armor.",
+ "services": [],
+ "sells": [
+  {
+   "id": 2379,
+   "name": "dagger",
+   "price": 5
+  },
+  {
+   "id": 2380,
+   "name": "hand axe",
+   "price": 8
+  },
+  {
+   "id": 2389,
+   "name": "spear",
+   "price": 10
+  },
+  {
+   "id": 2384,
+   "name": "rapier",
+   "price": 15
+  },
+  {
+   "id": 2386,
+   "name": "axe",
+   "price": 20
+  },
+  {
+   "id": 2385,
+   "name": "sabre",
+   "price": 35
+  },
+  {
+   "id": 2376,
+   "name": "sword",
+   "price": 85
+  },
+  {
+   "id": 2398,
+   "name": "mace",
+   "price": 90
+  },
+  {
+   "id": 2417,
+   "name": "battle hammer",
+   "price": 350
+  },
+  {
+   "id": 2399,
+   "name": "throwing star",
+   "price": 50
+  },
+  {
+   "id": 2464,
+   "name": "chain armor",
+   "price": 200
+  },
+  {
+   "id": 2465,
+   "name": "brass armor",
+   "price": 450
+  },
+  {
+   "id": 2467,
+   "name": "leather armor",
+   "price": 35
+  },
+  {
+   "id": 2458,
+   "name": "chain helmet",
+   "price": 52
+  },
+  {
+   "id": 2461,
+   "name": "leather helmet",
+   "price": 12
+  },
+  {
+   "id": 2509,
+   "name": "steel shield",
+   "price": 240
+  },
+  {
+   "id": 2512,
+   "name": "wooden shield",
+   "price": 15
+  },
+  {
+   "id": 2648,
+   "name": "chain legs",
+   "price": 80
+  }
+ ],
+ "buys": [
+  {
+   "id": 2377,
+   "name": "two handed sword",
+   "price": 450
+  },
+  {
+   "id": 2378,
+   "name": "battle axe",
+   "price": 80
+  },
+  {
+   "id": 2379,
+   "name": "dagger",
+   "price": 2
+  },
+  {
+   "id": 2380,
+   "name": "hand axe",
+   "price": 4
+  },
+  {
+   "id": 2381,
+   "name": "halberd",
+   "price": 400
+  },
+  {
+   "id": 2384,
+   "name": "rapier",
+   "price": 5
+  },
+  {
+   "id": 2385,
+   "name": "sabre",
+   "price": 12
+  },
+  {
+   "id": 2386,
+   "name": "axe",
+   "price": 7
+  },
+  {
+   "id": 2389,
+   "name": "spear",
+   "price": 3
+  },
+  {
+   "id": 2394,
+   "name": "morning star",
+   "price": 90
+  },
+  {
+   "id": 2398,
+   "name": "mace",
+   "price": 30
+  },
+  {
+   "id": 2406,
+   "name": "short sword",
+   "price": 10
+  },
+  {
+   "id": 2417,
+   "name": "battle hammer",
+   "price": 120
+  },
+  {
+   "id": 2376,
+   "name": "sword",
+   "price": 25
+  },
+  {
+   "id": 3963,
+   "name": "templar scytheblade",
+   "price": 200
+  },
+  {
+   "id": 3964,
+   "name": "ripper lance",
+   "price": 500
+  },
+  {
+   "id": 3965,
+   "name": "hunting spear",
+   "price": 250
+  },
+  {
+   "id": 3966,
+   "name": "banana staff",
+   "price": 1000
+  },
+  {
+   "id": 2467,
+   "name": "leather armor",
+   "price": 12
+  },
+  {
+   "id": 2464,
+   "name": "chain armor",
+   "price": 70
+  },
+  {
+   "id": 2465,
+   "name": "brass armor",
+   "price": 150
+  },
+  {
+   "id": 2463,
+   "name": "plate armor",
+   "price": 400
+  },
+  {
+   "id": 2648,
+   "name": "chain legs",
+   "price": 25
+  },
+  {
+   "id": 2461,
+   "name": "leather helmet",
+   "price": 4
+  },
+  {
+   "id": 2458,
+   "name": "chain helmet",
+   "price": 17
+  },
+  {
+   "id": 2457,
+   "name": "steel helmet",
+   "price": 190
+  },
+  {
+   "id": 2512,
+   "name": "wooden shield",
+   "price": 5
+  },
+  {
+   "id": 2513,
+   "name": "battle shield",
+   "price": 95
+  },
+  {
+   "id": 2509,
+   "name": "steel shield",
+   "price": 80
+  },
+  {
+   "id": 3973,
+   "name": "tusk shield",
+   "price": 850
+  },
+  {
+   "id": 3974,
+   "name": "sentinel shield",
+   "price": 120
+  },
+  {
+   "id": 3975,
+   "name": "salamander shield",
+   "price": 280
+  },
+  {
+   "id": 3967,
+   "name": "tribal mask",
+   "price": 250
+  },
+  {
+   "id": 3968,
+   "name": "leopard armor",
+   "price": 300
+  },
+  {
+   "id": 3969,
+   "name": "horseman helmet",
+   "price": 280
+  },
+  {
+   "id": 3970,
+   "name": "feather headdress",
+   "price": 850
+  },
+  {
+   "id": 3982,
+   "name": "crocodile boots",
+   "price": 100
+  },
+  {
+   "id": 3983,
+   "name": "bast skirt",
+   "price": 750
+  },
+  {
+   "id": 3971,
+   "name": "charmer's tiara",
+   "price": 900
+  },
+  {
+   "id": 3972,
+   "name": "beholder helmet",
+   "price": 2200
+  }
+ ],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "hiho"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Be greeted."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am a tradesman. I sell and buy weapons and armor."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My name is Brengus."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sorry, my watch didn't take the moist air here too well."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This is the king's land. It was a wise decision to have us people from Venore rule this settlement."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "venore"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I miss my home like most of us here, but I have duties and responsibilities. After all, there is some meagre profit to earn here."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A nice big city of course, but it lacks style and grandeur. Such qualities you will only find when you visit my hometown Venore."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I hope the king will take these rebelling women soon under Thaian guidance once again. I hate to see the profits wasted that could be earned there."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "edron"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A rich and lovely island. Sadly those knights kept our tradesmen out of business for some unknown reason. I am convinced after seeing our success with this colony here, the king will allow Venore to become more present over there too."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "jungle"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Of course there are problems. But problems are there to keep those out of business who are not prepared and diligent enough."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's a world full of possibilities."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kazordoon",
+     "dwarves",
+     "dwarfs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The dwarves of Kazordoon are stubborn people and it's hard to have dealings with them. But as often, the hardship is very rewarding for those who are able to handle them."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ab'dendriel",
+     "elves",
+     "elfs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's complicated to negotiate with those elves but it is possible."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "darama"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We have hardly scratched the surface of all the possibilities to gain profit that are hidden on this continent."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "darashia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The sandwasp's honey is quite useful. But that's the only noteworthy thing about this unimportant desert hicktown."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ankrahmun"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's somewhat hard to evaluate if this city poses another threat or a new market. Only time can tell."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He is bad for business. The big trading houses of Venore have yet to decide what price they will put on his head."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "If you ever stumble upon that interesting piece of jewellery, contact me. I know somebody who would pay a decent amount of crystal to add it to his collection of curiosities."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "apes"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They are neither skilled in a craft nor do they know about the concept of trade. They constantly raid our colony to steal items."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "lizzard"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The lizzard folk is hostile to us but luckily they live far enough from here to be an immediate danger."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dworcs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They should be driven into the sea."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "offer",
+     "do you sell",
+     "do you have"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My offers are weapons, armors, helmets, legs, and shields."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "weapon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have hand axes, axes, spears, maces, battle hammers, swords, rapiers, daggers, and sabres. What's your choice?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "helmet"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am selling leather helmets and chain helmets. What do you want?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "armor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am selling leather, chain and brass armors. What do you need?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "shield"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am selling wooden shields and steel shields. What do you want?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "trousers",
+     "legs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am selling chain legs. Do you want to buy some?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sell tusk",
+     "sell [number] tusk"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sorry, I'm not interested in tusks, but you might want to offer them to Zaidal - as far as I know he uses them for making tables and chairs."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "hiho"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Please wait, I am busy right now"
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy a dagger for 5 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Thank you. Here it is."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "Sorry, you do not have enough gold."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Maybe you will buy it another time."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "sell",
+    "question": "Do you want to sell a two handed sword for 450 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have it"
+        ],
+        "text": [
+         "Ok. Here is your money."
+        ],
+        "does": [
+         {
+          "text": "Takes it"
+         },
+         {
+          "text": "You get the money"
+         }
+        ]
+       },
+       {
+        "if": [
+         "it is more than one"
+        ],
+        "text": [
+         "Sorry, you do not have so many."
+        ]
+       },
+       {
+        "text": [
+         "Sorry, you do not have one."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Maybe next time."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

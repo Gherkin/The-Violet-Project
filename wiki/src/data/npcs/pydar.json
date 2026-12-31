@@ -1,0 +1,984 @@
+{
+ "name": "Pydar",
+ "look": {
+  "type": 160,
+  "head": 95,
+  "body": 94,
+  "legs": 132,
+  "feet": 118
+ },
+ "town": "Kazordoon",
+ "place": "6 tiles east and 32 tiles north of Kazordoon, 4 floors underground",
+ "x": 32655,
+ "y": 31893,
+ "z": 11,
+ "job": "I am the head pyromancer of Kazordoon.",
+ "services": [
+  "Heals you if you are badly hurt",
+  "Gives you a blessing"
+ ],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Blessings",
+   "about": "Five blessings from priests in different places. You lose them when you die.",
+   "text": "Gives you the spark of the phoenix. It is cheaper with a phoenix egg, if the phoenix smiles upon you.",
+   "others": [
+    "Eremo",
+    "Kawill",
+    "Edala",
+    "Norf",
+    "Humphrey"
+   ]
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "if": [
+       "the phoenix smiles upon you"
+      ],
+      "text": [
+       "Be greeted [your name]! I can smell the scent of a phoenix on you!"
+      ]
+     },
+     {
+      "text": [
+       "Welcome, pilgrim [your name]! May the flame guide you!"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "scent"
+    ],
+    "answers": [
+     {
+      "if": [
+       "the phoenix smiles upon you"
+      ],
+      "text": [
+       "The phoenix seems to be fond of you! If you had a real phoenix egg on you, I could provide you the blessing of the spark of the phoenix more easy and cheaper!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "phoenix egg"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The phoenix seems to be fond of you! If you had a real phoenix egg on you, I could provide you the blessing of the spark of the phoenix more easy and cheaper!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "May the fire in your heart never die, [your name]!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "suns"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You can ask for the blessing of the two suns in the suntower near Ab'Dendriel."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am the head pyromancer of Kazordoon."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My name is Pydar Firefist, Son of Fire, from the Savage Axes."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "That is our world."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kazordoon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our city was founded in ancient times. Abandoned by the gods we once fought for, we created a secure haven for our people."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "big old"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This mountain is said to be the oldest in the world. It is the place where fire and earth meet and separate at the same time."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "elves"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Stupid race. They have no understanding of the ways of the world."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "humans"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They took the place dwarves once held in the world. They don't see that they are destined to fall just like we did."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "orcs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The arch enemy. We could have destroyed them long ago, but this would have meant doing a favour to the gods which betrayed us."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "minotaurs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Another pawn the gods do not care for any longer. A discarded toy like all of the elder races."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "pyromancer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We are the keepers and shepherds of the elemental force of fire."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "god",
+     "keeper",
+     "shepherd"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The ways of the gods are imprehensible to mortals. On the other hand, the elements are raw forces and can be understood and tamed."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fire",
+     "flame"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Unlike the gods, the elements don't use mortals as toys, A skilled mind can understand and even control them to some extent."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "durin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Though we are through with the so-called gods, Durin, the first dwarf to aquire divine powers of his own, is considered a protector of our race."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "life"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Life feeds on fire and ultimately fire will feed on life."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "plant"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't care much about plants."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "citizen"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Many brave people are citizens of our town."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kroox"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He is a smith. If you are looking for exquisite weapons and armour just talk to him."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "jimbin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He and his wife are running the Jolly Axeman tavern."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "maryza"
+    ],
+    "answers": [
+     {
+      "text": [
+       "She and her husband are running the Jolly Axeman tavern."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bezil",
+     "nezil"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Bezil and Nezil are buying and selling equipment of all kinds."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "uzgod"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Uzgod is a weaponsmith just like those in the old legends."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "etzel"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Etzel is a true master of the elements. He is a role-model for our youngsters, jawoll."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gregor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The leader of the Thaian Knights' guild is a man of few words."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "duria"
+    ],
+    "answers": [
+     {
+      "text": [
+       "She is the first knight of Kazordoon. She is responsible for teaching our young warriors how to handle an axe."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "emperor",
+     "kruzak"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our emperor has his halls in the upper caves."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "geomancer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They are followers of the path of earth."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "technomancer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Those heretics believe they have discovered a new elemental force they can control easily. These fools, they'll bring doom on us all!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "motos",
+     "general"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He is the fiercest axefighter of our times and a fine strategist."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "army"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our armies can defend Kazordoon against any threat by means of its strong fortifications."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "If he ever dares enter Kazordoon I will gladly dump him into the lava. Tthe sacred flame shall bring justice upon him."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A weapon too powerful to be wielded by mortals. It has to be returned to the fire which gave birth to it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "news"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am a busy man. I have no time for idle chitchat."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "monster"
+    ],
+    "answers": [
+     {
+      "text": [
+       "May the great flame devour them all!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fire devil"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They mock the great flame by their existence. BLAST THEM ALL! Jawoll!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "help"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I an not here to help; you have to help yourself."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "quest",
+     "task",
+     "what do"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ask around. There's a lot to do, jawoll."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gold",
+     "money"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Gold has been given birth to by the great flame. So it is wise to give some back to the fire now and then."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "equipment"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Bezil and Nezil are runing a shop where you can buy all the stuff you need."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fight"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You should fight like fire, fearless and without mercy."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "heal"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are burning"
+      ],
+      "text": [
+       "You are burning. Take it as a blessing and don't cry like a baby, jawoll."
+      ]
+     },
+     {
+      "if": [
+       "you are poisoned"
+      ],
+      "text": [
+       "You are poisoned. I will help you."
+      ],
+      "does": [
+       {
+        "text": "Cures your poison"
+       }
+      ]
+     },
+     {
+      "if": [
+       "you have less than 40 health"
+      ],
+      "text": [
+       "Weakling! If you are not prepared to face the heat, stay out of the fire! Oh all right, I will heal you a little."
+      ],
+      "does": [
+       {
+        "text": "Heals you to 40 health"
+       }
+      ]
+     },
+     {
+      "text": [
+       "You aren't looking that bad. Sorry, I can't help you. But if you are looking for additional protection you should go on the pilgrimage of ashes."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "pilgrimage",
+     "ashes"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Whenever you receive a lethal wound your lifeforce is damaged. With every single of the five blessings you have this damage will be reduced."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "blessing"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There are five different blessings available in five sacred places. These blessings are: the spiritual shielding, the spark of the phoenix, the embrace of tibia, the fire of the suns and the wisdom of solitude."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sacred places"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Just ask in which of the five blessings you are interested in."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "spiritual",
+     "shielding"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You can receive the spiritual shielding in the whiteflowertemple south of thais."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "spark",
+     "phoenix"
+    ],
+    "answers": [
+     {
+      "if": [
+       "the phoenix smiles upon you",
+       "you have a phoenix egg"
+      ],
+      "text": [
+       "Since the phoenix smiles upon you, you might receive this blessing for 9.000 gold while you have a phoenix egg with you. So are you ready?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have a phoenix egg",
+           "you do not have the money"
+          ],
+          "text": [
+           "Oh. You do not have enough money."
+          ]
+         },
+         {
+          "if": [
+           "you have the spark of the phoenix"
+          ],
+          "text": [
+           "You already possess this blessing."
+          ]
+         },
+         {
+          "if": [
+           "you have not the blessing of the earth"
+          ],
+          "text": [
+           "You need the blessing of the great geomancer first."
+          ]
+         },
+         {
+          "if": [
+           "you have a phoenix egg"
+          ],
+          "text": [
+           "So receive the mark of the flame and be blessed by the phoenix, pilgrim"
+          ],
+          "does": [
+           {
+            "text": "You pay 9,000 gold"
+           },
+           {
+            "text": "Now you have the spark of the phoenix"
+           },
+           {
+            "text": "Now you no longer have the blessing of the earth"
+           },
+           {
+            "text": "You get the blessing"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Perhaps another time."
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "the phoenix smiles upon you",
+       "you do not have a phoenix egg"
+      ],
+      "text": [
+       "Since the phoenix smiles upon you, could have received this blessing cheaper if you had a phoenix egg with you. But because you don't have it with you, its still 10.000 gold. Is that ok?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have the spark of the phoenix"
+          ],
+          "text": [
+           "You already possess this blessing."
+          ]
+         },
+         {
+          "if": [
+           "you have not the blessing of the earth"
+          ],
+          "text": [
+           "You need the blessing of the great geomancer first."
+          ]
+         },
+         {
+          "if": [
+           "you do not have the money"
+          ],
+          "text": [
+           "Oh. You do not have enough money."
+          ]
+         },
+         {
+          "text": [
+           "So receive the mark of the flame and be blessed by the phoenix, pilgrim"
+          ],
+          "does": [
+           {
+            "text": "You pay 10,000 gold"
+           },
+           {
+            "text": "Now you have the spark of the phoenix"
+           },
+           {
+            "text": "Now you no longer have the blessing of the earth"
+           },
+           {
+            "text": "You get the blessing"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Perhaps another time."
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": [
+       "The spark of the phoenix is given by me and by the great geomancer of the local earthtemple. Do you wish to receive my part of blessing of the phoenix for 10.000 gold?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have the spark of the phoenix"
+          ],
+          "text": [
+           "You already possess this blessing."
+          ]
+         },
+         {
+          "if": [
+           "you have not the blessing of the earth"
+          ],
+          "text": [
+           "You need the blessing of the great geomancer first."
+          ]
+         },
+         {
+          "if": [
+           "you do not have the money"
+          ],
+          "text": [
+           "Oh. You do not have enough money."
+          ]
+         },
+         {
+          "text": [
+           "So receive the mark of the flame and be blessed by the phoenix, pilgrim."
+          ],
+          "does": [
+           {
+            "text": "You pay 10,000 gold"
+           },
+           {
+            "text": "Now you have the spark of the phoenix"
+           },
+           {
+            "text": "Now you no longer have the blessing of the earth"
+           },
+           {
+            "text": "You get the blessing"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Perhaps another time."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "embrace"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The druids north of Carlin will provide you with the embrace of tibia."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "wisdom",
+     "solitude"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Talk to the hermit Eremo on the isle of Cormaya about this blessing."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's the fourth age of the yellow flame."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Please wait a minute, [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "May the fire in your heart never die."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

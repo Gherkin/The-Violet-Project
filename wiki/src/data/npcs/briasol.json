@@ -1,0 +1,982 @@
+{
+ "name": "Briasol",
+ "look": {
+  "type": 144,
+  "head": 3,
+  "body": 86,
+  "legs": 87,
+  "feet": 76
+ },
+ "town": "Ab'Dendriel",
+ "place": "97 tiles west and 33 tiles south of Ab'Dendriel, 1 floor underground",
+ "x": 32635,
+ "y": 31667,
+ "z": 8,
+ "job": "I am a jeweller and exchange money.",
+ "services": [
+  "Changes money"
+ ],
+ "sells": [
+  {
+   "id": 2121,
+   "name": "wedding ring",
+   "price": 990
+  },
+  {
+   "id": 2130,
+   "name": "golden amulet",
+   "price": 6600
+  },
+  {
+   "id": 2133,
+   "name": "ruby necklace",
+   "price": 3560
+  },
+  {
+   "id": 2143,
+   "name": "white pearl",
+   "price": 320
+  },
+  {
+   "id": 2144,
+   "name": "black pearl",
+   "price": 560
+  },
+  {
+   "id": 2145,
+   "name": "small diamond",
+   "price": 600
+  },
+  {
+   "id": 2146,
+   "name": "small sapphire",
+   "price": 500
+  },
+  {
+   "id": 2147,
+   "name": "small ruby",
+   "price": 500
+  },
+  {
+   "id": 2149,
+   "name": "small emerald",
+   "price": 500
+  },
+  {
+   "id": 2150,
+   "name": "small amethyst",
+   "price": 400
+  }
+ ],
+ "buys": [
+  {
+   "id": 2143,
+   "name": "white pearl",
+   "price": 160
+  },
+  {
+   "id": 2144,
+   "name": "black pearl",
+   "price": 280
+  },
+  {
+   "id": 2145,
+   "name": "small diamond",
+   "price": 300
+  },
+  {
+   "id": 2146,
+   "name": "small sapphire",
+   "price": 250
+  },
+  {
+   "id": 2147,
+   "name": "small ruby",
+   "price": 250
+  },
+  {
+   "id": 2149,
+   "name": "small emerald",
+   "price": 250
+  },
+  {
+   "id": 2150,
+   "name": "small amethyst",
+   "price": 200
+  }
+ ],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "ashari"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ashari [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell",
+     "asha thrazi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Asha Thrazi."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am a jeweller and exchange money."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am Briasol Crithanath."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't know the time, sorry. I do not care for this concept. Watches are your master, they tell you what to do and when."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "elves"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our lifespan is longer then that of other races. We should keep that in mind everytime."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dwarfs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They live that long and make not much out of it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "humans"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I mourn them. As soon as you get to know one he's dead."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "troll"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We take care of them, give them shelter, and a reason to live."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Carlin is a quite lovely city, given that its a city of humans."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Thais has a high demand on the jewelry that I craft."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "venore"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The tradesmen of Venore offer high prices for my wares."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "roderick"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have only little dealings with him."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "olrik"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I only talk to him when I send a parcel to one of my customers in a far away city. He seems friendly and is a bit eager to please."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "cenath"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They are the ones responsible for most of the magic and the like in this town."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kuridai"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our caste are workers out of passion."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "deraisim"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They hunt for us and patrol the woods."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "abdaisim"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't know much about them."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "teshial"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They are lost in time."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He will be gone sooner or later."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "crunor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Gods are eternal. They learn so much in their existence."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's a weapon of times long gone. It's lost for our time."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "news"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I know nothing of importance."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "offer",
+     "goods",
+     "do you sell",
+     "do you have"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can sell gems, pearls, and jewels."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gem"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You can buy and sell small diamonds, sapphires, rubies, emeralds, and amethysts."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "pearl"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have white and black pearls for sale, but you also can sell me some."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "jewel"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You can purchase our fine dwarfish wares like wedding rings, golden amulets, and ruby necklaces."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "talon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We don't trade with them."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bank"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We can change money for you."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sell",
+     "buy",
+     "money",
+     "change",
+     "exchange"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We exchange gold, platinum and crystal coins."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "change gold",
+     "exchange gold"
+    ],
+    "answers": [
+     {
+      "text": [
+       "How many platinum coins do you want to get?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "[number]"
+        ],
+        "answers": [
+         {
+          "if": [
+           "the number is more than 0"
+          ],
+          "text": [
+           "So I should change [number] of your gold coins to [price] platinum coins for you?"
+          ],
+          "replies": [
+           {
+            "say": [
+             "yes"
+            ],
+            "answers": [
+             {
+              "if": [
+               "you have a gold coin"
+              ],
+              "text": [
+               "Here you are."
+              ],
+              "does": [
+               {
+                "text": "Takes every gold coin that you have"
+               },
+               {
+                "text": "You get a platinum coin"
+               }
+              ]
+             },
+             {
+              "text": [
+               "Sorry, you don't have enough gold coins."
+              ]
+             }
+            ]
+           },
+           {
+            "say": [
+             "anything else"
+            ],
+            "answers": [
+             {
+              "text": [
+               "Well, can I help you with something else?"
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Hmm, can I help you with something else?"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "change platinum",
+     "exchange platinum"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Do you want to change your platinum coins to gold or crystal?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "gold"
+        ],
+        "answers": [
+         {
+          "text": [
+           "How many platinum coins do you want to change to gold?"
+          ],
+          "replies": [
+           {
+            "say": [
+             "[number]"
+            ],
+            "answers": [
+             {
+              "if": [
+               "the number is more than 0"
+              ],
+              "text": [
+               "So I should change [number] of your platinum coins to [price] gold coins for you?"
+              ],
+              "replies": [
+               {
+                "say": [
+                 "yes"
+                ],
+                "answers": [
+                 {
+                  "if": [
+                   "you have a platinum coin"
+                  ],
+                  "text": [
+                   "Here you are."
+                  ],
+                  "does": [
+                   {
+                    "text": "Takes every platinum coin that you have"
+                   },
+                   {
+                    "text": "You get a gold coin"
+                   }
+                  ]
+                 },
+                 {
+                  "text": [
+                   "Sorry, you don't have so many platinum coins."
+                  ]
+                 }
+                ]
+               },
+               {
+                "say": [
+                 "anything else"
+                ],
+                "answers": [
+                 {
+                  "text": [
+                   "Well, can I help you with something else?"
+                  ]
+                 }
+                ]
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "say": [
+             "anything else"
+            ],
+            "answers": [
+             {
+              "text": [
+               "Well, can I help you with something else?"
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "crystal"
+        ],
+        "answers": [
+         {
+          "text": [
+           "How many crystal coins do you want to get?"
+          ],
+          "replies": [
+           {
+            "say": [
+             "[number]"
+            ],
+            "answers": [
+             {
+              "if": [
+               "the number is more than 0"
+              ],
+              "text": [
+               "So I should change [number] of your platinum coins to [price] crystal coins for you?"
+              ],
+              "replies": [
+               {
+                "say": [
+                 "yes"
+                ],
+                "answers": [
+                 {
+                  "if": [
+                   "you have a platinum coin"
+                  ],
+                  "text": [
+                   "Here you are."
+                  ],
+                  "does": [
+                   {
+                    "text": "Takes every platinum coin that you have"
+                   },
+                   {
+                    "text": "You get a crystal coin"
+                   }
+                  ]
+                 },
+                 {
+                  "text": [
+                   "Sorry, you don't have so many platinum coins."
+                  ]
+                 }
+                ]
+               },
+               {
+                "say": [
+                 "anything else"
+                ],
+                "answers": [
+                 {
+                  "text": [
+                   "Well, can I help you with something else?"
+                  ]
+                 }
+                ]
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "say": [
+             "anything else"
+            ],
+            "answers": [
+             {
+              "text": [
+               "Well, can I help you with something else?"
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Well, can I help you with something else?"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "change crystal",
+     "exchange crystal"
+    ],
+    "answers": [
+     {
+      "text": [
+       "How many crystal coins do you want to change to platinum?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "[number]"
+        ],
+        "answers": [
+         {
+          "if": [
+           "the number is more than 0"
+          ],
+          "text": [
+           "So I should change [number] of your crystal coins to [price] platinum coins for you?"
+          ],
+          "replies": [
+           {
+            "say": [
+             "yes"
+            ],
+            "answers": [
+             {
+              "if": [
+               "you have a crystal coin"
+              ],
+              "text": [
+               "Here you are."
+              ],
+              "does": [
+               {
+                "text": "Takes every crystal coin that you have"
+               },
+               {
+                "text": "You get a platinum coin"
+               }
+              ]
+             },
+             {
+              "text": [
+               "Sorry, you don't have so many crystal coins."
+              ]
+             }
+            ]
+           },
+           {
+            "say": [
+             "anything else"
+            ],
+            "answers": [
+             {
+              "text": [
+               "Well, can I help you with something else?"
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Well, can I help you with something else?"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "ashari"
+    ],
+    "answers": [
+     {
+      "text": [
+       "In a few heartbeats I will have time for you [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Asha Thrazi."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy a wedding ring for 990 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Here you are."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "Come back, when you have enough money."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Hmm, but next time."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "sell",
+    "question": "Do you want to sell a white pearl for 160 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have it"
+        ],
+        "text": [
+         "Ok. Here is your money."
+        ],
+        "does": [
+         {
+          "text": "Takes it"
+         },
+         {
+          "text": "You get the money"
+         }
+        ]
+       },
+       {
+        "if": [
+         "it is more than one"
+        ],
+        "text": [
+         "Sorry, you do not have so much."
+        ]
+       },
+       {
+        "text": [
+         "Sorry, you do not have one."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Maybe next time."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

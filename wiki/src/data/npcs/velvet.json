@@ -1,0 +1,393 @@
+{
+ "name": "Velvet",
+ "look": {
+  "type": 136,
+  "head": 59,
+  "body": 96,
+  "legs": 115,
+  "feet": 95
+ },
+ "town": "Venore",
+ "place": "14 tiles west and 28 tiles south of Venore, 1 floor up",
+ "x": 32943,
+ "y": 32104,
+ "z": 6,
+ "job": "I'm working here in this shop. Are you interested in any of our goods?",
+ "services": [],
+ "sells": [
+  {
+   "id": 1678,
+   "name": "small purple pillow",
+   "price": 20
+  },
+  {
+   "id": 1679,
+   "name": "small green pillow",
+   "price": 20
+  },
+  {
+   "id": 1680,
+   "name": "small red pillow",
+   "price": 20
+  },
+  {
+   "id": 1681,
+   "name": "small blue pillow",
+   "price": 20
+  },
+  {
+   "id": 1682,
+   "name": "small orange pillow",
+   "price": 20
+  },
+  {
+   "id": 1683,
+   "name": "small turquoise pillow",
+   "price": 20
+  },
+  {
+   "id": 1684,
+   "name": "small white pillow",
+   "price": 20
+  },
+  {
+   "id": 1690,
+   "name": "round blue pillow",
+   "price": 25
+  },
+  {
+   "id": 1692,
+   "name": "round purple pillow",
+   "price": 25
+  },
+  {
+   "id": 1691,
+   "name": "round red pillow",
+   "price": 25
+  },
+  {
+   "id": 1693,
+   "name": "round turquoise pillow",
+   "price": 25
+  },
+  {
+   "id": 1686,
+   "name": "blue pillow",
+   "price": 25
+  },
+  {
+   "id": 1687,
+   "name": "red pillow",
+   "price": 25
+  },
+  {
+   "id": 1688,
+   "name": "green pillow",
+   "price": 25
+  },
+  {
+   "id": 1689,
+   "name": "yellow pillow",
+   "price": 25
+  },
+  {
+   "id": 1685,
+   "name": "heart pillow",
+   "price": 30
+  },
+  {
+   "id": 1857,
+   "name": "purple tapestry",
+   "price": 25
+  },
+  {
+   "id": 1860,
+   "name": "green tapestry",
+   "price": 25
+  },
+  {
+   "id": 1863,
+   "name": "yellow tapestry",
+   "price": 25
+  },
+  {
+   "id": 1866,
+   "name": "orange tapestry",
+   "price": 25
+  },
+  {
+   "id": 1869,
+   "name": "red tapestry",
+   "price": 25
+  },
+  {
+   "id": 1872,
+   "name": "blue tapestry",
+   "price": 25
+  },
+  {
+   "id": 1880,
+   "name": "white tapestry",
+   "price": 25
+  }
+ ],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Welcome to our shop, [your name]!"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am Velvet. How can I help you?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I'm working here in this shop. Are you interested in any of our goods?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are male"
+      ],
+      "text": [
+       "It's [time], sire."
+      ]
+     },
+     {
+      "if": [
+       "you are female"
+      ],
+      "text": [
+       "It's [time], my lady."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "offer",
+     "goods",
+     "do you sell",
+     "do you have",
+     "furniture",
+     "equipment"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell pillows and tapestries."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "pillow"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can offer small pillows, round pillows, square pillows and heart pillows. Which one might it be?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "small pillow"
+    ],
+    "answers": [
+     {
+      "text": [
+       "What color would you prefer? Purple, green, red, blue, orange, turquoise or white?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "round pillow"
+    ],
+    "answers": [
+     {
+      "text": [
+       "What color would you prefer? Purple, red, blue or turquoise?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "square pillow"
+    ],
+    "answers": [
+     {
+      "text": [
+       "What color would you prefer? Red, green, blue or yellow?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "curtain"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, actually it's better to call them tapestries."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tapestr"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Please tell me what color you would prefer: purple, green, yellow, orange, red, blue or white?"
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Just a moment please, [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "You want to buy a small, purple pillow for 20 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have a premium account",
+         "you have the money"
+        ],
+        "text": [
+         "Here you are."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "I'm sorry, but you need a premium account if you want to buy furniture."
+        ]
+       },
+       {
+        "text": [
+         "Come back, when you have enough money."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Hmm, but I'm sure, it would fit nicely into your house."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

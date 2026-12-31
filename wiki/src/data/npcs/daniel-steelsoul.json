@@ -1,0 +1,685 @@
+{
+ "name": "Daniel Steelsoul",
+ "look": {
+  "type": 73,
+  "head": 0,
+  "body": 0,
+  "legs": 0,
+  "feet": 0
+ },
+ "town": "Edron",
+ "place": "26 tiles west and 19 tiles north of Edron, on the ground floor",
+ "x": 33191,
+ "y": 31795,
+ "z": 7,
+ "job": "I am the governor of this isle, Edron, and grandmaster of the Knights of Banor's Blood.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "hail",
+     "salutations"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Greetings and Banor with you, [your name]!"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye"
+    ],
+    "answers": [
+     {
+      "text": [
+       "PRAISE TO BANOR!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "news"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Nothing new from the north."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king"
+    ],
+    "answers": [
+     {
+      "text": [
+       "LONG LIVE THE KING!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "leader"
+    ],
+    "answers": [
+     {
+      "text": [
+       "King Tibianus III is our wise and just leader."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am Sir Daniel Steelsoul of the Sacred Order of Banor's Blood."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am the governor of this isle, Edron, and grandmaster of the Knights of Banor's Blood."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "how are you"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I did not have much sleep lately, but I am fine."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Are you suggesting I am corruptible?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Take this!"
+          ],
+          "does": [
+           {
+            "text": "Burns you"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Then be more careful with your words!"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "army",
+     "guard"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The army protects the Thaian realm. The order of the Knights of Banor's Blood supports them with all our skills."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "general"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Harkath Bloodblade declined the governorship because he's needed more in Thais."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "enemies",
+     "enemy"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Evil challenges the forces of good in any shape. Be it the claws of vicious monsters or the seductive dark secrets of rotten power."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "banors blood"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We believe that the blood of Banor runs through the veins of all humans. Therefore, we are responsible to live up to Banors standards and not to stain his legacy with sinful acts."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "castle"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The castle was built on elder foundations we found on this isle."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "edron"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This isle is rumoured to have been the home of a powerful ancient race which became extinct before the corpsewars. It was up to King Tibianus III to reclaim it for humanity and to found this colony."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "colony"
+    ],
+    "answers": [
+     {
+      "text": [
+       "With the Thaian army bound to other duties, our order was entrusted to secure the area. We defeated the evil minotaurs living right here and cleansed the isle of their unholy presence."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "minotaur"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The minotaurs, though evil, were worthy opponents. After the treason of the man who is now known as Kaine Kinslayer, we lack the manpower to crush their cyclopean allies, too."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "cyclop",
+     "allies"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They live in an underground city, known as cyclopolis in the north of the isle. Constantly forging weapons for the servants of darkness."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kaine"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He was my second in command. After learning about the forbidden ruins, he, the priestess Agaltha, and their followers freed the criminals we brought here as workers and headed to the north."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ruins"
+    ],
+    "answers": [
+     {
+      "text": [
+       "An ancient taboo forbids to enter the northern ruins."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "taboo"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We thought it was only superstition and no one bothered that Kaine and his friends went there to hunt servants of evil that might have hidden there. So we did not notice the dark cult they started."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "cult"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We know only little about them. Kaine and his fallen knights were joined by criminal scum and remaining forces of darkness that escaped us. They were joined by some ominous dark monks."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "monk"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We don't know if they came here or already hid in the ruins as we arrived. Maybe they seduced Kaine or Agaltha, maybe they were theirs for years."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "agaltha"
+    ],
+    "answers": [
+     {
+      "text": [
+       "She was beautiful but seemed cold hearted. She spoke little to me, prefered the company of Kaine."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "eremo"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Eremo is a very wise man. I visit him sometimes on his little island near Edron. Just ask a fisherman for a passage."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fisherman"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Pemaret is a fisherman on Cormaya."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "cormaya"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It is a peaceful isle next to Edron with a nice village. There, you should visit the wonderful garden."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "falk"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A promising young fellow."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "horn plenty",
+     "mirabell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I hardly find the time to visit the tavern."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "willard"
+    ],
+    "answers": [
+     {
+      "text": [
+       "When he was young, Willard served in the royal army."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "weapon",
+     "armor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Look for Willard, our local blacksmith."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "academy"
+    ],
+    "answers": [
+     {
+      "text": [
+       "After the treason of Kaine, we observe these mages closely. If even a knight falls prey to the seduction of the forbidden ruins, no one can tell how easy some of these mystics might betray his people."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "amanda"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I think this nun might be a bit young for this position, but I won't question the decisions of the church of Banor's Blood."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "benjamin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He and his men fought against Ferumbras somewhere in the north of this isle, long before there were even plans of a colony. Only old Ben returned alive from the battle, but his mind was broken."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He searched something in the north of the isle years ago. Probably he needed something from the forbidden ruins. He was chased and fought by the troops of General Benjamin."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "join"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You may join the order of Banor's blood if you prove your honor."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "honor",
+     "piety",
+     "bravery"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Only those who live a life of bravery, honor, and piety may join our sacred order."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "quest",
+     "mission"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A life in bravery, honor, and piety should be every man's most important quest."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "god"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I worship Banor, the first champion of good!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "banor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "His spirit and blood are within us. Honor this fact or be cast into hell."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "zathroth"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Do not mention the name of the cursed one!"
+      ],
+      "does": [
+       {
+        "text": "Burns you"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "brog"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The rotten cyclopses whorship the raging giant of hell."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "monster"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We cleansed the south of any major enemy, but watch out while travelling the north."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "With this weapon in my hand, I would teach the servants of darkness the true meaning of the word fear."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kazordoon",
+     "dwarf"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Now and then a dwarf comes to this isle. Most behave secretive about their reason to come here. As far as I can tell they are looking for some dwarfish artifact which was lost in ancient times."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I belong to a sacred order and don't bother about mundane politics."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fuck",
+     "idiot",
+     "asshole",
+     "ass",
+     "fag",
+     "stupid",
+     "tyrant",
+     "shit",
+     "lunatic"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Take this!"
+      ],
+      "does": [
+       {
+        "text": "Burns you"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "hail",
+     "salutations"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Shut up! I am talking already!"
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "PRAISE TO BANOR!"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

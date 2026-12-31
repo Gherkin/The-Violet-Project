@@ -1,0 +1,242 @@
+{
+ "name": "Todd",
+ "look": {
+  "type": 128,
+  "head": 115,
+  "body": 0,
+  "legs": 67,
+  "feet": 114
+ },
+ "town": "Thais",
+ "place": "6 tiles west and 31 tiles north of Thais, 1 floor up",
+ "x": 32363,
+ "y": 32210,
+ "z": 6,
+ "job": "I am... a traveller.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hi",
+     "hello"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Uhm oh hello... not so loud please... my head..."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Yes, goodbye, just leave me alone."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "how are you"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Oh, this headache, one of the beers frodo served me must have been foul."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am... a traveller."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "karl"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Uhm, never heared about him... and you can't proof otherwise."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My Name? I am To... ahm... hum... My name is Hugo."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "hugo"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Yes, thats my name of course."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "smuggler"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am a honest person and don't like to be insulted!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I never was there. Now leave me alone."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "resistance"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Resistance is futile... uhm... I wonder where I picked that saying up. Oh my head..."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "head"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Uhhh Ohhhh one of the beers yesterday must have been bad."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I love that city."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "william"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Thats a common name, perhaps I met a William, not sure about that."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "money"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't know anything about money, missing or not."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "todd"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Uh .. I... I met a Todd on the road. He told me he was traveling to Venore, look there for your Todd."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hi",
+     "hello"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Please wait... in silence if possible <uuuhh>."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Silence at last."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

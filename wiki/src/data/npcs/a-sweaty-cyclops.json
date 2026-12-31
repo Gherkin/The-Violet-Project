@@ -1,0 +1,492 @@
+{
+ "name": "A Sweaty Cyclops",
+ "look": {
+  "type": 22,
+  "head": 0,
+  "body": 0,
+  "legs": 0,
+  "feet": 0
+ },
+ "town": "Ab'Dendriel",
+ "place": "35 tiles west and 40 tiles south of Ab'Dendriel, 4 floors up",
+ "x": 32697,
+ "y": 31674,
+ "z": 3,
+ "job": "I am smith.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hum Humm! Welcume lil' [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye lil' one."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am smith."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I called Bencthyclthrtrprr by me people. Lil' ones me call Big Ben."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "One day I'll go and look."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ab'dendriel"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Me parents live here before town was. Me not care about lil' ones."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "big old"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Mountain in south. Lil' lil' ones living there."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "elves"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Me not fight them, they not fight me."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "humans"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Always asking me for stuff they can't afford."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "orcs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Silly ones. Not talk much. Always screaming and hitting."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "minotaurs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They were friend with me parents. Long before elves here, they often made visit. No longer come here."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dwarfs",
+     "lil lil"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Lil' lil' ones are so fun. We often chat."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "god"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You shut up. Me not want to hear."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "smith"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Working steel is my profession."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "steel"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Manny kinds of. Like Mesh Kaha Rogh, Za'Kalortith, Uth'Byth, Uth'Morc, Uth'Amon, Uth'Maer, Uth'Doon, and Zatragil"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "mesh kaha rogh"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Steel that is singing when forged. No one knows where find today."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "za'kalortith"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's evil. Demon iron is. No good cyclops goes where you can find and need evil flame to melt."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "uth'byth"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Not good to make stuff off. Bad steel it is. But eating magic, so useful is."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "uth'morc"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Lil' ones it thieves' steel call sometimes. It's dark and making not much noise."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "uth'amon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Brigthsteel is. Much art made with it. Sorcerers to lazy and afraid to enchant much."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "uth'maer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Heartiron from heart of big old mountain, found very deep. Lil' lil ones fiercely defend. Not wanting to have it used for stuff but holy stuff."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "uth'doon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's high steel called. Only lil' lil' ones know how make."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "zatragil"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Most ancients use dream silver for different stuff. Now ancients most gone. Most not know about."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "teshial",
+     "deraisim",
+     "cenath",
+     "kuridai"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Is one of elven family or such thing. Me not understand lil' ones and their busisness."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "cyclops"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Me people not live here much. Most are far away."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Me wish I could make weapon like it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fire sword"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Do lil' one want to trade a fire sword?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "You not have stuff me want for."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Silly lil' one you are."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bright word"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Do lil' one want to trade a bright sword?"
+      ],
+      "like": "fire sword"
+     }
+    ]
+   },
+   {
+    "say": [
+     "warlord sword"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Do lil' one want to trade a warlord sword?"
+      ],
+      "like": "fire sword"
+     }
+    ]
+   },
+   {
+    "say": [
+     "sword of valor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Do lil' one want to trade a sword of valor?"
+      ],
+      "like": "fire sword"
+     }
+    ]
+   },
+   {
+    "say": [
+     "serpent sword"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Do lil' one want to trade a serpent sword?"
+      ],
+      "like": "fire sword"
+     }
+    ]
+   },
+   {
+    "say": [
+     "enchanted plate"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Do lil' one want to trade an enchanted plate armor?"
+      ],
+      "like": "fire sword"
+     }
+    ]
+   },
+   {
+    "say": [
+     "dragon shield"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Do lil' one want to trade a dragon shield?"
+      ],
+      "like": "fire sword"
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "[your name] waits. Me talks."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hum Humm."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

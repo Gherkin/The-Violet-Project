@@ -1,0 +1,582 @@
+{
+ "name": "Gail",
+ "look": {
+  "type": 140,
+  "head": 77,
+  "body": 64,
+  "legs": 52,
+  "feet": 95
+ },
+ "town": "Port Hope",
+ "place": "26 tiles east and 7 tiles north of Port Hope, 1 floor up",
+ "x": 32621,
+ "y": 32738,
+ "z": 6,
+ "job": "I am buying and selling gems and jewellery.",
+ "services": [],
+ "sells": [
+  {
+   "id": 2121,
+   "name": "wedding ring",
+   "price": 990
+  },
+  {
+   "id": 2130,
+   "name": "golden amulet",
+   "price": 6600
+  },
+  {
+   "id": 2133,
+   "name": "ruby necklace",
+   "price": 3560
+  },
+  {
+   "id": 2143,
+   "name": "white pearl",
+   "price": 320
+  },
+  {
+   "id": 2144,
+   "name": "black pearl",
+   "price": 560
+  },
+  {
+   "id": 2145,
+   "name": "small diamond",
+   "price": 600
+  },
+  {
+   "id": 2146,
+   "name": "small sapphire",
+   "price": 500
+  },
+  {
+   "id": 2147,
+   "name": "small ruby",
+   "price": 500
+  },
+  {
+   "id": 2149,
+   "name": "small emerald",
+   "price": 500
+  },
+  {
+   "id": 2150,
+   "name": "small amethyst",
+   "price": 400
+  }
+ ],
+ "buys": [
+  {
+   "id": 2143,
+   "name": "white pearl",
+   "price": 160
+  },
+  {
+   "id": 2144,
+   "name": "black pearl",
+   "price": 280
+  },
+  {
+   "id": 2145,
+   "name": "small diamond",
+   "price": 300
+  },
+  {
+   "id": 2146,
+   "name": "small sapphire",
+   "price": 250
+  },
+  {
+   "id": 2147,
+   "name": "small ruby",
+   "price": 250
+  },
+  {
+   "id": 2149,
+   "name": "small emerald",
+   "price": 250
+  },
+  {
+   "id": 2150,
+   "name": "small amethyst",
+   "price": 200
+  }
+ ],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "hiho"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Please feel welcome."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am buying and selling gems and jewellery."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My name is Gail, nice to meet you."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am sorry but watches are not that common here. Time has little meaning in this quite boring colony."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The Thaian monarch entrusted Venore with much responsibility to manage this colony. Sadly he did not entrust the entire control in our hands which is a constant reason for all kinds of problems."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "venore"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Venore is a beautiful city and its community is built up on commerce. Therefore it serves the needs of everyone who wants to contribute his share to the welfare of the city."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A somewhat chaotic town. I understand how its growth dictated the shape of its community but I also see the flaws in the outcome."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Their independence is just insane viewed from an economic angle. A complete waste of resources."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "edron"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Another area that could and should prosper under Venoran guidance. If the king sees how we handle this settlement, he will for sure be impressed enough to allow us more freedom on that promising isle."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "jungle"
+    ],
+    "answers": [
+     {
+      "text": [
+       "As soon as we have handled the problem with the natives, wealth is awaiting us, considering the endless resources waiting there to be taken."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There is so much left that still needs to be discovered in this world."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kazordoon",
+     "dwarves",
+     "dwarfs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Dwarven craftsmen are some of the best in their fields. Sadly they charge quite a lot for their work and it's hard to make some profit with dwarven wares."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ab'dendriel",
+     "elves",
+     "elfs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Elves are bad customers. We did not manage to break into their market yet."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "darama"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This continent is a challenge and an opportunity at the same time."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "darashia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "People there are somewhat strange. In my opinion their philosophy isn't good for business but the minds of people can be changed if you use the right arguments."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ankrahmun"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, I admit I fail to see any profit that could safely be made by trading with that city, but even unsafe profit is a good one. Prices have to be adjusted accordingly to the course."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "One evil sorcerer, no matter how powerful he might be, can have only a certain influence on the market. There are other threats to our profit that are more urgent."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A knight's fairy tale."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "apes"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Those animals are one of the worst things we have to face here."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "lizard"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There must be some way to leverage their hatred towards those apes."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dworcs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Luckily, this horrible ugly things stay in their own territory but who knows for how long? We should never show them any sign of weakness."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "offer",
+     "goods",
+     "do you sell",
+     "do you have"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can offer you various gems, pearls or some wonderful jewels."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gem"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You can buy and sell small diamonds, small sapphires, small rubies, small emeralds and small amethysts."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "pearl"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There are white and black pearls you can buy or sell."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "jewel"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Currently you can purchase wedding rings, golden amulets, and ruby necklaces."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "talon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't trade or work with these magic gems. It's better you ask a mage about this."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "hiho"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Please wait a moment. I'll be with you within a heartbeat."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy a wedding ring for 990 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Here you are."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "Come back when you have enough money."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Hmm, but next time."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "sell",
+    "question": "Do you want to sell a white pearl for 160 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have it"
+        ],
+        "text": [
+         "Ok. Here is your money."
+        ],
+        "does": [
+         {
+          "text": "Takes it"
+         },
+         {
+          "text": "You get the money"
+         }
+        ]
+       },
+       {
+        "if": [
+         "it is more than one"
+        ],
+        "text": [
+         "Sorry, you do not have that many."
+        ]
+       },
+       {
+        "text": [
+         "Sorry, you do not have one."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Maybe next time."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

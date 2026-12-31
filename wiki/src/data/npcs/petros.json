@@ -1,0 +1,403 @@
+{
+ "name": "Petros",
+ "look": {
+  "type": 128,
+  "head": 79,
+  "body": 10,
+  "legs": 127,
+  "feet": 127
+ },
+ "town": "Darashia",
+ "place": "76 tiles east and 27 tiles south of Darashia, 1 floor up",
+ "x": 33289,
+ "y": 32481,
+ "z": 6,
+ "job": "I take along people to Venore, Port Hope and Ankrahmun.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [
+  {
+   "to": "Venore",
+   "price": 60,
+   "premium": false,
+   "x": 32954,
+   "y": 32023,
+   "z": 6
+  },
+  {
+   "to": "Ankrahmun",
+   "price": 100,
+   "premium": false,
+   "x": 33091,
+   "y": 32883,
+   "z": 6
+  },
+  {
+   "to": "Port Hope",
+   "price": 180,
+   "premium": true,
+   "x": 32530,
+   "y": 32784,
+   "z": 6
+  },
+  {
+   "to": "Venore",
+   "price": 50,
+   "premium": false,
+   "x": 32954,
+   "y": 32023,
+   "z": 6,
+   "if": [
+    "you are grand postman or higher in the post guild"
+   ]
+  },
+  {
+   "to": "Ankrahmun",
+   "price": 90,
+   "premium": false,
+   "x": 33091,
+   "y": 32883,
+   "z": 6,
+   "if": [
+    "you are grand postman or higher in the post guild"
+   ]
+  },
+  {
+   "to": "Port Hope",
+   "price": 170,
+   "premium": true,
+   "x": 32530,
+   "y": 32784,
+   "z": 6,
+   "if": [
+    "you are grand postman or higher in the post guild"
+   ]
+  }
+ ],
+ "quests": [
+  {
+   "name": "Postman Quest",
+   "about": "Missions for the post guild. Members pay less for letters and parcels, and grand postmen pay less for most ships and carpets.",
+   "text": "Asks for less money if your rank in the guild is high enough.",
+   "others": [
+    "Kevin",
+    "Captain Bluebear",
+    "Uzon",
+    "Captain Seahorse",
+    "Brodrosch",
+    "A Strange Fellow",
+    "Wally",
+    "Dermot",
+    "Hugo",
+    "Talphion",
+    "Queen Eloise",
+    "Noodles",
+    "Benjamin",
+    "Lokur",
+    "Kroox",
+    "Dove",
+    "Liane",
+    "Chrystal",
+    "Olrik",
+    "Markwin"
+   ],
+   "page": "postman-quest"
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Greetings, [your name]. I can take you to Venore, Port Hope or Ankrahmun if you like."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My name is Petros."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I take along people to Venore, Port Hope and Ankrahmun."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ghost"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Oh, I don't believe in ghosts."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ship",
+     "boat",
+     "passage"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My boat is ready to bring you to Venore, Port Hope or Ankrahmun."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "venore"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are grand postman or higher in the post guild"
+      ],
+      "text": [
+       "Do you want to get to Venore for 50 gold?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have the money"
+          ],
+          "text": [
+           "Here we go!"
+          ],
+          "does": [
+           {
+            "text": "You pay the money"
+           },
+           {
+            "text": "Takes you to another place",
+            "x": 32954,
+            "y": 32023,
+            "z": 6
+           }
+          ],
+          "ends": true
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": [
+       "Do you want to get to Venore for 60 gold?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ankrahmun"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are grand postman or higher in the post guild"
+      ],
+      "text": [
+       "Do you want to get to Ankrahmun for 90 gold?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have the money"
+          ],
+          "text": [
+           "Here we go!"
+          ],
+          "does": [
+           {
+            "text": "You pay the money"
+           },
+           {
+            "text": "Takes you to another place",
+            "x": 33091,
+            "y": 32883,
+            "z": 6
+           }
+          ],
+          "ends": true
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": [
+       "Do you want to get to Ankrahmun for 100 gold?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "port hope"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are grand postman or higher in the post guild"
+      ],
+      "text": [
+       "Do you seek a passage to Port Hope for 170 gold?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have a premium account",
+           "you have the money"
+          ],
+          "text": [
+           "Set the sails!"
+          ],
+          "does": [
+           {
+            "text": "You pay the money"
+           },
+           {
+            "text": "Takes you to another place",
+            "x": 32530,
+            "y": 32784,
+            "z": 6
+           }
+          ],
+          "ends": true
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": [
+       "Do you seek a passage to Port Hope for 180 gold?"
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "One moment please, [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye!"
+      ]
+     }
+    ]
+   }
+  ],
+  "any": [
+   {
+    "say": [
+     "yes"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have recently attacked a player"
+      ],
+      "text": [
+       "First get rid of those blood stains! You are not going to ruin my vehicle!"
+      ]
+     },
+     {
+      "text": [
+       "You don't have enough money."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "anything else"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Maybe later."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

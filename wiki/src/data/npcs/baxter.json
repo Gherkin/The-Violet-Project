@@ -1,0 +1,494 @@
+{
+ "name": "Baxter",
+ "look": {
+  "type": 131,
+  "head": 96,
+  "body": 29,
+  "legs": 29,
+  "feet": 115
+ },
+ "town": "Thais",
+ "place": "47 tiles west and 53 tiles north of Thais, on the ground floor",
+ "x": 32322,
+ "y": 32188,
+ "z": 7,
+ "job": "I am a proud member of the king's army. It is my duty to guard the castle.",
+ "services": [],
+ "sells": [],
+ "buys": [
+  {
+   "id": 2813,
+   "name": "dead rat",
+   "price": 1
+  }
+ ],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "LONG LIVE KING TIBIANUS!"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "LONG LIVE THE KING!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "news"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It is rumoured that Ferumbras is planning a new attack on town."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "how are you"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am healthy and vigilant."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Visit Tibia's shopkeepers to buy their fine wares."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king",
+     "leader"
+    ],
+    "answers": [
+     {
+      "text": [
+       "King Tibianus III is our wise and just leader!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am a proud member of the king's army. It is my duty to guard the castle."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "army",
+     "guard"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our brave army, which protects our city, consists of three battlegroups."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "battlegroup"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There are the dogs of war, the red guards, and the silver guards."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "castle"
+    ],
+    "answers": [
+     {
+      "text": [
+       "His Royal Highness ordered the castle to be open for all his subjects."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "subject"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We all live under the benevolent guidance of our king."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dogs of war"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They are our main army."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "red guard"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They are our special forces. Some serve as cityguards, others as secret police."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "secret police"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ask a higher offical about that."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "silver guard"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The best sorcerers, paladins, knights, or druids of our forces are choosen to serve as silver guards. They are the bodyguards of the king."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "city"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Now that the king returned, we will clean the city from all scum."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "scum"
+    ],
+    "answers": [
+     {
+      "text": [
+       "To much scum roams our streets in our days, the red guards will take care of them."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "stutch",
+     "harsky"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He is soldier in the silver guard."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bozo"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The royal jester. I dont think he is funny."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sam"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He is a fine blacksmith. Almost all our weapons are made by him."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gorn"
+    ],
+    "answers": [
+     {
+      "text": [
+       "An old friend of mine. He was once a great warrior and adventurer, now he is running a shop."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "benjamin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He was one of the king's best generals, now he is a bit ...uhm... forgetful."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Gorn and I searched for this weapon in the darkest corners of each dungeon, but found nothing."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "partos"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He was wanted for a long time and got caught stealing some time ago."
+      ],
+      "replies": [
+       {
+        "say": [
+         "fruit"
+        ],
+        "answers": [
+         {
+          "text": [
+           "I understand he was stealing some fruit, he is obsessed with, and got incautious."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "What has this to do with this Partos guy?"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "chester"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This man is paranoid, but I guess that is useful in his job."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tbi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There is almost nothing known about that organization."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "work",
+     "mission",
+     "quest"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We have a rat problem in the sewers. In the name of our glorious king I am paying 1 blinking piece of gold for every freshly killed rat you bring to me."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fuck",
+     "idiot",
+     "asshole",
+     "ass",
+     "fag",
+     "stupid",
+     "tyrant",
+     "shit",
+     "lunatic"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Take this!"
+      ],
+      "does": [
+       {
+        "text": "Burns you"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Cant you see I am busy, eh?!."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "What a lack of manners!"
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "sell",
+    "question": "Do you bring a freshly killed rat for a bounty of 1 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have a dead rat"
+        ],
+        "text": [
+         "Here is your reward. You will become a great warrior some day."
+        ],
+        "does": [
+         {
+          "text": "Takes a dead rat"
+         },
+         {
+          "text": "You get the money"
+         }
+        ]
+       },
+       {
+        "text": [
+         "Look like it wasn't as dead as you thought ... it's gone."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Come on. Don't waste my time with your jests."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

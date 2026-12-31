@@ -1,0 +1,478 @@
+{
+ "name": "Habdel",
+ "look": {
+  "type": 129,
+  "head": 95,
+  "body": 2,
+  "legs": 0,
+  "feet": 97
+ },
+ "town": "Darashia",
+ "place": "12 tiles east and 20 tiles north of Darashia, on the ground floor",
+ "x": 33225,
+ "y": 32434,
+ "z": 7,
+ "job": "I sell weapons that are as lethal as the bite of the desertlion and as quick as the sandwasp.",
+ "services": [],
+ "sells": [
+  {
+   "id": 2389,
+   "name": "spear",
+   "price": 10
+  },
+  {
+   "id": 2384,
+   "name": "rapier",
+   "price": 15
+  },
+  {
+   "id": 2385,
+   "name": "sabre",
+   "price": 25
+  },
+  {
+   "id": 2376,
+   "name": "sword",
+   "price": 85
+  },
+  {
+   "id": 2378,
+   "name": "battle axe",
+   "price": 235
+  },
+  {
+   "id": 2417,
+   "name": "battle hammer",
+   "price": 350
+  },
+  {
+   "id": 2394,
+   "name": "morning star",
+   "price": 430
+  },
+  {
+   "id": 2377,
+   "name": "two handed sword",
+   "price": 950
+  },
+  {
+   "id": 2382,
+   "name": "club",
+   "price": 5
+  },
+  {
+   "id": 2379,
+   "name": "dagger",
+   "price": 5
+  },
+  {
+   "id": 2398,
+   "name": "mace",
+   "price": 90
+  },
+  {
+   "id": 2399,
+   "name": "throwing star",
+   "price": 50
+  }
+ ],
+ "buys": [
+  {
+   "id": 2398,
+   "name": "mace",
+   "price": 23
+  },
+  {
+   "id": 2379,
+   "name": "dagger",
+   "price": 1
+  },
+  {
+   "id": 2395,
+   "name": "carlin sword",
+   "price": 118
+  },
+  {
+   "id": 2382,
+   "name": "club",
+   "price": 1
+  },
+  {
+   "id": 2389,
+   "name": "spear",
+   "price": 1
+  },
+  {
+   "id": 2384,
+   "name": "rapier",
+   "price": 3
+  },
+  {
+   "id": 2385,
+   "name": "sabre",
+   "price": 5
+  },
+  {
+   "id": 2376,
+   "name": "sword",
+   "price": 15
+  },
+  {
+   "id": 2378,
+   "name": "battle axe",
+   "price": 75
+  },
+  {
+   "id": 2417,
+   "name": "battle hammer",
+   "price": 50
+  },
+  {
+   "id": 2394,
+   "name": "morning star",
+   "price": 100
+  },
+  {
+   "id": 2377,
+   "name": "two handed sword",
+   "price": 190
+  },
+  {
+   "id": 2381,
+   "name": "halberd",
+   "price": 310
+  },
+  {
+   "id": 2387,
+   "name": "double axe",
+   "price": 260
+  },
+  {
+   "id": 2391,
+   "name": "war hammer",
+   "price": 470
+  }
+ ],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Welcome [your name]! See the fine weapons I sell."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye. Come back soon."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job",
+     "shop"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell weapons that are as lethal as the bite of the desertlion and as quick as the sandwasp."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My name is Habdel Ibn Haqui."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Don't worry, there is enough time left to finish our deal."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "help"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell and buy weapons. Just ask what you need or tell me what you offer."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "monster",
+     "dungeon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "With my weapons you have to fear the monsters no longer and you will brave any danger or dungeon!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "drefia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Even the undead will fall a second time for the weapons you buy from me."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thanks",
+     "thank you"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You are welcome."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "do you sell",
+     "do you have"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Which of my powerful weapons do you need?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "offer",
+     "weapon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My offers are light and heavy weapons."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "light",
+     "light weapon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have clubs, daggers, spears, swords, maces, rapiers, morning stars, and sabres. What's your choice?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "heavy",
+     "heavy weapon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have the best two handed swords in Tibia. I also sell battle hammers and battle axes. What's your choice?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "armor",
+     "shield",
+     "helmet",
+     "trousers",
+     "legs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell only weapons. For armor, ask Azil in the other shop."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I will have finished soon [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye and please come back soon."
+      ],
+      "ends": true
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy a spear for 10 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Thank you. Here it is."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "Sorry, you do not have enough gold."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Maybe you will buy it another time."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "sell",
+    "question": "Do you want to sell a mace for 23 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have it"
+        ],
+        "text": [
+         "Fine. Here is your money."
+        ],
+        "does": [
+         {
+          "text": "Takes it"
+         },
+         {
+          "text": "You get the money"
+         }
+        ]
+       },
+       {
+        "if": [
+         "it is more than one"
+        ],
+        "text": [
+         "Sorry, you do not have that many."
+        ]
+       },
+       {
+        "text": [
+         "Sorry, you do not have one."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Maybe next time."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

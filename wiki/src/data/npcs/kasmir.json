@@ -1,0 +1,1138 @@
+{
+ "name": "Kasmir",
+ "look": {
+  "type": 130,
+  "head": 76,
+  "body": 0,
+  "legs": 38,
+  "feet": 95
+ },
+ "town": "Darashia",
+ "place": "1 tile west and 2 tiles north of Darashia, 6 floors up",
+ "x": 33212,
+ "y": 32452,
+ "z": 1,
+ "job": "I am a chosen of Daraman.",
+ "services": [
+  "Heals you if you are badly hurt"
+ ],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Blessings",
+   "about": "Five blessings from priests in different places. You lose them when you die.",
+   "text": "Tells you about the blessings, and which of them you have.",
+   "others": [
+    "Eremo",
+    "Kawill",
+    "Pydar",
+    "Edala",
+    "Norf",
+    "Humphrey"
+   ]
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "my heart belongs to"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are male"
+      ],
+      "text": [
+       "I ask thee, [your name], will you honor your bride and stay at her side even in the darkest hours live could bring upon you?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes",
+         "i will"
+        ],
+        "answers": [
+         {
+          "text": [
+           "So by the powers of the gods your souls are now bound together for eternity. May the gods watch with grace over your further live as a married couple. Go now and celebrate your marriage!"
+          ],
+          "ends": true
+         }
+        ]
+       },
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Your neglection of love hurts my heart. Leave now!"
+          ],
+          "ends": true
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are female"
+      ],
+      "text": [
+       "I ask thee, [your name], will you honor your groom and stay at his side even in the darkest hours live could bring upon you?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "May Daraman enlighten you [your name]!"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye, [your name]. May Daraman's all-seeing eye watch your travels!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am a chosen of Daraman."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "news"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Don't look for news when you don't know the past."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Kasmir Ibn Darasir."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The world is only a portal the gods created to allow our ascension to heaven."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ascension",
+     "heaven"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Daraman had a vision that all mortals are able to ascend to heaven, becoming celestial beings."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "celestial"
+    ],
+    "answers": [
+     {
+      "text": [
+       "By enhancing one's soul a mortal can ascend to heaven. If you are not prepared to ascend, you are bound to this world by reincarnation."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "reincarnation"
+    ],
+    "answers": [
+     {
+      "text": [
+       "If your soul is not strong and purified, you will not ascend but return to life on death, even losing strength in the process."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "necromancer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Undeath is even worse than reincarnation. Those souls are nothing but a rotting mockery of a soul on the path of ascension."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "daraman"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Daraman travelled the world and learned the secrets of the ancients. At last he learned the secret of ascension and founded his philosophy."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "soul"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The soul was made by the gods and therefore is divine. So by enhancing its divinity it can become more like the image of its creators."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "philosophy"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Daraman led his followers to this promised land to follow his teachings. It was named Darama after him later."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "darama"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This land is harsh and challenging. It's far away from temptations and delusions. Here Daraman's people can concentrate on themselves."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "how are you"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Thank you, I'm fine and my soul is strong."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Go to the bazaar if you are interested in worldly wealth."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sin",
+     "sins"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Do you whish to confess your sins?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "So what does trouble your soul, pilgrim?"
+          ],
+          "replies": [
+           {
+            "say": [
+             "anything"
+            ],
+            "answers": [
+             {
+              "text": [
+               "Meditate on that and try harder to improve soul."
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "As you wish."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "god",
+     "gods"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The gods are in heaven and far away. You are here. So concentrate on your soul and take care for it on your own."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "life"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Life is divine though not without flaws."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "citizen"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The people are too concerned about the illusions of the moment and care less and less about Daraman's philosophy."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "caliph"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The caliph is heavily involved in the affairs in the world, but one has to make this sacrifice for the welfare of all."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "monster"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They misuse their god given souls for evil and must be destroyed."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "quest",
+     "mission"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Your quest should be to prepare your soul for ascension."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gold",
+     "money",
+     "donation"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Do you want to make a donation?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have the money"
+          ],
+          "text": [
+           "May Daraman guide your quest for ascension."
+          ],
+          "does": [
+           {
+            "text": "You pay 15 gold"
+           }
+          ]
+         },
+         {
+          "text": [
+           "Don't be ashamed, but you lack the gold."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "As you wish."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fight",
+     "slay"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Fight is unavoidable sometimes. Make sure only your body is hurt but not your soul."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "heal"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have less than 40 health"
+      ],
+      "text": [
+       "You are hurt, pilgrim. I will heal your wounds."
+      ],
+      "does": [
+       {
+        "text": "Heals you to 40 health"
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are poisoned"
+      ],
+      "text": [
+       "You are poisoned, pilgrim. I will help you."
+      ],
+      "does": [
+       {
+        "text": "Cures your poison"
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are burning"
+      ],
+      "text": [
+       "You are burning, pilgrim. I will help you."
+      ],
+      "does": [
+       {
+        "text": "You stop burning"
+       }
+      ]
+     },
+     {
+      "text": [
+       "You aren't looking that bad. Sorry, I can't help you. But if you are looking for additional protection you should go on the pilgrimage of ashes."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "pilgrimage",
+     "ashes"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Whenever you receive a lethal wound your lifeforce is damaged. With every single of the five blessings you have this damage will be reduced."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "blessing"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There are five different blessings available in five sacred places. These blessings are: the spiritual shielding, the spark of the phoenix, the embrace of tibia, the fire of the suns and the wisdom of solitude."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sacred places"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Just ask in which of the five blessings you are interested in."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "spiritual",
+     "shielding"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have the spiritual shielding"
+      ],
+      "text": [
+       "I see you received the spiritual shielding in the whiteflower temple south of Thais."
+      ]
+     },
+     {
+      "text": [
+       "You can receive the spiritual shielding in the whiteflower temple south of Thais."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "spark",
+     "phoenix"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have the spark of the phoenix"
+      ],
+      "text": [
+       "I an sense that the spark of the phoenix already was given to you by the dwarven priests of earth and fire in Kazordoon."
+      ]
+     },
+     {
+      "text": [
+       "The spark of the phoenix is given by the dwarven priests of earth and fire in Kazordoon."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "embrace"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have the embrace of Tibia"
+      ],
+      "text": [
+       "I can sense the druids north of Carlin provided you with the embrace of tibia."
+      ]
+     },
+     {
+      "text": [
+       "The druids north of Carlin can provide you with the embrace of tibia."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fire suns",
+     "suns"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have the fire of the suns"
+      ],
+      "text": [
+       "I can see you recieved the blessing of the two suns in the suntower near Ab'Dendriel ."
+      ]
+     },
+     {
+      "text": [
+       "Ask for the blessing of the two suns in the suntower near Ab'Dendriel ."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "wisdom",
+     "solitude"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have the wisdom of solitude"
+      ],
+      "text": [
+       "I can sense you already talked to the hermit Eremo on the isle of Cormaya and recieved this blessing."
+      ]
+     },
+     {
+      "text": [
+       "Talk to the hermit Eremo on the isle of Cormaya about this blessing."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "help"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have less than 40 health"
+      ],
+      "text": [
+       "You are hurt, pilgrim. I will heal your wounds."
+      ],
+      "does": [
+       {
+        "text": "Heals you to 40 health"
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are poisoned"
+      ],
+      "text": [
+       "You are poisoned, pilgrim. I will help you."
+      ],
+      "does": [
+       {
+        "text": "Cures your poison"
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are burning"
+      ],
+      "text": [
+       "You are burning, pilgrim. I will help you."
+      ],
+      "does": [
+       {
+        "text": "You stop burning"
+       }
+      ]
+     },
+     {
+      "text": [
+       "You aren't looking so bad. Sorry, I need my powers for cases more severe than yours."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "His soul is corrupted beyond any hope for ascension."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Now, it is [time]."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Your greed for such items can easily corrupt your soul."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fardos"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Fardos is the creator. It was his work that we possess divine souls."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "uman"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Uman is the positive aspect of magic. His powers flow through each Tibian, making us his children."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "suon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Suon is the sun. He watches our ascension."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "crunor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Crunor is the force of life and part of our all being."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "nornur"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Nornur is the mysterious god of fate. Daraman taught us that he is the judge who allows ascension."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bastesh"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Bastesh is the goddess of the seas, and deep as the see is our soul, indeed."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kirok"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Kirok is called the mad one. He gifted us with the creativity to achive our ascension."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "toth"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Toth is the final judge. The unworthy are condemened to reincarnation."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "banor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Banor is the very proof that ascension is possible."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibiasula"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Though this entity is dead, Tibiasula's energy is present in all of us."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sula"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sula is the raw force of water."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "air"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Air is without true mind and meaning."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fire"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Fire is without true mind and meaning."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "zathroth"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Zathroth is the corruptor of souls who does not want mortals to ascend and become more like him."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fafnar"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Fafnar is a test for our endurance and dilligence."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "brog"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Brog's hot blood is in our veins, tempting us and distracting us from improvement of our souls."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "urgith"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The bonemaster is strong in the ruins of Drefia. There you can test the braveness of your soul ... or lose it to his minions."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "archdemons",
+     "ruthless seven"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They are soulless and therefore without true power in the end."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "marriage",
+     "ceremony"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You want me to initiate a marriage ceremony?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes",
+         "i will"
+        ],
+        "answers": [
+         {
+          "text": [
+           "In the Name of the Gods of good, I ask thee, if both of you are prepared and ready!"
+          ],
+          "replies": [
+           {
+            "say": [
+             "yes",
+             "i will"
+            ],
+            "answers": [
+             {
+              "text": [
+               "Silence please! I hereby invoke the attention of the eternal powers looking over our souls and lives. May the gods bless us!"
+              ],
+              "replies": [
+               {
+                "say": [
+                 "may gods bless us"
+                ],
+                "answers": [
+                 {
+                  "if": [
+                   "you are male"
+                  ],
+                  "text": [
+                   "I ask thee, [your name], will you honor your bride and stay at her side even in the darkest hours live could bring upon you?"
+                  ],
+                  "replies": [
+                   {
+                    "say": [
+                     "yes"
+                    ],
+                    "answers": [
+                     {
+                      "if": [
+                       "you are male"
+                      ],
+                      "text": [
+                       "So by the powers of the gods your soul is now bound to your bride. Bride, step forward and tell me to whom your heart belongs!"
+                      ],
+                      "ends": true
+                     },
+                     {
+                      "if": [
+                       "you are female"
+                      ],
+                      "text": [
+                       "So by the powers of the gods your soul is now bound to your groom. Groom, step forward and tell me to whom your heart belongs!"
+                      ],
+                      "ends": true
+                     }
+                    ]
+                   },
+                   {
+                    "say": [
+                     "i will"
+                    ],
+                    "answers": [
+                     {
+                      "if": [
+                       "you are male"
+                      ],
+                      "text": [
+                       "So by the powers of the gods your soul is now bound to your bride. Bride, step forward and tell me to whom your heart belongs!"
+                      ],
+                      "ends": true
+                     },
+                     {
+                      "text": [
+                       "So by the powers of the gods your soul is now bound to your groom. Groom, step forward and tell me to whom your heart belongs!"
+                      ],
+                      "ends": true
+                     }
+                    ]
+                   }
+                  ]
+                 },
+                 {
+                  "if": [
+                   "you are female"
+                  ],
+                  "text": [
+                   "I ask thee, [your name], will you honor your groom and stay at his side even in the darkest hours live could bring upon you?"
+                  ]
+                 }
+                ]
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Perhaps another time. Marriage isn't a step one should consider without love in the heart."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "May Daraman fulfill you with patience, [your name]. Wait please."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Gone like a Djinn..."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,487 @@
+{
+ "name": "Romella",
+ "look": {
+  "type": 139,
+  "head": 79,
+  "body": 39,
+  "legs": 77,
+  "feet": 115
+ },
+ "town": "Venore",
+ "place": "44 tiles west and 41 tiles south of Venore, 1 floor up",
+ "x": 32913,
+ "y": 32117,
+ "z": 6,
+ "job": "I am Romella, and I will be serving you today.",
+ "services": [],
+ "sells": [
+  {
+   "id": 2379,
+   "name": "dagger",
+   "price": 5
+  },
+  {
+   "id": 2380,
+   "name": "hand axe",
+   "price": 8
+  },
+  {
+   "id": 2389,
+   "name": "spear",
+   "price": 10
+  },
+  {
+   "id": 2384,
+   "name": "rapier",
+   "price": 15
+  },
+  {
+   "id": 2386,
+   "name": "axe",
+   "price": 20
+  },
+  {
+   "id": 2385,
+   "name": "sabre",
+   "price": 35
+  },
+  {
+   "id": 2376,
+   "name": "sword",
+   "price": 85
+  },
+  {
+   "id": 2398,
+   "name": "mace",
+   "price": 90
+  },
+  {
+   "id": 2417,
+   "name": "battle hammer",
+   "price": 350
+  },
+  {
+   "id": 2420,
+   "name": "machete",
+   "price": 35
+  },
+  {
+   "id": 2410,
+   "name": "throwing knife",
+   "price": 25
+  }
+ ],
+ "buys": [
+  {
+   "id": 2377,
+   "name": "two handed sword",
+   "price": 450
+  },
+  {
+   "id": 2378,
+   "name": "battle axe",
+   "price": 80
+  },
+  {
+   "id": 2379,
+   "name": "dagger",
+   "price": 2
+  },
+  {
+   "id": 2380,
+   "name": "hand axe",
+   "price": 4
+  },
+  {
+   "id": 2381,
+   "name": "halberd",
+   "price": 400
+  },
+  {
+   "id": 2384,
+   "name": "rapier",
+   "price": 5
+  },
+  {
+   "id": 2385,
+   "name": "sabre",
+   "price": 12
+  },
+  {
+   "id": 2386,
+   "name": "axe",
+   "price": 7
+  },
+  {
+   "id": 2389,
+   "name": "spear",
+   "price": 3
+  },
+  {
+   "id": 2394,
+   "name": "morning star",
+   "price": 90
+  },
+  {
+   "id": 2398,
+   "name": "mace",
+   "price": 30
+  },
+  {
+   "id": 2406,
+   "name": "short sword",
+   "price": 10
+  },
+  {
+   "id": 2417,
+   "name": "battle hammer",
+   "price": 120
+  },
+  {
+   "id": 2376,
+   "name": "sword",
+   "price": 25
+  }
+ ],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I welcome thee, [your name]!"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Goodbye and please bring more gold next time <chuckles>. I mean, it would be nice to see you again."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job",
+     "shop",
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am Romella, and I will be serving you today."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It is [time]."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king",
+     "tibianus"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The only royal thing we feel here is the royal tax."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "army"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our warehouse is the main supplier of the local garrison."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Make sure to buy some extra weapons before facing that one."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I heard the amazons are after it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "news"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It says the amazons are looking for a certain magical weapon in this area."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "amazon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I wonder how they finance themselves. I bet they are secretly trading in some strange stuff."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "help"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The weapons we sell are all help you need."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "monster"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Just buy enough weapons and you don't have to fear them."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "swamp"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Don't go exploring without weapons. Especially you'll need a machete."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thanks",
+     "thank you"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You are welcome."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "offer",
+     "do you sell",
+     "do you have"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell several weapons."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "weapon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have hand axes, axes, spears, maces, battle hammers, swords, rapiers, daggers, sabres, and machetes. What's your choice?"
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Just one more moment please, [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Goodbye and please bring more gold next time <chuckles>. I mean, it would be nice to see you again."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy a dagger for 5 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Thank you. Here it is."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "Sorry, you do not have enough gold."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Maybe you will buy it another time."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "sell",
+    "question": "Do you want to sell a two handed sword for 450 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have it"
+        ],
+        "text": [
+         "Ok. Here is your money."
+        ],
+        "does": [
+         {
+          "text": "Takes it"
+         },
+         {
+          "text": "You get the money"
+         }
+        ]
+       },
+       {
+        "if": [
+         "it is more than one"
+        ],
+        "text": [
+         "Sorry, you do not have so many."
+        ]
+       },
+       {
+        "text": [
+         "Sorry, you do not have one."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Maybe next time."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

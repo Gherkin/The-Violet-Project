@@ -1,0 +1,1051 @@
+{
+ "name": "Shiriel",
+ "look": {
+  "type": 144,
+  "head": 2,
+  "body": 103,
+  "legs": 0,
+  "feet": 95
+ },
+ "town": "Ab'Dendriel",
+ "place": "62 tiles west and 23 tiles south of Ab'Dendriel, 1 floor up",
+ "x": 32670,
+ "y": 31657,
+ "z": 6,
+ "job": "I sell mystic runes, spellbooks, wands, rods and fluids of life or mana.",
+ "services": [],
+ "sells": [
+  {
+   "id": 2006,
+   "name": "vial of life fluid",
+   "price": 60
+  },
+  {
+   "id": 2006,
+   "name": "vial of mana fluid",
+   "price": 55
+  },
+  {
+   "id": 2260,
+   "name": "blank rune",
+   "price": 10
+  },
+  {
+   "id": 2175,
+   "name": "spellbook",
+   "price": 150
+  },
+  {
+   "id": 2287,
+   "name": "spell rune",
+   "price": 40,
+   "charges": 5,
+   "say": "light magic missile rune"
+  },
+  {
+   "id": 2285,
+   "name": "spell rune",
+   "price": 65,
+   "charges": 3,
+   "say": "poison field rune"
+  },
+  {
+   "id": 2266,
+   "name": "spell rune",
+   "price": 65,
+   "charges": 1,
+   "say": "antidote rune"
+  },
+  {
+   "id": 2301,
+   "name": "spell rune",
+   "price": 85,
+   "charges": 3,
+   "say": "fire field rune"
+  },
+  {
+   "id": 2265,
+   "name": "spell rune",
+   "price": 95,
+   "charges": 1,
+   "say": "intense healing rune"
+  },
+  {
+   "id": 2302,
+   "name": "spell rune",
+   "price": 95,
+   "charges": 2,
+   "say": "fireball rune"
+  },
+  {
+   "id": 2261,
+   "name": "spell rune",
+   "price": 45,
+   "charges": 3,
+   "say": "destroy field rune"
+  },
+  {
+   "id": 2311,
+   "name": "spell rune",
+   "price": 125,
+   "charges": 5,
+   "say": "heavy magic missile rune"
+  },
+  {
+   "id": 2277,
+   "name": "spell rune",
+   "price": 115,
+   "charges": 3,
+   "say": "energy field rune"
+  },
+  {
+   "id": 2273,
+   "name": "spell rune",
+   "price": 175,
+   "charges": 1,
+   "say": "ultimate healing rune"
+  },
+  {
+   "id": 2290,
+   "name": "spell rune",
+   "price": 80,
+   "charges": 1,
+   "say": "convince creature rune"
+  },
+  {
+   "id": 2304,
+   "name": "spell rune",
+   "price": 180,
+   "charges": 2,
+   "say": "great fireball rune"
+  },
+  {
+   "id": 2291,
+   "name": "spell rune",
+   "price": 210,
+   "charges": 1,
+   "say": "chameleon rune"
+  },
+  {
+   "id": 2305,
+   "name": "spell rune",
+   "price": 235,
+   "charges": 2,
+   "say": "fire bomb rune"
+  },
+  {
+   "id": 2289,
+   "name": "spell rune",
+   "price": 210,
+   "charges": 4,
+   "say": "poison wall rune"
+  },
+  {
+   "id": 2313,
+   "name": "spell rune",
+   "price": 250,
+   "charges": 3,
+   "say": "explosion rune"
+  },
+  {
+   "id": 2303,
+   "name": "spell rune",
+   "price": 245,
+   "charges": 4,
+   "say": "fire wall rune"
+  },
+  {
+   "id": 2268,
+   "name": "spell rune",
+   "price": 325,
+   "charges": 1,
+   "say": "sudden death rune"
+  },
+  {
+   "id": 2279,
+   "name": "spell rune",
+   "price": 340,
+   "charges": 4,
+   "say": "energy wall rune"
+  },
+  {
+   "id": 2190,
+   "name": "wand of vortex",
+   "price": 500
+  },
+  {
+   "id": 2191,
+   "name": "wand of dragonbreath",
+   "price": 1000
+  },
+  {
+   "id": 2188,
+   "name": "wand of plague",
+   "price": 5000
+  },
+  {
+   "id": 2189,
+   "name": "wand of cosmic energy",
+   "price": 10000
+  },
+  {
+   "id": 2182,
+   "name": "snakebite rod",
+   "price": 500
+  },
+  {
+   "id": 2186,
+   "name": "moonlight rod",
+   "price": 1000
+  },
+  {
+   "id": 2185,
+   "name": "volcanic rod",
+   "price": 5000
+  },
+  {
+   "id": 2181,
+   "name": "quagmire rod",
+   "price": 10000
+  }
+ ],
+ "buys": [
+  {
+   "id": 2006,
+   "name": "vial",
+   "price": 5
+  }
+ ],
+ "spells": [],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Free wand or rod",
+   "about": "Each sorcerer gets one wand of vortex for free, and each druid one snakebite rod.",
+   "text": "Gives you the free one. You get it only once, from one NPC.",
+   "others": []
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "ashari"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ashari [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "asha thrazi",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Asha Thrazi."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell mystic runes, spellbooks, wands, rods and fluids of life or mana."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am Shiriel Sharaziel."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Time was mastered by my people long ago."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "elves"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our noble race has knowledge of secrets beyond your comprehension."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dwarfs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Not worth to bother about."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "humans"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Cursed with a short livespan and not worth to be remembered."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "troll"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We should eradicate them all."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "cenath"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We are the teachers to the other castes."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kuridai"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Their knowledge is limited."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "deraisim"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They lack the patience that suits a race with our lifespan."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "abdaisim"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I think they are lost forever."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "teshial"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They were not prepared for what they encountered in their quest for knowledge. WE will be prepared."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A humanbreed abnomination."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "crunor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have no time for superstition."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I would love to analyse it one day."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "news"
+    ],
+    "answers": [
+     {
+      "text": [
+       "News are secrets and you are not worthy of my secrets."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "magic"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I could teach you some spells ... but I won't."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "rune"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell blank runes and spell runes."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "deposit",
+     "vial",
+     "flask"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I will pay you 5 gold for every empty vial, ok?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have a vial"
+          ],
+          "text": [
+           "Here you are ... [price] gold."
+          ],
+          "does": [
+           {
+            "text": "Takes every vial that you have"
+           },
+           {
+            "text": "You get the money"
+           }
+          ]
+         },
+         {
+          "text": [
+           "You don't have any empty vials."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Hmm, but please keep Tibia litter free."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "spell rune"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell missile runes, explosive runes, field runes, wall runes, bomb runes, healing runes, convince creature runes and chameleon runes."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "missile rune"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can offer you light magic missile runes, heavy magic missile runes and sudden death runes."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "explosive rune"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can offer you fireball runes, great fireball runes and explosion runes."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "field rune"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can offer you fire field runes, energy field runes, poison field runes and destroy field runes."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "wall rune"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can offer you fire wall runes, energy wall runes and poison wall runes."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bomb rune"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can offer you firebomb runes."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "healing rune"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can offer you antidote runes, intense healing runes and ultimate healing runes."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "envenom rune",
+     "desintegrate rune",
+     "poison bomb rune",
+     "soulfire rune",
+     "energy bomb rune",
+     "magic wall rune",
+     "animate dead rune",
+     "paralyze rune"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sorry, but runes of this type can't be purchased here."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "wand"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Wands can be wielded by sorcerers only and have a certain level requirement. There are five different wands, would you like to hear about them?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "The names of the wands are 'Wand of Vortex', 'Wand of Dragonbreath', 'Wand of Plague', 'Wand of Cosmic Energy' and 'Wand of Inferno'. Which one would you like to buy?"
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Maybe another time."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Maybe another time."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "rod"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Rods can be wielded by druids only and have a certain level requirement. There are five different rods, would you like to hear about them?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "The names of the rods are 'Snakebite Rod', 'Moonlight Rod', 'Volcanic Rod', 'Quagmire Rod', and 'Tempest Rod'. Which one would you like to buy?"
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Maybe another time."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Maybe another time."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "wand of vortex"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a sorcerer",
+       "you have not had the free wand or rod"
+      ],
+      "text": [
+       "Oh, is this your first wand of vortex? Take this little present from me as a free sample!"
+      ],
+      "does": [
+       {
+        "text": "Now you have had the free wand or rod"
+       },
+       {
+        "text": "You get a wand of vortex"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "snakebite rod"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are a druid",
+       "you have not had the free wand or rod"
+      ],
+      "text": [
+       "Oh, is this your first snakebite rod? Take this little present from me as a free sample!"
+      ],
+      "does": [
+       {
+        "text": "Now you have had the free wand or rod"
+       },
+       {
+        "text": "You get a snakebite rod"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "wand of inferno"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sorry, this wand contains magic far too powerful and we are afraid to store it here. I heard they have a few of these at the Edron academy though."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tempest rod"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sorry, this rod contains magic far too powerful and we are afraid to store it here. I heard they have a few of these at the Edron academy though."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "[number] wand of inferno"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sorry, this wand contains far too powerful magic and we are afraid to store it here. I heard they have a few of these at the Edron academy though."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "[number] tempest rod"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sorry, this rod contains far too powerful magic and we are afraid to store it here. I heard they have a few of these at the Edron academy though."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "ashari"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Wait, [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Asha Thrazi."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy a blank rune for 10 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Here you are."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "Come back, when you have enough money."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Hmm, but next time."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "buy",
+    "question": "Do you want to buy life fluid for 60 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Here you are. There is a deposit of 5 gold on the vial."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get a vial"
+         }
+        ]
+       },
+       {
+        "text": [
+         "Come back, when you have enough money."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Hmm, but next time."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "buy",
+    "question": "Do you want to buy a light magic missile rune for 40 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Here you are."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "Sorry, you don't have enough gold."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "As you wish."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "buy",
+    "question": "This wand is only for sorcerers of level 7 and above. Would you like to buy a wand of vortex for 500 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Here you are."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "Sorry, you don't have enough gold."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "You don't know what you're missing."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,999 @@
+{
+ "name": "Sam",
+ "look": {
+  "type": 131,
+  "head": 57,
+  "body": 112,
+  "legs": 48,
+  "feet": 95
+ },
+ "town": "Thais",
+ "place": "9 tiles west and 42 tiles north of Thais, on the ground floor",
+ "x": 32360,
+ "y": 32199,
+ "z": 7,
+ "job": "I am the blacksmith. If you need weapons or armor - just ask me.",
+ "services": [],
+ "sells": [
+  {
+   "id": 2379,
+   "name": "dagger",
+   "price": 5
+  },
+  {
+   "id": 2380,
+   "name": "hand axe",
+   "price": 8
+  },
+  {
+   "id": 2389,
+   "name": "spear",
+   "price": 10
+  },
+  {
+   "id": 2384,
+   "name": "rapier",
+   "price": 15
+  },
+  {
+   "id": 2386,
+   "name": "axe",
+   "price": 20
+  },
+  {
+   "id": 2385,
+   "name": "sabre",
+   "price": 35
+  },
+  {
+   "id": 2376,
+   "name": "sword",
+   "price": 85
+  },
+  {
+   "id": 2398,
+   "name": "mace",
+   "price": 90
+  },
+  {
+   "id": 2417,
+   "name": "battle hammer",
+   "price": 350
+  },
+  {
+   "id": 2410,
+   "name": "throwing knife",
+   "price": 25
+  },
+  {
+   "id": 2464,
+   "name": "chain armor",
+   "price": 200
+  },
+  {
+   "id": 2465,
+   "name": "brass armor",
+   "price": 450
+  },
+  {
+   "id": 2467,
+   "name": "leather armor",
+   "price": 35
+  },
+  {
+   "id": 2458,
+   "name": "chain helmet",
+   "price": 52
+  },
+  {
+   "id": 2461,
+   "name": "leather helmet",
+   "price": 12
+  },
+  {
+   "id": 2509,
+   "name": "steel shield",
+   "price": 240
+  },
+  {
+   "id": 2512,
+   "name": "wooden shield",
+   "price": 15
+  },
+  {
+   "id": 2648,
+   "name": "chain legs",
+   "price": 80
+  }
+ ],
+ "buys": [
+  {
+   "id": 2377,
+   "name": "two handed sword",
+   "price": 450
+  },
+  {
+   "id": 2378,
+   "name": "battle axe",
+   "price": 80
+  },
+  {
+   "id": 2379,
+   "name": "dagger",
+   "price": 2
+  },
+  {
+   "id": 2380,
+   "name": "hand axe",
+   "price": 4
+  },
+  {
+   "id": 2381,
+   "name": "halberd",
+   "price": 400
+  },
+  {
+   "id": 2384,
+   "name": "rapier",
+   "price": 5
+  },
+  {
+   "id": 2385,
+   "name": "sabre",
+   "price": 12
+  },
+  {
+   "id": 2386,
+   "name": "axe",
+   "price": 7
+  },
+  {
+   "id": 2389,
+   "name": "spear",
+   "price": 3
+  },
+  {
+   "id": 2394,
+   "name": "morning star",
+   "price": 90
+  },
+  {
+   "id": 2398,
+   "name": "mace",
+   "price": 30
+  },
+  {
+   "id": 2406,
+   "name": "short sword",
+   "price": 10
+  },
+  {
+   "id": 2417,
+   "name": "battle hammer",
+   "price": 120
+  },
+  {
+   "id": 2376,
+   "name": "sword",
+   "price": 25
+  },
+  {
+   "id": 2467,
+   "name": "leather armor",
+   "price": 12
+  },
+  {
+   "id": 2464,
+   "name": "chain armor",
+   "price": 70
+  },
+  {
+   "id": 2465,
+   "name": "brass armor",
+   "price": 150
+  },
+  {
+   "id": 2463,
+   "name": "plate armor",
+   "price": 400
+  },
+  {
+   "id": 2648,
+   "name": "chain legs",
+   "price": 25
+  },
+  {
+   "id": 2461,
+   "name": "leather helmet",
+   "price": 4
+  },
+  {
+   "id": 2458,
+   "name": "chain helmet",
+   "price": 17
+  },
+  {
+   "id": 2457,
+   "name": "steel helmet",
+   "price": 190
+  },
+  {
+   "id": 2512,
+   "name": "wooden shield",
+   "price": 5
+  },
+  {
+   "id": 2513,
+   "name": "battle shield",
+   "price": 95
+  },
+  {
+   "id": 2509,
+   "name": "steel shield",
+   "price": 80
+  },
+  {
+   "id": 2472,
+   "name": "magic plate armor",
+   "price": 6400
+  }
+ ],
+ "spells": [],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Sam's Old Backpack Quest",
+   "about": "Find the backpack that Sam lost, for a dwarven armor.",
+   "text": "Wants his old backpack.",
+   "others": [
+    "Kroox"
+   ],
+   "page": "sams-old-backpack-quest"
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello sam",
+     "hi sam"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hi [your name]. Can I do something for you?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Welcome to my shop, adventurer [your name]!"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye and come again."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job",
+     "shop"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am the blacksmith. If you need weapons or armor - just ask me."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My name is Samuel, but you can call me Sam."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It is [time]."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king",
+     "tibianus"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The king supports Tibia's economy a lot."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "quentin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He is a monk of some kind!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "lynda"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Uhm! ---blush---"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "harkath",
+     "general"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A warrior who is a joy for Banor."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "army"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I supply the army with weapons and armor."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A threat for mankind! Buy weapons to be ready to face him."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sam"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I was named after my grandfather."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gorn"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He can tell a tale or two about his adventures with baxter in their younger days."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "frodo"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't like crowded places like his bar."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "elane"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Oh, I hardly know her."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "muriel"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sorcerers seldom need my skills."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gregor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "His guild relies heavily on my wares."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "marvik"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I never visited his ... cave or whatever it's called."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bozo"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He is funny now and then."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "baxter"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A fine warrior."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "oswald"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Oswald isn't one of the most liked people in this city."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sherry",
+     "donald",
+     "mcronald"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The McRonalds are the local farmers, aren't they?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "lugri"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I just know some rumours that he is a follower of evil."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It is rumoured to be a weapon beyond mortal craftsmanship."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "news"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I know nothing of interest."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "help"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell and buy weapons, armor, helmets, and shields. So you are able to slash the monsters."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "monster"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Yeah, these awful beasts. They live in the forests near the city and in the sewers and dungeons."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dungeon",
+     "sewer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Below our city are the sewers and I heard about a passage to the deeper dungeons."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "passage"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Don't ask me. I have never been there."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thanks",
+     "thank you"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You are welcome."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "offer",
+     "do you sell",
+     "do you have"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My offers are weapons, armors, helmets, legs, and shields."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "weapon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have hand axes, axes, spears, maces, battle hammers, swords, rapiers, daggers, and sabres. What's your choice?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "helmet"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am selling leather helmets and chain helmets. What do you want?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "armor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am selling leather, chain and brass armors. What do you need?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "shield"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am selling wooden shields and steel shields. What do you want?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "trousers",
+     "legs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am selling chain legs. Do you want to buy any?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sell magic plate armor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "WOW! Do you really want to sell me a MAGIC plate armor?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Oh, unbelievable! I would pay 6400 gold for this wonderful piece of armor. Are you still interested?"
+          ],
+          "replies": [
+           {
+            "say": [
+             "yes"
+            ],
+            "answers": [
+             {
+              "if": [
+               "you have a magic plate armor"
+              ],
+              "text": [
+               "Finally it is mine! Here is your money. Can I be of any further help?"
+              ],
+              "does": [
+               {
+                "text": "Takes a magic plate armor"
+               },
+               {
+                "text": "You get 6,400 gold"
+               }
+              ]
+             },
+             {
+              "text": [
+               "Argl! You do not have one! Trying to tease me? Get lost or I call the guards!"
+              ],
+              "ends": true
+             }
+            ]
+           },
+           {
+            "say": [
+             "anything else"
+            ],
+            "answers": [
+             {
+              "text": [
+               "Maybe my offer is too low? Unfortunately I can not bring up more money, I am just a smith."
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Hmmm, what a pity! I am looking for such an armor since I live in Thais."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "backpack"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have started “Sam's old backpack”"
+      ],
+      "text": [
+       "Yes, you brought back my old backpack. Thank you again."
+      ]
+     },
+     {
+      "if": [
+       "you have not started “Sam's old backpack”"
+      ],
+      "text": [
+       "What? Are you telling me you found my old adventurer's backpack that I lost years ago??"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have an old and used backpack"
+          ],
+          "text": [
+           "Thank you verry much! This brings back good old memories! Please, as a reward, travel to kazordoon and ask my old friend Kroox to provide you a special dwarven armor. ...",
+           "I will mail him about you immediately. Just tell him, his old buddy sam is sending you."
+          ],
+          "does": [
+           {
+            "text": "Takes an old and used backpack"
+           },
+           {
+            "text": "You are now at step 1 of “Sam's old backpack”"
+           }
+          ]
+         },
+         {
+          "if": [
+           "you do not have an old and used backpack"
+          ],
+          "text": [
+           "No, you don't have my old backpack. What a pity."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "What a pity."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "One moment please, [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye and come again."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy a dagger for 5 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Thank you. Here it is."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "Sorry, you do not have enough gold."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Maybe you will buy it another time."
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "sell",
+    "question": "Do you want to sell a two handed sword for 450 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have it"
+        ],
+        "text": [
+         "Ok. Here is your money."
+        ],
+        "does": [
+         {
+          "text": "Takes it"
+         },
+         {
+          "text": "You get the money"
+         }
+        ]
+       },
+       {
+        "if": [
+         "it is more than one"
+        ],
+        "text": [
+         "Sorry, you do not have so many."
+        ]
+       },
+       {
+        "text": [
+         "Sorry, you do not have one."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Maybe next time."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

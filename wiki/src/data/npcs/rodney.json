@@ -1,0 +1,328 @@
+{
+ "name": "Rodney",
+ "look": {
+  "type": 128,
+  "head": 95,
+  "body": 100,
+  "legs": 116,
+  "feet": 76
+ },
+ "town": "Venore",
+ "place": "14 tiles east and 35 tiles north of Venore, 1 floor up",
+ "x": 32971,
+ "y": 32041,
+ "z": 6,
+ "job": "I sell some local fruits.",
+ "services": [],
+ "sells": [
+  {
+   "id": 2681,
+   "name": "grapes",
+   "price": 3
+  },
+  {
+   "id": 2679,
+   "name": "cherry",
+   "price": 1
+  },
+  {
+   "id": 2674,
+   "name": "red apple",
+   "price": 3
+  },
+  {
+   "id": 2673,
+   "name": "pear",
+   "price": 4
+  }
+ ],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Greetings, [your name]. Can I help you?"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye, [your name]."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My name is Rodney."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell some local fruits."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It is [time] right now."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king",
+     "tibianus"
+    ],
+    "answers": [
+     {
+      "text": [
+       "King Tibianus! May the gods bless him!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "army"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am glad that the Thaian garrison is here to protect us."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sounds like the name of a foreign soup to me."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "What is that? Is it tasty?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The Thaian protectorate serves our beloved Venore well."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have seen only little of it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We have little contact with far Carlin, but I heared some renegade Amazons are terrorizing the area."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "edron"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our climate is quite rough, so we can only grow wheat here, but no fruits."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "news",
+     "rumour",
+     "rumor",
+     "amazon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Rumour goes that some amazons, who where banished from Carlin, took refuge near the swamps."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "buy",
+     "do you sell",
+     "do you have",
+     "offer",
+     "food"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can offer some of the local fruits."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fruit"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have apples, cherries, grapes, and pears. What would you like?"
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Just a moment, [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye, [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy grapes for 3 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Here."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "I'm sorry, you are out of funds."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Too bad."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

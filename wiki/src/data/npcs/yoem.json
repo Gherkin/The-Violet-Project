@@ -1,0 +1,816 @@
+{
+ "name": "Yoem",
+ "look": {
+  "type": 128,
+  "head": 41,
+  "body": 112,
+  "legs": 105,
+  "feet": 96
+ },
+ "town": "Edron",
+ "place": "88 tiles east and 152 tiles south of Edron, on the ground floor",
+ "x": 33305,
+ "y": 31966,
+ "z": 7,
+ "job": "Have you moved to a new home? I'm the specialist for equipping it.",
+ "services": [],
+ "sells": [
+  {
+   "id": 3928,
+   "name": "furniture package",
+   "price": 50,
+   "say": "knight statue"
+  },
+  {
+   "id": 3929,
+   "name": "furniture package",
+   "price": 50,
+   "say": "minotaur statue"
+  },
+  {
+   "id": 3930,
+   "name": "furniture package",
+   "price": 50,
+   "say": "goblin statue"
+  },
+  {
+   "id": 3908,
+   "name": "furniture package",
+   "price": 20,
+   "say": "small table"
+  },
+  {
+   "id": 3909,
+   "name": "furniture package",
+   "price": 25,
+   "say": "round table"
+  },
+  {
+   "id": 3910,
+   "name": "furniture package",
+   "price": 25,
+   "say": "square table"
+  },
+  {
+   "id": 3911,
+   "name": "furniture package",
+   "price": 30,
+   "say": "big table"
+  },
+  {
+   "id": 3901,
+   "name": "furniture package",
+   "price": 40,
+   "say": "red cushioned"
+  },
+  {
+   "id": 3902,
+   "name": "furniture package",
+   "price": 40,
+   "say": "green cushioned"
+  },
+  {
+   "id": 3903,
+   "name": "furniture package",
+   "price": 15,
+   "say": "wooden chair"
+  },
+  {
+   "id": 3904,
+   "name": "furniture package",
+   "price": 25,
+   "say": "rocking chair"
+  },
+  {
+   "id": 3905,
+   "name": "furniture package",
+   "price": 55,
+   "say": "sofa chair"
+  },
+  {
+   "id": 2100,
+   "name": "god flowers",
+   "price": 5
+  },
+  {
+   "id": 3937,
+   "name": "furniture package",
+   "price": 8,
+   "say": "indoor plant"
+  },
+  {
+   "id": 2102,
+   "name": "flower bowl",
+   "price": 6
+  },
+  {
+   "id": 2103,
+   "name": "honey flower",
+   "price": 5
+  },
+  {
+   "id": 2104,
+   "name": "potted flower",
+   "price": 5
+  },
+  {
+   "id": 1678,
+   "name": "small purple pillow",
+   "price": 20
+  },
+  {
+   "id": 1679,
+   "name": "small green pillow",
+   "price": 20
+  },
+  {
+   "id": 1680,
+   "name": "small red pillow",
+   "price": 20
+  },
+  {
+   "id": 1681,
+   "name": "small blue pillow",
+   "price": 20
+  },
+  {
+   "id": 1682,
+   "name": "small orange pillow",
+   "price": 20
+  },
+  {
+   "id": 1683,
+   "name": "small turquoise pillow",
+   "price": 20
+  },
+  {
+   "id": 1684,
+   "name": "small white pillow",
+   "price": 20
+  },
+  {
+   "id": 1690,
+   "name": "round blue pillow",
+   "price": 25
+  },
+  {
+   "id": 1692,
+   "name": "round purple pillow",
+   "price": 25
+  },
+  {
+   "id": 1691,
+   "name": "round red pillow",
+   "price": 25
+  },
+  {
+   "id": 1693,
+   "name": "round turquoise pillow",
+   "price": 25
+  },
+  {
+   "id": 1686,
+   "name": "blue pillow",
+   "price": 25
+  },
+  {
+   "id": 1687,
+   "name": "red pillow",
+   "price": 25
+  },
+  {
+   "id": 1688,
+   "name": "green pillow",
+   "price": 25
+  },
+  {
+   "id": 1689,
+   "name": "yellow pillow",
+   "price": 25
+  },
+  {
+   "id": 1685,
+   "name": "heart pillow",
+   "price": 30
+  },
+  {
+   "id": 2008,
+   "name": "vase",
+   "price": 3
+  },
+  {
+   "id": 3931,
+   "name": "furniture package",
+   "price": 50,
+   "say": "large amphora"
+  },
+  {
+   "id": 2023,
+   "name": "amphora",
+   "price": 4
+  },
+  {
+   "id": 3932,
+   "name": "furniture package",
+   "price": 25,
+   "say": "coal basin"
+  },
+  {
+   "id": 3933,
+   "name": "furniture package",
+   "price": 200,
+   "say": "piano"
+  },
+  {
+   "id": 3934,
+   "name": "furniture package",
+   "price": 50,
+   "say": "harp"
+  },
+  {
+   "id": 2093,
+   "name": "water pipe",
+   "price": 40
+  },
+  {
+   "id": 3927,
+   "name": "furniture package",
+   "price": 75,
+   "say": "pendulum clock"
+  },
+  {
+   "id": 3925,
+   "name": "furniture package",
+   "price": 70,
+   "say": "telescope"
+  },
+  {
+   "id": 3924,
+   "name": "furniture package",
+   "price": 35,
+   "say": "table lamp"
+  },
+  {
+   "id": 3926,
+   "name": "furniture package",
+   "price": 30,
+   "say": "rocking horse"
+  },
+  {
+   "id": 3923,
+   "name": "furniture package",
+   "price": 50,
+   "say": "globe"
+  },
+  {
+   "id": 3922,
+   "name": "furniture package",
+   "price": 50,
+   "say": "birdcage"
+  },
+  {
+   "id": 1877,
+   "name": "cuckoo clock",
+   "price": 40
+  },
+  {
+   "id": 1854,
+   "name": "picture",
+   "price": 50,
+   "say": "portrait"
+  },
+  {
+   "id": 1852,
+   "name": "picture",
+   "price": 50,
+   "say": "landscape"
+  },
+  {
+   "id": 1853,
+   "name": "picture",
+   "price": 50,
+   "say": "still life"
+  },
+  {
+   "id": 1845,
+   "name": "wall mirror",
+   "price": 40,
+   "say": "round mirror"
+  },
+  {
+   "id": 1851,
+   "name": "wall mirror",
+   "price": 40,
+   "say": "oval mirror"
+  },
+  {
+   "id": 1848,
+   "name": "wall mirror",
+   "price": 40,
+   "say": "edged mirror"
+  },
+  {
+   "id": 1857,
+   "name": "purple tapestry",
+   "price": 25
+  },
+  {
+   "id": 1860,
+   "name": "green tapestry",
+   "price": 25
+  },
+  {
+   "id": 1863,
+   "name": "yellow tapestry",
+   "price": 25
+  },
+  {
+   "id": 1866,
+   "name": "orange tapestry",
+   "price": 25
+  },
+  {
+   "id": 1869,
+   "name": "red tapestry",
+   "price": 25
+  },
+  {
+   "id": 1872,
+   "name": "blue tapestry",
+   "price": 25
+  },
+  {
+   "id": 1880,
+   "name": "white tapestry",
+   "price": 25
+  },
+  {
+   "id": 3915,
+   "name": "furniture package",
+   "price": 18,
+   "say": "drawer"
+  },
+  {
+   "id": 3916,
+   "name": "furniture package",
+   "price": 25,
+   "say": "dresser"
+  },
+  {
+   "id": 3917,
+   "name": "furniture package",
+   "price": 30,
+   "say": "locker"
+  },
+  {
+   "id": 1739,
+   "name": "crate",
+   "price": 10
+  },
+  {
+   "id": 1740,
+   "name": "chest",
+   "price": 10
+  },
+  {
+   "id": 1738,
+   "name": "box",
+   "price": 10
+  },
+  {
+   "id": 3919,
+   "name": "furniture package",
+   "price": 12,
+   "say": "barrel"
+  },
+  {
+   "id": 3918,
+   "name": "furniture package",
+   "price": 7,
+   "say": "trough"
+  },
+  {
+   "id": 3920,
+   "name": "furniture package",
+   "price": 10,
+   "say": "trunk"
+  }
+ ],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hello [your name]! Do you need some equipment for your house?"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My name is Yoem. I sell furniture and equipment."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Have you moved to a new home? I'm the specialist for equipping it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It is [time]. Do you need a clock for your house?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "news"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You mean my specials, don't you?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "offer",
+     "goods",
+     "do you sell",
+     "do you have",
+     "furniture",
+     "equipment"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell statues, tables, chairs, flowers, pillows, pottery, instruments, decoration, tapestries and containers."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "special"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My offers are permanently extraordinarily cheap."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "statue"
+    ],
+    "answers": [
+     {
+      "text": [
+       "What statue would you like? A knights statue, a minotaur statue or a goblin statue?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "table"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Do you want to buy a small table, a round table, a square table or a big table?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "chair"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can offer you wooden chairs, rocking chairs, red cushioned chairs, green cushioned chairs and sofa chairs."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "cushioned chair"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can offer you a red cushioned chair or a green cushioned chair."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "flower",
+     "plant"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I offer indoor plants, flower bowls, god flowers, honey flowers and potted flowers. What do you need?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "pillow"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can offer small pillows, round pillows, square pillows and heart pillows. Which one might it be?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "small pillow"
+    ],
+    "answers": [
+     {
+      "text": [
+       "What color would you prefer? Purple, green, red, blue, orange, turquoise or white?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "round pillow"
+    ],
+    "answers": [
+     {
+      "text": [
+       "What color would you prefer? Purple, red, blue or turquoise?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "square pillow"
+    ],
+    "answers": [
+     {
+      "text": [
+       "What color would you prefer? Red, green, blue or yellow?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "pottery"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I offer vases, coal basins, amphora and large amphora. What do you need?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "instruments"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can offer you a piano or a harp. What would you like?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "decoration"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can offer water pipes, pendulum clock, telescopes, table lamps, rocking horses, globes and birdcages. I also sell wall hangings."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "wall hangings"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can offer mirrors, paintings and cuckoo clocks."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "painting"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Would you like a landscape, a portrait or a still life. What is your choice?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "mirror"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell round mirrors, oval mirrors and edged mirrors. Which one might it be?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "curtain"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, actually it's better to call them tapestries."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tapestr"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Please tell me what color you would prefer: purple, green, yellow, orange, red, blue or white?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "containers"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I offer drawers, dressers, lockers, crates, chests, boxes, barrels, trunks and troughs."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "One moment please, [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy this wonderful statue for 50 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have a premium account",
+         "you have the money"
+        ],
+        "text": [
+         "Here you are."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "I'm sorry, but you need a premium account if you want to buy furniture."
+        ]
+       },
+       {
+        "text": [
+         "Come back, when you have enough money."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Hmm, but I'm sure, it would fit nicely into your house."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

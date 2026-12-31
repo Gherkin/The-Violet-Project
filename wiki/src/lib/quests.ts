@@ -1,6 +1,8 @@
 import type { CollectionEntry } from 'astro:content';
 
 export type Quest = CollectionEntry<'quests'>['data'];
+export const questUrl = (id: string) => `${import.meta.env.BASE_URL.replace(/\/$/, '')}/quests/${id}/`;
+
 export type Danger = { monster: string; amount: number; position: [number, number, number] };
 
 export const questKinds: Record<Quest['kind'], { name: string; text: string }> = {

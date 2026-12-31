@@ -1,0 +1,267 @@
+{
+ "name": "Yulas",
+ "look": {
+  "type": 128,
+  "head": 58,
+  "body": 43,
+  "legs": 38,
+  "feet": 76
+ },
+ "town": "Venore",
+ "place": "43 tiles east and 11 tiles north of Venore, 1 floor up",
+ "x": 33000,
+ "y": 32065,
+ "z": 6,
+ "job": "We are into home improvement.",
+ "services": [],
+ "sells": [
+  {
+   "id": 3908,
+   "name": "furniture package",
+   "price": 20,
+   "say": "small table"
+  },
+  {
+   "id": 3909,
+   "name": "furniture package",
+   "price": 25,
+   "say": "round table"
+  },
+  {
+   "id": 3910,
+   "name": "furniture package",
+   "price": 25,
+   "say": "square table"
+  },
+  {
+   "id": 3911,
+   "name": "furniture package",
+   "price": 30,
+   "say": "big table"
+  }
+ ],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Welcome to the Plank and Treasurechest Market, [your name]!"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am Yulas. I will be your salesperson today."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We are into home improvement."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are male"
+      ],
+      "text": [
+       "It's [time], sire."
+      ]
+     },
+     {
+      "if": [
+       "you are female"
+      ],
+      "text": [
+       "It's [time], my lady."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "news"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sorry, we are not allowed to chat."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "allen",
+     "richardson"
+    ],
+    "answers": [
+     {
+      "text": [
+       "To think just because he is around here to watch what we do, he want to be considered one of us..."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "offer",
+     "goods",
+     "do you sell",
+     "do you have",
+     "furniture",
+     "equipment"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We sell furniture and equipment. At this counter you can buy tables."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "table"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Do you want to buy a small table, a round table, a square table or a big table?"
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Just a moment please, [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy a small table for 20 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have a premium account",
+         "you have the money"
+        ],
+        "text": [
+         "Here you are."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "I'm sorry, but you need a premium account if you want to buy furniture."
+        ]
+       },
+       {
+        "text": [
+         "Come back, when you have enough money."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Hmm, but I'm sure, it would fit nicely into your house."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

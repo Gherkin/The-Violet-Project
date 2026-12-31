@@ -1,0 +1,352 @@
+{
+ "name": "Norbert",
+ "look": {
+  "type": 128,
+  "head": 6,
+  "body": 79,
+  "legs": 93,
+  "feet": 14
+ },
+ "town": "Venore",
+ "place": "4 tiles west and 27 tiles south of Venore, 1 floor up",
+ "x": 32953,
+ "y": 32103,
+ "z": 6,
+ "job": "I am a salesperson here, but one day I might become a tailor, or a supermodel perhaps!",
+ "services": [],
+ "sells": [
+  {
+   "id": 2651,
+   "name": "coat",
+   "price": 8
+  },
+  {
+   "id": 2650,
+   "name": "jacket",
+   "price": 12
+  },
+  {
+   "id": 2485,
+   "name": "doublet",
+   "price": 16
+  },
+  {
+   "id": 2467,
+   "name": "leather armor",
+   "price": 25
+  },
+  {
+   "id": 2484,
+   "name": "studded armor",
+   "price": 90
+  }
+ ],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are above level 40"
+      ],
+      "text": [
+       "Wow! The great [your name] visiting our shop! LOOK PEOPLE, LOOK HERE!."
+      ]
+     },
+     {
+      "text": [
+       "Welcome, [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Bye, bye."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am Norbert."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am a salesperson here, but one day I might become a tailor, or a supermodel perhaps!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Now it's [time]. Did you notice this is a xelor watch I am wearing?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "xelor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Xelor, the dwarf of the chromancers guild, makes the most stylish watches in all the land."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king",
+     "tibianus"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Even the king of Thais, blessed be his name, can't buy a better wardrobe then ours."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "army"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I don't think they dress that well."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Those evil mages dress so ugly."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I fear such a weapon will ruin a silk shirt with one blow."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Thaian wear is not that stylish anymore."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our tailors are influenced by styles of the whole known world."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Women could do better then to wear armor. Women in leather scare my in particular."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "hugo",
+     "chief"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He's our boss, a great tailor and designer."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "news",
+     "rumour",
+     "rumor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I heared the colour of the next season will be orange."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "offer",
+     "goods",
+     "do you sell",
+     "do you have"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell very stylish clothes indeed."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "clothes"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have wonderful jackets, coats, lovely doublets, even warlike leather armor, and impressive studded armor."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Please give me another minute with this customer here, dear [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Bye, bye."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy a coat for 8 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "And here you are."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "Sorry, you do not have enough money."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "What a pity, perhaps next time."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

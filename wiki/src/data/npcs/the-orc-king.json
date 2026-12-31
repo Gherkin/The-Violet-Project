@@ -1,0 +1,397 @@
+{
+ "name": "The Orc King",
+ "look": {
+  "type": 19,
+  "head": 0,
+  "body": 0,
+  "legs": 0,
+  "feet": 0
+ },
+ "town": "Edron",
+ "place": "234 tiles west and 86 tiles north of Edron, 2 floors underground",
+ "x": 32983,
+ "y": 31728,
+ "z": 9,
+ "job": "I am Charkahn the Slayer! The immortal father of the orcs and master of this hive.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [
+  {
+   "name": "Blue Djinn Quest",
+   "about": "Help the Marid, the blue djinns, in their war. Then you can trade with Haroun and Nah'bob. You cannot join the Efreet after this.",
+   "text": "Has the lamp. Tell him who you want to trap in it.",
+   "others": [
+    "Melchior",
+    "Umar",
+    "Bo'ques",
+    "Maryza",
+    "Fa'hradin",
+    "Rata'mari",
+    "Gabel",
+    "Haroun",
+    "Nah'bob",
+    "Djema"
+   ],
+   "page": "blue-djinn-quest"
+  },
+  {
+   "name": "Green Djinn Quest",
+   "about": "Help the Efreet, the green djinns, in their war. Then you can trade with Alesar and Yaman. You cannot join the Marid after this.",
+   "text": "Has the lamp. Tell him who you want to trap in it.",
+   "others": [
+    "Melchior",
+    "Ubaid",
+    "Baa'leal",
+    "Partos",
+    "Alesar",
+    "Malor",
+    "Yaman"
+   ],
+   "page": "green-djinn-quest"
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have not met the Orc King before"
+      ],
+      "text": [
+       "Arrrrgh! A dirty paleskin! To me my children! Kill them my guards!"
+      ],
+      "does": [
+       {
+        "text": "Now you have met the Orc King before"
+       },
+       {
+        "text": "Summons a orc leader (3×)"
+       },
+       {
+        "text": "Summons a orc warlord (2×)"
+       },
+       {
+        "text": "Summons a slime (3×)"
+       }
+      ],
+      "ends": true
+     },
+     {
+      "text": [
+       "Harrrrk! You think you are strong now? You shall never escape my wrath! I am immortal!"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We will meet again."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "name",
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am Charkahn the Slayer! The immortal father of the orcs and master of this hive."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "hive"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can sense the presence and the feelings of my underlings and minions. I embrace the rage of the horde."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "minion",
+     "underling",
+     "horde"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The orcish horde of this hive is under my control. I sense their emotions and their needs and provide them with the leadership they need to focus their hate and rage."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "hate",
+     "rage"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hate and rage are the true blessings of Blog, since they are powerful weapons. They give the hive strength. I provide them with direction and focus."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "direction",
+     "focus"
+    ],
+    "answers": [
+     {
+      "text": [
+       "To conquer, to destroy and to dominate. Orcs are born to rule the world."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "blog"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The Raging One blessed us with his burning hate. We are truly his children and therefore divine."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "divine",
+     "orc"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The orcs are the bearers of Blogs rage. This makes us the ultimate fighters and the most powerful of all races."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "slime"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Pah! Don't mock me, mortal! This shape is a curse which the evil djinn bestowed upon me!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "djinn",
+     "malor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "This cursed djinn king! I set him free from an enchanted lamp, and he cheated me!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "cheat"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Because I freed him he granted me three wishes. He was true to his word in the first two wishes."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "wish"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He built this fortress over Uldrek's grave within a single night. Also, he granted me my second wish and gave me immortality. Test it and try to kill me if you want. Har Har!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "third"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I wished to father more healthy and fertile children as any orc has ever done. But the djinn cheated me and made me a slime! Then he laughed at me and left for his abandoned fortress in the Deathwish Mountains."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "deathwish",
+     "abandoned"
+    ],
+    "answers": [
+     {
+      "text": [
+       "His ancient fortress on Darama was deserted as the evil Djinn fled this world after his imprisonment. Now the time has come for the evil Djinns to return to their master although this will certainly awaken the good Djinn too."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "good djinn",
+     "awaken"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I will not share anything more about that topic with you paleskins."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "paleskins"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You are as ugly as maggots, although not quite as as tasty."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "lamp"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are at step 1 of “the lamp in Malor's chambers”",
+       "you have not started “the lamp of the Orc King”"
+      ],
+      "text": [
+       "I can sense your evil intentions to imprison a djinn! You are longing for the lamp, which I still possess. ...",
+       "Who do you want to trap in this cursed lamp?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "malor"
+        ],
+        "answers": [
+         {
+          "text": [
+           "I was waiting for this day! Take the lamp and let Malor feel my wrath!"
+          ],
+          "does": [
+           {
+            "text": "You get a gemmed lamp"
+           },
+           {
+            "text": "You are now at step 1 of “the lamp of the Orc King”"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "I don't know your enemy, paleskin! Begone!"
+          ],
+          "ends": true
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are at step 1 of “the lamp in Gabel's chambers”",
+       "you have not started “the lamp of the Orc King”"
+      ],
+      "text": [
+       "I can sense your evil intentions to imprison a djinn! You are longing for the lamp, which I still possess. ...",
+       "Who do you want to trap in this cursed lamp?"
+      ]
+     },
+     {
+      "text": [
+       "For Eons he was trapped in an enchanted lamp by some ancient race. Now he's free to roam the world again. Although he cheated me I appreciate what he and his brethren will do to this world, now it's the time of the Djinn again!"
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Harrrk!"
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Yes, flee this place, but you will never escape my revenge!"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

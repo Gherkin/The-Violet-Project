@@ -1,0 +1,528 @@
+{
+ "name": "Anerui",
+ "look": {
+  "type": 63,
+  "head": 0,
+  "body": 0,
+  "legs": 0,
+  "feet": 0
+ },
+ "town": "Ab'Dendriel",
+ "place": "63 tiles west and 25 tiles south of Ab'Dendriel, on the ground floor",
+ "x": 32669,
+ "y": 31659,
+ "z": 7,
+ "job": "I am the mistress of the hunt. At this place you may buy the food our hunts provide.",
+ "services": [],
+ "sells": [
+  {
+   "id": 2666,
+   "name": "meat",
+   "price": 4
+  },
+  {
+   "id": 2671,
+   "name": "ham",
+   "price": 6
+  }
+ ],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "ashari"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Ashari [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell",
+     "asha thrazi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Asha Thrazi."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am Anerui Mourningleaf."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am the mistress of the hunt. At this place you may buy the food our hunts provide."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Watch the sky, it will tell you."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "carlin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Carlin needs our protection and resources. Of course they will turn on us as soon as they feel strong enough."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Thais is to far away to prove a threat but also is of little help if problems should occur."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "venore"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Venore profits greatly from the trade with Ab'Denriel. I see those traders as leeches that suck away our resources."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "roderick"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He is our contact person to the thaian kingdom and a necessary evil."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "olrik"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He would love to be an elf but still is more kind of a pale orc."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "hunter"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hunters live a life of freedom and closeness to nature, unlike a simple farmer or bugherder."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "hunt",
+     "game",
+     "prey"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hunting is an art, practiced too often by diletantes. Every fool with a bow or a spear considers himself a hunter."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "forest"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The forests are the gardens of life. Nature provides enough for everyone's need, but not enough for everyone's greed."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "nature"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Nature is not a friend but an unforgiving teacher, and the lessons we have to learn are endless."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "teacher"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Most lessons nature teaches are about life and death."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "life",
+     "death"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Life and death are significant parts of the balance."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "balance"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The balance of nature, of course. It's everywhere, so don't ask but observe and learn."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bugherder"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Well, a person who herds bugs of course."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bugs"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The bugs provide us with chitin for equipment, bugmilk, and bugmeat."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bugmilk"
+    ],
+    "answers": [
+     {
+      "text": [
+       "It's delicious. Brasith sells it in his store."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bow",
+     "arrow",
+     "spear"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Bow, arrow, and spear are the hunters' best friends. In the northeast of the town one of us may sell such tools."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "elf",
+     "elves"
+    ],
+    "answers": [
+     {
+      "text": [
+       "That is the race to which I belong."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dwarf"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I will never understand these little people of the mountains."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "human"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The humans are a loud and ugly race. They lack any grace and are more kin to the orcs then to us."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "troll"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I despise their presence in our town, but it may be a necessary evil."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "cenath"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The magic they wield is all that matters to them."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "kuridai"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The Kuridai are too agressive not only to people but also to the enviroment. They lack any understanding of the balance that we know as nature."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "deraisim"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We try to live in harmony with the forces of nature, may they be living or unliving."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "abdaisim"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The Abdaisim are our brothers and sisters in spirit. We stay in contact with them, exchanging news and items."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "teshial"
+    ],
+    "answers": [
+     {
+      "text": [
+       "If they ever existed they are gone now."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The defiler. I will not talk about him."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "crunor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I guess it's a human god for the human sight of nature. I have not much knowledge of this entity."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "offer",
+     "goods",
+     "buy",
+     "do you sell",
+     "do you have",
+     "food"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell meat and ham."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Wait, [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Asha Thrazi."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy meat for 4 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Thank you. Here it is."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "Sorry, you do not have enough gold."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Maybe you will buy it another time."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

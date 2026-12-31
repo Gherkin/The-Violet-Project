@@ -1,0 +1,376 @@
+{
+ "name": "James",
+ "look": {
+  "type": 128,
+  "head": 115,
+  "body": 41,
+  "legs": 45,
+  "feet": 118
+ },
+ "town": "Edron",
+ "place": "63 tiles east and 43 tiles north of Edron, on the ground floor",
+ "x": 33280,
+ "y": 31771,
+ "z": 7,
+ "job": "I am a humble farmer.",
+ "services": [],
+ "sells": [
+  {
+   "id": 2689,
+   "name": "bread",
+   "price": 3
+  },
+  {
+   "id": 2696,
+   "name": "cheese",
+   "price": 5
+  },
+  {
+   "id": 2666,
+   "name": "meat",
+   "price": 5
+  },
+  {
+   "id": 2671,
+   "name": "ham",
+   "price": 8
+  },
+  {
+   "id": 2674,
+   "name": "red apple",
+   "price": 3
+  }
+ ],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Hi there [your name]."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Bye."
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "how are you"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Fine, thanks."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I sell some food."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am a humble farmer."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "James."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "time"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am too poor to afford a watch."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "help"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sorry, can't offer you any help."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "monster"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There are dangerous monsters and renegade knights in the northwest behind the river and the mountain."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "dungeon"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I stay away from dungeons as far as I can."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "god"
+    ],
+    "answers": [
+     {
+      "text": [
+       "May Crunor bless our harvests."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I never saw him in person."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "daniel"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A brave warrior as far as a farmer like me can tell."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "avar"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He scares me a little."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "academy"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The mages and druids have quite an appetite. They buy much from me and summon even more food."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "magic",
+     "weapon",
+     "spell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am nothing but a humble farmer and know nothing about that."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "If I were you, I would stay here."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "thais",
+     "edron"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I was born in Thais, but my family moved to Edron among the first settlers."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "buy"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I can offer you bread, cheese, ham, meat, and apples."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "food"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Are you looking for food? I have bread, cheese, ham, meat, and apples."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Talking right now, [your name]. Wait a second."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Bye."
+      ]
+     }
+    ]
+   }
+  ],
+  "trade": [
+   {
+    "kind": "buy",
+    "question": "Do you want to buy a bread for 3 gold?",
+    "replies": [
+     {
+      "say": [
+       "yes"
+      ],
+      "answers": [
+       {
+        "if": [
+         "you have the money"
+        ],
+        "text": [
+         "Here it is."
+        ],
+        "does": [
+         {
+          "text": "You pay the money"
+         },
+         {
+          "text": "You get it"
+         }
+        ]
+       },
+       {
+        "text": [
+         "I am sorry, but you do not have enough gold."
+        ]
+       }
+      ]
+     },
+     {
+      "say": [
+       "anything else"
+      ],
+      "answers": [
+       {
+        "text": [
+         "Maybe later."
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

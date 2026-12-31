@@ -1,0 +1,751 @@
+{
+ "name": "Costello",
+ "look": {
+  "type": 57,
+  "head": 0,
+  "body": 0,
+  "legs": 0,
+  "feet": 0
+ },
+ "town": "Carlin",
+ "place": "180 tiles west and 154 tiles south of Carlin, on the ground floor",
+ "x": 32180,
+ "y": 31936,
+ "z": 7,
+ "job": "I am the abbot of the white raven monastery on the isle of the kings.",
+ "services": [
+  "Heals you if you are badly hurt"
+ ],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [
+  {
+   "name": "White Raven Monastery Quest",
+   "about": "Get the permission to visit the isle, and find out what is wrong in the catacombs under the abbey.",
+   "text": "Gives you the permission for the catacombs and for the passage. He gives you a blessed ankh for Fugio's diary, and he can forgive you if you trespass.",
+   "others": [
+    "Dalbrect",
+    "Captain Jack"
+   ],
+   "page": "white-raven-monastery-quest"
+  }
+ ],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have trespassed in the abbey"
+      ],
+      "text": [
+       "WHAT? You have to be that trespasser my brothers told me about! Entering the restricted area is a horrible crime!"
+      ],
+      "replies": [
+       {
+        "say": [
+         "crime",
+         "absolution"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you are below level 20"
+          ],
+          "text": [
+           "The only way to redeem such an offense is the sacrifice of 500 gold pieces! Are you willing to pay that sum?"
+          ],
+          "replies": [
+           {
+            "say": [
+             "yes"
+            ],
+            "answers": [
+             {
+              "if": [
+               "you do not have the money"
+              ],
+              "text": [
+               "Begone! You do not have enough money!"
+              ],
+              "ends": true
+             },
+             {
+              "text": [
+               "So receive your absolution! And never do such a thing again!"
+              ],
+              "does": [
+               {
+                "text": "You pay the money"
+               },
+               {
+                "text": "Now you no longer have trespassed in the abbey"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "say": [
+             "anything else"
+            ],
+            "answers": [
+             {
+              "text": [
+               "Then be gone!"
+              ],
+              "ends": true
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "if": [
+           "you are below level 40"
+          ],
+          "text": [
+           "The only way to redeem such an offense is the sacrifice of 1.000 gold pieces! Are you willing to pay that sum?"
+          ]
+         },
+         {
+          "if": [
+           "you are below level 60"
+          ],
+          "text": [
+           "The only way to redeem such an offense is the sacrifice of 5.000 gold pieces! Are you willing to pay that sum?"
+          ]
+         },
+         {
+          "if": [
+           "you are above level 59"
+          ],
+          "text": [
+           "The only way to redeem such an offense is the sacrifice of 10.000 gold pieces! Are you willing to pay that sum?"
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Be gone!"
+          ],
+          "ends": true
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "text": [
+       "Welcome, [your name]! Feel free to tell me what has brought you here."
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye",
+     "farewell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Good bye, [your name]!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am the abbot of the white raven monastery on the isle of the kings."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "name"
+    ],
+    "answers": [
+     {
+      "text": [
+       "My name is Costello."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibia"
+    ],
+    "answers": [
+     {
+      "text": [
+       "That is the name of our world and its major continent."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "god"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They created Tibia and all life on it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "life"
+    ],
+    "answers": [
+     {
+      "text": [
+       "On Tibia there are many forms of life. Plants, the citizens, and monsters."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "plant"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Just walk around, you will see grass, trees, and bushes."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "white raven"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The legends tell us of a white raven which lead the ship of the first monk of our order here. He discovered this isle and the caves beneath it."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "caves"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Anselm, the first of our order, discovered them while looking for a suitable burial place for his king."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "anselm"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He was a humble and pious man, and he was chosen by the royal family of thais to find a resting place for their dead."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "isle",
+     "order"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We founded our monastery to guard the royal tombs and to gather wisdom and knowledge."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "wisdom",
+     "knowledge"
+    ],
+    "answers": [
+     {
+      "text": [
+       "You are allowed to enter the library upstairs. Stay there and don't go upstairs, because that area is reserved for members of our order."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tibianus"
+    ],
+    "answers": [
+     {
+      "text": [
+       "One day every Tibianus ends up here."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The bygone leaders of the Thaian empire rest beneath this monastery in tombs and crypts."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tomb",
+     "crypts"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have not started “the catacombs”"
+      ],
+      "text": [
+       "The tombs and crypts of the Thaian lineage are well protected deep beneath our abbey, although ... but surely this will not interest you."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "although",
+     "interest"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have not started “the catacombs”"
+      ],
+      "text": [
+       "In my dreams the dead are talking to me about torment and disturbance. But I might be imagining things."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "imagining",
+     "torment",
+     "disturbance"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have not started “the catacombs”"
+      ],
+      "text": [
+       "Brother Fugio, the only one of our order who is allowed to enter the crypts, assures me everything is all right."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fugio",
+     "alright"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have not started “the catacombs”"
+      ],
+      "text": [
+       "To be honest, I fear the omen in my dreams may be true. Perhaps Fugio is unable to see the danger down there. Perhaps ... you are willing to investigate this matter?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Thank you very much! From now on you may open the warded doors to the catacombs"
+          ],
+          "does": [
+           {
+            "text": "You are now at step 1 of “the catacombs”"
+           },
+           {
+            "text": "You are now at step 1 of “the permission to enter the catacombs”"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Please forgive an old man, I shouldn't have asked a stranger anyways."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Please forgive an old man, I shouldn't have asked a stranger anyways."
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "diary"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have not started “Fugio's diary”"
+      ],
+      "text": [
+       "Do you want me to inspect a diary?"
+      ],
+      "replies": [
+       {
+        "say": [
+         "yes"
+        ],
+        "answers": [
+         {
+          "if": [
+           "you have a monks diary"
+          ],
+          "text": [
+           "By the gods! This is brother Fugio's handwriting and what I read is horrible indeed! You have done our order a great favour by giving this diary to me! Take this blessed Ankh. May it protect you in even your darkest hours."
+          ],
+          "does": [
+           {
+            "text": "Takes a monks diary"
+           },
+           {
+            "text": "You get a blessed ankh"
+           },
+           {
+            "text": "You are now at step 2 of “Fugio's diary”"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "no"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Uhm, as you wish."
+          ]
+         }
+        ]
+       },
+       {
+        "say": [
+         "anything else"
+        ],
+        "answers": [
+         {
+          "text": [
+           "Uhm, as you wish."
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "if": [
+       "you have started “Fugio's diary”"
+      ],
+      "text": [
+       "Thank you again for handing me that diary."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "passage"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you are at step 1 of “the catacombs”",
+       "you are at step 1 of “the permission to enter the catacombs”"
+      ],
+      "text": [
+       "Oh of course, I will order Jack and the fisher Windtrouser to give you transportation if needed."
+      ],
+      "does": [
+       {
+        "text": "You are now at step 1 of “the passage to the Isle of the Kings”"
+       }
+      ]
+     },
+     {
+      "text": [
+       "You should not be here at all and I won't allow anyone to transport you from or to this isle."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Don't mention this servant of evil here."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sadly we have only little knowledge on this topic."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "news"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sorry, we rarely hear anything new here."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "monster"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There are really too many of them in Tibia. But who are we to question the wisdom of the gods?"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "heal"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have trespassed in the abbey"
+      ],
+      "text": [
+       "I won't waste my healing powers on you, spawn of evil!"
+      ],
+      "ends": true
+     },
+     {
+      "if": [
+       "you are burning"
+      ],
+      "text": [
+       "You are burning. I will help you."
+      ],
+      "does": [
+       {
+        "text": "You stop burning"
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are poisoned"
+      ],
+      "text": [
+       "You are poisoned. I will help you."
+      ],
+      "does": [
+       {
+        "text": "Cures your poison"
+       }
+      ]
+     },
+     {
+      "if": [
+       "you have less than 40 health"
+      ],
+      "text": [
+       "You are looking really bad. Let me heal your wounds."
+      ],
+      "does": [
+       {
+        "text": "Heals you to 40 health"
+       }
+      ]
+     },
+     {
+      "text": [
+       "You aren't looking that bad. Sorry, I can't help you."
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have trespassed in the abbey"
+      ],
+      "text": [
+       "WHAT? You have to be that trespasser my brothers told me about! Entering the restricted area is a horrible crime!"
+      ],
+      "ends": true
+     },
+     {
+      "text": [
+       "Please wait a minute, [your name]."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "heal"
+    ],
+    "answers": [
+     {
+      "if": [
+       "you have trespassed in the abbey"
+      ],
+      "text": [
+       "I won't waste my healing powers on you, spawn of evil!"
+      ],
+      "ends": true
+     },
+     {
+      "if": [
+       "you are burning"
+      ],
+      "text": [
+       "You are burning, [your name]. I will help you."
+      ],
+      "does": [
+       {
+        "text": "You stop burning"
+       }
+      ]
+     },
+     {
+      "if": [
+       "you are poisoned"
+      ],
+      "text": [
+       "You are poisoned, [your name]. I will help you."
+      ],
+      "does": [
+       {
+        "text": "Cures your poison"
+       }
+      ]
+     },
+     {
+      "if": [
+       "you have less than 40 health"
+      ],
+      "text": [
+       "You are looking really bad, [your name]. Let me heal your wounds."
+      ],
+      "does": [
+       {
+        "text": "Heals you to 40 health"
+       }
+      ]
+     },
+     {
+      "text": [
+       "You aren't looking that bad, [your name]. Sorry, I can't help you."
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Remember: If you are heavily wounded or poisoned, I will heal you."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

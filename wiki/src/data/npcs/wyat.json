@@ -1,0 +1,505 @@
+{
+ "name": "Wyat",
+ "look": {
+  "type": 129,
+  "head": 98,
+  "body": 96,
+  "legs": 95,
+  "feet": 116
+ },
+ "town": "Thais",
+ "place": "44 tiles west and 35 tiles south of Thais, on the ground floor",
+ "x": 32325,
+ "y": 32276,
+ "z": 7,
+ "job": "I am the sheriff of the Thaian territory.",
+ "services": [],
+ "sells": [],
+ "buys": [],
+ "spells": [],
+ "travels": [],
+ "quests": [],
+ "talk": {
+  "greeting": [
+   {
+    "say": [
+     "hail",
+     "salutations",
+     "hello",
+     "hi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Salutations!"
+      ]
+     }
+    ]
+   }
+  ],
+  "talk": [
+   {
+    "say": [
+     "bye"
+    ],
+    "answers": [
+     {
+      "text": [
+       "LONG LIVE THE KING!"
+      ],
+      "ends": true
+     }
+    ]
+   },
+   {
+    "say": [
+     "news"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I have no news for the public."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "king",
+     "leader"
+    ],
+    "answers": [
+     {
+      "text": [
+       "HAIL TO KING TIBIANUS!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "job"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am the sheriff of the Thaian territory."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "how are you"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am fine, thanks."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sell"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am in the safety business."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "army",
+     "guard"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I usually work with the townguards only."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "general"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Old Bloodblade does a fine job."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "enemies",
+     "enemy",
+     "criminal",
+     "murderer"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Our enemies are numerous and not all are obvious."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "castle"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The castle should be relatively safe from criminal transgressions."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "subject"
+    ],
+    "answers": [
+     {
+      "text": [
+       "There are certain criminal objects in the population of our town."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "red guard"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Most of the red guards serve as cityguards, some work for the TBI though."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "secret police"
+    ],
+    "answers": [
+     {
+      "text": [
+       "All i can tell you is, that it's known as the TBI."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "tbi"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The Tibian Bureau of Investigation. If you want to know more, ask Chester Kahs about it, but I doubt you'll get any vital information."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "chester"
+    ],
+    "answers": [
+     {
+      "text": [
+       "His bureau is at the northgate."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "silver guard"
+    ],
+    "answers": [
+     {
+      "text": [
+       "They are our elite forces."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "city"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The city is not as bad as some people might claim, but we certainly have our problems here."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "problem"
+    ],
+    "answers": [
+     {
+      "text": [
+       "We will handle each problem with care."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "stutch",
+     "harsky"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A fine warrior, indeed. He is one of the king's bodyguards."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "bozo"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He's so funny, I could listen to his jokes for hours."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "sam",
+     "weapon",
+     "armor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Sam, the Thaian smith, is a man of great diligence. Whenever in need of weapons or armor, just ask him."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "elane"
+    ],
+    "answers": [
+     {
+      "text": [
+       "A woman of great skill and courage. No one deserves the title of a Grandmaster of the Paladins more then her."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "gorn"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He was a rowdy in his youth, but now he's a fine citizen as far as I can tell."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "benjamin"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The poor fool lost his mind some years ago. It's a good thing they gave him a job in the post office."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "ferumbras"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He attacked our town at several occasions but was repelled each time."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "quest",
+     "mission"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Look up our 'Tibia's most wanted' lists."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "god"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am follower of Banor."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "banor"
+    ],
+    "answers": [
+     {
+      "text": [
+       "He is the patron of justice and bravery."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "zathroth"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Don't mention this name!"
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "brog"
+    ],
+    "answers": [
+     {
+      "text": [
+       "The more primitive races such as orcs often worship the raging one."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "monster"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Thais should be relatively safe from direct assaults of monsters."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "excalibug"
+    ],
+    "answers": [
+     {
+      "text": [
+       "If you have any news about the whereabouts of that blade, report it to me."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "rebellion"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Luckily that's nothing I have to care about."
+      ]
+     }
+    ]
+   },
+   {
+    "say": [
+     "fuck",
+     "idiot",
+     "asshole",
+     "ass",
+     "fag",
+     "stupid",
+     "tyrant",
+     "shit",
+     "lunatic"
+    ],
+    "answers": [
+     {
+      "text": [
+       "Take this!"
+      ],
+      "does": [
+       {
+        "text": "Burns you"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "busy": [
+   {
+    "say": [
+     "hello",
+     "hi",
+     "hail",
+     "salutations"
+    ],
+    "answers": [
+     {
+      "text": [
+       "I am busy!"
+      ]
+     }
+    ]
+   }
+  ],
+  "leaving": [
+   {
+    "say": [
+     "anything"
+    ],
+    "answers": [
+     {
+      "text": [
+       "LONG LIVE THE KING!"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}
