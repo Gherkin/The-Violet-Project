@@ -1,0 +1,34 @@
+---
+// The damage calculator of a distance weapon. A bow or crossbow has a choice of ammunition.
+import { weaponResult } from '../lib/power';
+type Props = { weapons: { name: string; attack: number }[] };
+const { weapons } = Astro.props as Props;
+const skill = 50;
+---
+<h2 id="calculator">Damage at your skill</h2>
+<p class="calculator" data-weapon>
+	{weapons.length > 1
+		? <label>Ammunition <select name="attack">{weapons.map((w) => <option value={w.attack}>{w.name}</option>)}</select></label>
+		: <input name="attack" type="hidden" value={weapons[0]!.attack} />}
+	<label>Distance skill <input name="skill" type="number" min="0" max="200" value={skill} /></label>
+	<label>Fight mode <select name="mode">
+		<option value="attack">Full attack</option>
+		<option value="balanced">Balanced</option>
+		<option value="defence">Full defence</option>
+	</select></label>
+	<output>{weaponResult(weapons[0]!.attack, skill, 'attack')}</output>
+</p>
+<p class="small">This is for a hit, before the armor of the target. Damage near the middle is the most common. Your level does not matter. Other players take half.</p>
+
+<script>
+	import { weaponResult, type FightMode } from '../lib/power';
+	for (const box of document.querySelectorAll<HTMLElement>('.calculator[data-weapon]')) {
+		const value = (name: string) => box.querySelector<HTMLInputElement | HTMLSelectElement>(`[name="${name}"]`)!.value;
+		const update = () => {
+			box.querySelector('output')!.value = weaponResult(Number(value('attack')), Math.max(0, Number(value('skill'))), value('mode') as FightMode);
+		};
+		box.addEventListener('input', update);
+		// The browser can keep the choices after a reload.
+		update();
+	}
+</script>

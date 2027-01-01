@@ -120,6 +120,10 @@ The texts about what a spell does are in `TEXTS` in `generate/spells.py`, for sp
 script do not say enough. The levels are for `spellRequirementSystem = "level"`. The damage formula is in
 `src/lib/spells.ts`, and must be the same as `Player:computeDamage` in `functions.lua`.
 
+The damage of distance weapons is in `src/lib/power.ts`, and must be the same as `Weapons::getMaxWeaponDamage` in
+`weapons.cpp` with `useClassicCombatFormulas = true`. The damage of the burst arrow is in `src/pages/[kind]/[slug].astro`,
+from `burst_arrow.lua`.
+
 ## NPCs
 
 `generate/npc_script.py` reads the scripts in `gameserver/data/npc/behavior`, and `generate/npcs.py` finds the

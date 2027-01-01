@@ -2,7 +2,9 @@
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 import Monster from '../../components/Monster.astro';
 import ShopTable from '../../components/ShopTable.astro';
-import { allItems, distanceType, effect, lasts, oz, protection, range } from '../../lib/items';
+import SpellEffect from '../../components/SpellEffect.astro';
+import WeaponDamage from '../../components/WeaponDamage.astro';
+import { allItems, distanceType, effect, itemsOf, itemUrl, lasts, oz, protection, range } from '../../lib/items';
 import { cap, n, percent } from '../../lib/monsters';
 import { findSpell, spellUrl } from '../../lib/spells';
 import { itemPicture } from '../../lib/pictures';
@@ -16,6 +18,13 @@ const a = Astro.props.item.data;
 const title = cap(a.name);
 const picture = itemPicture(a.id);
 const m = a.magic;
+
+// burst_arrow.lua
+const burst = a.name === 'burst arrow';
+// Bows and crossbows have no attack of their own, so only the ammunition counts.
+const shot = a.shoots ? itemsOf('distance-weapons').filter((i) => i.data.ammoFor === a.name) : Astro.props.item.id.startsWith('distance-weapons/') ? [Astro.props.item] : [];
+const weapons = shot.flatMap(({ data }) => (data.attack ? [{ name: cap(data.name), attack: data.attack }] : []));
+const shotBurst = a.shoots && shot.find((i) => i.data.name === 'burst arrow');
 
 const stats = (
 	[
@@ -33,8 +42,7 @@ const stats = (
 			`${a.armor}${a.boost ? `, or ${a.boost.armor} for ${a.boost.minutes} minutes after you use a ${a.boost.item} on it` : ''}`,
 		],
 		a.poison && ['Poison', `${a.poison} damage in total, over time`],
-		// burst_arrow.lua
-		a.name === 'burst arrow' && ['Effect', 'Explodes and hits everything up to 1 tile around the target. The damage depends on your level and magic level.'],
+		burst && ['Effect', 'Explodes and hits everything up to 1 tile around the target. The damage depends on your level and magic level.'],
 		a.range && ['Range', range(a.range)],
 		a.twoHanded !== undefined && !a.ammoFor && ['Hands', a.twoHanded ? 'Two-handed' : 'One-handed'],
 		a.breaks && ['Breaks', `${a.breaks}% chance each time you throw it`],
@@ -46,7 +54,7 @@ const stats = (
 ).filter((row) => !!row);
 
 const heading = (slug: string, text: string) => ({ depth: 2, slug, text });
-const headings = [heading('stats', 'Stats'), heading('drops', 'Dropped by'), heading('buy', 'Buy from'), heading('sell', 'Sell to'), heading('quests', 'Quests'), ...(a.spells.length || a.other ? [heading('other', 'Other ways to get it')] : [])];
+const headings = [heading('stats', 'Stats'), ...(burst ? [heading('calculator', 'Physical damage at your level')] : weapons.length ? [heading('calculator', 'Damage at your skill')] : []), heading('drops', 'Dropped by'), heading('buy', 'Buy from'), heading('sell', 'Sell to'), heading('quests', 'Quests'), ...(a.spells.length || a.other ? [heading('other', 'Other ways to get it')] : [])];
 ---
 <StarlightPage
 	frontmatter={{ title, description: `${title}: ${stats.map(([name, value]) => `${name.toLowerCase()} ${value}`).join(', ')}.` }}
@@ -61,6 +69,10 @@ const headings = [heading('stats', 'Stats'), heading('drops', 'Dropped by'), hea
 			{stats.map(([name, value]) => <tr><th scope="row">{name}</th><td>{value}</td></tr>)}
 		</tbody>
 	</table>
+
+	{burst && <SpellEffect effect={{ power: { kind: 'damage', min: 0, max: 60, element: 'physical' } }} level={30} magicLevel={10} />}
+	{weapons.length > 0 && <WeaponDamage weapons={weapons} />}
+	{shotBurst && <p class="small">The damage of a <a href={itemUrl(shotBurst.id)}>burst arrow</a> depends on your level and magic level instead.</p>}
 
 	<h2 id="drops">Dropped by</h2>
 	{a.drops.length > 0 ? (<>

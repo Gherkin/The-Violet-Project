@@ -11,3 +11,15 @@ export function result(p: Power, level: number, magicLevel: number) {
 	});
 	return min === max ? `${max}` : `${min}–${max}`;
 }
+
+/** The attack of a weapon in each fight mode, as Weapons::getMaxWeaponDamage in weapons.cpp with useClassicCombatFormulas. */
+const fightModes = {
+	attack: (attack: number) => attack + Math.floor((2 * attack) / 10),
+	balanced: (attack: number) => attack,
+	defence: (attack: number) => attack - Math.floor((4 * attack) / 10),
+};
+export type FightMode = keyof typeof fightModes;
+
+/** The lowest and highest damage of a shot or throw that hits. The server multiplies by the average of two rolls from 0 to 99. */
+export const weaponResult = (attack: number, skill: number, mode: FightMode) =>
+	`0–${Math.floor(((5 * skill + 50) * fightModes[mode](attack) * 99) / 10000)}`;

@@ -39,7 +39,7 @@ const explanation = rune
 
 <script>
 	import { result } from '../lib/power';
-	for (const box of document.querySelectorAll<HTMLElement>('.calculator')) {
+	for (const box of document.querySelectorAll<HTMLElement>('.calculator[data-power]')) {
 		const power = JSON.parse(box.dataset.power!);
 		const [level, magic] = box.querySelectorAll('input');
 		box.addEventListener('input', () => {
